@@ -37,13 +37,13 @@ The script is `minecraft/kubejs/server_scripts/codex_spike_astages.js` in the in
 | S1 round 2: decorator mask | Fail (config) | Decorator registered but never called: EMI applies decorators only with `show-recipe-decorators: true` (`config/emi.css`), off by default |
 | S1 round 3: decorators enabled | **Pass** | Recipe view masked live 17 s after the command, no reload. EMI id = vanilla recipe id (`minecraft:stick`, `minecraft:stick_from_bamboo_item`). The item grid/search isn't masked, as designed (decorators only apply to recipe views) |
 | S2 AStages: EMI hides locked recipe/item | Partial | Recipe lock: crafting table recipe stays **visible** in EMI. Item lock: the press is **removed** from EMI entirely, recipes included. Both restrictions loaded (kubejs server.log 14:45:03) |
-| S2 AStages: crafting blocked | | |
-| S2 AStages: machine placement blocked | | |
-| S2 AStages: live update on stage add/remove | | |
+| S2 AStages: crafting blocked | **Pass** | Crafting table result stays empty while the stage is missing |
+| S2 AStages: machine placement blocked | **Pass** | Mechanical Press can't be placed |
+| S2 AStages: live update on stage add/remove | **Pass** (add) | `/astages add` unlocked both live, no relog. Relock via `/astages remove` not yet checked |
 | S3 FTB custom task completes | | |
 
 Already confirmed (2026-12-21):
 - The dedicated server boots with the mod plus FTB Quests: "FTB Quests integration enabled", no client-class errors from this mod.
 - AStages documentation: recipe locks cover **vanilla recipe types only**. Mod machine recipes need machine/item locks or another mod.
 
-**Decision D1:** to be filled in after S2.
+**Decision D1 (2026-12-21): use AStages for server-side enforcement.** The Codex mod owns knowledge, books, tiers, mastery and the EMI overlay. Learning an entry grants AStages stages. AStages blocks vanilla-type crafting and the placement and use of mod machines. Item locks use `showInRecipeViewer()`, so locked items stay visible behind the Codex overlay instead of vanishing from EMI.

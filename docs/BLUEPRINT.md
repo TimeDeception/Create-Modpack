@@ -35,10 +35,18 @@ Open questions on this model are tracked in Section 2.
 
 ## 2. Decisions to make before Milestone 3
 
-**D1. Recipe gating: build it, or use AStages?** [AStages](https://modrinth.com/mod/astages) 2.5.3 has a NeoForge 1.21.1 build and an FTB Quests bridge. It restricts "nearly every aspect of gameplay" by per-player stages.
-- *If AStages can hide EMI recipes per player and block crafting in both player grids and machines,* the Codex only needs to grant stages. Milestones 3–5 shrink to a few days, and the mod focuses on Codex, mastery and skills.
-- *If not,* build the gating as described in Milestone 4.
-- **Recommendation:** spend Milestone 0's spike S2 testing AStages in the Prism instance before writing any gating code.
+**D1. Recipe gating: decided 2026-12-21. Use AStages** (spike S2 passed: crafting blocked, machine placement blocked, unlocks apply live).
+
+| Layer | Owner |
+|---|---|
+| What a Codex teaches, tiers, per-player knowledge, team bonus, mastery | Codex mod |
+| Blocking vanilla-type crafting (crafting, smelting, smithing, stonecutting, campfire) | AStages recipe restrictions |
+| Blocking mod machines (placement and use) | AStages item restrictions. Create machine recipes are gated by gating the machine. |
+| "Locked" hints in EMI (recipe overlay, item tooltip) | Codex mod. AStages item locks use `showInRecipeViewer()`, so locked items stay visible |
+
+**Bridge:** each knowledge entry lists the AStages stages it grants. Learning grants them server-side. Milestone 3 starts with the `/astages add` command; it switches to AStages' Java API if one turns out to be published.
+
+**Restrictions are generated from the knowledge data:** pack authors write one JSON per entry, never AStages scripts by hand. A KubeJS script reads the entries the mod exposes and registers the matching AStages restrictions.
 
 **D2. Skills: build or integrate?** I found no NeoForge 1.21.1 build of Pufferfish's Skills on Modrinth. A small data-driven skill system built on Apothic Attributes (already in the pack) is the recommended path (Milestone 7).
 
@@ -187,11 +195,11 @@ Each step ends with something you can run. `runClient` means the dev client (`./
 4. Two example entries in `src/main/resources/data/codexforknowledge/...`.
 - *Done when:* `/give` a Codex in game, use it, and `/codex list` shows the entries.
 
-### Milestone 4: Enforcement (skip the parts AStages covers if D1 chose it)
-1. Crafting-grid gate: clear the result for locked recipes, with a server-side check.
-2. Machine gate: cancel placement and interaction for locked machines, with an action-bar hint.
-3. Gametests (`./gradlew runGameTestServer`): one locked and one unlocked crafting case.
-- *Done when:* a locked recipe can't be crafted, even with a modified client.
+### Milestone 4: Enforcement through AStages (D1)
+1. Generate AStages restrictions from the knowledge entries: recipe restrictions for vanilla-type recipes, item restrictions with `showInRecipeViewer()` for machines.
+2. Learning or forgetting an entry grants or revokes its stages, and the stages are re-checked on login.
+3. Gametest or manual check: a locked recipe can't be crafted and a locked machine can't be placed, until the Codex is read.
+- *Done when:* a locked recipe can't be crafted, even with a modified client, and reading the Codex unlocks it live.
 
 ### Milestone 5: EMI integration
 1. The `CodexEmiPlugin` (client) masks locked recipes with a decorator naming the Codex that teaches them, and adds a "Learn from: <Codex>" info page per locked output. Nothing reloads when a `Learned` packet arrives; the mask reads the synced knowledge every frame.
