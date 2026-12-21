@@ -82,7 +82,7 @@ Commissions also feed the skill system: crafting for an order gives activity XP 
 
 | Topic | Decision |
 |---|---|
-| Tiers | Match Apotheosis rarities: **Common → Uncommon → Rare → Epic → Mythic** (same names and colours as Apotheosis gear). Higher Codex tiers drop at higher world tiers (Haven to Pinnacle). |
+| Tiers | Match Apotheosis rarities: **Common → Uncommon → Rare → Epic → Mythic** (same names and colours as Apotheosis gear). Higher Codex tiers drop at higher world tiers (Haven to Pinnacle). Added 2026-12-21: **Source** (red), above Mythic, for Chapter Five's over-powered post-endgame content. |
 | Sharing | **Per player, with a team bonus.** Knowledge is personal. If an FTB teammate already knows an entry, learning it is cheaper or faster (exact bonus decided in Milestone 3). |
 | Classes | **Unlocked by quest, paid respec, multiclass.** A starter quest chapter introduces classes, and players pick one when ready. Changing later costs an item or XP, and skill points are refunded. A **secondary class** unlocks later at a high mastery rank. |
 | Skill XP | **Activity-based.** XP goes to the skill matching the activity (fighting → Combat, smithing → Smithing). Selected skills get a bonus share. |

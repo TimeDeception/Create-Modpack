@@ -6,15 +6,17 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.util.StringRepresentable;
 
 /**
- * Knowledge tiers, matching Apotheosis's loot rarities (decision D4). COMMON is known by everyone from the start,
- * so only UNCOMMON and above ever lock anything.
+ * Knowledge tiers: COMMON..MYTHIC match Apotheosis's loot rarities (decision D4); SOURCE (red) is the post-endgame
+ * tier of Chapter Five. COMMON is known by everyone from the start, so only UNCOMMON and above ever lock anything.
  */
 public enum Tier implements StringRepresentable {
     COMMON("common", ChatFormatting.GRAY),
     UNCOMMON("uncommon", ChatFormatting.GREEN),
     RARE("rare", ChatFormatting.BLUE),
     EPIC("epic", ChatFormatting.DARK_PURPLE),
-    MYTHIC("mythic", ChatFormatting.GOLD);
+    MYTHIC("mythic", ChatFormatting.GOLD),
+    /** Chapter Five: over-powered, after the endgame. Beyond Apotheosis's rarities and its Pinnacle world tier. */
+    SOURCE("source", ChatFormatting.RED);
 
     public static final Codec<Tier> CODEC = StringRepresentable.fromEnum(Tier::values);
 

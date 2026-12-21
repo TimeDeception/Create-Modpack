@@ -10,6 +10,7 @@
 | Two: Industry | 1.1 / 2.0 | **Rare** | Ascent | Advanced machines and energy grids, refining, bigger automation |
 | Three: Frontier | next | **Epic** | Summit | Exploration and mining: aircraft, deep resources, defence |
 | Four: Pinnacle | next | **Mythic** | Pinnacle | Endgame tech, mastery capstones |
+| **Five: Source** | after the endgame | **Source** (red) | Beyond Pinnacle | Over-powered post-endgame content: what you build after "finishing" the pack |
 
 ## Locking outside the current chapter (decided 2026-12-21)
 
@@ -51,10 +52,12 @@ Survival in 1.0 is **Chapter One** only. It is Create, plus **submodules** that 
 | 15 | Create + Clockware | Clockwork gear (kept by request) | Codex |
 | 16 | Create + Dragons Plus: fluids and dyes | Fluid handling and dye lines | Codex |
 | 17 | Create + Deco, Encased, Connected, Copycats+, Factory | Building and early automation blocks, grouped as one "Create Builder" submodule | Codex |
+| 18 | **Create + Aeronautics & Offroad: transportation** | Basics of Create Aeronautics flying contraptions and Offroad ground vehicles. Its quests mostly **reward exploring**: visit biomes, find structures, travel distances | Codex |
 
 **Later chapters** go deeper into the same mods and add the industrial ones:
 - **Two:** Oritech, TFMG, Power Grid, Create Nuclear, deeper Integrated Dynamics, CC: Tweaked.
-- **Three:** aircraft, cannons, Create: Defensive, Gunsmithing, Radar.
+- **Three:** advanced aircraft (beyond the Chapter One transport basics), cannons, Create: Defensive, Gunsmithing, Radar.
+- **Five (Source):** over-powered post-endgame tiers across all mods.
 
 Recipe counts (scanned 2026-12-21):
 

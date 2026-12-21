@@ -15,6 +15,7 @@
   "codexforknowledge.tier.epic": "Epic",
   "codexforknowledge.tier.mythic": "Mythic",
   "codexforknowledge.tier.rare": "Rare",
+  "codexforknowledge.tier.source": "Source",
   "codexforknowledge.tier.uncommon": "Uncommon",
   "commands.codexforknowledge.forget": "Forgot %s: %s of %s player(s) changed",
   "commands.codexforknowledge.learn": "Learned %s: %s of %s player(s) changed",

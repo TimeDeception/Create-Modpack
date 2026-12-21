@@ -47,6 +47,14 @@ public final class CodexBookGameTests {
     }
 
     @GameTest(template = "empty")
+    public static void sourceTierParses(GameTestHelper helper) {
+        var parsed = Tier.CODEC.parse(com.mojang.serialization.JsonOps.INSTANCE, new com.google.gson.JsonPrimitive("source"));
+        helper.assertTrue(parsed.result().orElse(null) == Tier.SOURCE, "\"source\" tier did not parse: " + parsed);
+        helper.assertTrue(Tier.SOURCE.ordinal() > Tier.MYTHIC.ordinal(), "Source must rank above Mythic");
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
     public static void codexTeachesItsContents(GameTestHelper helper) {
         var player = helper.makeMockServerPlayerInLevel();
         use(helper, player, CodexItem.withContents(ModItems.CODEX.get(), List.of(BASICS)));
