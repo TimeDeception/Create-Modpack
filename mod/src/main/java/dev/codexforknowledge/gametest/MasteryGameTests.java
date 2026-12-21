@@ -30,6 +30,7 @@ public final class MasteryGameTests {
                 .map(id -> id.equals(CodexForKnowledge.id("scribing/basics"))).orElse(false), "knows task");
         helper.assertTrue(QuestTags.bookReward("codex/book/codexforknowledge/scribing/basics").isPresent(), "book reward");
         helper.assertTrue(QuestTags.teachReward("codex/teach/oops").isEmpty(), "malformed teach accepted");
+        helper.assertTrue(QuestTags.starterKitReward("codex/starter_kit"), "starter kit tag");
         helper.succeed();
     }
 

@@ -1,0 +1,292 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "getting_started"
+	group: ""
+	id: "66FB478112426BDE"
+	images: [ ]
+	order_index: 0
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "B8753535DC263540"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:written_book"
+			}
+			optional: true
+			tasks: [
+				{
+					id: "E25814CCF273F8F4"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "8602F21DA69D4A63"
+					type: "custom"
+					tags: ["codex/starter_kit"]
+				}
+			]
+		}
+		{
+			id: "8621B1A564253D57"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			tasks: [
+				{
+					id: "A4E88EE496E26E58"
+					type: "advancement"
+					advancement: "minecraft:story/mine_stone"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "C61207B888816EC8"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "7831060C10D754C5"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:stone_pickaxe"
+			}
+			dependencies: ["8621B1A564253D57"]
+			tasks: [
+				{
+					id: "B7CE8C308C72014F"
+					type: "advancement"
+					advancement: "minecraft:story/upgrade_tools"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5D3E803984CDEB28"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "A803A90ADE65F968"
+			x: 5.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			dependencies: ["7831060C10D754C5"]
+			tasks: [
+				{
+					id: "8F5DBD539FB494F2"
+					type: "advancement"
+					advancement: "minecraft:story/smelt_iron"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "C4F0D6B0A0A11C4C"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "569B74126A93E5BF"
+			x: 6.5d
+			y: -1.0d
+			icon: {
+				count: 1
+				id: "minecraft:iron_pickaxe"
+			}
+			dependencies: ["A803A90ADE65F968"]
+			tasks: [
+				{
+					id: "6EF124EE6004422D"
+					type: "advancement"
+					advancement: "minecraft:story/iron_tools"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "506607F38F0C8335"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "F534B57937A755CF"
+			x: 6.5d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "minecraft:iron_chestplate"
+			}
+			dependencies: ["A803A90ADE65F968"]
+			tasks: [
+				{
+					id: "4855D4FEA2DBE313"
+					type: "advancement"
+					advancement: "minecraft:story/obtain_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "DFC79F03CA40C96F"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "4E357EF3214BACE1"
+			x: 8.5d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "minecraft:filled_map"
+			}
+			dependencies: ["F534B57937A755CF"]
+			tasks: [
+				{
+					id: "96519C15B01D3DFF"
+					type: "biome"
+					biome: "#minecraft:is_forest"
+				}
+				{
+					id: "9E1FDC7FFE703795"
+					type: "biome"
+					biome: "#minecraft:is_mountain"
+				}
+				{
+					id: "51219C9938DEF2BE"
+					type: "biome"
+					biome: "#minecraft:is_ocean"
+				}
+			]
+			rewards: [
+				{
+					id: "B291453E7D72E872"
+					type: "item"
+					item: {
+						count: 8
+						id: "minecraft:map"
+					}
+				}
+				{
+					id: "24C9305F888FFE05"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "9AB0C9568B47071E"
+			x: 10.0d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "minecraft:bell"
+			}
+			dependencies: ["F534B57937A755CF"]
+			tasks: [
+				{
+					id: "61572DE92AF78BFF"
+					type: "structure"
+					structure: "#minecraft:village"
+				}
+			]
+			rewards: [
+				{
+					id: "CA8E5A8268D2F4CE"
+					type: "item"
+					item: {
+						count: 8
+						id: "minecraft:map"
+					}
+				}
+				{
+					id: "0D6069AA42C6F57B"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "D7D1C74EDD2FBC1D"
+			x: 5.0d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "minecraft:red_bed"
+			}
+			dependencies: ["A803A90ADE65F968"]
+			tasks: [
+				{
+					id: "2F75F310939CC9EE"
+					type: "advancement"
+					advancement: "minecraft:adventure/sleep_in_bed"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "D77EB7BB3F648A4C"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "535717E25380D16C"
+			x: 8.5d
+			y: -1.0d
+			icon: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			dependencies: ["569B74126A93E5BF"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "70813E819B5150E2"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "1224CD401B08A026"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "minecraft:compass"
+	}
+}

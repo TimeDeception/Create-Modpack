@@ -78,12 +78,17 @@ public final class LockAndStarterGameTests {
     }
 
     @GameTest(template = "empty")
-    public static void starterKitGivenOnceOnFirstJoin(GameTestHelper helper) {
-        var player = TestPlayers.create(helper); // joining runs the first-login kit
-        helper.assertTrue(player.getData(ModAttachments.STARTER_KIT_GIVEN), "kit flag not set on first join");
-        int books = player.getInventory().countItem(Items.WRITTEN_BOOK);
-        helper.assertTrue(books == 1, "expected the Field Notes book once, found " + books);
-        helper.assertTrue(StarterKits.giveIfNew(player) == 0, "kit given twice");
+    public static void starterKitIsOptionalAndGivenOnce(GameTestHelper helper) {
+        // The run directory keeps config files between runs; pin the value this test is about.
+        dev.codexforknowledge.Config.GIVE_STARTER_KIT.set(false);
+        var player = TestPlayers.create(helper);
+        // giveStarterKit off (the default): no automatic kit on join, the first quest offers it.
+        helper.assertFalse(player.getData(ModAttachments.STARTER_KIT_GIVEN), "kit given on join although giveStarterKit is off");
+        helper.assertTrue(player.getInventory().countItem(Items.WRITTEN_BOOK) == 0, "Field Notes given on join");
+        // Quest reward path.
+        helper.assertTrue(StarterKits.give(player) >= 1, "quest reward gave nothing");
+        helper.assertTrue(player.getInventory().countItem(Items.WRITTEN_BOOK) == 1, "expected the Field Notes once");
+        helper.assertTrue(StarterKits.give(player) == 0, "kit given twice");
         helper.assertTrue(player.getInventory().countItem(Items.WRITTEN_BOOK) == 1, "duplicate Field Notes");
         helper.succeed();
     }

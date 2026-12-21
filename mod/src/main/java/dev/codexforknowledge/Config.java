@@ -18,8 +18,8 @@ public final class Config {
 
     public static final ModConfigSpec.BooleanValue GIVE_STARTER_KIT = BUILDER
             .comment("Give each player the starter kits (data/*/codexforknowledge/starter_kit/*.json) on their first join.",
-                     "Turn off if a starter quest hands them out instead.")
-            .define("giveStarterKit", true);
+                     "Off by default: the first quest offers the kit as an optional reward (reward tag codex/starter_kit).")
+            .define("giveStarterKit", false);
 
     static final ModConfigSpec SPEC = BUILDER.build();
 

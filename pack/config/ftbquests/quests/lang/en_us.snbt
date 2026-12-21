@@ -1,3 +1,32 @@
 {
 	chapter.4742D446E80FA73A.title: "What's that Recipe??"
+	chapter.66FB478112426BDE.chapter_subtitle: ["Gear up, look around, build something that helps."]
+	chapter.66FB478112426BDE.title: "Getting Started"
+	quest.4E357EF3214BACE1.quest_desc: ["Go see the world: a forest, a mountain and the sea.", "", "Keep your Atlas in its slot or your hotbar: it draws the map as you travel, as long as it has empty maps inside."]
+	quest.4E357EF3214BACE1.title: "New Horizons"
+	quest.535717E25380D16C.quest_desc: ["Mix iron nuggets and andesite into Andesite Alloy: the first step into Create.", "", "This opens the Create Core chapter."]
+	quest.535717E25380D16C.title: "The First Turn"
+	quest.569B74126A93E5BF.quest_desc: ["An iron pickaxe opens the ores you'll need for brass and beyond."]
+	quest.569B74126A93E5BF.title: "Isn't It Iron Pick"
+	quest.7831060C10D754C5.quest_desc: ["Make a stone pickaxe. Better tools, faster work."]
+	quest.7831060C10D754C5.title: "Getting an Upgrade"
+	quest.8621B1A564253D57.quest_desc: ["Every machine starts with a pickaxe. Mine some stone."]
+	quest.8621B1A564253D57.title: "Stone Age"
+	quest.9AB0C9568B47071E.quest_desc: ["Find a village. Villagers will trade in coins and post commissions later on.", "", "Mark it with a banner and right-click the banner with your Atlas to save a waypoint."]
+	quest.9AB0C9568B47071E.title: "Neighbours"
+	quest.A803A90ADE65F968.quest_desc: ["Build a furnace and smelt iron. Iron is the start of everything Create will make."]
+	quest.A803A90ADE65F968.title: "Acquire Hardware"
+	quest.B8753535DC263540.quest_desc: ["Claim a starter kit if you want one: the Field Notes, an Atlas and 16 empty maps.", "", "The Field Notes explain how the Atlas, Codex knowledge and locked recipes work. Skip it if you know your way around."]
+	quest.B8753535DC263540.quest_subtitle: "Optional"
+	quest.B8753535DC263540.title: "A Fresh Start"
+	quest.D7D1C74EDD2FBC1D.quest_desc: ["Stop and build something that helps: a shelter with a bed.", "", "Sleeping sets your spawn point. If you fall, your things wait in a grave where you died."]
+	quest.D7D1C74EDD2FBC1D.title: "A Place to Rest"
+	quest.F534B57937A755CF.quest_desc: ["Wear a piece of iron armor. Mobs grow stronger as the world tier rises, so you'll need to grow too.", "", "With armor on, it's safer to go exploring."]
+	quest.F534B57937A755CF.title: "Suit Up"
+	reward.8602F21DA69D4A63.title: "Field Notes, Atlas and 16 empty maps"
+	task.51219C9938DEF2BE.title: "The sea"
+	task.61572DE92AF78BFF.title: "Any village"
+	task.96519C15B01D3DFF.title: "A forest"
+	task.9E1FDC7FFE703795.title: "A mountain"
+	task.E25814CCF273F8F4.title: "Claim it (or don't)"
 }

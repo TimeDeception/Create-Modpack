@@ -12,6 +12,7 @@ import net.minecraft.resources.ResourceLocation;
  * task   : codex/knows/codexforknowledge/scribing/basics  -> completes once that entry is learned
  * reward : codex/teach/codexforknowledge/scribing/basics  -> teaches the entry
  * reward : codex/book/codexforknowledge/scribing/basics   -> gives a Codex book containing it
+ * reward : codex/starter_kit                               -> gives the starter kits (once per player)
  * </pre>
  */
 public final class QuestTags {
@@ -38,6 +39,10 @@ public final class QuestTags {
         } catch (NumberFormatException e) {
             return Optional.empty();
         }
+    }
+
+    public static boolean starterKitReward(String tag) {
+        return "codex/starter_kit".equals(tag);
     }
 
     public static Optional<ResourceLocation> knowsTask(String tag) {

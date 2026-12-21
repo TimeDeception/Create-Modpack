@@ -529,6 +529,10 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/getting_started.snbt"
+hash = "cf43b1f23a4f033d213cd8b366c9db821bbd427a63af2393905a7270a832ec65"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/whats_that_recipe.snbt"
 hash = "032ead862e496c429b8962470e64ed7625ce85dcd89e562695af01ddf56377ac"
 
@@ -538,7 +542,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f5772a51ca2850261b5a42f663b810e1e732a7491b3e646c6a8e5d76515e6325"
+hash = "420582fafc37041f1160d0debad0a6a54ab66dda0f731b50648276e0adfef730"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1228,8 +1232,8 @@ hash = "3b5df3897be1d098cbc602020dc69d85442596fc62983c8862d46c1da1a8039d"
 metafile = true
 
 [[files]]
-file = "mods/codexforknowledge-1.0.0-alpha.1.jar"
-hash = "86fc12f7387b916c815bc8a19a086b01ad2cf4a31fa08f24f1e1d77ebbca058f"
+file = "mods/codexforknowledge-1.0.0-beta.1.jar"
+hash = "e35f9b758f0d5ab6a40f04a68c84a201eaa9530c8b628018339ccd3ad0d5bbf0"
 
 [[files]]
 file = "mods/collective.pw.toml"
