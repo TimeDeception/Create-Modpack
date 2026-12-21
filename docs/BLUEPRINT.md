@@ -44,7 +44,7 @@ Players earn money by selling and crafting, and spend it on items and XP. Player
 | Player-to-player shops | Numismatics **Vendors** and Depositors; **Create: Marketplace** global shop board | Company-owned shops count toward company progress |
 | Partners and staff | Numismatics ID cards (shared access to shops) | **Company**: members, a shared account, company level and reputation |
 | Selling and crafting for villagers | Vanilla trades (emeralds) | **Commissions**: villager and NPC orders ("craft 16 Andesite Casings") paying coins, skill XP and reputation |
-| Buying items and XP | none | Company and guild shops that sell skill XP and supplies. Whether Codex books can be bought is decision D5. |
+| Buying items and XP | none | Company and guild shops selling supplies, capped skill XP and low-tier Codex pages (D5) |
 
 Commissions also feed the skill system: crafting for an order gives activity XP (Crafting and Smithing), the same as crafting for yourself.
 
@@ -76,11 +76,14 @@ Commissions also feed the skill system: crafting for an order gives activity XP 
 
 Still open: how an item's tier is assigned. Options: explicit per-mod lists, derived from the item's rarity component, or recipe depth. This gets decided while writing the first Codex entries in Milestone 3.
 
-**D5. Economy details (open):**
-- whether a company is an FTB Team or its own system
-- what money can buy (items, skill XP, Codex books)
-- how villagers take part (a commission board, coin trades, or both)
-- whether companies have levels and perks
+**D5. Economy: mostly decided 2026-12-21.**
+
+| Topic | Decision |
+|---|---|
+| Company | **Its own system,** separate from FTB Teams: members with roles (owner, manager, worker), a Numismatics bank account, a level and reputation. A player can quest with one FTB team and work for a different company. |
+| Money buys | **Items and supplies, skill XP** (capped, so training doesn't replace fighting and crafting), and **Common/low-tier Codex pages.** Rare and higher knowledge must still be found, crafted or earned. |
+| Villagers | **Commissions and coin trades.** Villagers post orders on a Commission Board that pay coins, XP and reputation, and villager trades use Numismatics coins instead of emeralds. |
+| Still open | Company level perks; prices and the XP purchase cap (tuning, Milestone 11). |
 
 **D3. License.** `mod_license` is still `All Rights Reserved` (the MDK default). Choose before publishing anywhere: MIT, LGPL-3.0 or ARR.
 
