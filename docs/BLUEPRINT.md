@@ -252,6 +252,7 @@ Each step ends with something you can run. `runClient` means the dev client (`./
   - 11 game tests pass. Full-pack server: 7 entries loaded, 5 guides active.
 
 ### Milestone 4: Enforcement through AStages (D1)
+0. Chapter locks (CHAPTERS.md): a mod-wide AStages restriction for every mod outside the current chapter; submodule Codices grant narrow intro stages.
 1. Generate AStages restrictions from the knowledge entries: recipe restrictions for vanilla-type recipes, item restrictions with `showInRecipeViewer()` for machines.
 2. Learning or forgetting an entry grants or revokes its stages, and the stages are re-checked on login.
 3. Gametest or manual check: a locked recipe can't be crafted and a locked machine can't be placed, until the Codex is read.

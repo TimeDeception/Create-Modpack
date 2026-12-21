@@ -11,36 +11,61 @@
 | Three: Frontier | next | **Epic** | Summit | Exploration and mining: aircraft, deep resources, defence |
 | Four: Pinnacle | next | **Mythic** | Pinnacle | Endgame tech, mastery capstones |
 
-## Chapter One: proposed mods (Create + 20)
+## Locking outside the current chapter (decided 2026-12-21)
 
-Picked for the solarpunk theme (automation, clean energy, small trade) and for what the systems need: economy, combat progression for world tiers, food, and guides.
+All mods are installed from 1.0, but **a mod that Chapter One doesn't cover is locked as a whole** until its chapter:
+- **Lock:** an AStages mod-wide restriction, stage `chapter/<n>/<mod>`.
+- **Submodule exceptions:** submodules unlock only their intro items (for example, Integrated Dynamics storage), by granting narrower stages through their Codex.
+- **Chapter updates:** each update lifts the next chapter's mod locks for players who reach it.
 
-| # | Mod | Recipes | Why it's in Chapter One |
+Libraries and quality-of-life or client mods (EMI, Jade, graves, minimap) are never locked.
+
+## Chapter One: Create core + submodules
+
+Survival in 1.0 is **Chapter One** only. It is Create, plus **submodules** that introduce other mods through what they let you build *with* Create (decided 2026-12-21).
+
+- **Core: Create.** Its own Codices and quests, from Common up to Uncommon.
+- **Submodule = "Create + X: a machine use case".** Each submodule has:
+  - its own quest sub-chapter, with hints and rewards
+  - intro Codex knowledge for mod X, at Common and Uncommon
+  - one or two machines built from Create plus X
+
+  Deeper content from X (Rare and up) belongs to later chapters.
+
+| # | Submodule | Machine / use case | Guide = first Codex? |
 |---|---|---|---|
-| - | **Create** | 1,915 | The core |
-| 1 | Create Deco | 1,569 | Building; mostly Common |
-| 2 | Create Encased | 563 | Building and casings |
-| 3 | Create: Connected | 275 | Quality-of-life kinetics |
-| 4 | Copycats+ | 68 | Building |
-| 5 | Create: Factory | 82 | Early automation |
-| 6 | Create Crafts & Additions | 152 | First electricity (solarpunk energy) |
-| 7 | Create: New Age | 55 | Clean energy (motors, solar heating) |
-| 8 | Sophisticated Backpacks | 103 | Storage |
-| 9 | Sophisticated Storage | 357 | Storage |
-| 10 | Create: Numismatics | 54 | Money and banking (**has a guide**) |
-| 11 | Create: Marketplace | n/a | Shops board (light capitalism) |
-| 12 | Apotheosis (+ Apothic Attributes, Enchanting, Spawners) | 144 + 123 | World tiers and gear (**has a guide**) |
-| 13 | Bonded | n/a | Gear that levels with use (**has a guide**) |
-| 14 | Artifacts (+ crafting, merging) | 48 | Abilities come from gear |
-| 15 | Create Enchantment Industry | 48 | Enchanting automation (**has a guide**) |
-| 16 | Create: Slice & Dice | n/a | Farming automation |
-| 17 | Create Confectionery | 119 | Food (for the food effects system) |
-| 18 | Create Stuff 'N Additions | 92 | Jetpacks and tools: early exploration |
-| 19 | Clockware | 46 | Kept by request |
-| 20 | Create Dragons Plus | 119 | Fluids and dyes that other Create add-ons build on |
+| 1 | **Create + Integrated Dynamics:** early storage | Belts and funnels feed an Integrated Dynamics storage network with a terminal | yes |
+| 2 | Create + Crafts & Additions: first electricity | Rolling mill, alternator and charging station from rotational power | Codex |
+| 3 | Create + New Age: clean power | Motors, energiser, solar heating | Codex |
+| 4 | Create + Sophisticated Storage | Compacting and upgrades through the Create integration add-on | Codex |
+| 5 | Create + Sophisticated Backpacks | Backpacks on contraptions (integration add-on) | Codex |
+| 6 | Create + Numismatics: the mint | Pressing coins, then vendors and banking | yes |
+| 7 | Create + Marketplace: open a shop | Registered shops and the market board (feeds companies, Milestone 11) | Codex |
+| 8 | Create + Enchantment Industry: enchanting line | Automated XP and enchanting | yes |
+| 9 | Create + Apotheosis: gear forging | Create-made gear meets affixes, gems and world tiers | yes |
+| 10 | Create + Bonded: gear that grows | Create tools that level with use | yes |
+| 11 | Create + Artifacts | Artifact crafting and merging through Create processing | Codex |
+| 12 | Create + Slice & Dice: farm automation | Automatic slicing and harvesting lines | Codex |
+| 13 | Create + Confectionery: food line | Candy and food production (food effects, decision D6) | Codex |
+| 14 | Create + Stuff 'N Additions: first flight | Jetpacks and brass tools | Codex |
+| 15 | Create + Clockware | Clockwork gear (kept by request) | Codex |
+| 16 | Create + Dragons Plus: fluids and dyes | Fluid handling and dye lines | Codex |
+| 17 | Create + Deco, Encased, Connected, Copycats+, Factory | Building and early automation blocks, grouped as one "Create Builder" submodule | Codex |
 
-**Saved for later chapters:**
-- **Two:** Oritech, TFMG, Create Power Grid, Integrated Dynamics family (**has a guide**), CC: Tweaked, Create Nuclear and Nuclear Tech.
-- **Three:** Create Aeronautics and Immersive Aircraft, Create Big Cannons and add-ons, Create: Defensive, Create Gunsmithing, Create Radar, Hypertube.
+**Later chapters** go deeper into the same mods and add the industrial ones:
+- **Two:** Oritech, TFMG, Power Grid, Create Nuclear, deeper Integrated Dynamics, CC: Tweaked.
+- **Three:** aircraft, cannons, Create: Defensive, Gunsmithing, Radar.
 
-Recipe counts are recipe files per mod namespace, scanned 2026-12-21.
+Recipe counts (scanned 2026-12-21):
+
+| Mod | Recipe files |
+|---|---|
+| Create | 1,915 |
+| Create Deco | 1,569 |
+| Create: Defensive | 1,477 |
+| Oritech | 975 |
+| TFMG | 605 |
+| Create Encased | 563 |
+| Sophisticated Storage | 357 |
+| Integrated Dynamics | 300 |
+| Create: Connected | 275 |
