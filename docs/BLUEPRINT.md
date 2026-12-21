@@ -42,14 +42,16 @@ Open questions on this model are tracked in Section 2.
 
 **D2. Skills: build or integrate?** I found no NeoForge 1.21.1 build of Pufferfish's Skills on Modrinth. A small data-driven skill system built on Apothic Attributes (already in the pack) is the recommended path (Milestone 7).
 
-**D4. Progression details (from the design input):**
-- tier names and count
-- how an item's tier is decided
-- class list, when a class is chosen, and respec rules
-- what "active/selected skills" means
-- whether knowledge is per player or shared per FTB team
+**D4. Progression details: decided 2026-12-21.**
 
-These shape the data model in Milestones 2–3.
+| Topic | Decision |
+|---|---|
+| Tiers | Match Apotheosis rarities: **Common → Uncommon → Rare → Epic → Mythic** (same names and colours as Apotheosis gear). Higher Codex tiers drop at higher world tiers (Haven to Pinnacle). |
+| Sharing | **Per player, with a team bonus.** Knowledge is personal. If an FTB teammate already knows an entry, learning it is cheaper or faster (exact bonus decided in Milestone 3). |
+| Classes | **Unlocked by quest, paid respec, multiclass.** A starter quest chapter introduces classes, and players pick one when ready. Changing later costs an item or XP, and skill points are refunded. A **secondary class** unlocks later at a high mastery rank. |
+| Skill XP | **Activity-based.** XP goes to the skill matching the activity (fighting → Combat, smithing → Smithing). Selected skills get a bonus share. |
+
+Still open: how an item's tier is assigned. Options: explicit per-mod lists, derived from the item's rarity component, or recipe depth. This gets decided while writing the first Codex entries in Milestone 3.
 
 **D3. License.** `mod_license` is still `All Rights Reserved` (the MDK default). Choose before publishing anywhere: MIT, LGPL-3.0 or ARR.
 
