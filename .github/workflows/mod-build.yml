@@ -16,5 +16,7 @@ jobs:
         with: { java-version: "21", distribution: temurin }
       - uses: gradle/actions/setup-gradle@v4
       - run: ./gradlew build
+      - name: Game tests (headless server)
+        run: ./gradlew runGameTestServer
       - uses: actions/upload-artifact@v4
         with: { name: codexforknowledge-jar, path: mod/build/libs/*.jar }

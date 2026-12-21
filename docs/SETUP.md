@@ -23,7 +23,8 @@ cd mod
 ./gradlew build                     # jar -> mod/build/libs/
 ./gradlew runClient                 # dev client: your mod + EMI only, player "Dev"
 ./gradlew runServer                 # dev server (first run: accept the EULA in mod/run/eula.txt)
-./gradlew runData                   # datagen -> src/generated/resources
+./gradlew runData                   # datagen -> src/generated/resources (commit the output)
+./gradlew runGameTestServer         # headless tests; exits non-zero on failure (also runs in CI)
 ```
 
 `runClient` is fast but almost empty. To test inside the real 200-mod pack:

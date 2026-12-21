@@ -15,6 +15,7 @@ This document covers architecture and the build order. No feature code exists ye
 | **Mastery** | % per mod, ranks Novice to Master, shown in the quest book | `mastery/` | Weights per mod in JSON |
 | **Skills** | Skill points from XP and use; stat and ability upgrades; mix-and-match paths | `skills/` | Skill trees in JSON |
 | **World tier link** | Harder tiers drop higher Codex tiers, boost skill XP, unlock quest hints | `integration/apotheosis` | Apotheosis's own tier progression |
+| **Economy & companies** | Earn coins by selling and crafting for players and villagers; found a company; buy items and XP | `economy/` + Numismatics integration | Numismatics vendors, Marketplace, commission JSON |
 | **Quest book** | Chapters per mod and per path; hints and rewards | FTB Quests (data) + `integration/ftbquests` | FTB Quests editor in game |
 
 The mod supplies **systems and hooks**. The pack supplies **content**: which recipes a Codex teaches, quest text, loot placement. Content stays in data files (`data/*/codexforknowledge/...`, KubeJS, FTB Quests). You can tune it without recompiling.
@@ -32,6 +33,20 @@ The mod supplies **systems and hooks**. The pack supplies **content**: which rec
 - **Mobs scale with Apotheosis world tiers.** Players keep up through tiers, skills and gear, following a quest-book path or mixing and matching.
 
 Open questions on this model are tracked in Section 2.
+
+## 1c. Economy and companies (design input, 2026-12-21)
+
+Players earn money by selling and crafting, and spend it on items and XP. Players can **found a company** that earns items and XP through sales and crafting work for **players or villagers**.
+
+| Piece | Already in the pack | Added by the Codex mod |
+|---|---|---|
+| Currency, bank accounts | Create: Numismatics (6 coins, bank terminal, cards); CoinCraft wallet | Read and charge balances for Codex systems |
+| Player-to-player shops | Numismatics **Vendors** and Depositors; **Create: Marketplace** global shop board | Company-owned shops count toward company progress |
+| Partners and staff | Numismatics ID cards (shared access to shops) | **Company**: members, a shared account, company level and reputation |
+| Selling and crafting for villagers | Vanilla trades (emeralds) | **Commissions**: villager and NPC orders ("craft 16 Andesite Casings") paying coins, skill XP and reputation |
+| Buying items and XP | none | Company and guild shops that sell skill XP and supplies. Whether Codex books can be bought is decision D5. |
+
+Commissions also feed the skill system: crafting for an order gives activity XP (Crafting and Smithing), the same as crafting for yourself.
 
 ## 2. Decisions to make before Milestone 3
 
@@ -60,6 +75,12 @@ Open questions on this model are tracked in Section 2.
 | Skill XP | **Activity-based.** XP goes to the skill matching the activity (fighting → Combat, smithing → Smithing). Selected skills get a bonus share. |
 
 Still open: how an item's tier is assigned. Options: explicit per-mod lists, derived from the item's rarity component, or recipe depth. This gets decided while writing the first Codex entries in Milestone 3.
+
+**D5. Economy details (open):**
+- whether a company is an FTB Team or its own system
+- what money can buy (items, skill XP, Codex books)
+- how villagers take part (a commission board, coin trades, or both)
+- whether companies have levels and perks
 
 **D3. License.** `mod_license` is still `All Rights Reserved` (the MDK default). Choose before publishing anywhere: MIT, LGPL-3.0 or ARR.
 
@@ -170,17 +191,18 @@ FTB Quests hooks (verified in FTB Quests 2101.1.42):
 
 Each step ends with something you can run. `runClient` means the dev client (`./gradlew runClient`). "Pack test" means `tools/install_into_prism.sh` followed by launching the Prism instance.
 
-### Milestone 0: Spikes (prove the risky parts first)
+### Milestone 0: Spikes (done 2026-12-21, see MILESTONE-0.md)
 1. **S1 EMI live lock:** an EMI decorator masks one recipe, toggled by a debug command. *Done when:* the mask appears and disappears without relogging. Round 1 (remove + reload) failed; see MILESTONE-0.md.
 2. **S2 AStages evaluation (decision D1):** in the Prism instance, add AStages and lock one Create machine and one crafting recipe behind a stage. Test it with EMI open and with a Create mechanical crafter. *Done when:* D1 is decided and written into this file.
 3. **S3 FTB Quests custom task:** register a `CustomTaskEvent` handler that completes when the player holds a diamond. *Done when:* the quest ticks in the pack test.
 
-### Milestone 1: Skeleton and conventions
+### Milestone 1: Skeleton and conventions (done 2026-12-21)
 1. Create the `registry/` classes and move the `DeferredRegister`s there.
 2. Add a creative tab once the first item exists.
 3. Add `/codex` with a `ping` subcommand (proves command registration on both run types).
 4. Set up datagen providers (lang, item models, recipes, loot), and run `./gradlew runData`.
 - *Done when:* `runClient` and `runServer` both start; `/codex ping` answers.
+- *Result:* `registry/` (blocks, items with a placeholder Codex item, creative tab), `/codex ping`, datagen (English names, item model), and headless game tests (`./gradlew runGameTestServer`: Codex item registered, `/codex ping` answers) that also run in CI.
 
 ### Milestone 2: Player data and sync
 1. `ModAttachments`: `PlayerKnowledge` with codec, `copyOnDeath()`.
@@ -233,6 +255,13 @@ Each step ends with something you can run. `runClient` means the dev client (`./
 2. `tools/sync_from_prism.py`, then `tools/release_mod.sh`, then push.
 3. Docker dev server smoke test, then join from a fresh client.
 - *Done when:* a friend installs through the packwiz pre-launch command and joins the Docker server.
+
+### Milestone 11: Economy and companies (after D5)
+1. **Spike S4:** check the Numismatics API from code: read a player's bank balance, charge it, and pay into it. Decide whether to call it directly or go through Numismatics blocks (Vendors, Depositors).
+2. Company data: founder, members, shared account (Numismatics), level and reputation. Commands: `/codex company create|invite|leave|info`.
+3. Commissions: JSON-defined villager and NPC orders, plus a Commission Board block. Completing one pays coins, skill XP and reputation.
+4. Shops for skill XP and supplies. Purchases charge the player's or company's account.
+- *Done when:* a two-player company fills a villager commission, and both members see the payout and reputation.
 
 ---
 
