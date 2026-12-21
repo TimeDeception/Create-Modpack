@@ -1,0 +1,32 @@
+{
+  "number": 1,
+  "title": "Foundations",
+  "mods": [
+    "create",
+    "createdeco",
+    "createcasing",
+    "create_connected",
+    "copycats",
+    "create_factory",
+    "createaddition",
+    "create_new_age",
+    "sophisticatedbackpacks",
+    "sophisticatedstorage",
+    "numismatics",
+    "create_marketplace",
+    "apotheosis",
+    "apothic_attributes",
+    "apothic_enchanting",
+    "apothic_spawners",
+    "bonded",
+    "artifacts",
+    "create_enchantment_industry",
+    "sliceanddice",
+    "create_confectionery",
+    "create_sa",
+    "clockware",
+    "create_dragons_plus",
+    "aeronautics",
+    "offroad"
+  ]
+}

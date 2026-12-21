@@ -1,0 +1,13 @@
+{
+  "number": 3,
+  "title": "Frontier",
+  "mods": [
+    "createbigcannons",
+    "cbc_at",
+    "createdefensive",
+    "cgs",
+    "create_radar",
+    "create_hypertube",
+    "immersive_aircraft"
+  ]
+}

@@ -11,6 +11,11 @@ public final class Config {
                      "Turn off while building content to see every recipe.")
             .define("lockRecipes", true);
 
+    public static final ModConfigSpec.IntValue CURRENT_CHAPTER = BUILDER
+            .comment("The newest released chapter (1.0 = 1). Mods of later chapters are locked as a whole",
+                     "(see data/*/codexforknowledge/chapter/*.json and docs/CHAPTERS.md).")
+            .defineInRange("currentChapter", 1, 1, 5);
+
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private Config() {}

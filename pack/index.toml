@@ -1213,7 +1213,7 @@ metafile = true
 
 [[files]]
 file = "mods/codexforknowledge-0.1.0.jar"
-hash = "12d52980e269cf91432255c2c63bd792c8d43db36963a8e9c6c2a6b66e3caf0f"
+hash = "b8a3a1249514268580753074ffb5b08de44f8e23851584a99a078d49e9287bc3"
 
 [[files]]
 file = "mods/collective.pw.toml"

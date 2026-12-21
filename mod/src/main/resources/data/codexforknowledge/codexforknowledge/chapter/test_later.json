@@ -1,0 +1,6 @@
+{
+  "neoforge:conditions": [{ "type": "codexforknowledge:gametest_only" }],
+  "number": 2,
+  "title": "Test chapter",
+  "mods": ["neoforge"]
+}

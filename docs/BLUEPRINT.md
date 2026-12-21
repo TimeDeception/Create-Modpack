@@ -82,7 +82,7 @@ Commissions also feed the skill system: crafting for an order gives activity XP 
 
 | Topic | Decision |
 |---|---|
-| Tiers | Match Apotheosis rarities: **Common → Uncommon → Rare → Epic → Mythic** (same names and colours as Apotheosis gear). Higher Codex tiers drop at higher world tiers (Haven to Pinnacle). Added 2026-12-21: **Source** (red), above Mythic, for Chapter Five's over-powered post-endgame content. |
+| Tiers | Match Apotheosis rarities: **Common → Uncommon → Rare → Epic → Mythic** (same names and colours as Apotheosis gear). Higher Codex tiers drop at higher world tiers (Haven to Pinnacle). Added 2026-12-21: **Sudo** (red), above Mythic, for Chapter Five's over-powered post-endgame content. |
 | Sharing | **Per player, with a team bonus.** Knowledge is personal. If an FTB teammate already knows an entry, learning it is cheaper or faster (exact bonus decided in Milestone 3). |
 | Classes | **Unlocked by quest, paid respec, multiclass.** A starter quest chapter introduces classes, and players pick one when ready. Changing later costs an item or XP, and skill points are refunded. A **secondary class** unlocks later at a high mastery rank. |
 | Skill XP | **Activity-based.** XP goes to the skill matching the activity (fighting → Combat, smithing → Smithing). Selected skills get a bonus share. |
@@ -251,12 +251,20 @@ Each step ends with something you can run. `runClient` means the dev client (`./
   - The mod ships starter entries for the 5 guides found in the pack (each conditional on its mod being loaded). The creative tab lists one Codex per entry.
   - 11 game tests pass. Full-pack server: 7 entries loaded, 5 guides active.
 
-### Milestone 4: Enforcement through AStages (D1)
+### Milestone 4: Enforcement through AStages (D1) (done 2026-12-21)
 0. Chapter locks (CHAPTERS.md): a mod-wide AStages restriction for every mod outside the current chapter; submodule Codices grant narrow intro stages.
 1. Generate AStages restrictions from the knowledge entries: recipe restrictions for vanilla-type recipes, item restrictions with `showInRecipeViewer()` for machines.
 2. Learning or forgetting an entry grants or revokes its stages, and the stages are re-checked on login.
 3. Gametest or manual check: a locked recipe can't be crafted and a locked machine can't be placed, until the Codex is read.
 - *Done when:* a locked recipe can't be crafted, even with a modified client, and reading the Codex unlocks it live.
+- *Result:*
+  - `integration/astages/AStagesCompat` registers on AStages' `AddRestrictionEvent(RELOAD_STARTED)`, or at server start on the first load.
+  - Entry locks: machines become item locks that stay visible in EMI, can be carried and stored, and can't be placed or used. Vanilla-type recipes become recipe locks.
+  - Chapter locks: mods of chapters above `currentChapter` (SERVER config, default 1) get a mod-wide item lock plus recipe locks. Taught items, taught recipes and guide items are exempt.
+  - Stages (`codex.<ns>.<path>`) are granted silently on learn, removed on forget, and reconciled on login.
+  - Chapters are a data-pack registry (`data/*/codexforknowledge/chapter/*.json`; Chapters 1–5 ship in the mod).
+  - Test fixtures load only on the game-test server (`codexforknowledge:gametest_only` condition). `TestPlayers` creates mock players with negotiated channels.
+  - 17 game tests pass. Full pack: 19 chapter mod locks, 41 recipe locks, the Integrated Dynamics guide exempt.
 
 ### Milestone 5: EMI integration
 1. The `CodexEmiPlugin` (client) masks locked recipes with a decorator naming the Codex that teaches them, and adds a "Learn from: <Codex>" info page per locked output. Nothing reloads when a `Learned` packet arrives; the mask reads the synced knowledge every frame.

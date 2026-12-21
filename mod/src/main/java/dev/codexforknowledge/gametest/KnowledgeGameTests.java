@@ -12,9 +12,7 @@ import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
 
 /**
  * Milestone 2: player knowledge storage. Run with ./gradlew runGameTestServer.
- * makeMockServerPlayerInLevel is deprecated upstream (removed after 1.21.1) but is the supported mock on 1.21.1.
  */
-@SuppressWarnings("removal")
 @GameTestHolder(CodexForKnowledge.MODID)
 @PrefixGameTestTemplate(false)
 public final class KnowledgeGameTests {
@@ -25,7 +23,7 @@ public final class KnowledgeGameTests {
 
     @GameTest(template = "empty")
     public static void learnAndForget(GameTestHelper helper) {
-        var player = helper.makeMockServerPlayerInLevel();
+        var player = TestPlayers.create(helper);
         helper.assertFalse(Knowledge.has(player, A), "fresh player already knows A");
         helper.assertTrue(Knowledge.learn(player, A), "learn A reported no change");
         helper.assertFalse(Knowledge.learn(player, A), "learning A twice reported a change");
@@ -38,12 +36,12 @@ public final class KnowledgeGameTests {
     /** Relog = the player is written to and read back from NBT. */
     @GameTest(template = "empty")
     public static void survivesSaveAndLoad(GameTestHelper helper) {
-        var player = helper.makeMockServerPlayerInLevel();
+        var player = TestPlayers.create(helper);
         Knowledge.learn(player, A);
         Knowledge.learn(player, B);
         CompoundTag saved = player.saveWithoutId(new CompoundTag());
 
-        var reloaded = helper.makeMockServerPlayerInLevel();
+        var reloaded = TestPlayers.create(helper);
         reloaded.load(saved);
         helper.assertTrue(Knowledge.has(reloaded, A) && Knowledge.has(reloaded, B), "knowledge lost on save/load: " + Knowledge.of(reloaded));
         helper.succeed();
@@ -52,10 +50,10 @@ public final class KnowledgeGameTests {
     /** Death = the server builds a new player entity and copies data over (copyOnDeath). */
     @GameTest(template = "empty")
     public static void survivesDeath(GameTestHelper helper) {
-        var oldPlayer = helper.makeMockServerPlayerInLevel();
+        var oldPlayer = TestPlayers.create(helper);
         Knowledge.learn(oldPlayer, A);
 
-        var respawned = helper.makeMockServerPlayerInLevel();
+        var respawned = TestPlayers.create(helper);
         respawned.restoreFrom(oldPlayer, false); // false = death, not an End-portal return
         helper.assertTrue(Knowledge.has(respawned, A), "knowledge lost on death: " + Knowledge.of(respawned));
         helper.succeed();
@@ -63,7 +61,7 @@ public final class KnowledgeGameTests {
 
     @GameTest(template = "empty")
     public static void learnCommandWorks(GameTestHelper helper) {
-        var player = helper.makeMockServerPlayerInLevel();
+        var player = TestPlayers.create(helper);
         var server = helper.getLevel().getServer();
         var source = server.createCommandSourceStack().withSuppressedOutput().withPermission(4);
         try {

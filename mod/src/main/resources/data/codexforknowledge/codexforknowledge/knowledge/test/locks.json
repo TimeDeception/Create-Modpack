@@ -1,0 +1,8 @@
+{
+  "neoforge:conditions": [{ "type": "codexforknowledge:gametest_only" }],
+  "mod": "minecraft",
+  "tier": "uncommon",
+  "title": "Test: workbench and loom",
+  "recipes": ["minecraft:crafting_table"],
+  "machines": ["minecraft:loom"]
+}

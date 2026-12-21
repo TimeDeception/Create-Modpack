@@ -14,7 +14,18 @@ import net.minecraft.world.entity.player.Player;
  * arrives through attachment sync. Later milestones hook in here: AStages stage grants (M4), mastery (M6).
  */
 public final class Knowledge {
+    /** Called on the server after a player's knowledge changes: (player, entry id, learned?). */
+    public interface ChangeListener {
+        void onChange(ServerPlayer player, ResourceLocation id, boolean learned);
+    }
+
+    private static final List<ChangeListener> LISTENERS = new java.util.concurrent.CopyOnWriteArrayList<>();
+
     private Knowledge() {}
+
+    public static void addListener(ChangeListener listener) {
+        LISTENERS.add(listener);
+    }
 
     public static PlayerKnowledge of(Player player) {
         return player.getData(ModAttachments.KNOWLEDGE);
@@ -30,6 +41,7 @@ public final class Knowledge {
         var after = before.with(id);
         if (after == before) return false;
         player.setData(ModAttachments.KNOWLEDGE, after);
+        LISTENERS.forEach(l -> l.onChange(player, id, true));
         return true;
     }
 
@@ -70,6 +82,7 @@ public final class Knowledge {
         var after = before.without(id);
         if (after == before) return false;
         player.setData(ModAttachments.KNOWLEDGE, after);
+        LISTENERS.forEach(l -> l.onChange(player, id, false));
         return true;
     }
 }

@@ -1,0 +1,18 @@
+{
+  "number": 2,
+  "title": "Industry",
+  "mods": [
+    "oritech",
+    "oritechthings",
+    "tfmg",
+    "powergrid",
+    "createnuclear",
+    "createnucleartech",
+    "integrateddynamics",
+    "integratedterminals",
+    "integratedtunnels",
+    "integratedcrafting",
+    "integratedscripting",
+    "computercraft"
+  ]
+}

@@ -10,7 +10,7 @@
 | Two: Industry | 1.1 / 2.0 | **Rare** | Ascent | Advanced machines and energy grids, refining, bigger automation |
 | Three: Frontier | next | **Epic** | Summit | Exploration and mining: aircraft, deep resources, defence |
 | Four: Pinnacle | next | **Mythic** | Pinnacle | Endgame tech, mastery capstones |
-| **Five: Source** | after the endgame | **Source** (red) | Beyond Pinnacle | Over-powered post-endgame content: what you build after "finishing" the pack |
+| **Five: Sudo** | after the endgame | **Sudo** (red) | Beyond Pinnacle | Over-powered post-endgame content: what you build after "finishing" the pack |
 
 ## Locking outside the current chapter (decided 2026-12-21)
 
@@ -20,6 +20,11 @@ All mods are installed from 1.0, but **a mod that Chapter One doesn't cover is l
 - **Chapter updates:** each update lifts the next chapter's mod locks for players who reach it.
 
 Libraries and quality-of-life or client mods (EMI, Jade, graves, minimap) are never locked.
+
+**How it's built (Milestone 4):**
+- **Chapter files:** `data/codexforknowledge/codexforknowledge/chapter/{one..five}.json` list each chapter's mods. A pack can override them with the same id.
+- **Current chapter:** set in the SERVER config, `config/codexforknowledge-server.toml` → `currentChapter` (default 1).
+- **Testing or admin bypass:** `/astages add <player> codex.chapter.2` lifts Chapter 2's locks for that player.
 
 ## Chapter One: Create core + submodules
 
@@ -57,7 +62,7 @@ Survival in 1.0 is **Chapter One** only. It is Create, plus **submodules** that 
 **Later chapters** go deeper into the same mods and add the industrial ones:
 - **Two:** Oritech, TFMG, Power Grid, Create Nuclear, deeper Integrated Dynamics, CC: Tweaked.
 - **Three:** advanced aircraft (beyond the Chapter One transport basics), cannons, Create: Defensive, Gunsmithing, Radar.
-- **Five (Source):** over-powered post-endgame tiers across all mods.
+- **Five (Sudo):** over-powered post-endgame tiers across all mods.
 
 Recipe counts (scanned 2026-12-21):
 

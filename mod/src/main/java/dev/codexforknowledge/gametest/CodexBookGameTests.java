@@ -23,7 +23,6 @@ import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
 
 /** Milestone 3: knowledge definitions, Codex books, guide books, recipe patterns. */
-@SuppressWarnings("removal") // makeMockServerPlayerInLevel: supported on 1.21.1 (see KnowledgeGameTests)
 @GameTestHolder(CodexForKnowledge.MODID)
 @PrefixGameTestTemplate(false)
 public final class CodexBookGameTests {
@@ -47,16 +46,16 @@ public final class CodexBookGameTests {
     }
 
     @GameTest(template = "empty")
-    public static void sourceTierParses(GameTestHelper helper) {
-        var parsed = Tier.CODEC.parse(com.mojang.serialization.JsonOps.INSTANCE, new com.google.gson.JsonPrimitive("source"));
-        helper.assertTrue(parsed.result().orElse(null) == Tier.SOURCE, "\"source\" tier did not parse: " + parsed);
-        helper.assertTrue(Tier.SOURCE.ordinal() > Tier.MYTHIC.ordinal(), "Source must rank above Mythic");
+    public static void sudoTierParses(GameTestHelper helper) {
+        var parsed = Tier.CODEC.parse(com.mojang.serialization.JsonOps.INSTANCE, new com.google.gson.JsonPrimitive("sudo"));
+        helper.assertTrue(parsed.result().orElse(null) == Tier.SUDO, "\"sudo\" tier did not parse: " + parsed);
+        helper.assertTrue(Tier.SUDO.ordinal() > Tier.MYTHIC.ordinal(), "Sudo must rank above Mythic");
         helper.succeed();
     }
 
     @GameTest(template = "empty")
     public static void codexTeachesItsContents(GameTestHelper helper) {
-        var player = helper.makeMockServerPlayerInLevel();
+        var player = TestPlayers.create(helper);
         use(helper, player, CodexItem.withContents(ModItems.CODEX.get(), List.of(BASICS)));
         helper.assertTrue(Knowledge.has(player, BASICS), "reading the Codex did not teach basics");
         helper.succeed();
@@ -64,7 +63,7 @@ public final class CodexBookGameTests {
 
     @GameTest(template = "empty")
     public static void prerequisitesAreEnforcedAndOrdered(GameTestHelper helper) {
-        var player = helper.makeMockServerPlayerInLevel();
+        var player = TestPlayers.create(helper);
         use(helper, player, CodexItem.withContents(ModItems.CODEX.get(), List.of(ADVANCED)));
         helper.assertFalse(Knowledge.has(player, ADVANCED), "advanced learned without its prerequisite");
         // Same book listing the dependant first: both must still be learned.
@@ -76,7 +75,7 @@ public final class CodexBookGameTests {
 
     @GameTest(template = "empty")
     public static void openingAGuideTeaches(GameTestHelper helper) {
-        var player = helper.makeMockServerPlayerInLevel();
+        var player = TestPlayers.create(helper);
         player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.KNOWLEDGE_BOOK)); // taught_by of basics
         NeoForge.EVENT_BUS.post(new PlayerInteractEvent.RightClickItem(player, InteractionHand.MAIN_HAND));
         helper.assertTrue(Knowledge.has(player, BASICS), "guide right-click did not teach basics");

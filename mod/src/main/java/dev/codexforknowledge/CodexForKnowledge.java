@@ -3,6 +3,7 @@ package dev.codexforknowledge;
 import com.mojang.logging.LogUtils;
 import dev.codexforknowledge.registry.ModAttachments;
 import dev.codexforknowledge.registry.ModBlocks;
+import dev.codexforknowledge.registry.ModConditions;
 import dev.codexforknowledge.registry.ModDataComponents;
 import dev.codexforknowledge.registry.ModCreativeTabs;
 import dev.codexforknowledge.registry.ModItems;
@@ -29,11 +30,15 @@ public class CodexForKnowledge {
         ModCreativeTabs.register(modBus);
         ModAttachments.register(modBus);
         ModDataComponents.register(modBus);
+        ModConditions.register(modBus);
         container.registerConfig(ModConfig.Type.SERVER, Config.SPEC);
 
         // Integrations: only touch another mod's classes after confirming it is loaded.
         if (ModList.get().isLoaded("ftbquests")) {
             dev.codexforknowledge.integration.ftbquests.FtbQuestsCompat.init();
+        }
+        if (ModList.get().isLoaded("astages")) {
+            dev.codexforknowledge.integration.astages.AStagesCompat.init();
         }
         LOGGER.info("Codex for Knowledge {} loading", version());
     }

@@ -40,6 +40,9 @@ repositories {
         filter { includeGroup "mezz.jei" } }
     exclusiveContent { forRepository { maven { url = "https://maven.architectury.dev" } }
         filter { includeGroup "dev.architectury" } }
+    // Modrinth Maven: mods without their own Maven (AStages). Downloaded at build time, never bundled or committed.
+    exclusiveContent { forRepository { maven { url = "https://api.modrinth.com/maven" } }
+        filter { includeGroup "maven.modrinth" } }
 }
 
 base {
@@ -140,6 +143,9 @@ dependencies {
     compileOnly "dev.shadowsoffire:Apotheosis:${apotheosis_version}"
     compileOnly "dev.shadowsoffire:ApothicAttributes:${apothic_attributes_version}"
     compileOnly "dev.shadowsoffire:Placebo:${placebo_version}"
+    // AStages: server-side enforcement (decision D1). All Rights Reserved: compile/run against it, never ship it.
+    compileOnly "maven.modrinth:astages:${astages_version}"
+    localRuntime "maven.modrinth:astages:${astages_version}"
     // KubeJS: expose codex/mastery/skill bindings to pack scripts.
     compileOnly "dev.latvian.mods:kubejs-neoforge:${kubejs_version}"
 

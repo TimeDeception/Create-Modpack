@@ -1,6 +1,7 @@
 package dev.codexforknowledge.registry;
 
 import dev.codexforknowledge.CodexForKnowledge;
+import dev.codexforknowledge.chapter.Chapter;
 import dev.codexforknowledge.knowledge.KnowledgeEntry;
 import net.minecraft.core.Registry;
 import net.minecraft.resources.ResourceKey;
@@ -17,10 +18,14 @@ public final class ModRegistries {
     public static final ResourceKey<Registry<KnowledgeEntry>> KNOWLEDGE =
             ResourceKey.createRegistryKey(CodexForKnowledge.id("knowledge"));
 
+    public static final ResourceKey<Registry<Chapter>> CHAPTER =
+            ResourceKey.createRegistryKey(CodexForKnowledge.id("chapter"));
+
     private ModRegistries() {}
 
     @SubscribeEvent
     static void newRegistries(DataPackRegistryEvent.NewRegistry event) {
         event.dataPackRegistry(KNOWLEDGE, KnowledgeEntry.CODEC, KnowledgeEntry.CODEC); // 3rd arg = network codec: synced
+        event.dataPackRegistry(CHAPTER, Chapter.CODEC, Chapter.CODEC);
     }
 }
