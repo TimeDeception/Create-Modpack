@@ -304,8 +304,8 @@ Each step ends with something you can run. `runClient` means the dev client (`./
 - *Done when:* eating a new food grants its temporary effect and a one-time permanent bonus that survives relog and death.
 
 ### Milestone 12: 1.0 release (the "fully working pack" finish line)
-1. **Content:**
-   - Knowledge entries (Uncommon to Mythic) for every mod with craftable content.
+1. **Content (Chapter One, see CHAPTERS.md):**
+   - Knowledge entries up to Uncommon for Create and the 20 Chapter One mods.
    - A quest chapter per class path plus the core mods.
    - Commissions and shop prices.
 2. **Pack:** solarpunk resource and texture pass, configs (graves, AStages, EMI), low-end client profile, server tuning.
@@ -322,7 +322,9 @@ The pace so far: Milestones 0–3 took about one day of working sessions, includ
 | **Feature-complete beta** | 6, 7, 7b, 8, 9, 11 | Mastery + quests, skills, classes, Death affinity, food, world tiers, loot, economy and companies | 8–14 sessions (≈ 3–5 weeks) |
 | **1.0 release** | 10, 12 | All content, balance, multiplayer playtest, public install | + 3–8 weeks, depending on content scope |
 
-**Total to 1.0: roughly 1.5–3 months** at a few sessions a week. The fastest route is to release 1.0 with **Create plus ~20 key mods** fully tiered and quest-covered, then add the remaining mods in 1.x updates.
+**Total to 1.0: roughly 1.5–3 months** at a few sessions a week.
+
+**Scope decision (2026-12-21): 1.0 = Chapter One.** Create plus 20 key mods, with quests and rewards up to Uncommon. Later chapter updates add Codices and recipes for advanced machines, energy and exploration (Rare, then Epic, then Mythic). See [CHAPTERS.md](CHAPTERS.md). This puts the realistic 1.0 estimate at the **lower end, about 1.5–2 months**.
 
 ---
 
