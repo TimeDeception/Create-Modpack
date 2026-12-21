@@ -5,6 +5,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.CreativeModeTab;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -29,6 +30,11 @@ public class CodexForKnowledge {
         ITEMS.register(modBus);
         CREATIVE_TABS.register(modBus);
         container.registerConfig(ModConfig.Type.SERVER, Config.SPEC);
+
+        // Integrations: only touch another mod's classes after confirming it is loaded.
+        if (ModList.get().isLoaded("ftbquests")) {
+            dev.codexforknowledge.integration.ftbquests.FtbQuestsCompat.init();
+        }
         LOGGER.info("Codex for Knowledge loading");
     }
 }
