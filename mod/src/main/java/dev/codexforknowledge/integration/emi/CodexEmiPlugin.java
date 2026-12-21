@@ -1,6 +1,5 @@
 package dev.codexforknowledge.integration.emi;
 
-import dev.codexforknowledge.CodexForKnowledge;
 import dev.codexforknowledge.spike.SpikeState;
 import dev.emi.emi.api.EmiEntrypoint;
 import dev.emi.emi.api.EmiPlugin;
@@ -8,25 +7,21 @@ import dev.emi.emi.api.EmiRegistry;
 
 /**
  * Discovered by EMI through {@link EmiEntrypoint}; EMI only scans for it when EMI is installed, so this class
- * never loads otherwise. EMI calls {@link #register} on every recipe reload, which is what makes
- * per-player hiding work: change the hidden set, then {@link EmiBridge#reloadRecipes()}.
+ * never loads otherwise.
  *
- * Milestone 0 / spike S1: the hidden set comes from {@link SpikeState}. Milestone 5 swaps it for the
- * player's synced knowledge.
+ * Locked recipes are masked, not removed. Removing needs a full EMI reload to undo (about 40 s with this pack,
+ * measured 2026-12-21), while a decorator overlay checks the lock live every frame. Public EMI API only.
+ *
+ * Milestone 0 / spike S1b: the lock set is {@link SpikeState}. Milestone 5 swaps in the player's synced knowledge.
  */
 @EmiEntrypoint
 public class CodexEmiPlugin implements EmiPlugin {
     @Override
     public void register(EmiRegistry registry) {
-        var hidden = SpikeState.hiddenRecipes();
-        if (hidden.isEmpty()) return;
-        int[] removed = {0};
-        registry.removeRecipes(recipe -> {
+        registry.addRecipeDecorator((recipe, widgets) -> {
             var id = recipe.getId();
-            boolean hide = id != null && hidden.contains(id);
-            if (hide) removed[0]++;
-            return hide;
+            if (id == null) return; // EMI-generated recipes without an id are never locked
+            widgets.add(new LockedRecipeWidget(id, SpikeState::isHidden, widgets.getWidth(), widgets.getHeight()));
         });
-        CodexForKnowledge.LOGGER.info("[spike S1] EMI register: {} id(s) requested hidden, {} recipe(s) removed", hidden.size(), removed[0]);
     }
 }

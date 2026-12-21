@@ -95,7 +95,7 @@ The server is the source of truth. The client gets a full sync at login, then sm
 | Where the recipe runs | Gate | Notes |
 |---|---|---|
 | Player crafting grid (inventory, crafting table) | Clear the result slot when the matched recipe is locked for that player (mixin on the menu's result update) | Vanilla's `doLimitedCrafting` gamerule is an alternative, but only for recipe-book recipes |
-| EMI | `EmiRegistry.removeRecipes(r -> locked(r.getId()))` in the plugin. On learning, refresh with EMI's internal `EmiReloadManager.reloadRecipes()` | That reload call is internal: wrap it, check it after each EMI update (spike S1) |
+| EMI | A recipe decorator (`EmiRegistry.addRecipeDecorator`) covers locked recipes with a "Locked" panel, checked every frame | Public API, instant. Removing recipes instead would need a full EMI reload (about 40 s in this pack) to undo (spike S1) |
 | Create and other automated machines | **Machine knowledge**: placing or using a machine requires its entry (place/interact events) | Machines have no "crafting player", so gate the machine, not each recipe |
 | Mod guides (Patchouli books, Create Ponder, Integrated Dynamics infobook) | Remove free starting books (mod configs), make the guide items craftable only from a Codex, gate Ponder's open key (spike) | Each mod's guide gets an inventory row in Milestone 9 |
 
@@ -140,7 +140,7 @@ FTB Quests hooks (verified in FTB Quests 2101.1.42):
 Each step ends with something you can run. `runClient` means the dev client (`./gradlew runClient`). "Pack test" means `tools/install_into_prism.sh` followed by launching the Prism instance.
 
 ### Milestone 0: Spikes (prove the risky parts first)
-1. **S1 EMI refresh:** an EMI plugin hides one hard-coded recipe, and a debug command calls the reload. *Done when:* the recipe disappears and reappears without relogging (runClient).
+1. **S1 EMI live lock:** an EMI decorator masks one recipe, toggled by a debug command. *Done when:* the mask appears and disappears without relogging. Round 1 (remove + reload) failed; see MILESTONE-0.md.
 2. **S2 AStages evaluation (decision D1):** in the Prism instance, add AStages and lock one Create machine and one crafting recipe behind a stage. Test it with EMI open and with a Create mechanical crafter. *Done when:* D1 is decided and written into this file.
 3. **S3 FTB Quests custom task:** register a `CustomTaskEvent` handler that completes when the player holds a diamond. *Done when:* the quest ticks in the pack test.
 
@@ -171,7 +171,7 @@ Each step ends with something you can run. `runClient` means the dev client (`./
 - *Done when:* a locked recipe can't be crafted, even with a modified client.
 
 ### Milestone 5: EMI integration
-1. The `CodexEmiPlugin` (client) removes locked recipes, adds a "Learn from: <Codex>" info page per locked output, and refreshes when a `Learned` packet arrives.
+1. The `CodexEmiPlugin` (client) masks locked recipes with a decorator naming the Codex that teaches them, and adds a "Learn from: <Codex>" info page per locked output. Nothing reloads when a `Learned` packet arrives; the mask reads the synced knowledge every frame.
 - *Done when:* EMI's recipe list updates as you learn, in the pack test with all 200 mods.
 
 ### Milestone 6: Mastery and the quest book
@@ -207,7 +207,7 @@ Each step ends with something you can run. `runClient` means the dev client (`./
 
 | Risk | Impact | Mitigation |
 |---|---|---|
-| EMI's reload API is internal | Refresh can break on EMI updates | Isolate it in one class; pin EMI's version in the pack; test it after each EMI update |
+| Masked recipes still show in EMI lists and searches | Players see that a recipe exists, but not its contents | Intended as a hint. Hiding locked outputs from the item list is a later, optional step that needs EMI's reload |
 | Mods that load other mods' classes without checking (Create: Defensive → JEI) | Crashes when a mod is removed | Guard every integration with `isLoaded`; keep JEI installed |
 | Automated machines can't be gated per recipe | Players could bypass a Codex through automation | Gate machines, not their recipes (Section 5) |
 | Laptop resources (UHD 620, 3 GB heap) | Dev client plus full pack is heavy | Iterate in `runClient`; run full-pack tests less often; keep shaders off |

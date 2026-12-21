@@ -3,7 +3,6 @@ package dev.codexforknowledge.spike;
 import com.mojang.brigadier.arguments.StringArgumentType;
 import com.mojang.brigadier.context.CommandContext;
 import dev.codexforknowledge.CodexForKnowledge;
-import dev.codexforknowledge.integration.emi.EmiBridge;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.commands.arguments.ResourceLocationArgument;
@@ -16,8 +15,8 @@ import net.neoforged.neoforge.client.event.RegisterClientCommandsEvent;
 
 /**
  * Spike S1 client commands (single-player or any server; nothing is sent to the server):
- *   /codexspike emi hide minecraft:stick   -> recipe disappears from EMI without relogging
- *   /codexspike emi show minecraft:stick   -> it comes back
+ *   /codexspike emi hide minecraft:stick   -> the recipe shows a "Locked" panel in EMI, live
+ *   /codexspike emi show minecraft:stick   -> the panel goes away
  *   /codexspike emi list
  */
 @EventBusSubscriber(modid = CodexForKnowledge.MODID, value = Dist.CLIENT)
@@ -41,11 +40,9 @@ public final class SpikeClientCommands {
     private static int apply(CommandContext<CommandSourceStack> ctx, boolean hide) {
         ResourceLocation id = ResourceLocationArgument.getId(ctx, "recipe");
         boolean changed = hide ? SpikeState.hide(id) : SpikeState.show(id);
-        boolean reloaded = changed && EmiBridge.reloadRecipes();
         ctx.getSource().sendSystemMessage(Component.literal(
-                (hide ? "Hiding " : "Showing ") + id + (changed ? "" : " (no change)")
-                        + (changed ? (reloaded ? " - EMI reloading" : " - EMI reload unavailable, relog to apply") : "")));
-        CodexForKnowledge.LOGGER.info("[spike S1] {} {} changed={} reloaded={}", hide ? "hide" : "show", id, changed, reloaded);
+                (hide ? "Locked " : "Unlocked ") + id + (changed ? "" : " (no change)")));
+        CodexForKnowledge.LOGGER.info("[spike S1] {} {} changed={}", hide ? "lock" : "unlock", id, changed);
         return 1;
     }
 }
