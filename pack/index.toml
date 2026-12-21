@@ -169,8 +169,12 @@ file = "config/chunky/config.json"
 hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
 
 [[files]]
-file = "config/codexforknowledge-server.toml"
+file = "config/codexforknowledge-server-1.toml.bak"
 hash = "165950c6122a9fdb951167812350247e0f2d7950065c21c97109d2ef6a69f06e"
+
+[[files]]
+file = "config/codexforknowledge-server.toml"
+hash = "7ae8eb2d55bb77967b1fd67990a7172fa7a1c2884c0427ede4b425eaa60bdf4d"
 
 [[files]]
 file = "config/colorwheel-client.toml"
@@ -553,6 +557,18 @@ file = "config/fzzy_config/keybinds.toml"
 hash = "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f"
 
 [[files]]
+file = "config/gravestone-client.toml"
+hash = "6979ddda3b2c727de8a6bf2bdc3da67abeda22072c92ecfc1406f389e4eeebb8"
+
+[[files]]
+file = "config/gravestone-server.toml"
+hash = "746ced134e9f2bf1cf0ce28931028457d5cffa3fec6b2e3f5496d33786686d8a"
+
+[[files]]
+file = "config/gravestonecurioscompat-common.toml"
+hash = "364366dac3f7fe6e4b3f6f13bd5a4e5edf9df8fe8d4ea733184dc80f24babf48"
+
+[[files]]
 file = "config/immediatelyfast.json"
 hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
 
@@ -618,11 +634,11 @@ hash = "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "f3ffb55cc2ff8e2d42654b7a89c3ccf38133649a3e79b9fb786183c200030a98"
+hash = "4e62757fca390a13ed43c49a8d1212142b7d398ec8150d3cf88a0413bb4bb2ca"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "881606164791763b8230ad71c367aa52036f18ab0b6023292eab11862f86915e"
+hash = "92a087b39ef314c10b4202f3a60612f4cd2998fec5206d86e2138e3c6c3d51e8"
 
 [[files]]
 file = "config/jei/blacklist.json"
@@ -1213,7 +1229,7 @@ metafile = true
 
 [[files]]
 file = "mods/codexforknowledge-0.1.0.jar"
-hash = "b8a3a1249514268580753074ffb5b08de44f8e23851584a99a078d49e9287bc3"
+hash = "161965502a6ff65062a6906cf3122f42a39e9c9c7b7e5f5c79c23d43ad009513"
 
 [[files]]
 file = "mods/collective.pw.toml"

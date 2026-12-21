@@ -86,9 +86,6 @@
   "apotheosis": {
     "adventure": true
   },
-  "astages": {
-    "block_component_provider": true
-  },
   "apothic_enchanting": {
     "ench": true
   },
@@ -103,5 +100,11 @@
   "fxntstorage": {
     "backpack": true,
     "oak_simple_storage_box": true
+  },
+  "gravestone": {
+    "grave": true
+  },
+  "astages": {
+    "block_component_provider": true
   }
 }

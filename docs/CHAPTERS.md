@@ -62,7 +62,24 @@ Survival in 1.0 is **Chapter One** only. It is Create, plus **submodules** that 
 **Later chapters** go deeper into the same mods and add the industrial ones:
 - **Two:** Oritech, TFMG, Power Grid, Create Nuclear, deeper Integrated Dynamics, CC: Tweaked.
 - **Three:** advanced aircraft (beyond the Chapter One transport basics), cannons, Create: Defensive, Gunsmithing, Radar.
-- **Five (Sudo):** over-powered post-endgame tiers across all mods.
+- **Five (Sudo):** over-powered post-endgame tiers across all mods, including the gadget upgrades below.
+
+## Chapter Five: Sudo gadgets (design input, 2026-12-21)
+
+**Atlas upgrades.** The starter Atlas (Map Atlases, worn in its own Curios **Atlas slot**) grows into a **live radar map**:
+
+| Upgrade | What it adds | Likely building blocks in the pack |
+|---|---|---|
+| Radar | Live entity and contraption tracking on the minimap | Create Radar, Map Atlases mob radar |
+| Network link | Shows and controls a storage or logic network remotely | Integrated Dynamics, Integrated Terminals |
+| Machine interactions | Read status of, and toggle, linked machines from the map | Create / Clockware redstone links, CC: Tweaked |
+| Remote storage | Open linked storage from anywhere | Integrated Terminals, Sophisticated Storage |
+
+**Clockware × Oritech cybernetics.** The upgrades come as **tech items**, gadgets or augments, for Clockware's clockwork gear and Oritech's cybernetic augments. They should be **interchangeable and combinable**: a Clockware gadget and an Oritech augment that do the same job are the same tier of upgrade and can be combined into one hybrid gadget.
+
+Open (decision D7, before Chapter Five work starts):
+- Does the Codex mod add its own "gadget" items that wrap both systems, or just recipes linking Clockware and Oritech items?
+- Is the radar map our own screen, or Map Atlases' screen with markers added?
 
 Recipe counts (scanned 2026-12-21):
 

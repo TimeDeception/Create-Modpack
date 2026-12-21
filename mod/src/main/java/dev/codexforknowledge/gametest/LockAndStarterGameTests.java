@@ -1,0 +1,90 @@
+package dev.codexforknowledge.gametest;
+
+import dev.codexforknowledge.CodexForKnowledge;
+import dev.codexforknowledge.chapter.Chapter;
+import dev.codexforknowledge.knowledge.KnowledgeEntry;
+import dev.codexforknowledge.knowledge.LockRules;
+import dev.codexforknowledge.knowledge.TaughtBy;
+import dev.codexforknowledge.knowledge.Tier;
+import dev.codexforknowledge.registry.ModAttachments;
+import dev.codexforknowledge.starter.StarterKits;
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+import java.util.Set;
+import net.minecraft.gametest.framework.GameTest;
+import net.minecraft.gametest.framework.GameTestHelper;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.Items;
+import net.neoforged.neoforge.gametest.GameTestHolder;
+import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
+
+/** Milestone 5: the shared lock rules (what EMI and tooltips show) and the first-join starter kit. */
+@GameTestHolder(CodexForKnowledge.MODID)
+@PrefixGameTestTemplate(false)
+public final class LockAndStarterGameTests {
+    private static final ResourceLocation ENTRY = CodexForKnowledge.id("test/rules");
+    private static final ResourceLocation TABLE = ResourceLocation.withDefaultNamespace("crafting_table");
+    private static final ResourceLocation STICK = ResourceLocation.withDefaultNamespace("stick");
+
+    private LockAndStarterGameTests() {}
+
+    private static LockRules.World world(GameTestHelper helper, Tier tier) {
+        var entry = new KnowledgeEntry("minecraft", tier, Optional.empty(), List.of(TABLE), List.of(),
+                List.of(ResourceLocation.withDefaultNamespace("loom")), List.of(),
+                List.of(new TaughtBy(ResourceLocation.withDefaultNamespace("book"), Optional.empty())), 1);
+        var chapter2 = new Chapter(2, Optional.empty(), List.of("minecraft"));
+        return LockRules.World.build(Map.of(ENTRY, entry), List.of(chapter2),
+                helper.getLevel().getServer().getRecipeManager().getRecipes());
+    }
+
+    private static LockRules.Player player(Set<ResourceLocation> known, boolean chapterStage) {
+        return new LockRules.Player(known, 1, n -> chapterStage, true);
+    }
+
+    @GameTest(template = "empty")
+    public static void unlearnedEntryLocksItsRecipeAndMachine(GameTestHelper helper) {
+        var w = world(helper, Tier.UNCOMMON);
+        var p = player(Set.of(), true);
+        helper.assertTrue(LockRules.recipe(TABLE, w, p).orElse(null) instanceof LockRules.EntryLock, "recipe not entry-locked");
+        helper.assertTrue(LockRules.item(Items.LOOM, w, p).orElse(null) instanceof LockRules.EntryLock, "machine not entry-locked");
+        var learned = player(Set.of(ENTRY), true);
+        helper.assertTrue(LockRules.recipe(TABLE, w, learned).isEmpty(), "learned recipe still locked");
+        helper.assertTrue(LockRules.item(Items.LOOM, w, learned).isEmpty(), "learned machine still locked");
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void commonTierNeverLocks(GameTestHelper helper) {
+        var w = world(helper, Tier.COMMON);
+        helper.assertTrue(LockRules.recipe(TABLE, w, player(Set.of(), true)).isEmpty(), "Common recipe locked");
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void laterChapterLocksUntaughtContentOnly(GameTestHelper helper) {
+        var w = world(helper, Tier.UNCOMMON);
+        var noStage = player(Set.of(ENTRY), false);
+        // Chapter 2 holds "minecraft": untaught recipes/items are chapter-locked...
+        helper.assertTrue(LockRules.recipe(STICK, w, noStage).orElse(null) instanceof LockRules.ChapterLock, "untaught recipe not chapter-locked");
+        helper.assertTrue(LockRules.item(Items.DIAMOND, w, noStage).orElse(null) instanceof LockRules.ChapterLock, "untaught item not chapter-locked");
+        // ...but taught recipes, machines and guide items follow their entry only.
+        helper.assertTrue(LockRules.recipe(TABLE, w, noStage).isEmpty(), "taught recipe chapter-locked");
+        helper.assertTrue(LockRules.item(Items.LOOM, w, noStage).isEmpty(), "taught machine chapter-locked");
+        helper.assertTrue(LockRules.item(Items.BOOK, w, noStage).isEmpty(), "guide item chapter-locked");
+        // The chapter stage lifts the chapter lock.
+        helper.assertTrue(LockRules.recipe(STICK, w, player(Set.of(ENTRY), true)).isEmpty(), "chapter stage did not unlock");
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void starterKitGivenOnceOnFirstJoin(GameTestHelper helper) {
+        var player = TestPlayers.create(helper); // joining runs the first-login kit
+        helper.assertTrue(player.getData(ModAttachments.STARTER_KIT_GIVEN), "kit flag not set on first join");
+        int books = player.getInventory().countItem(Items.WRITTEN_BOOK);
+        helper.assertTrue(books == 1, "expected the Field Notes book once, found " + books);
+        helper.assertTrue(StarterKits.giveIfNew(player) == 0, "kit given twice");
+        helper.assertTrue(player.getInventory().countItem(Items.WRITTEN_BOOK) == 1, "duplicate Field Notes");
+        helper.succeed();
+    }
+}

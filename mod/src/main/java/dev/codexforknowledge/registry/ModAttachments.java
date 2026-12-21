@@ -25,6 +25,10 @@ public final class ModAttachments {
                     .sync(ModAttachments::toOwnerClient, PlayerKnowledge.STREAM_CODEC)
                     .build());
 
+    /** Whether this player already received the starter kits. Server-only, kept through death. */
+    public static final Supplier<AttachmentType<Boolean>> STARTER_KIT_GIVEN = ATTACHMENTS.register("starter_kit_given",
+            () -> AttachmentType.builder(() -> false).serialize(com.mojang.serialization.Codec.BOOL).copyOnDeath().build());
+
     private ModAttachments() {}
 
     /**

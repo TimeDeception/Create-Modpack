@@ -12,6 +12,7 @@ import dev.codexforknowledge.knowledge.Knowledge;
 import dev.codexforknowledge.knowledge.KnowledgeEntries;
 import dev.codexforknowledge.knowledge.KnowledgeEntry;
 import dev.codexforknowledge.knowledge.KnowledgeIndex;
+import dev.codexforknowledge.knowledge.LockRules;
 import dev.codexforknowledge.knowledge.Stages;
 import dev.codexforknowledge.registry.ModRegistries;
 import java.util.ArrayList;
@@ -191,18 +192,9 @@ public final class AStagesCompat {
                 + "non-vanilla types (gated by their machines)", itemLocks, recipeLocks, modLocks, current, modRecipeLocks, exempted, skipped);
     }
 
-    /**
-     * Items exempt from chapter-wide mod locks: every entry's machines (they get their own entry lock) and every
-     * guide item in a taught_by (a chapter-locked mod's guide must still open, since that's how a Chapter One
-     * submodule starts, e.g. Integrated Dynamics' book).
-     */
+    /** Items exempt from chapter-wide mod locks; see {@link LockRules#exemptItems}. */
     public static Set<Item> exemptItems(Map<ResourceLocation, KnowledgeEntry> entries) {
-        Set<Item> out = new HashSet<>();
-        for (KnowledgeEntry entry : entries.values()) {
-            out.addAll(items(entry.machines()));
-            out.addAll(items(entry.taughtBy().stream().map(t -> t.item()).toList()));
-        }
-        return out;
+        return LockRules.exemptItems(entries);
     }
 
     private record Grouped(Map<RecipeType<?>, List<ResourceLocation>> groups, int skipped) {}

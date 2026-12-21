@@ -22,7 +22,10 @@ public final class TestPlayers {
     public static ServerPlayer create(GameTestHelper helper) {
         var level = helper.getLevel();
         var server = level.getServer();
-        var cookie = CommonListenerCookie.createInitial(new GameProfile(UUID.randomUUID(), "test-mock-player"), false);
+        UUID uuid = UUID.randomUUID();
+        // Unique name per player: tests run in parallel, and commands resolve players by name.
+        String name = "t-" + uuid.toString().replace("-", "").substring(0, 12);
+        var cookie = CommonListenerCookie.createInitial(new GameProfile(uuid, name), false);
         var player = new ServerPlayer(server, level, cookie.gameProfile(), cookie.clientInformation()) {
             @Override
             public boolean isSpectator() {

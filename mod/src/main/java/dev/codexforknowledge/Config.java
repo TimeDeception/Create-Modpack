@@ -16,6 +16,11 @@ public final class Config {
                      "(see data/*/codexforknowledge/chapter/*.json and docs/CHAPTERS.md).")
             .defineInRange("currentChapter", 1, 1, 5);
 
+    public static final ModConfigSpec.BooleanValue GIVE_STARTER_KIT = BUILDER
+            .comment("Give each player the starter kits (data/*/codexforknowledge/starter_kit/*.json) on their first join.",
+                     "Turn off if a starter quest hands them out instead.")
+            .define("giveStarterKit", true);
+
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private Config() {}

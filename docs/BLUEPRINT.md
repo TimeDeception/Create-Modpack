@@ -266,11 +266,18 @@ Each step ends with something you can run. `runClient` means the dev client (`./
   - Test fixtures load only on the game-test server (`codexforknowledge:gametest_only` condition). `TestPlayers` creates mock players with negotiated channels.
   - 17 game tests pass. Full pack: 19 chapter mod locks, 41 recipe locks, the Integrated Dynamics guide exempt.
 
-### Milestone 5: EMI integration
+### Milestone 5: EMI integration and onboarding (done 2026-12-21)
 1. The `CodexEmiPlugin` (client) masks locked recipes with a decorator naming the Codex that teaches them, and adds a "Learn from: <Codex>" info page per locked output. Nothing reloads when a `Learned` packet arrives; the mask reads the synced knowledge every frame.
 2. Item tooltips (NeoForge `ItemTooltipEvent`, also live) add "Locked: Uncommon, Codex of …" to locked items, so the EMI item grid and search show the lock without a reload.
 3. The pack ships `show-recipe-decorators: true` in `config/emi.css`. The sync tool copies it, since it's part of `config/`.
 - *Done when:* EMI's recipe list updates as you learn, in the pack test with all 200 mods.
+- *Result:*
+  - `knowledge/LockRules` is the single lock definition used by both the server (AStages) and the client, so the hints match what's enforced.
+  - The EMI decorator names the reason (tier + entry, or the chapter). Each entry with machines gets an EMI info page saying where to learn it. Locked items get tooltip lines everywhere, including EMI search.
+  - The S1 spike code is removed.
+  - **Onboarding:** first-join starter kits from data (`starter_kit/*.json`, server config `giveStarterKit`): a Field Notes book (how the Atlas, knowledge, locks, chapters and graves work), plus an Atlas and 16 empty maps when Map Atlases is installed.
+  - **Atlas Curios slot:** the Codex mod defines a dedicated slot, and Map Atlases scans every curios slot, so the atlas keeps working there.
+  - 21 game tests pass. Mock players now get unique names, because commands resolve players by name.
 
 ### Milestone 6: Mastery and the quest book
 1. `ModMastery` scoring with JSON weights, cached and recomputed when its inputs change.

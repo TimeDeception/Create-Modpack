@@ -38,6 +38,20 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".knowledge.codexforknowledge.scribing.basics", "Scribing Basics");
         add(M + ".knowledge.codexforknowledge.scribing.advanced", "Advanced Scribing");
 
+        add("curios.identifier.atlas", "Atlas"); // Curios slot name (data/codexforknowledge/curios/slots/atlas.json)
+        add(M + ".lock.entry", "Locked: %s, %s");
+        add(M + ".lock.chapter", "Locked until Chapter %s: %s");
+        add(M + ".lock.hint.codex", "Learn it from a Codex");
+        add(M + ".lock.hint.guide", "Learn it from this mod's guide");
+        add(M + ".emi.locked.entry", "%s: %s");
+        add(M + ".emi.info.tier", "Tier: %s");
+        add(M + ".emi.info.codex", "Learned from: a Codex");
+        add(M + ".emi.info.guide", "Learned from: %s");
+        add(M + ".emi.info.requires", "Needs %s other entries first");
+        add(M + ".starter.given", "Welcome! Your starter kit is in your inventory. Read the Field Notes first.");
+        add(M + ".configuration.giveStarterKit", "Give starter kits on first join");
+        add(M + ".configuration.currentChapter", "Current chapter");
+
         add(CodexForKnowledge.MODID + ".emi.locked", "Locked");
         add(CodexForKnowledge.MODID + ".emi.locked.hint", "Learn it from a Codex");
     }

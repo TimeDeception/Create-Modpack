@@ -3,6 +3,7 @@ package dev.codexforknowledge.registry;
 import dev.codexforknowledge.CodexForKnowledge;
 import dev.codexforknowledge.chapter.Chapter;
 import dev.codexforknowledge.knowledge.KnowledgeEntry;
+import dev.codexforknowledge.starter.StarterKit;
 import net.minecraft.core.Registry;
 import net.minecraft.resources.ResourceKey;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -21,11 +22,16 @@ public final class ModRegistries {
     public static final ResourceKey<Registry<Chapter>> CHAPTER =
             ResourceKey.createRegistryKey(CodexForKnowledge.id("chapter"));
 
+    /** Server-only (not synced): what new players receive. */
+    public static final ResourceKey<Registry<StarterKit>> STARTER_KIT =
+            ResourceKey.createRegistryKey(CodexForKnowledge.id("starter_kit"));
+
     private ModRegistries() {}
 
     @SubscribeEvent
     static void newRegistries(DataPackRegistryEvent.NewRegistry event) {
         event.dataPackRegistry(KNOWLEDGE, KnowledgeEntry.CODEC, KnowledgeEntry.CODEC); // 3rd arg = network codec: synced
         event.dataPackRegistry(CHAPTER, Chapter.CODEC, Chapter.CODEC);
+        event.dataPackRegistry(STARTER_KIT, StarterKit.CODEC); // no network codec: stays on the server
     }
 }
