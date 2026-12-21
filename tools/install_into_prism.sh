@@ -3,7 +3,7 @@
 #   nix develop -c tools/install_into_prism.sh [instance-dir]
 set -euo pipefail
 cd "$(dirname "$0")/.."
-INST="${1:-$HOME/.local/share/PrismLauncher/instances/1.21.11}"
+INST="${1:-$HOME/.local/share/PrismLauncher/instances/1.21.1}"
 (cd mod && ./gradlew build --console=plain)
 jar=$(ls -t mod/build/libs/codexforknowledge-*.jar | grep -vE -- '-(sources|javadoc)\.jar$' | head -1)
 rm -f "$INST"/minecraft/mods/codexforknowledge-*.jar

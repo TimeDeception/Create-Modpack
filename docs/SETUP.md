@@ -36,7 +36,7 @@ Then launch the instance from Prism as usual.
 
 ## Where the pack is authored
 
-The Prism instance (`~/.local/share/PrismLauncher/instances/1.21.11`) stays the place you add, remove and test mods. When it's in a good state, mirror it into the repo:
+The Prism instance (`~/.local/share/PrismLauncher/instances/1.21.1`) stays the place you add, remove and test mods. When it's in a good state, mirror it into the repo:
 
 ```sh
 python3 tools/sync_from_prism.py    # mods/resourcepacks/shaderpacks metadata + config, defaultconfigs, kubejs

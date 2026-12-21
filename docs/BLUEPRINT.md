@@ -21,6 +21,18 @@ The mod supplies **systems and hooks**. The pack supplies **content**: which rec
 
 ---
 
+## 1b. Progression model (design input, 2026-12-21)
+
+- **Everyone starts with Common.** All Common-tier items and recipes are unlocked by default for every player, whatever their class. A Blacksmith and a Crafter both have every Common recipe from day one.
+- **Tiers go up from Common.** From Uncommon upward, players must gather Codex books and knowledge to advance a *technology level* in any direction of the skill tree. Only content tagged Uncommon or higher needs a knowledge entry; untagged content counts as Common, which keeps 200 mods manageable.
+- **Classes are chosen later,** not at spawn. Everyone starts in a Common (classless) variant. A class sets **affinities**: a Blacksmith gets more weapon crafting, plus skills that help in fighting. A class shapes what unlocks after Common and how cheaply; it doesn't remove Common access.
+- **Skill points come from levelling skills.** Fighting and crafting give XP, which fills the player's *active/selected* skills; levelling a skill grants skill points.
+- **Skills are passive.** Stats and bonuses come from the skill tree.
+- **Abilities come from gear,** meaning equipment and enchantments (Apotheosis affixes, gems, enchantments), not from the skill tree.
+- **Mobs scale with Apotheosis world tiers.** Players keep up through tiers, skills and gear, following a quest-book path or mixing and matching.
+
+Open questions on this model are tracked in Section 2.
+
 ## 2. Decisions to make before Milestone 3
 
 **D1. Recipe gating: build it, or use AStages?** [AStages](https://modrinth.com/mod/astages) 2.5.3 has a NeoForge 1.21.1 build and an FTB Quests bridge. It restricts "nearly every aspect of gameplay" by per-player stages.
@@ -29,6 +41,15 @@ The mod supplies **systems and hooks**. The pack supplies **content**: which rec
 - **Recommendation:** spend Milestone 0's spike S2 testing AStages in the Prism instance before writing any gating code.
 
 **D2. Skills: build or integrate?** I found no NeoForge 1.21.1 build of Pufferfish's Skills on Modrinth. A small data-driven skill system built on Apothic Attributes (already in the pack) is the recommended path (Milestone 7).
+
+**D4. Progression details (from the design input):**
+- tier names and count
+- how an item's tier is decided
+- class list, when a class is chosen, and respec rules
+- what "active/selected skills" means
+- whether knowledge is per player or shared per FTB team
+
+These shape the data model in Milestones 2–3.
 
 **D3. License.** `mod_license` is still `All Rights Reserved` (the MDK default). Choose before publishing anywhere: MIT, LGPL-3.0 or ARR.
 

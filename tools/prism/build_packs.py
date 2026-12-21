@@ -22,7 +22,7 @@ import argparse, hashlib, json, os, shutil, sys, tomllib, urllib.parse, urllib.r
 
 HERE = os.path.dirname(os.path.abspath(__file__))          # tools/prism
 REPO = os.path.dirname(os.path.dirname(HERE))
-INST = os.environ.get("PRISM_INSTANCE", os.path.expanduser("~/.local/share/PrismLauncher/instances/1.21.11"))
+INST = os.environ.get("PRISM_INSTANCE", os.path.expanduser("~/.local/share/PrismLauncher/instances/1.21.1"))
 GAME = os.path.join(INST, "minecraft")
 MODS = os.path.join(GAME, "mods")
 DIST = os.path.join(REPO, "dist")

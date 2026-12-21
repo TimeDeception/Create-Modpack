@@ -4,7 +4,7 @@ All three spikes run in **one session in the Prism instance**. `tools/install_in
 
 ## S1: live recipe lock in EMI (the mod's own EMI plugin)
 
-Round 1 result: **fail**. Removing recipes needs a full EMI reload. The internal `reloadRecipes()` only waits for the server's next sync, and a real reload (`reload()`) takes about 40 s with this pack. Round 2 switched to a public-API **recipe decorator** that masks locked recipes, checked every frame.
+Round 1 result: **fail**. Removing recipes needs a full EMI reload. The internal `reloadRecipes()` only waits for the server's next sync, and a real reload (`reload()`) takes about 40 s with this pack. Round 2 switched to a public-API **recipe decorator** that masks locked recipes, checked every frame. It showed nothing because EMI only runs decorators when `show-recipe-decorators: true` is set in `config/emi.css`, which is off by default. The pack now ships it on (round 3).
 
 1. Open EMI and look up the stick's recipes (press R on a stick).
 2. Run `/codexspike emi hide minecraft:stick`, then reopen the stick's recipes, or leave the screen open.
@@ -34,7 +34,8 @@ The script is `minecraft/kubejs/server_scripts/codex_spike_astages.js` in the in
 | Spike | Result | Notes |
 |---|---|---|
 | S1 round 1: remove + reload | Fail | Plugin found; internal reload waits for server sync; full reload is about 40 s |
-| S1 round 2: decorator mask | | |
+| S1 round 2: decorator mask | Fail (config) | Decorator registered but never called: EMI applies decorators only with `show-recipe-decorators: true` (`config/emi.css`), off by default |
+| S1 round 3: decorators enabled | | |
 | S2 AStages: EMI hides locked recipe/item | | |
 | S2 AStages: crafting blocked | | |
 | S2 AStages: machine placement blocked | | |

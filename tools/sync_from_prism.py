@@ -17,7 +17,7 @@ import argparse, hashlib, json, os, re, shutil, subprocess, sys, tomllib
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PACK = os.path.join(REPO, "pack")
-DEFAULT_INSTANCE = os.path.expanduser("~/.local/share/PrismLauncher/instances/1.21.11")
+DEFAULT_INSTANCE = os.path.expanduser("~/.local/share/PrismLauncher/instances/1.21.1")
 FILE_DIRS = ["config", "defaultconfigs", "kubejs"]
 SKIP_CONFIG = {"jei/world", "jei/server", "essential", "remi", "spark/tmp", "spark/tmp-client"}  # per-world / per-user state
 SKIP_FILES = {"spark/activity.json"}  # personal data (player name, profiler history)

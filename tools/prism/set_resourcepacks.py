@@ -16,7 +16,7 @@ import json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))          # tools/prism
 REPO = os.path.dirname(os.path.dirname(HERE))
-INST = os.environ.get("PRISM_INSTANCE", os.path.expanduser("~/.local/share/PrismLauncher/instances/1.21.11"))
+INST = os.environ.get("PRISM_INSTANCE", os.path.expanduser("~/.local/share/PrismLauncher/instances/1.21.1"))
 OPTIONS = os.path.join(INST, "minecraft", "options.txt")
 RP = os.path.join(INST, "minecraft", "resourcepacks")
 
