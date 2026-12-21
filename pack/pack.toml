@@ -1,6 +1,6 @@
 name = "Codex for Knowledge"
 author = "Codex for Knowledge"
-version = "1.0.0-alpha.1"
+version = "1.0.0-beta.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
