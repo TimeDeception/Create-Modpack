@@ -1,0 +1,16 @@
+filename = 'sophisticatedstorage-1.21.1-1.6.31.2284.jar'
+name = 'Sophisticated Storage'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-version-number = '1.21.1-1.6.31.2284'
+
+[download]
+hash = 'f74d856c6623545c18316eae1bf13666639b1664cf9d2ec956e8698e2eaf4fd3c5168e76b348bd40611e576d5fe890ee25821829057505096748bc8838d48984'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/hMlaZH8f/versions/UqI8RVOa/sophisticatedstorage-1.21.1-1.6.31.2284.jar'
+
+[update.modrinth]
+mod-id = 'hMlaZH8f'
+version = 'UqI8RVOa'

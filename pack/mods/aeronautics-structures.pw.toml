@@ -1,0 +1,29 @@
+filename = 'structures-1.4.jar'
+name = 'Create Aeronautics Structures'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.4'
+
+[download]
+hash = '0649cfeddce4135847c826c511b3f0630869c38f0f8282fbdb3946e3e9d506acde0ce3abfe5edafc1d8d4700dda177fd1c281942568dfedee9926b0de06a0fad'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/PZIWeQhv/versions/NGkhoehn/structures-1.4.jar'
+
+[update.modrinth]
+mod-id = 'PZIWeQhv'
+version = 'NGkhoehn'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'T9PomCSv'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'oWaK0Q19'
+type = 'REQUIRED'

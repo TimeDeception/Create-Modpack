@@ -1,0 +1,17 @@
+package dev.codexforknowledge;
+
+import net.neoforged.neoforge.common.ModConfigSpec;
+
+/** SERVER config: per world, synced to clients, so every player sees the same rules. */
+public final class Config {
+    private static final ModConfigSpec.Builder BUILDER = new ModConfigSpec.Builder();
+
+    public static final ModConfigSpec.BooleanValue LOCK_RECIPES = BUILDER
+            .comment("Hide and block recipes until the player has learned them from a Codex.",
+                     "Turn off while building content to see every recipe.")
+            .define("lockRecipes", true);
+
+    static final ModConfigSpec SPEC = BUILDER.build();
+
+    private Config() {}
+}

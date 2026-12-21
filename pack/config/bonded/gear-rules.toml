@@ -1,0 +1,7 @@
+# User-owned Bonded gear rules. Shipped rules remain in the mod jar.
+# Effective gear rules. Built-in and compatibility rows are read-only; copied and added rows are saved here.
+rules = []
+
+# Konfig internal metadata. Safe to ignore.
+[__konfig]
+	version = 1

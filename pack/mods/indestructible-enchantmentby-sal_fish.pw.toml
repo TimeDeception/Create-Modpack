@@ -1,0 +1,38 @@
+filename = 'indestructible-1.0.0.jar'
+name = 'Indestructible Enchantment(by sal_fish)'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11',
+    '26.1',
+    '26.1.1',
+    '26.1.2',
+    '26.2',
+    '26.3',
+    '26.4',
+    '26.4.1'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0-can-get-in-world'
+
+[download]
+hash = '4d310f6d5372d2be9bd8f6b363252e2028f30d213445b49b775b893d5fd51306d1530cdb1082b905ff636abacbb0d0b2e58bc4441602426dd4c106c43fc797f9'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/vh8C8n2Y/versions/ERfXucu4/indestructible-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'vh8C8n2Y'
+version = 'ERfXucu4'

@@ -1,0 +1,16 @@
+filename = 'integratedterminals-1.21.1-neoforge-1.11.4-1170.jar'
+name = 'Integrated Terminals'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-version-number = '1.21.1-1.11.4-1170'
+
+[download]
+hash = 'dc1057469172272c41164b9351a50bd9ff876f0973ee474c5433e5804163cd1799ec343ebf83deb6e59d1f0bedaa81bd71621c298f1944a6381f9f6d5baa7aa4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/HmLJoQ1K/versions/7ZXA6JkN/integratedterminals-1.21.1-neoforge-1.11.4-1170.jar'
+
+[update.modrinth]
+mod-id = 'HmLJoQ1K'
+version = '7ZXA6JkN'

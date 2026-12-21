@@ -1,0 +1,16 @@
+filename = 'bonded-neoforge-5.3.1+1.21.1.jar'
+name = 'Bonded'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-version-number = '5.3.1+1.21.1'
+
+[download]
+hash = '36954022ba92506c089ecade95a6bfbc8c1ce04150bfd0be1fa9f6ce87758ebf1cd86fd9272271e610ec7b88b1d2a6b27fadfb7bf04323d666ed6ce0778f7489'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rTXmXcev/versions/544qJPqz/bonded-neoforge-5.3.1%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'rTXmXcev'
+version = '544qJPqz'

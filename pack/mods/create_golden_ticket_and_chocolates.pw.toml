@@ -1,0 +1,25 @@
+filename = "Pan_Da_Yang's_goden_ticket-1.0.0-neoforge-1.21.1.jar"
+name = 'Create: Golden ticket and chocolates'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '5b00d8557ab97f7c30735829223bf0ef641c31583e5dc5f3b7f3f6f42ce171868c22f0433b5ec69bf6b338302d630edc97a6575a6db65100bf7ecc451f764768'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/kYx8itlz/versions/4JYD7YIU/Pan_Da_Yang%27s_goden_ticket-1.0.0-neoforge-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'kYx8itlz'
+version = '4JYD7YIU'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'WPE5gRs9'
+type = 'REQUIRED'

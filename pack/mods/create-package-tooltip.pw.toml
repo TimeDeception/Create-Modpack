@@ -1,0 +1,26 @@
+filename = 'create_package_tooltip-1.2.jar'
+name = 'Create: package tooltip'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2'
+
+[download]
+hash = 'fa41c6e3766a706e014e841c466129b45c894654028eb7420fa263e0956fbfeb391ee82e5b65c3c7ac5002022c14540f1024d976eafec268315126a3accaa459'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/m5yXogoa/versions/veSbs20T/create_package_tooltip-1.2.jar'
+
+[update.modrinth]
+mod-id = 'm5yXogoa'
+version = 'veSbs20T'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nvQzSEkH'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'
+version = 'UjX6dr61'

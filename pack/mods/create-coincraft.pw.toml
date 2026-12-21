@@ -1,0 +1,39 @@
+filename = 'coincraft-1.2.0.jar'
+name = 'Create: CoinCraft'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2.0'
+
+[download]
+hash = 'ccda8b25c9a731c1e53fe90c94b8b9ba008f867454017a82feb09a7d85fe9b1c0c45d3beb5fbf2bde722d146860ff36b304b4e265f4500db7f30883f881c6e98'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/oHJc6Ier/versions/dthyatWi/coincraft-1.2.0.jar'
+
+[update.modrinth]
+mod-id = 'oHJc6Ier'
+version = 'dthyatWi'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Jdbbtt0i'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'
+version = 'yiECLWCs'

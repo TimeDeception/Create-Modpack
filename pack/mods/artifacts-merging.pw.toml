@@ -1,0 +1,16 @@
+filename = 'artifactsmerging-neoforge-1.21.1-1.2.2.jar'
+name = 'Artifacts Merging'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-version-number = '1.2.2'
+
+[download]
+hash = '1ed815ab589ce7faa66fce598c95310dcfb1354bfc2bdbbd3b9c95b3a5bb4e89666c48b1506332cce8f688c161396eacb7c379fb8578fc01771870d2f2cf30f6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/gWBjqEMX/versions/oXqNwRks/artifactsmerging-neoforge-1.21.1-1.2.2.jar'
+
+[update.modrinth]
+mod-id = 'gWBjqEMX'
+version = 'oXqNwRks'

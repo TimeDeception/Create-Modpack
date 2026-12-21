@@ -1,0 +1,22 @@
+filename = 'BetterItemVaults-1.0.3.jar'
+name = 'Better Item Vaults'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.3'
+
+[download]
+hash = '029fd15d8cc3d40075a232eabe0a4b57ebec37b890612825e17b61bf188109fd18bafc77a48ca0ec115d6bd4cbff2ba35bf0e9992b41999995a24e4c5adc348a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/QE2PuYU3/versions/or1CNBlV/BetterItemVaults-1.0.3.jar'
+
+[update.modrinth]
+mod-id = 'QE2PuYU3'
+version = 'or1CNBlV'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'
+version = 'NEb0yK69'

@@ -1,0 +1,18 @@
+# Dev override: use the pack served from your machine and the mod you just built.
+#   terminal 1:  cd pack && packwiz serve            (serves http://localhost:8080/pack.toml)
+#   terminal 2:  cd mod  && ./gradlew build
+#   terminal 3:  cd server && docker compose -f docker-compose.yml -f docker-compose.dev.yml up
+services:
+  minecraft:
+    container_name: codex-for-knowledge-dev
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      PACKWIZ_URL: "http://host.docker.internal:8080/pack.toml"
+      MEMORY: "${DEV_MEMORY:-4G}"
+      ONLINE_MODE: "FALSE"          # lets the Gradle runClient dev player ("Dev") join
+      # Jars in /mods are copied into /data/mods on every start: this is your freshly built mod.
+      REMOVE_OLD_MODS: "FALSE"
+    volumes:
+      - ./data-dev:/data
+      - ../mod/build/libs:/mods:ro

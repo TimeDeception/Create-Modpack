@@ -1,0 +1,18 @@
+filename = 'createfiltersanywhere-1.21.1-2.8.0.jar'
+name = 'Create: Filters Anywhere'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.8.0'
+
+[download]
+hash = '06b670be5e39257b754d1c5264976526115b55382c74c615d17abd2f23b771b30c0df9780c7c89d5ced36d57cd51ee845c969a78dfd75021fbf6a34d6923c6c1'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1WQdyUFV/versions/7XWamjKE/createfiltersanywhere-1.21.1-2.8.0.jar'
+
+[update.modrinth]
+mod-id = '1WQdyUFV'
+version = '7XWamjKE'

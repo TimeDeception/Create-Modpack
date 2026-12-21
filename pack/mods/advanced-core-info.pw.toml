@@ -1,0 +1,16 @@
+filename = 'AdvancedCoreInfo-neoforge-1.21.1-1.7.0.jar'
+name = 'Advanced Core Info (ACI)'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-version-number = '1.21.1-1.7.0'
+
+[download]
+hash = '4457933671c955c7b19b5cd4f79be740d148e3fd7f1d4496d14715ac82f41b1fed7c9c1950b8ec8a9995ebf65ddfc00360193f2be7f13ecf2431bea57463873d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/BaR4ijFC/versions/E8YNrktj/AdvancedCoreInfo-neoforge-1.21.1-1.7.0.jar'
+
+[update.modrinth]
+mod-id = 'BaR4ijFC'
+version = 'E8YNrktj'

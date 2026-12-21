@@ -1,0 +1,45 @@
+# Common Bonded settings synced from the server when multiplayer policy requires it.
+# Feature toggles for Bonded gameplay and chat feedback.
+[features]
+	# Allows gear to repair at repair benches.
+	repairing_enabled = true
+	# Sends chat messages when bonded gear levels up or reaches max level.
+	send_chat_messages = true
+	# Allows gear to upgrade at tool benches when it reaches max level.
+	upgrading_enabled = true
+	# Allows eligible gear created by world loot to start with bond.
+	innate_loot_bond_enabled = true
+
+# Repair bench values and extra Scrap sources.
+[repair_and_loot]
+	# Durability fraction restored by repair bench materials.
+	durability_gained_on_repair_bench = 0.2
+	# Minimum bond applied to eligible gear created by world loot.
+	innate_loot_bond_min = 250
+	# Chance for vanilla chest loot tables to include Scrap.
+	chest_scrap_chance = 0.08
+	# Chance for non-player enemies wearing armor to drop Scrap when killed.
+	armored_enemy_scrap_chance = 0.04
+	# Maximum Scrap dropped when bonded gear breaks.
+	broken_gear_scrap_cap = 32
+	# Maximum bond applied to eligible gear created by world loot.
+	innate_loot_bond_max = 1000
+
+# Progression rules for how bonded gear gains experience and reaches upgrades.
+[progression]
+	# Experience required for items without a more specific progression rule.
+	default_experience_for_unknown_items = 1000
+	# Chance for an experience gain to be a critical that triples it. Set to 0 to turn criticals off.
+	critical_bond_chance = 0.05
+	# Experience gained when mining ore blocks.
+	experience_for_mining_ores = 10
+	# Maximum gear level before a tool bench upgrade is available.
+	levels_to_upgrade = 10
+	# Experience multiplier for weapon damage dealt.
+	weapon_damage_dealt_experience_multiplier = 3.0
+	# Experience multiplier for damage taken while wearing armor.
+	armor_damage_taken_experience_multiplier = 1.0
+
+# Konfig internal metadata. Safe to ignore.
+[__konfig]
+	version = 1

@@ -1,0 +1,214 @@
+# Codex for Knowledge: project blueprint
+
+**Goal:** a NeoForge 1.21.1 mod that turns a 200-mod Create pack into one progression. Players unlock recipes and mod guides by finding, crafting or earning **Codex** books. The quest book gives hints and rewards **mastery** per mod, from 0 to 100%. Players grow **skills and stats** to keep pace with mobs that scale with **Apotheosis world tiers**.
+
+This document covers architecture and the build order. No feature code exists yet: `mod/` is a clean skeleton that builds.
+
+---
+
+## 1. Systems at a glance
+
+| System | What the player sees | Where it lives | Pack-side tools |
+|---|---|---|---|
+| **Knowledge** | Recipes and machines are locked until learned; EMI hides locked recipes | `knowledge/` + EMI plugin | Datapack JSON defines what each Codex teaches |
+| **Codex books** | Books found in loot, crafted, or rewarded; reading one teaches its entries | `knowledge/CodexItem` + loot modifiers | Loot tables, KubeJS recipes, quest rewards |
+| **Mastery** | % per mod, ranks Novice to Master, shown in the quest book | `mastery/` | Weights per mod in JSON |
+| **Skills** | Skill points from XP and use; stat and ability upgrades; mix-and-match paths | `skills/` | Skill trees in JSON |
+| **World tier link** | Harder tiers drop higher Codex tiers, boost skill XP, unlock quest hints | `integration/apotheosis` | Apotheosis's own tier progression |
+| **Quest book** | Chapters per mod and per path; hints and rewards | FTB Quests (data) + `integration/ftbquests` | FTB Quests editor in game |
+
+The mod supplies **systems and hooks**. The pack supplies **content**: which recipes a Codex teaches, quest text, loot placement. Content stays in data files (`data/*/codexforknowledge/...`, KubeJS, FTB Quests). You can tune it without recompiling.
+
+---
+
+## 2. Decisions to make before Milestone 3
+
+**D1. Recipe gating: build it, or use AStages?** [AStages](https://modrinth.com/mod/astages) 2.5.3 has a NeoForge 1.21.1 build and an FTB Quests bridge. It restricts "nearly every aspect of gameplay" by per-player stages.
+- *If AStages can hide EMI recipes per player and block crafting in both player grids and machines,* the Codex only needs to grant stages. Milestones 3–5 shrink to a few days, and the mod focuses on Codex, mastery and skills.
+- *If not,* build the gating as described in Milestone 4.
+- **Recommendation:** spend Milestone 0's spike S2 testing AStages in the Prism instance before writing any gating code.
+
+**D2. Skills: build or integrate?** I found no NeoForge 1.21.1 build of Pufferfish's Skills on Modrinth. A small data-driven skill system built on Apothic Attributes (already in the pack) is the recommended path (Milestone 7).
+
+**D3. License.** `mod_license` is still `All Rights Reserved` (the MDK default). Choose before publishing anywhere: MIT, LGPL-3.0 or ARR.
+
+---
+
+## 3. Code layout
+
+```
+dev.codexforknowledge
+├── CodexForKnowledge            common entry: registries, config, event wiring
+├── CodexForKnowledgeClient      client entry (Dist.CLIENT only)
+├── Config                       SERVER config (lockRecipes, ...)
+├── registry/                    ModItems, ModBlocks, ModDataComponents, ModAttachments, ModCreativeTabs
+├── knowledge/                   Knowledge (record+codec), KnowledgeManager (reload listener),
+│                                PlayerKnowledge (attachment), CodexItem, RecipeLocks (queries)
+├── mastery/                     ModMastery (per-namespace score), MasteryRanks, MasteryEvents
+├── skills/                      SkillDef, SkillTreeManager, PlayerSkills, SkillEffects, SkillXpSources
+├── network/                     payloads: SyncKnowledge, SyncSkills, SyncMastery, Learned (toast)
+├── command/                     /codex learn|forget|list|mastery|skills (debug + quest rewards)
+├── mixin/                       crafting-result gate (only where no event exists)
+├── integration/
+│   ├── emi/                     CodexEmiPlugin: hide locked recipes, "Learn from" info pages   (client)
+│   ├── ftbquests/               CustomTaskEvent / CustomRewardEvent handlers
+│   ├── apotheosis/              WorldTier.getTier(player) adapters
+│   └── kubejs/                  bindings: Codex.learn(player, id), Codex.mastery(player, mod)
+└── client/                      toasts, Codex reading screen, skills screen
+```
+
+Each integration loads only when its mod is present (`ModList.get().isLoaded("emi")`). Its classes are never touched otherwise. This matters: Create: Defensive crashed the pack by loading JEI classes without checking.
+
+---
+
+## 4. Data model
+
+**Knowledge entry:** `data/<namespace>/codexforknowledge/knowledge/<id>.json`. Any namespace works, so the pack, datapacks or KubeJS can add entries.
+
+```json
+{
+  "mod": "create",
+  "tier": 1,
+  "title": "codex.create.kinetics_basics",
+  "recipes": ["create:crafting/kinetics/shaft", "create:crafting/kinetics/cogwheel"],
+  "recipe_patterns": ["create:pressing/*"],
+  "machines": ["create:mechanical_press"],
+  "guides": ["create:ponder/basics"],
+  "requires": ["codexforknowledge:create/andesite_alloy"],
+  "mastery": 5
+}
+```
+
+**Codex item:** a single item, `codexforknowledge:codex`, with a data component listing knowledge IDs. Variants ("Codex of Create I", a loose page) are the same item with different components. The item's name, colour and tier come from its first entry.
+
+**Player data:** NeoForge *data attachments* on the player, serialized with codecs and copied on death:
+- `PlayerKnowledge`: learned knowledge IDs, plus derived sets of unlocked recipe IDs and machine block IDs.
+- `PlayerSkills`: points, levels per skill, use-XP per category.
+- `PlayerMastery`: cached % per mod, recomputed when its inputs change.
+
+The server is the source of truth. The client gets a full sync at login, then small updates, which it needs for EMI and the screens.
+
+---
+
+## 5. How a recipe stays locked (enforcement layers)
+
+| Where the recipe runs | Gate | Notes |
+|---|---|---|
+| Player crafting grid (inventory, crafting table) | Clear the result slot when the matched recipe is locked for that player (mixin on the menu's result update) | Vanilla's `doLimitedCrafting` gamerule is an alternative, but only for recipe-book recipes |
+| EMI | `EmiRegistry.removeRecipes(r -> locked(r.getId()))` in the plugin. On learning, refresh with EMI's internal `EmiReloadManager.reloadRecipes()` | That reload call is internal: wrap it, check it after each EMI update (spike S1) |
+| Create and other automated machines | **Machine knowledge**: placing or using a machine requires its entry (place/interact events) | Machines have no "crafting player", so gate the machine, not each recipe |
+| Mod guides (Patchouli books, Create Ponder, Integrated Dynamics infobook) | Remove free starting books (mod configs), make the guide items craftable only from a Codex, gate Ponder's open key (spike) | Each mod's guide gets an inventory row in Milestone 9 |
+
+Turn `Config.lockRecipes` off while building content, so everything stays visible.
+
+---
+
+## 6. Mastery
+
+Per mod namespace: `mastery = 0.5 × knowledge learned / knowledge available + 0.3 × quests completed in that mod's chapter / total + 0.2 × milestone stats` (items crafted from the mod, machines placed). Each source is normalized to 0–1. Per-mod weights can be overridden in `data/<ns>/codexforknowledge/mastery/<mod>.json`.
+
+| Rank | Novice | Apprentice | Journeyman | Expert | Master |
+|---|---|---|---|---|---|
+| Mastery | 0% | 25% | 50% | 75% | 100% |
+
+FTB Quests hooks (verified in FTB Quests 2101.1.42):
+- **Custom task** "Reach X% in mod Y": FTB Quests fires `CustomTaskEvent` when a custom task is set up. The handler gives it a checker that reads `PlayerMastery`.
+- **Custom reward** (Codex book, skill points, mastery bonus): `CustomRewardEvent` passes the reward and `ServerPlayer`. The reward's tags carry the payload, such as `codex:skill_points:3`.
+- Fallback with no code: FTB's built-in *command reward* calls `/codex learn @p <id>`.
+
+---
+
+## 7. Skills and paths
+
+- **Points:** 1 skill point per N player levels spent at a Codex Desk, plus quest rewards.
+- **Use-XP:** separate XP per category (Combat, Engineering, Exploration, Scholarship), earned by doing the activity, raises that category's level and its cap.
+- **Skill tree** in JSON: `data/<ns>/codexforknowledge/skills/<id>.json` sets path, cost, max level, prerequisites and effects.
+  - Effects are attribute modifiers, using vanilla and Apothic Attributes stats (crit chance, life steal, armor pierce, mining speed).
+  - Effects can also be ability flags the mod checks.
+- **Paths** are quest-book chapters (Warrior, Engineer, Explorer, Scholar) whose milestones grant bonus points. Nothing locks a player into one path; mix and match is the default.
+- Modifiers use fixed IDs (`codexforknowledge:skill/<id>`). They're re-applied on login, respawn and dimension change, so they never stack twice.
+
+**World tier link:** `WorldTier.getTier(player)` (Apotheosis 8.9.1; HAVEN, FRONTIER, ASCENT, SUMMIT, PINNACLE).
+- It scales use-XP.
+- Codex loot tier: Codex tier N drops only at tier N or higher.
+- Quest hints: tier-specific advice.
+
+---
+
+## 8. Build plan, step by step
+
+Each step ends with something you can run. `runClient` means the dev client (`./gradlew runClient`). "Pack test" means `tools/install_into_prism.sh` followed by launching the Prism instance.
+
+### Milestone 0: Spikes (prove the risky parts first)
+1. **S1 EMI refresh:** an EMI plugin hides one hard-coded recipe, and a debug command calls the reload. *Done when:* the recipe disappears and reappears without relogging (runClient).
+2. **S2 AStages evaluation (decision D1):** in the Prism instance, add AStages and lock one Create machine and one crafting recipe behind a stage. Test it with EMI open and with a Create mechanical crafter. *Done when:* D1 is decided and written into this file.
+3. **S3 FTB Quests custom task:** register a `CustomTaskEvent` handler that completes when the player holds a diamond. *Done when:* the quest ticks in the pack test.
+
+### Milestone 1: Skeleton and conventions
+1. Create the `registry/` classes and move the `DeferredRegister`s there.
+2. Add a creative tab once the first item exists.
+3. Add `/codex` with a `ping` subcommand (proves command registration on both run types).
+4. Set up datagen providers (lang, item models, recipes, loot), and run `./gradlew runData`.
+- *Done when:* `runClient` and `runServer` both start; `/codex ping` answers.
+
+### Milestone 2: Player data and sync
+1. `ModAttachments`: `PlayerKnowledge` with codec, `copyOnDeath()`.
+2. Payloads: `SyncKnowledge` (full) sent on login and respawn.
+3. Commands: `/codex learn|forget|list <player> <id>`.
+- *Done when:* learning persists across relog and death, and the client log shows the synced set.
+
+### Milestone 3: Knowledge definitions and the Codex item
+1. A reload listener reads `codexforknowledge/knowledge/*.json` into `KnowledgeManager` with codec validation. Errors name the file.
+2. A data component holds the Codex contents, and `CodexItem` handles use: learn its entries, play a toast, consume it.
+3. Expand `recipe_patterns` against the `RecipeManager` after each reload, into a lookup set.
+4. Two example entries in `src/main/resources/data/codexforknowledge/...`.
+- *Done when:* `/give` a Codex in game, use it, and `/codex list` shows the entries.
+
+### Milestone 4: Enforcement (skip the parts AStages covers if D1 chose it)
+1. Crafting-grid gate: clear the result for locked recipes, with a server-side check.
+2. Machine gate: cancel placement and interaction for locked machines, with an action-bar hint.
+3. Gametests (`./gradlew runGameTestServer`): one locked and one unlocked crafting case.
+- *Done when:* a locked recipe can't be crafted, even with a modified client.
+
+### Milestone 5: EMI integration
+1. The `CodexEmiPlugin` (client) removes locked recipes, adds a "Learn from: <Codex>" info page per locked output, and refreshes when a `Learned` packet arrives.
+- *Done when:* EMI's recipe list updates as you learn, in the pack test with all 200 mods.
+
+### Milestone 6: Mastery and the quest book
+1. `ModMastery` scoring with JSON weights, cached and recomputed when its inputs change.
+2. FTB Quests task and reward handlers (from S3).
+3. One sample chapter (Create, Novice to Apprentice) with hints and a Codex reward.
+- *Done when:* finishing the sample chapter raises Create mastery and its rank shows in the quest book.
+
+### Milestone 7: Skills
+1. `PlayerSkills`, a skill-tree reload listener, `SkillEffects`, and re-application on login, respawn and dimension change.
+2. Use-XP sources: kills, blocks mined, Create machines placed, Codex read.
+3. A minimal skills screen (client) with a keybind; spending sends a request payload the server validates.
+- *Done when:* buying a crit-chance skill shows up in the Apothic Attributes stat screen and survives relog.
+
+### Milestone 8: World tier link
+1. Apotheosis adapter: XP multiplier and Codex loot tier condition.
+- *Done when:* switching tier with Apotheosis's `/worldtier` command changes the XP rate and the loot.
+
+### Milestone 9: Loot and guides
+1. Global Loot Modifiers put Codex books into structure chests and some mob drops, by tier.
+2. Guide inventory: for each mod's guide, record how it's normally obtained and how it gets gated.
+- *Done when:* a fresh world gives no free guides, and Codex books turn up in loot.
+
+### Milestone 10: Pack integration and release
+1. KubeJS bindings, the quest chapters for each path, and configs in the Prism instance.
+2. `tools/sync_from_prism.py`, then `tools/release_mod.sh`, then push.
+3. Docker dev server smoke test, then join from a fresh client.
+- *Done when:* a friend installs through the packwiz pre-launch command and joins the Docker server.
+
+---
+
+## 9. Risks
+
+| Risk | Impact | Mitigation |
+|---|---|---|
+| EMI's reload API is internal | Refresh can break on EMI updates | Isolate it in one class; pin EMI's version in the pack; test it after each EMI update |
+| Mods that load other mods' classes without checking (Create: Defensive → JEI) | Crashes when a mod is removed | Guard every integration with `isLoaded`; keep JEI installed |
+| Automated machines can't be gated per recipe | Players could bypass a Codex through automation | Gate machines, not their recipes (Section 5) |
+| Laptop resources (UHD 620, 3 GB heap) | Dev client plus full pack is heavy | Iterate in `runClient`; run full-pack tests less often; keep shaders off |
+| Content volume (thousands of recipes across 200 mods) | Writing every Codex entry by hand doesn't scale | Pattern entries (`create:pressing/*`) and per-mod tier templates; generate the first drafts from recipe dumps |

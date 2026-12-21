@@ -1,0 +1,6 @@
+{
+  "_comment": "Force a side by jar filename or Modrinth slug: client | server | both. Only 'client' mods are left out of the server pack.",
+  "jei": "both",
+  "jade": "both",
+  "appleskin": "both"
+}

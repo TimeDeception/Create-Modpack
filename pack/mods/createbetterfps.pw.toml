@@ -1,0 +1,18 @@
+filename = 'createbetterfps-1.21.1-1.1.6.jar'
+name = 'CreateBetterFps'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.6'
+
+[download]
+hash = '538565f69192af407ccf63792c4c6adabafeae22dd61faa15090e835588122fb1cd735e2d81fb40e1d0648ff4d22b88717d701480b726c12faa983920264dc9f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/lMYIHZNH/versions/Ky9tEdcm/createbetterfps-1.21.1-1.1.6.jar'
+
+[update.modrinth]
+mod-id = 'lMYIHZNH'
+version = 'Ky9tEdcm'

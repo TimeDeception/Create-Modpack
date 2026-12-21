@@ -1,0 +1,31 @@
+filename = 'createsecure-1.21.1.jar'
+name = 'Create: Shared Access'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.8'
+
+[download]
+hash = '5d66b1643c3a4c03b2aaada757373008e3d0074275d3dafe9ae6e88642a4043811d423f6bf9c8e9211e1aa7f057b41c216007aed61de5d8083f21830f98003c3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/JHtX6Fqw/versions/r5RCfRA0/createsecure-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'JHtX6Fqw'
+version = 'r5RCfRA0'

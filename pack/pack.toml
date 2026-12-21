@@ -1,0 +1,13 @@
+name = "Codex for Knowledge"
+author = "Codex for Knowledge"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "0e446b21c8199cd7427331014df3309decad476504efe379188f37652de1ae85"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

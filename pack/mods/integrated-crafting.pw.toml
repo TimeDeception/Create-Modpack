@@ -1,0 +1,16 @@
+filename = 'integratedcrafting-1.21.1-neoforge-1.8.4.jar'
+name = ' Integrated Crafting'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-version-number = '1.21.1-1.8.4'
+
+[download]
+hash = '601c86607d43d5653dfae71dbc88efc3ce4c01e7d383f0da815d7311263629977e097cec17bcbf00a85b1900e3a7fc62d11a15bdda4306370890b894bf8905c2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/qwpACdla/versions/Mp8SHVwH/integratedcrafting-1.21.1-neoforge-1.8.4.jar'
+
+[update.modrinth]
+mod-id = 'qwpACdla'
+version = 'Mp8SHVwH'

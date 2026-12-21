@@ -1,0 +1,16 @@
+filename = 'integratedrest-1.21.1-neoforge-1.1.16.jar'
+name = 'Integrated REST'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-version-number = '1.21.1-1.1.16'
+
+[download]
+hash = '2c719e56c8f129292f0948a5754af42408e2f9094d4a75274334fcfdc576e2769c88da43628ef59f8767c1d4da8bc89cc0de6b2e67f1fe32d88d84f2c5f930b2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ovubcV3F/versions/Dnkw0FYI/integratedrest-1.21.1-neoforge-1.1.16.jar'
+
+[update.modrinth]
+mod-id = 'ovubcV3F'
+version = 'Dnkw0FYI'

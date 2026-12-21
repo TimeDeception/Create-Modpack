@@ -1,0 +1,16 @@
+filename = 'integrateddynamics-1.21.1-neoforge-1.40.1.jar'
+name = 'Integrated Dynamics'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-version-number = '1.21.1-1.40.1'
+
+[download]
+hash = '67718268bdba5d50d34c90c3677d392793668dc58a43bc20ea98e344db869d3acf3afa0f495f13485bf36e7679aed37afa32f98f120be6de895e5cb1205207c3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/yYzdQHJI/versions/iTo3soiR/integrateddynamics-1.21.1-neoforge-1.40.1.jar'
+
+[update.modrinth]
+mod-id = 'yYzdQHJI'
+version = 'iTo3soiR'

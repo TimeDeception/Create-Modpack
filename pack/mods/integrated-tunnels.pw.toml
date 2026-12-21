@@ -1,0 +1,16 @@
+filename = 'integratedtunnels-1.21.1-neoforge-1.13.3.jar'
+name = 'Integrated Tunnels'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-version-number = '1.21.1-1.13.3'
+
+[download]
+hash = '2818d4b8c2846cc6c5e3ed52875635934c83687611bfd1b1a13854af371b1b7431860bf42087ccd8264108fd0983d0229045c7a6bde1f27f4684f0a9c084dbf4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Etqy1Omb/versions/BJ9lpsmY/integratedtunnels-1.21.1-neoforge-1.13.3.jar'
+
+[update.modrinth]
+mod-id = 'Etqy1Omb'
+version = 'BJ9lpsmY'

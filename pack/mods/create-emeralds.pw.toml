@@ -1,0 +1,50 @@
+filename = 'create-emeralds-RTM.jar'
+name = 'Create: Enhanced Emerald Production'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [
+    '1.16.4',
+    '1.17',
+    '1.17.1',
+    '1.18',
+    '1.18.1',
+    '1.18.2',
+    '1.19',
+    '1.19.1',
+    '1.19.2',
+    '1.19.3',
+    '1.19.4',
+    '1.20',
+    '1.20.1',
+    '1.21.1',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11',
+    '26.1.2',
+    '26.2'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'RTM+mod'
+
+[download]
+hash = '6a8df86acf94132427957bb6d58af422482b2b69c53a9342c450fab97102a791776ca094e2530b2db291e89685656717343e85dbffbc978ed1f776466afc831a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/pk44WkA1/versions/x9Mssq76/create-emeralds-RTM.jar'
+
+[update.modrinth]
+mod-id = 'pk44WkA1'
+version = 'x9Mssq76'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'dKvj0eNn'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Xbc0uyRg'
+type = 'REQUIRED'

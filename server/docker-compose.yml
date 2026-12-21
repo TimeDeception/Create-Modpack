@@ -1,0 +1,36 @@
+# Codex for Knowledge dedicated server.
+#   cp .env.example .env   # then edit it (EULA, PACKWIZ_URL, MEMORY)
+#   docker compose up -d && docker compose logs -f
+# Local testing against your working copy instead of the published pack:
+#   docker compose -f docker-compose.yml -f docker-compose.dev.yml up
+services:
+  minecraft:
+    image: itzg/minecraft-server:java21
+    container_name: codex-for-knowledge
+    restart: unless-stopped
+    tty: true
+    stdin_open: true
+    ports:
+      - "${SERVER_PORT:-25565}:25565"
+    environment:
+      EULA: "${EULA:?Read https://aka.ms/MinecraftEULA then set EULA=TRUE in server/.env}"
+      TYPE: NEOFORGE
+      VERSION: "1.21.1"
+      NEOFORGE_VERSION: "21.1.268"
+      # packwiz-installer runs in server mode: mods with side = 'client' are skipped.
+      PACKWIZ_URL: "${PACKWIZ_URL:?Set PACKWIZ_URL in server/.env}"
+      MEMORY: "${MEMORY:-6G}"
+      USE_AIKAR_FLAGS: "true"
+      MOTD: "Codex for Knowledge"
+      DIFFICULTY: normal
+      VIEW_DISTANCE: "8"
+      SIMULATION_DISTANCE: "6"
+      ALLOW_FLIGHT: "TRUE"          # jetpacks / aircraft would otherwise get players kicked
+      SPAWN_PROTECTION: "0"
+      SYNC_CHUNK_WRITES: "false"
+      OPS: "${OPS:-}"
+      ENABLE_WHITELIST: "${ENABLE_WHITELIST:-false}"
+      WHITELIST: "${WHITELIST:-}"
+      TZ: "${TZ:-UTC}"
+    volumes:
+      - ./data:/data                # world, configs, logs: survives container rebuilds

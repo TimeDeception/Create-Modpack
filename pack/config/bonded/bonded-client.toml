@@ -1,0 +1,23 @@
+# Client-only Bonded settings for tooltips, progression sounds, HUD previews, and item bar colors.
+# Client sound feedback for Bonded item progression.
+[sounds]
+	# Volume for Bonded progression sounds on your own client.
+	progression_sound_volume = 1.0
+	# Plays Bonded level-up and max-level sounds on your own client.
+	progression_sounds_enabled = true
+
+# Client HUD previews and item bar colors.
+[hud]
+	# Shows repair and upgrade previews while looking at Bonded benches.
+	bench_hud_enabled = true
+	# Color used for temporary over-repair durability on item bars.
+	over_repair_bar_color = "#FF66DDFF"
+
+# Client tooltip details for bonded gear.
+[tooltips]
+	# Shows Bonded level, experience, and bonus information in item tooltips.
+	tooltips_enabled = true
+
+# Konfig internal metadata. Safe to ignore.
+[__konfig]
+	version = 1

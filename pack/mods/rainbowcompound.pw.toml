@@ -1,0 +1,42 @@
+filename = 'rainbowcompound-1.21.1-1.3.5.d.jar'
+name = 'Create: Rainbow Compound'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.3.5.d'
+
+[download]
+hash = 'b5a924688e8fa56c377cae67b20aa7ce7d644ecf0b2b70028fbfca7d2d275028facb8363059edb2fa5455a62b4be87ed3e2925f1bdac987d7f6beb268f853e06'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/DNwAgUpx/versions/lJltWEA9/rainbowcompound-1.21.1-1.3.5.d.jar'
+
+[update.modrinth]
+mod-id = 'DNwAgUpx'
+version = 'lJltWEA9'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'vvuO3ImH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '40FYwb4z'
+type = 'REQUIRED'

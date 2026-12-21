@@ -1,0 +1,38 @@
+filename = 'arcadia-patch-create-1.4.5.jar'
+name = 'Arcadia Patch Create'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11',
+    '26.1',
+    '26.1.1',
+    '26.1.2',
+    '26.2'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.4.5'
+
+[download]
+hash = '01bd58667e96f15bc0937bb4b3f1452051d9722625681d4212bc0416d52c01c5357b6fb7147b6f32ef5e584a176ad32f066706c96adcd9bd028686581201e012'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/VEknrmqM/versions/fyqDZqOh/arcadia-patch-create-1.4.5.jar'
+
+[update.modrinth]
+mod-id = 'VEknrmqM'
+version = 'fyqDZqOh'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'
+version = 'UjX6dr61'

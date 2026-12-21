@@ -1,0 +1,16 @@
+filename = 'NeoForge-Version-Serene Seasons Plus-1.21.1-5.2.4.1.jar'
+name = 'Serene Seasons Plus'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-version-number = 'NeoForge-1.21.1-5.2.4.1'
+
+[download]
+hash = '45171e6c0e279c83378d7fd8eba6cef69b457fe31d7aac9c9c998991e01773d92264cd2655bb2dad8bdb0be3bca34882d0ef294049dc753b988fab4a25c3f288'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4Al4H3t9/versions/UbZsqCLP/NeoForge-Version-Serene%20Seasons%20Plus-1.21.1-5.2.4.1.jar'
+
+[update.modrinth]
+mod-id = '4Al4H3t9'
+version = 'UbZsqCLP'

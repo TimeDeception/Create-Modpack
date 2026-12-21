@@ -1,0 +1,13 @@
+# Nix
+result
+.direnv/
+# Server runtime state and secrets
+server/.env
+server/data/
+server/data-dev/
+# Editor
+.nvim.lua
+dist/
+.cache/
+.local/
+__pycache__/

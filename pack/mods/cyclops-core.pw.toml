@@ -1,0 +1,16 @@
+filename = 'cyclopscore-1.21.1-neoforge-1.30.5.jar'
+name = 'Cyclops Core'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-version-number = '1.21.1-1.30.5'
+
+[download]
+hash = '8216b3f0516d651329796644ead52d3735fd9347d424eb74ddcfa1d8df23c9344a26992953eb00032acca10a11773f949cf380389c7f3f959731db1422d2f3df'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Z9DM0LJ4/versions/7I52WJ2N/cyclopscore-1.21.1-neoforge-1.30.5.jar'
+
+[update.modrinth]
+mod-id = 'Z9DM0LJ4'
+version = '7I52WJ2N'
