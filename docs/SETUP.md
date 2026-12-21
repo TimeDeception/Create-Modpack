@@ -111,3 +111,13 @@ The dev override mounts `mod/build/libs` as extra mods and turns off online mode
 | Java | 21 |
 | ModDevGradle / Parchment | from the MDK (see `mod/build.gradle`, `mod/gradle.properties`) |
 | EMI / FTB Quests / Apotheosis / Apothic Attributes / KubeJS (compile-only) | 1.1.24 / 2101.1.42 / 8.9.1 / 2.11.0 / 2101.7.2 |
+
+## Versions and branches
+
+| Version | Meaning | Git |
+|---|---|---|
+| `1.0.0-alpha.N` | Playable alpha: Codex locks enforced, EMI hints, guides, starter kit (Milestones 0–5) | tag `v1.0.0-alpha.N` on `main` |
+| `1.0.0-beta.N` | Feature-complete beta: mastery, quests, skills, classes, food, world tiers, loot, economy (Milestones 6–11) | branch `beta`, tags `v1.0.0-beta.N` |
+| `1.0.0` | Chapter One release (Milestone 12) | tag `v1.0.0` on `main` |
+
+The mod version lives in `mod/gradle.properties` (`mod_version`) and the pack version in `pack/pack.toml` (`version`). Change both together.
