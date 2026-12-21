@@ -17,6 +17,9 @@ public class ModLanguageProvider extends LanguageProvider {
         add("itemGroup." + CodexForKnowledge.MODID, "Codex for Knowledge");
 
         add("commands." + CodexForKnowledge.MODID + ".ping", "Codex for Knowledge %s is ready");
+        add("commands." + CodexForKnowledge.MODID + ".list", "%s knows %s entries: %s");
+        add("commands." + CodexForKnowledge.MODID + ".learn", "Learned %s: %s of %s player(s) changed");
+        add("commands." + CodexForKnowledge.MODID + ".forget", "Forgot %s: %s of %s player(s) changed");
 
         add(CodexForKnowledge.MODID + ".configuration.title", "Codex for Knowledge");
         add(CodexForKnowledge.MODID + ".configuration.lockRecipes", "Lock recipes until learned");

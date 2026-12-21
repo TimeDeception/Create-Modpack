@@ -1,0 +1,45 @@
+package dev.codexforknowledge.registry;
+
+import dev.codexforknowledge.CodexForKnowledge;
+import dev.codexforknowledge.knowledge.PlayerKnowledge;
+import java.util.function.Supplier;
+import net.neoforged.bus.api.IEventBus;
+import net.minecraft.server.level.ServerPlayer;
+import net.neoforged.neoforge.attachment.AttachmentType;
+import net.neoforged.neoforge.attachment.IAttachmentHolder;
+import net.neoforged.neoforge.common.util.FakePlayer;
+import net.neoforged.neoforge.network.payload.SyncAttachmentsPayload;
+import net.neoforged.neoforge.registries.DeferredRegister;
+import net.neoforged.neoforge.registries.NeoForgeRegistries;
+
+/** Per-player data. Saved with the player, kept through death, synced only to the player it belongs to. */
+public final class ModAttachments {
+    public static final DeferredRegister<AttachmentType<?>> ATTACHMENTS =
+            DeferredRegister.create(NeoForgeRegistries.ATTACHMENT_TYPES, CodexForKnowledge.MODID);
+
+    public static final Supplier<AttachmentType<PlayerKnowledge>> KNOWLEDGE = ATTACHMENTS.register("knowledge",
+            () -> AttachmentType.builder(() -> PlayerKnowledge.EMPTY)
+                    .serialize(PlayerKnowledge.CODEC)
+                    .copyOnDeath()
+                    // Knowledge is private: send it to its owner only, never to other players.
+                    .sync(ModAttachments::toOwnerClient, PlayerKnowledge.STREAM_CODEC)
+                    .build());
+
+    private ModAttachments() {}
+
+    /**
+     * Sync only to the owning player, and only if that player has a real client that negotiated NeoForge's attachment
+     * sync channel. Fake players (Create Deployers, other machines) and test mock players have no such client:
+     * sending to them throws "Payload neoforge:sync_attachments may not be sent to the client".
+     */
+    static boolean toOwnerClient(IAttachmentHolder holder, ServerPlayer to) {
+        return holder == to
+                && !(to instanceof FakePlayer)
+                && to.connection != null
+                && to.connection.hasChannel(SyncAttachmentsPayload.TYPE);
+    }
+
+    public static void register(IEventBus modBus) {
+        ATTACHMENTS.register(modBus);
+    }
+}

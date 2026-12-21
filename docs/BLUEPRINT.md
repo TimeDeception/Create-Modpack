@@ -29,6 +29,8 @@ The mod supplies **systems and hooks**. The pack supplies **content**: which rec
 - **Classes are chosen later,** not at spawn. Everyone starts in a Common (classless) variant. A class sets **affinities**: a Blacksmith gets more weapon crafting, plus skills that help in fighting. A class shapes what unlocks after Common and how cheaply; it doesn't remove Common access.
 - **Skill points come from levelling skills.** Fighting and crafting give XP, which fills the player's *active/selected* skills; levelling a skill grants skill points.
 - **Skills are passive.** Stats and bonuses come from the skill tree.
+- **Skills hint at classes.** As skill levels grow, the mod points players toward the classes their play style suits: "Your Smithing and Combat suggest the Blacksmith…". Classes unlock from skill thresholds plus their quest.
+- **Death is a skill too: Death affinity.** It accumulates when the player **kills mobs** and when the player **dies**. Dying many times is progress, not only a penalty, and it can lead toward death-themed classes.
 - **Abilities come from gear,** meaning equipment and enchantments (Apotheosis affixes, gems, enchantments), not from the skill tree.
 - **Mobs scale with Apotheosis world tiers.** Players keep up through tiers, skills and gear, following a quest-book path or mixing and matching.
 
@@ -207,11 +209,16 @@ Each step ends with something you can run. `runClient` means the dev client (`./
 - *Done when:* `runClient` and `runServer` both start; `/codex ping` answers.
 - *Result:* `registry/` (blocks, items with a placeholder Codex item, creative tab), `/codex ping`, datagen (English names, item model), and headless game tests (`./gradlew runGameTestServer`: Codex item registered, `/codex ping` answers) that also run in CI.
 
-### Milestone 2: Player data and sync
+### Milestone 2: Player data and sync (done 2026-12-21)
 1. `ModAttachments`: `PlayerKnowledge` with codec, `copyOnDeath()`.
 2. Payloads: `SyncKnowledge` (full) sent on login and respawn.
 3. Commands: `/codex learn|forget|list <player> <id>`.
 - *Done when:* learning persists across relog and death, and the client log shows the synced set.
+- *Result:*
+  - NeoForge's built-in attachment sync (`AttachmentType.Builder.sync`) replaces a custom packet; `setData` saves and syncs.
+  - Sync goes only to the owning player, and only to real clients: fake players (Create Deployers) and mock players are skipped.
+  - Game tests cover learn/forget, save/load (relog), death copy and the commands.
+  - In-game check: `/codexclient knowledge` prints the client's synced copy.
 
 ### Milestone 3: Knowledge definitions and the Codex item
 1. A reload listener reads `codexforknowledge/knowledge/*.json` into `KnowledgeManager` with codec validation. Errors name the file.

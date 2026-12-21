@@ -3,6 +3,9 @@
   "codexforknowledge.configuration.title": "Codex for Knowledge",
   "codexforknowledge.emi.locked": "Locked",
   "codexforknowledge.emi.locked.hint": "Learn it from a Codex",
+  "commands.codexforknowledge.forget": "Forgot %s: %s of %s player(s) changed",
+  "commands.codexforknowledge.learn": "Learned %s: %s of %s player(s) changed",
+  "commands.codexforknowledge.list": "%s knows %s entries: %s",
   "commands.codexforknowledge.ping": "Codex for Knowledge %s is ready",
   "item.codexforknowledge.codex": "Codex",
   "itemGroup.codexforknowledge": "Codex for Knowledge"
