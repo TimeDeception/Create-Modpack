@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_enchantment_industry"
+    }
+  ],
+  "mod": "create_enchantment_industry",
+  "tier": "uncommon",
+  "title": "Blaze's Enchanting Handbook",
+  "taught_by": [
+    {
+      "item": "create_enchantment_industry:blazes_enchanting_handbook"
+    }
+  ],
+  "mastery": 1
+}

@@ -3,6 +3,7 @@ package dev.codexforknowledge;
 import com.mojang.logging.LogUtils;
 import dev.codexforknowledge.registry.ModAttachments;
 import dev.codexforknowledge.registry.ModBlocks;
+import dev.codexforknowledge.registry.ModDataComponents;
 import dev.codexforknowledge.registry.ModCreativeTabs;
 import dev.codexforknowledge.registry.ModItems;
 import net.minecraft.resources.ResourceLocation;
@@ -27,6 +28,7 @@ public class CodexForKnowledge {
         ModItems.register(modBus);
         ModCreativeTabs.register(modBus);
         ModAttachments.register(modBus);
+        ModDataComponents.register(modBus);
         container.registerConfig(ModConfig.Type.SERVER, Config.SPEC);
 
         // Integrations: only touch another mod's classes after confirming it is loaded.

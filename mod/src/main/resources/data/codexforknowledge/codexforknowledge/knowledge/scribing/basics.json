@@ -1,0 +1,6 @@
+{
+  "mod": "codexforknowledge",
+  "tier": "uncommon",
+  "taught_by": [{ "item": "minecraft:knowledge_book" }],
+  "mastery": 1
+}

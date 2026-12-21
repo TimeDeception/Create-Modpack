@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "numismatics"
+    }
+  ],
+  "mod": "numismatics",
+  "tier": "uncommon",
+  "title": "Banking Guide",
+  "taught_by": [
+    {
+      "item": "numismatics:banking_guide"
+    }
+  ],
+  "mastery": 1
+}

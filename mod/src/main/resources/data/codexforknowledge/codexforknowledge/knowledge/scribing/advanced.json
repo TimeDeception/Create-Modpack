@@ -1,0 +1,6 @@
+{
+  "mod": "codexforknowledge",
+  "tier": "rare",
+  "requires": ["codexforknowledge:scribing/basics"],
+  "mastery": 2
+}

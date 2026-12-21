@@ -24,6 +24,20 @@ public class ModLanguageProvider extends LanguageProvider {
         add(CodexForKnowledge.MODID + ".configuration.title", "Codex for Knowledge");
         add(CodexForKnowledge.MODID + ".configuration.lockRecipes", "Lock recipes until learned");
 
+        String M = CodexForKnowledge.MODID;
+        for (var tier : dev.codexforknowledge.knowledge.Tier.values()) {
+            String n = tier.getSerializedName();
+            add(M + ".tier." + n, Character.toUpperCase(n.charAt(0)) + n.substring(1));
+        }
+        add(M + ".codex.blank", "A blank Codex");
+        add(M + ".codex.teaches", "Teaches:");
+        add(M + ".teach.learned", "From %s you learned: %s");
+        add(M + ".teach.blocked", "You can't make sense of %s yet. First learn: %s");
+        add(M + ".teach.nothing_new", "You already know everything in %s");
+        add(M + ".teach.blank", "%s has nothing to teach");
+        add(M + ".knowledge.codexforknowledge.scribing.basics", "Scribing Basics");
+        add(M + ".knowledge.codexforknowledge.scribing.advanced", "Advanced Scribing");
+
         add(CodexForKnowledge.MODID + ".emi.locked", "Locked");
         add(CodexForKnowledge.MODID + ".emi.locked.hint", "Learn it from a Codex");
     }

@@ -1,6 +1,10 @@
 package dev.codexforknowledge.knowledge;
 
 import dev.codexforknowledge.registry.ModAttachments;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.player.Player;
@@ -27,6 +31,37 @@ public final class Knowledge {
         if (after == before) return false;
         player.setData(ModAttachments.KNOWLEDGE, after);
         return true;
+    }
+
+    /**
+     * Teach several entries at once (a Codex book or a guide). Entries are learned in dependency order, so a book
+     * can contain both an entry and its prerequisite. Unknown ids and entries with missing prerequisites are skipped
+     * and reported. Common-tier entries are known by everyone anyway, but are still recorded (mastery counts them).
+     */
+    public static TeachResult teach(ServerPlayer player, List<ResourceLocation> ids) {
+        var registries = player.registryAccess();
+        List<ResourceLocation> learned = new ArrayList<>(), already = new ArrayList<>(), unknown = new ArrayList<>();
+        Map<ResourceLocation, KnowledgeEntry> pending = new LinkedHashMap<>();
+        for (ResourceLocation id : ids) {
+            if (has(player, id)) { already.add(id); continue; }
+            KnowledgeEntries.get(registries, id).ifPresentOrElse(e -> pending.put(id, e), () -> unknown.add(id));
+        }
+        boolean progress = true;
+        while (progress && !pending.isEmpty()) {
+            progress = false;
+            for (var it = pending.entrySet().iterator(); it.hasNext(); ) {
+                var e = it.next();
+                if (e.getValue().requires().stream().allMatch(req -> has(player, req))) {
+                    learn(player, e.getKey());
+                    learned.add(e.getKey());
+                    it.remove();
+                    progress = true;
+                }
+            }
+        }
+        Map<ResourceLocation, List<ResourceLocation>> blocked = new LinkedHashMap<>();
+        pending.forEach((id, e) -> blocked.put(id, e.requires().stream().filter(r -> !has(player, r)).toList()));
+        return new TeachResult(learned, already, blocked, unknown);
     }
 
     /** @return true if the player knew it before */

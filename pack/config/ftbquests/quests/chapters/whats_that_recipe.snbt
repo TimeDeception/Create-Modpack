@@ -7,14 +7,5 @@
 	images: [ ]
 	order_index: 0
 	quest_links: [ ]
-	quests: [{
-		id: "3A3909F87E1CAE14"
-		tasks: [{
-			id: "3127E18E8D32B39F"
-			tags: ["codex_spike_diamond"]
-			type: "custom"
-		}]
-		x: -4.5d
-		y: -2.0d
-	}]
+	quests: [ ]
 }

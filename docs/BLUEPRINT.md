@@ -22,6 +22,17 @@ The mod supplies **systems and hooks**. The pack supplies **content**: which rec
 
 ---
 
+## 1a. Theme and pack-wide rules (design input, 2026-12-21)
+
+- **Solarpunk, with light capitalism and automation.** Progress comes from clean energy, automation (Create) and cooperative trade, not from grinding.
+  - Companies and markets exist, but stay small-scale and player-driven (section 1c).
+  - Texture and resource pack choices, quest text, Codex art and commission themes follow this tone.
+- **Graves, not item scatter.** On death, items go into a grave: **GraveStone Mod** (`gravestone-mod`), plus its Curios add-on so equipped curios are kept too.
+  - Installed 2026-12-21.
+  - Fits Death affinity (section 1b): dying is part of progression, not a loss of everything.
+- **A mod's own guide is its first Codex.** Where a mod ships a guide book, reading it unlocks that mod's first knowledge (recipes, skill hints). Mods without a guide get a Codex book in their place. Inventory: [GUIDES.md](GUIDES.md).
+- **Food has effects,** both temporary (buffs while fed) and permanent (lasting bonuses from a varied diet). Approach: decision D6.
+
 ## 1b. Progression model (design input, 2026-12-21)
 
 - **Everyone starts with Common.** All Common-tier items and recipes are unlocked by default for every player, whatever their class. A Blacksmith and a Crafter both have every Common recipe from day one.
@@ -86,6 +97,13 @@ Still open: how an item's tier is assigned. Options: explicit per-mod lists, der
 | Money buys | **Items and supplies, skill XP** (capped, so training doesn't replace fighting and crafting), and **Common/low-tier Codex pages.** Rare and higher knowledge must still be found, crafted or earned. |
 | Villagers | **Commissions and coin trades.** Villagers post orders on a Commission Board that pay coins, XP and reputation, and villager trades use Numismatics coins instead of emeralds. |
 | Still open | Company level perks; prices and the XP purchase cap (tuning, Milestone 11). |
+
+**D6. Food effects (open).**
+- **Recommended:** the Codex mod handles food effects in data files.
+  - Temporary effects per food.
+  - A permanent "Gourmet" bonus when a player first eats each new food, giving small attribute gains with diminishing returns.
+  - Eating also gives activity XP to a cooking/survival skill.
+- **Alternative:** a nutrition mod such as *Nutritional Balance* (NeoForge 1.21.1, updated Nov 2026), with the Codex mod adding the permanent part.
 
 **D3. License.** `mod_license` is still `All Rights Reserved` (the MDK default). Choose before publishing anywhere: MIT, LGPL-3.0 or ARR.
 
@@ -220,12 +238,18 @@ Each step ends with something you can run. `runClient` means the dev client (`./
   - Game tests cover learn/forget, save/load (relog), death copy and the commands.
   - In-game check: `/codexclient knowledge` prints the client's synced copy.
 
-### Milestone 3: Knowledge definitions and the Codex item
+### Milestone 3: Knowledge definitions, Codex books, mod guides (done 2026-12-21)
 1. A reload listener reads `codexforknowledge/knowledge/*.json` into `KnowledgeManager` with codec validation. Errors name the file.
 2. A data component holds the Codex contents, and `CodexItem` handles use: learn its entries, play a toast, consume it.
 3. Expand `recipe_patterns` against the `RecipeManager` after each reload, into a lookup set.
 4. Two example entries in `src/main/resources/data/codexforknowledge/...`.
 - *Done when:* `/give` a Codex in game, use it, and `/codex list` shows the entries.
+- *Result:*
+  - Knowledge entries are a **synced data-pack registry** (`data/<ns>/codexforknowledge/knowledge/*.json`), with tiers matching Apotheosis.
+  - Entries can teach through a **Codex** (contents component, not consumed so it can be lent) or a mod's **own guide** (`taught_by`, including Patchouli books by id).
+  - Learning follows prerequisite order. `recipe_patterns` expand through `KnowledgeIndex`.
+  - The mod ships starter entries for the 5 guides found in the pack (each conditional on its mod being loaded). The creative tab lists one Codex per entry.
+  - 11 game tests pass. Full-pack server: 7 entries loaded, 5 guides active.
 
 ### Milestone 4: Enforcement through AStages (D1)
 1. Generate AStages restrictions from the knowledge entries: recipe restrictions for vanilla-type recipes, item restrictions with `showInRecipeViewer()` for machines.
@@ -272,6 +296,33 @@ Each step ends with something you can run. `runClient` means the dev client (`./
 3. Commissions: JSON-defined villager and NPC orders, plus a Commission Board block. Completing one pays coins, skill XP and reputation.
 4. Shops for skill XP and supplies. Purchases charge the player's or company's account.
 - *Done when:* a two-player company fills a villager commission, and both members see the payout and reputation.
+
+### Milestone 7b: Food effects (after D6)
+1. Food effects defined in data files: temporary effects per food.
+2. Permanent "Gourmet" bonuses for each new food a player eats.
+3. Eating gives activity XP to a cooking/survival skill.
+- *Done when:* eating a new food grants its temporary effect and a one-time permanent bonus that survives relog and death.
+
+### Milestone 12: 1.0 release (the "fully working pack" finish line)
+1. **Content:**
+   - Knowledge entries (Uncommon to Mythic) for every mod with craftable content.
+   - A quest chapter per class path plus the core mods.
+   - Commissions and shop prices.
+2. **Pack:** solarpunk resource and texture pass, configs (graves, AStages, EMI), low-end client profile, server tuning.
+3. **Test:** a full playthrough from spawn to Pinnacle tier, a two-player Docker server session, and a fresh install by someone else through packwiz.
+- *Done when:* a new player can install, join the server, and progress through every system without admin commands, and the release is tagged `v1.0.0`.
+
+## 8b. Roadmap and estimate (as of 2026-12-21)
+
+The pace so far: Milestones 0–3 took about one day of working sessions, including your in-game tests. Code is the faster part. **Content** (tiering ~200 mods, writing quests) and **your play-testing time** are what set the calendar.
+
+| Checkpoint | Milestones | What works | Estimate from now |
+|---|---|---|---|
+| **Playable alpha** | 4, 5 | Codex unlocks enforced (AStages), EMI hints, guide books, graves; client + Docker server | 2–4 sessions (≈ 1 week) |
+| **Feature-complete beta** | 6, 7, 7b, 8, 9, 11 | Mastery + quests, skills, classes, Death affinity, food, world tiers, loot, economy and companies | 8–14 sessions (≈ 3–5 weeks) |
+| **1.0 release** | 10, 12 | All content, balance, multiplayer playtest, public install | + 3–8 weeks, depending on content scope |
+
+**Total to 1.0: roughly 1.5–3 months** at a few sessions a week. The fastest route is to release 1.0 with **Create plus ~20 key mods** fully tiered and quest-covered, then add the remaining mods in 1.x updates.
 
 ---
 

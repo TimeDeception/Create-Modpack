@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "integrateddynamics"
+    }
+  ],
+  "mod": "integrateddynamics",
+  "tier": "uncommon",
+  "title": "On the Dynamics of Integration",
+  "taught_by": [
+    {
+      "item": "integrateddynamics:on_the_dynamics_of_integration"
+    }
+  ],
+  "mastery": 1
+}
