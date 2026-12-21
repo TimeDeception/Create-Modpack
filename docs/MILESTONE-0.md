@@ -36,7 +36,7 @@ The script is `minecraft/kubejs/server_scripts/codex_spike_astages.js` in the in
 | S1 round 1: remove + reload | Fail | Plugin found; internal reload waits for server sync; full reload is about 40 s |
 | S1 round 2: decorator mask | Fail (config) | Decorator registered but never called: EMI applies decorators only with `show-recipe-decorators: true` (`config/emi.css`), off by default |
 | S1 round 3: decorators enabled | **Pass** | Recipe view masked live 17 s after the command, no reload. EMI id = vanilla recipe id (`minecraft:stick`, `minecraft:stick_from_bamboo_item`). The item grid/search isn't masked, as designed (decorators only apply to recipe views) |
-| S2 AStages: EMI hides locked recipe/item | | |
+| S2 AStages: EMI hides locked recipe/item | Partial | Recipe lock: crafting table recipe stays **visible** in EMI. Item lock: the press is **removed** from EMI entirely, recipes included. Both restrictions loaded (kubejs server.log 14:45:03) |
 | S2 AStages: crafting blocked | | |
 | S2 AStages: machine placement blocked | | |
 | S2 AStages: live update on stage add/remove | | |
