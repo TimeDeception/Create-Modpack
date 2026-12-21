@@ -1,4 +1,4 @@
-# Milestone 0: spikes
+# Milestone 0: spikes (complete, 2026-12-21)
 
 All three spikes run in **one session in the Prism instance**. `tools/install_into_prism.sh` has already put the dev jar in. Use a **new creative test world**, so your survival world stays untouched.
 
@@ -39,11 +39,17 @@ The script is `minecraft/kubejs/server_scripts/codex_spike_astages.js` in the in
 | S2 AStages: EMI hides locked recipe/item | Partial | Recipe lock: crafting table recipe stays **visible** in EMI. Item lock: the press is **removed** from EMI entirely, recipes included. Both restrictions loaded (kubejs server.log 14:45:03) |
 | S2 AStages: crafting blocked | **Pass** | Crafting table result stays empty while the stage is missing |
 | S2 AStages: machine placement blocked | **Pass** | Mechanical Press can't be placed |
-| S2 AStages: live update on stage add/remove | **Pass** (add) | `/astages add` unlocked both live, no relog. Relock via `/astages remove` not yet checked |
-| S3 FTB custom task completes | | |
+| S2 AStages: live update on stage add/remove | **Pass** | `/astages add` unlocks and `/astages remove` relocks, live, no relog |
+| S3 FTB custom task completes | **Pass** | Task claimed on quest load (`[spike S3] claimed custom task`) and completed on picking up a diamond |
 
 Already confirmed (2026-12-21):
 - The dedicated server boots with the mod plus FTB Quests: "FTB Quests integration enabled", no client-class errors from this mod.
 - AStages documentation: recipe locks cover **vanilla recipe types only**. Mod machine recipes need machine/item locks or another mod.
 
 **Decision D1 (2026-12-21): use AStages for server-side enforcement.** The Codex mod owns knowledge, books, tiers, mastery and the EMI overlay. Learning an entry grants AStages stages. AStages blocks vanilla-type crafting and the placement and use of mod machines. Item locks use `showInRecipeViewer()`, so locked items stay visible behind the Codex overlay instead of vanishing from EMI.
+
+## Notes
+
+- `/reload` with this pack takes about 33 s server-side (11,907 recipes), then about 34 s for EMI's background re-index. It's an admin/dev command; learning a Codex never triggers it.
+- After adding a new Custom task tag in FTB Quests, run `/reload` or rejoin. Tasks are claimed when the quest file loads.
+- The AStages spike script was removed from the instance (it locked crafting tables in every world). A copy is in `.local/backups/spikes/`.

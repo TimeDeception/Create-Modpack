@@ -105,6 +105,14 @@ file = "config/artifactsmerging/relics_artifacts/relics_artifacts.json"
 hash = "2d6e5e635eda881e676f71d96126026fecda0111d7c880b48a2f5f7068c04719"
 
 [[files]]
+file = "config/astages/astages-client.toml"
+hash = "c5fcbb6d8781478d3c2202e92ecad84796a2e5c14197981429c02d0f39e7937f"
+
+[[files]]
+file = "config/astages/astages-common.toml"
+hash = "6f00cc4624f18cbd007f673ece4476d9ca8e35f03213d37bcd548fa8d28fa18c"
+
+[[files]]
 file = "config/badoptimizations.txt"
 hash = "9a78f6fee180ae4d08ea99f9eaba3ec00ee06887f1d171152b44f4de3596ee34"
 
@@ -159,6 +167,10 @@ hash = "dc4f6268cc7afc4828669740e0fda675cc4503a8b8509d53bfff54b54e4ac55f"
 [[files]]
 file = "config/chunky/config.json"
 hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
+
+[[files]]
+file = "config/codexforknowledge-server.toml"
+hash = "165950c6122a9fdb951167812350247e0f2d7950065c21c97109d2ef6a69f06e"
 
 [[files]]
 file = "config/colorwheel-client.toml"
@@ -450,7 +462,7 @@ hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
 
 [[files]]
 file = "config/emi.css"
-hash = "460e1975629887dd9dc2a9e6fe6777d4e268ef0d6510d97467089a173f3c5168"
+hash = "5e3b42029eeab189c1912702989dc43df5723a922571bf0250155e47e21a4182"
 
 [[files]]
 file = "config/emi_loot_config.toml"
@@ -507,6 +519,22 @@ hash = "9b7124c3ffaa632aa12da91cc1be593de93b418910fafe4c7d0d6df196e7e305"
 [[files]]
 file = "config/ftbquests-client.snbt"
 hash = "e00319bb1ca25152cb42aea682e0167eb0930d4fa9f7bc02b4218c51f3540d76"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/whats_that_recipe.snbt"
+hash = "b2d44bc941635855faa1c44245eb70d183bf57f0861455a612983c0acd8e07ae"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "f5772a51ca2850261b5a42f663b810e1e732a7491b3e646c6a8e5d76515e6325"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -590,11 +618,11 @@ hash = "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "f3ac847dd7614c1ebdc1bc130cb396c2e6194fce3416feeee4d5ab0eef56eae5"
+hash = "f3ffb55cc2ff8e2d42654b7a89c3ccf38133649a3e79b9fb786183c200030a98"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "aadba4583095bf0788113fcc54c3fa88dbb258d284dfbdb22746ba10aeb56e41"
+hash = "881606164791763b8230ad71c367aa52036f18ab0b6023292eab11862f86915e"
 
 [[files]]
 file = "config/jei/blacklist.json"
@@ -1099,6 +1127,11 @@ hash = "fe23ac4bb3cd5e317853b4daf1b0f4f9221ca5116ee164df45c235bcd828b7f3"
 metafile = true
 
 [[files]]
+file = "mods/astages.pw.toml"
+hash = "082bf71cbf843f71d07f77ca96b896cd9dfee91136d7b57943947ac34c218ede"
+metafile = true
+
+[[files]]
 file = "mods/athena-ctm.pw.toml"
 hash = "a377553ba14d18438555e9f6aa68327ab306b5231e0c9afc522a3af957dbf7e1"
 metafile = true
@@ -1172,6 +1205,10 @@ metafile = true
 file = "mods/cloth-config.pw.toml"
 hash = "3b5df3897be1d098cbc602020dc69d85442596fc62983c8862d46c1da1a8039d"
 metafile = true
+
+[[files]]
+file = "mods/codexforknowledge-0.1.0.jar"
+hash = "52b848b769ba88b5c5db5fd2356ebf0555b5610bfa5abce50766b081a17ce979"
 
 [[files]]
 file = "mods/collective.pw.toml"

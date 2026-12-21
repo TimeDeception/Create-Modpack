@@ -21,8 +21,6 @@ final class LockedRecipeWidget extends Widget {
     private static final int TITLE = 0xFFE8C46A;
     private static final int HINT = 0xFFB0B0B0;
 
-    private static final java.util.Set<ResourceLocation> DRAWN = java.util.concurrent.ConcurrentHashMap.newKeySet();
-
     private final ResourceLocation recipeId;
     private final Predicate<ResourceLocation> isLocked;
     private final Bounds bounds;
@@ -45,9 +43,6 @@ final class LockedRecipeWidget extends Widget {
     @Override
     public void render(GuiGraphics g, int mouseX, int mouseY, float delta) {
         if (!locked()) return;
-        if (DRAWN.add(recipeId)) {
-            dev.codexforknowledge.CodexForKnowledge.LOGGER.info("[spike S1] drawing lock mask over {}", recipeId);
-        }
         int w = bounds.width(), h = bounds.height();
         g.pose().pushPose();
         g.pose().translate(0, 0, 300); // above item icons, which render at higher z than plain fills

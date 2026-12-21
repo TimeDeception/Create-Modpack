@@ -86,6 +86,9 @@
   "apotheosis": {
     "adventure": true
   },
+  "astages": {
+    "block_component_provider": true
+  },
   "apothic_enchanting": {
     "ench": true
   },
