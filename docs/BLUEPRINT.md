@@ -195,6 +195,8 @@ Each step ends with something you can run. `runClient` means the dev client (`./
 
 ### Milestone 5: EMI integration
 1. The `CodexEmiPlugin` (client) masks locked recipes with a decorator naming the Codex that teaches them, and adds a "Learn from: <Codex>" info page per locked output. Nothing reloads when a `Learned` packet arrives; the mask reads the synced knowledge every frame.
+2. Item tooltips (NeoForge `ItemTooltipEvent`, also live) add "Locked: Uncommon, Codex of …" to locked items, so the EMI item grid and search show the lock without a reload.
+3. The pack ships `show-recipe-decorators: true` in `config/emi.css`. The sync tool copies it, since it's part of `config/`.
 - *Done when:* EMI's recipe list updates as you learn, in the pack test with all 200 mods.
 
 ### Milestone 6: Mastery and the quest book
