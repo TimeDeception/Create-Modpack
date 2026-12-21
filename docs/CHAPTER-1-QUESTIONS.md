@@ -22,6 +22,17 @@ Original questions and defaults:
 | A4 | Hint style? | Short and practical, in a light solarpunk voice, naming the machine to build but not the full recipe; EMI shows that. |
 | A5 | Who writes the quest files? | **Generated:** you describe quests in a simple list file and I generate the FTB Quests `.snbt` files, so they're reviewable in git. You fine-tune in the in-game editor. |
 
+## Answered 2026-12-21 (second round)
+
+| # | Decision |
+|---|---|
+| C1 | Create: **Common = andesite age**, **Uncommon = brass age** (brass, mechanical crafters, deployers, smart chutes, trains) |
+| C2/C4 | Submodules: basic materials are Common; the **first machine is Uncommon**; each submodule Codex **requires Create "Kinetics Basics"** |
+| B2 | **100% = released content**: mastery rescales with each chapter update |
+| D2 | **Chapter One complete = Create Core + any 8 of the 18 submodules** |
+
+Still open (defaults apply unless changed): B1, B3, B4, B5, C3, D1, D3, D4, D5, E1, E2.
+
 ## B. Mastery and rewards
 
 | # | Question | Recommended default |
