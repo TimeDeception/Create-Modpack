@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "mod": "create",
+  "tier": "uncommon",
+  "title": "Deployers",
+  "mastery": 2,
+  "requires": [
+    "codexforknowledge:create/brass_working"
+  ],
+  "machines": [
+    "create:deployer",
+    "create:mechanical_arm",
+    "create:brass_hand"
+  ],
+  "recipes": [
+    "create:crafting/kinetics/deployer",
+    "create:crafting/kinetics/mechanical_arm",
+    "create:crafting/kinetics/brass_hand"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "mod": "create",
+  "tier": "uncommon",
+  "title": "Mechanical Crafting",
+  "mastery": 2,
+  "requires": [
+    "codexforknowledge:create/brass_working"
+  ],
+  "machines": [
+    "create:mechanical_crafter"
+  ],
+  "recipes": [
+    "create:crafting/kinetics/mechanical_crafter"
+  ]
+}

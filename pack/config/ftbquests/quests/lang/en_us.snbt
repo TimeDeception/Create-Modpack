@@ -1,32 +1,95 @@
 {
+	quest.001E1E3E13DE546C.title: "Starter Kit"
+	chapter.032F202816A43B89.chapter_subtitle: ["Rotation, pressure, heat and brass."]
+	chapter.032F202816A43B89.title: "Create Core"
+	chapter.4742D446E80FA73A.chapter_subtitle: ["Bonus: hand in materials for a chance at something new."]
 	chapter.4742D446E80FA73A.title: "What's that Recipe??"
 	chapter.66FB478112426BDE.chapter_subtitle: ["Gear up, look around, build something that helps."]
 	chapter.66FB478112426BDE.title: "Getting Started"
+	quest.10FA476CABB0A5FA.quest_desc: ["Hand in 16 Brass Ingots for an uncommon roll."]
+	quest.10FA476CABB0A5FA.title: "Brass Experiment"
+	quest.17EE14CAB7F6DC37.quest_desc: ["Mechanical crafters chain together to build recipes too big for a crafting table."]
+	quest.17EE14CAB7F6DC37.title: "Crafting at Scale"
+	quest.231B12699AE3AB4F.quest_desc: ["A deployer uses items like a player would. It's the heart of sequenced assembly."]
+	quest.231B12699AE3AB4F.title: "Hands of Brass"
+	quest.36CFA7522E72A033.quest_desc: ["Some mixes need heat. Catch a blaze in an empty blaze burner and put it under your basin."]
+	quest.36CFA7522E72A033.title: "Fire in the Basin"
+	quest.3C7CB9FE828569E7.quest_desc: ["Hand in 32 Copper Ingots for a common roll."]
+	quest.3C7CB9FE828569E7.title: "Copper Experiment"
 	quest.4E357EF3214BACE1.quest_desc: ["Go see the world: a forest, a mountain and the sea.", "", "Keep your Atlas in its slot or your hotbar: it draws the map as you travel, as long as it has empty maps inside."]
 	quest.4E357EF3214BACE1.title: "New Horizons"
+	quest.5011852154540275.quest_desc: ["Reach 50% Create mastery."]
+	quest.5011852154540275.title: "Create: Journeyman"
+	quest.52524E617D331BE4.quest_desc: ["A mechanical press flattens ingots into sheets, and later packs items into blocks."]
+	quest.52524E617D331BE4.title: "Under Pressure"
 	quest.535717E25380D16C.quest_desc: ["Mix iron nuggets and andesite into Andesite Alloy: the first step into Create.", "", "This opens the Create Core chapter."]
 	quest.535717E25380D16C.title: "The First Turn"
 	quest.569B74126A93E5BF.quest_desc: ["An iron pickaxe opens the ores you'll need for brass and beyond."]
 	quest.569B74126A93E5BF.title: "Isn't It Iron Pick"
+	quest.671BF18F0AB9584D.quest_desc: ["A mixer over a basin combines ingredients. Andesite alloy by the stack, and soon brass."]
+	quest.671BF18F0AB9584D.title: "Mix It Up"
+	quest.6CEA02F8B2C266DE.quest_desc: ["Hand in spare materials and the workshop tries something new with them.", "", "Each experiment rolls one reward: a skill point, a piece of gear with an ability, a Codex you haven't read, or a useful item. Rarer materials roll better. Every experiment can be repeated."]
+	quest.6CEA02F8B2C266DE.quest_subtitle: "Bonus chapter"
+	quest.6CEA02F8B2C266DE.title: "What's that Recipe??"
 	quest.7831060C10D754C5.quest_desc: ["Make a stone pickaxe. Better tools, faster work."]
 	quest.7831060C10D754C5.title: "Getting an Upgrade"
+	quest.84518488975B4E96.quest_desc: ["Hand in 32 Iron Ingots for a common roll."]
+	quest.84518488975B4E96.title: "Iron Experiment"
 	quest.8621B1A564253D57.quest_desc: ["Every machine starts with a pickaxe. Mine some stone."]
 	quest.8621B1A564253D57.title: "Stone Age"
+	quest.8A22170056B7790A.quest_desc: ["Read the Trains Codex, then build a train station. The world just got smaller."]
+	quest.8A22170056B7790A.title: "All Aboard"
+	quest.909F388BB88127EB.quest_desc: ["Copper and zinc, mixed with heat, make brass. Brass machines can sort, count and think.", "", "Your reward is the Codex: Brass Working. Read it to unlock brass casings, funnels, tunnels, smart chutes and more."]
+	quest.909F388BB88127EB.title: "The Brass Age"
+	quest.925EC6D66A73EEDA.quest_desc: ["Hand in 16 Gold Ingots for an uncommon roll."]
+	quest.925EC6D66A73EEDA.title: "Gold Experiment"
+	quest.94911AACF3E9B44C.quest_desc: ["Hand in 2 Precision Mechanisms for an uncommon roll."]
+	quest.94911AACF3E9B44C.title: "Precision Experiment"
 	quest.9AB0C9568B47071E.quest_desc: ["Find a village. Villagers will trade in coins and post commissions later on.", "", "Mark it with a banner and right-click the banner with your Atlas to save a waypoint."]
 	quest.9AB0C9568B47071E.title: "Neighbours"
+	quest.A2F807A942DE3F42.quest_desc: ["Reach 25% Create mastery: knowledge learned, Create quests done and Create items crafted all count. Check with /codex mastery."]
+	quest.A2F807A942DE3F42.title: "Create: Apprentice"
+	quest.A54E7A0ED4C89C35.quest_desc: ["Clean power first. A water wheel in a flowing stream turns all day long."]
+	quest.A54E7A0ED4C89C35.title: "Power from Nature"
 	quest.A803A90ADE65F968.quest_desc: ["Build a furnace and smelt iron. Iron is the start of everything Create will make."]
 	quest.A803A90ADE65F968.title: "Acquire Hardware"
 	quest.B8753535DC263540.quest_desc: ["Claim a starter kit if you want one: the Field Notes, an Atlas and 16 empty maps.", "", "The Field Notes explain how the Atlas, Codex knowledge and locked recipes work. Skip it if you know your way around."]
 	quest.B8753535DC263540.quest_subtitle: "Optional"
 	quest.B8753535DC263540.title: "A Fresh Start"
+	quest.C9EE8AED0EBF6B12.quest_desc: ["Hand in 16 Andesite Alloy for a common roll."]
+	quest.C9EE8AED0EBF6B12.title: "Andesite Experiment"
 	quest.D7D1C74EDD2FBC1D.quest_desc: ["Stop and build something that helps: a shelter with a bed.", "", "Sleeping sets your spawn point. If you fall, your things wait in a grave where you died."]
 	quest.D7D1C74EDD2FBC1D.title: "A Place to Rest"
+	quest.E2BC5222EF1052CE.quest_desc: ["Read the Brass Working Codex.", "", "In return you get two more Codices: Mechanical Crafting and Deployers."]
+	quest.E2BC5222EF1052CE.title: "Brass Working"
+	quest.F01A98691241E3F8.quest_desc: ["Everything in Create turns. Shafts carry rotation and cogwheels pass it on.", "", "Make one of each and you'll learn Kinetics Basics, the knowledge every Create add-on builds on."]
+	quest.F01A98691241E3F8.title: "Kinetics Basics"
+	quest.F4B162149F3B9A41.quest_desc: ["Build a precision mechanism on a sequenced assembly line.", "", "Your reward is the Codex: Trains."]
+	quest.F4B162149F3B9A41.title: "Precision"
 	quest.F534B57937A755CF.quest_desc: ["Wear a piece of iron armor. Mobs grow stronger as the world tier rises, so you'll need to grow too.", "", "With armor on, it's safer to go exploring."]
 	quest.F534B57937A755CF.title: "Suit Up"
+	reward.0366C734C07F64A9.title: "Codex: Brass Working"
+	reward.05248FF8E4F4ED25.title: "2 skill points"
+	reward.073B4698DE49E453.title: "Learn: Kinetics Basics"
+	reward.094D837FC9415E15.title: "1 skill point"
+	reward.3EFD783488CD3C23.title: "A Codex you don't know yet"
+	reward.4A3F316422441F8C.title: "Codex: Deployers"
+	reward.630D7380DD3DC73B.title: "A Codex you don't know yet"
+	reward.7A9160165B4F433A.title: "2 skill points"
+	reward.8046D986F2B7CCCC.title: "Codex: Trains"
 	reward.8602F21DA69D4A63.title: "Field Notes, Atlas and 16 empty maps"
+	reward.9CA2984791AB5BEA.title: "1 skill point"
+	reward.DD196D6DFE957C58.title: "Codex: Mechanical Crafting"
+	reward_table.351536DF130188D4.title: "Common experiment"
+	reward_table.3AF26BAF01E32FA0.title: "Uncommon experiment"
+	task.0F0560926F6DB3CC.title: "Know: Trains"
+	task.3D69B24F85268838.title: "25% Create mastery"
+	task.4CFB9B8C5E5A66C5.title: "Know: Brass Working"
 	task.51219C9938DEF2BE.title: "The sea"
 	task.61572DE92AF78BFF.title: "Any village"
 	task.96519C15B01D3DFF.title: "A forest"
 	task.9E1FDC7FFE703795.title: "A mountain"
+	task.B4F1FAC2895E3CBB.title: "50% Create mastery"
+	task.CF3154EDC027D6AF.title: "Got it"
 	task.E25814CCF273F8F4.title: "Claim it (or don't)"
 }

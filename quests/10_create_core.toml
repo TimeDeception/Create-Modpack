@@ -1,0 +1,212 @@
+# Chapter One · Create Core (C1: andesite age Common, brass age Uncommon)
+# Starts after Getting Started's "The First Turn". Every quest counts toward Create mastery (codex/mod/create).
+
+[chapter]
+key = "create_core"
+title = "Create Core"
+subtitle = "Rotation, pressure, heat and brass."
+icon = "create:cogwheel"
+order = 1
+default_shape = "gear"
+
+# --- Andesite age (Common) ---------------------------------------------------------------------
+[[quests]]
+key = "kinetics"
+title = "Kinetics Basics"
+description = [
+  "Everything in Create turns. Shafts carry rotation and cogwheels pass it on.",
+  "",
+  "Make one of each and you'll learn Kinetics Basics, the knowledge every Create add-on builds on.",
+]
+icon = "create:shaft"
+x = 0
+y = 0
+depends = ["getting_started:first_turn"]
+tags = ["codex/mod/create"]
+tasks = [
+  { type = "item", item = "create:shaft" },
+  { type = "item", item = "create:cogwheel" },
+]
+rewards = [
+  { type = "custom", tags = ["codex/teach/codexforknowledge/create/kinetics_basics"], title = "Learn: Kinetics Basics" },
+  { type = "xp", amount = 50 },
+]
+
+[[quests]]
+key = "power"
+title = "Power from Nature"
+description = ["Clean power first. A water wheel in a flowing stream turns all day long."]
+icon = "create:water_wheel"
+x = 1.5
+y = -1
+depends = ["kinetics"]
+tags = ["codex/mod/create"]
+tasks = [{ type = "item", item = "create:water_wheel" }]
+rewards = [{ type = "xp", amount = 50 }]
+
+[[quests]]
+key = "press"
+title = "Under Pressure"
+description = ["A mechanical press flattens ingots into sheets, and later packs items into blocks."]
+icon = "create:mechanical_press"
+x = 1.5
+y = 1
+depends = ["kinetics"]
+tags = ["codex/mod/create"]
+tasks = [{ type = "item", item = "create:mechanical_press" }]
+rewards = [{ type = "xp", amount = 50 }]
+
+[[quests]]
+key = "mixing"
+title = "Mix It Up"
+description = ["A mixer over a basin combines ingredients. Andesite alloy by the stack, and soon brass."]
+icon = "create:mechanical_mixer"
+x = 3
+y = 1
+depends = ["press"]
+tags = ["codex/mod/create"]
+tasks = [
+  { type = "item", item = "create:mechanical_mixer" },
+  { type = "item", item = "create:basin" },
+]
+rewards = [{ type = "xp", amount = 75 }]
+
+[[quests]]
+key = "heat"
+title = "Fire in the Basin"
+description = ["Some mixes need heat. Catch a blaze in an empty blaze burner and put it under your basin."]
+icon = "create:blaze_burner"
+x = 4.5
+y = 1
+depends = ["mixing"]
+tags = ["codex/mod/create"]
+tasks = [{ type = "item", item = "create:blaze_burner" }]
+rewards = [{ type = "xp", amount = 100 }]
+
+# --- Brass age (Uncommon: each needs its Codex) -------------------------------------------------
+[[quests]]
+key = "brass"
+title = "The Brass Age"
+description = [
+  "Copper and zinc, mixed with heat, make brass. Brass machines can sort, count and think.",
+  "",
+  "Your reward is the Codex: Brass Working. Read it to unlock brass casings, funnels, tunnels, smart chutes and more.",
+]
+icon = "create:brass_ingot"
+x = 6
+y = 1
+depends = ["heat"]
+tags = ["codex/mod/create"]
+tasks = [{ type = "item", item = "create:brass_ingot", count = 4 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create/brass_working"], title = "Codex: Brass Working" },
+  { type = "xp", amount = 100 },
+]
+
+[[quests]]
+key = "brass_working"
+title = "Brass Working"
+description = [
+  "Read the Brass Working Codex.",
+  "",
+  "In return you get two more Codices: Mechanical Crafting and Deployers.",
+]
+icon = "create:brass_casing"
+x = 7.5
+y = 1
+depends = ["brass"]
+tags = ["codex/mod/create"]
+tasks = [{ type = "custom", tags = ["codex/knows/codexforknowledge/create/brass_working"], title = "Know: Brass Working" }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create/mechanical_crafting"], title = "Codex: Mechanical Crafting" },
+  { type = "custom", tags = ["codex/book/codexforknowledge/create/deployers"], title = "Codex: Deployers" },
+]
+
+[[quests]]
+key = "crafters"
+title = "Crafting at Scale"
+description = ["Mechanical crafters chain together to build recipes too big for a crafting table."]
+icon = "create:mechanical_crafter"
+x = 9
+y = 0
+depends = ["brass_working"]
+tags = ["codex/mod/create"]
+tasks = [{ type = "item", item = "create:mechanical_crafter", count = 4 }]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "deployers"
+title = "Hands of Brass"
+description = ["A deployer uses items like a player would. It's the heart of sequenced assembly."]
+icon = "create:deployer"
+x = 9
+y = 2
+depends = ["brass_working"]
+tags = ["codex/mod/create"]
+tasks = [{ type = "item", item = "create:deployer" }]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "precision"
+title = "Precision"
+description = [
+  "Build a precision mechanism on a sequenced assembly line.",
+  "",
+  "Your reward is the Codex: Trains.",
+]
+icon = "create:precision_mechanism"
+x = 10.5
+y = 2
+depends = ["deployers"]
+tags = ["codex/mod/create"]
+tasks = [{ type = "item", item = "create:precision_mechanism" }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create/trains"], title = "Codex: Trains" },
+  { type = "xp", amount = 150 },
+]
+
+[[quests]]
+key = "all_aboard"
+title = "All Aboard"
+description = ["Read the Trains Codex, then build a train station. The world just got smaller."]
+icon = "create:track_station"
+x = 12
+y = 2
+depends = ["precision"]
+tags = ["codex/mod/create"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/create/trains"], title = "Know: Trains" },
+  { type = "item", item = "create:track_station" },
+]
+rewards = [{ type = "xp", amount = 200 }]
+
+# --- Mastery ------------------------------------------------------------------------------------
+[[quests]]
+key = "apprentice"
+title = "Create: Apprentice"
+description = ["Reach 25% Create mastery: knowledge learned, Create quests done and Create items crafted all count. Check with /codex mastery."]
+icon = "create:andesite_casing"
+x = 3
+y = -2.5
+depends = ["kinetics"]
+tags = ["codex/mod/create"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create/25"], title = "25% Create mastery" }]
+rewards = [
+  { type = "item", item = "numismatics:cog", count = 1 },
+  { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" },
+]
+
+[[quests]]
+key = "journeyman"
+title = "Create: Journeyman"
+description = ["Reach 50% Create mastery."]
+icon = "create:brass_casing"
+x = 6
+y = -2.5
+depends = ["apprentice"]
+tags = ["codex/mod/create"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create/50"], title = "50% Create mastery" }]
+rewards = [
+  { type = "item", item = "numismatics:crown", count = 1 },
+  { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" },
+]

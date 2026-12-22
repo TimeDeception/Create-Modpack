@@ -26,6 +26,22 @@ Libraries and quality-of-life or client mods (EMI, Jade, graves, minimap) are ne
 - **Current chapter:** set in the SERVER config, `config/codexforknowledge-server.toml` → `currentChapter` (default 1).
 - **Testing or admin bypass:** `/astages add <player> codex.chapter.2` lifts Chapter 2's locks for that player.
 
+## Chapter One progress
+
+| Part | Status |
+|---|---|
+| Getting Started (10 quests) | done: `quests/00_getting_started.toml` |
+| **Create Core** (13 quests, 5 knowledge entries) | done: `quests/10_create_core.toml`, `knowledge/create/*.json` |
+| Bonus: What's that Recipe?? (7 quests, 2 reward tables) | done: `quests/90_whats_that_recipe.toml` |
+| Submodules 1–18 | next |
+
+Create Core entries:
+- **Kinetics Basics** (Common): the gateway that submodule Codices require. Taught by the first Create quest.
+- **Brass Working** (Uncommon): brass casing, funnels, tunnels, smart chute and fluid pipe, speed controller, sequenced gearshift, stockpile switch, content observer, display link and board, elevator pulley, redstone link.
+- **Mechanical Crafting**, **Deployers** (deployer, mechanical arm, brass hand) and **Trains** (track, station, signal, observer, controls, schedule, railway casing): each Uncommon, each requires Brass Working.
+
+The Codex books come from quests: The Brass Age → Brass Working; reading it → Mechanical Crafting and Deployers; Precision → Trains. Mastery quests: Apprentice (25%: 1 cog, 1 skill point) and Journeyman (50%: 1 crown, 2 skill points).
+
 ## Chapter One: Create core + submodules
 
 Survival in 1.0 is **Chapter One** only. It is Create, plus **submodules** that introduce other mods through what they let you build *with* Create (decided 2026-12-21).

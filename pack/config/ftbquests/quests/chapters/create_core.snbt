@@ -1,0 +1,441 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "create_core"
+	group: ""
+	id: "032F202816A43B89"
+	images: [ ]
+	order_index: 1
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "F01A98691241E3F8"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:shaft"
+			}
+			dependencies: ["535717E25380D16C"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "BA7EC07075D20587"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					count: 1
+				}
+				{
+					id: "2CC92C1CE9744A31"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "073B4698DE49E453"
+					type: "custom"
+					tags: ["codex/teach/codexforknowledge/create/kinetics_basics"]
+				}
+				{
+					id: "DB149FA19BBE6945"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "A54E7A0ED4C89C35"
+			x: 1.5d
+			y: -1.0d
+			icon: {
+				count: 1
+				id: "create:water_wheel"
+			}
+			dependencies: ["F01A98691241E3F8"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "08581BB86EDCF3D2"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:water_wheel"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "9311509F7F9F4D44"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "52524E617D331BE4"
+			x: 1.5d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "create:mechanical_press"
+			}
+			dependencies: ["F01A98691241E3F8"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "9A6A69B81CD5BE6E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_press"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "DD02CD7FCF09EF47"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "671BF18F0AB9584D"
+			x: 3.0d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "create:mechanical_mixer"
+			}
+			dependencies: ["52524E617D331BE4"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "F092A2E94A74E9EC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_mixer"
+					}
+					count: 1
+				}
+				{
+					id: "E1969CDBE68099E7"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:basin"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "584FB77BA512BA2F"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "36CFA7522E72A033"
+			x: 4.5d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "create:blaze_burner"
+			}
+			dependencies: ["671BF18F0AB9584D"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "A5AA04E9035C5E5D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:blaze_burner"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "040ABABAD4D893ED"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "909F388BB88127EB"
+			x: 6.0d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			dependencies: ["36CFA7522E72A033"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "6EC5971E3B620254"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "0366C734C07F64A9"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/create/brass_working"]
+				}
+				{
+					id: "7F61F350D03BBEDD"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "E2BC5222EF1052CE"
+			x: 7.5d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			dependencies: ["909F388BB88127EB"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "4CFB9B8C5E5A66C5"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/create/brass_working"]
+				}
+			]
+			rewards: [
+				{
+					id: "DD196D6DFE957C58"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/create/mechanical_crafting"]
+				}
+				{
+					id: "4A3F316422441F8C"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/create/deployers"]
+				}
+			]
+		}
+		{
+			id: "17EE14CAB7F6DC37"
+			x: 9.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:mechanical_crafter"
+			}
+			dependencies: ["E2BC5222EF1052CE"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "0F019BF924A61A1B"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_crafter"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "35641CBD9874D60F"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "231B12699AE3AB4F"
+			x: 9.0d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "create:deployer"
+			}
+			dependencies: ["E2BC5222EF1052CE"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "03F9C69A044475D6"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:deployer"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "4C286F071A904CA1"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "F4B162149F3B9A41"
+			x: 10.5d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			dependencies: ["231B12699AE3AB4F"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "B6A83F301ABE5C90"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "8046D986F2B7CCCC"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/create/trains"]
+				}
+				{
+					id: "8191240C491C8CF4"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "8A22170056B7790A"
+			x: 12.0d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "create:track_station"
+			}
+			dependencies: ["F4B162149F3B9A41"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "0F0560926F6DB3CC"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/create/trains"]
+				}
+				{
+					id: "77C03970E5B06AAC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:track_station"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "BAC69B4E2EB08031"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "A2F807A942DE3F42"
+			x: 3.0d
+			y: -2.5d
+			icon: {
+				count: 1
+				id: "create:andesite_casing"
+			}
+			dependencies: ["F01A98691241E3F8"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "3D69B24F85268838"
+					type: "custom"
+					tags: ["codex/mastery/create/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "BEA867834A0106AA"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "9CA2984791AB5BEA"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "5011852154540275"
+			x: 6.0d
+			y: -2.5d
+			icon: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			dependencies: ["A2F807A942DE3F42"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "B4F1FAC2895E3CBB"
+					type: "custom"
+					tags: ["codex/mastery/create/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "B3A1E192907021BB"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "05248FF8E4F4ED25"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "create:cogwheel"
+	}
+}

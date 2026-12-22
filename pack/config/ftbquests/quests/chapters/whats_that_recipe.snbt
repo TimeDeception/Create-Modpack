@@ -5,7 +5,216 @@
 	group: ""
 	id: "4742D446E80FA73A"
 	images: [ ]
-	order_index: 0
+	order_index: 99
+	progression_mode: "default"
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "6CEA02F8B2C266DE"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:crafting_table"
+			}
+			optional: true
+			tasks: [
+				{
+					id: "CF3154EDC027D6AF"
+					type: "checkmark"
+				}
+			]
+			rewards: [ ]
+		}
+		{
+			id: "C9EE8AED0EBF6B12"
+			x: -1.5d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			dependencies: ["6CEA02F8B2C266DE"]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "939EBAE40D7E6035"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					count: 16
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "6434FF6C2A7CDAD6"
+					type: "random"
+					table_id: 3825023790245578964L
+				}
+			]
+		}
+		{
+			id: "84518488975B4E96"
+			x: 0.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			dependencies: ["6CEA02F8B2C266DE"]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "516605E1E7E297E4"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					count: 32
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "CC2B6E62ABDE70D2"
+					type: "random"
+					table_id: 3825023790245578964L
+				}
+			]
+		}
+		{
+			id: "3C7CB9FE828569E7"
+			x: 1.5d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			dependencies: ["6CEA02F8B2C266DE"]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "9D7885E15387EC54"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					count: 32
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "CF29E5E45CF44E8E"
+					type: "random"
+					table_id: 3825023790245578964L
+				}
+			]
+		}
+		{
+			id: "10FA476CABB0A5FA"
+			x: -1.5d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			dependencies: ["6CEA02F8B2C266DE"]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "7344BD46A8054F4B"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 16
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "678A7613133742D9"
+					type: "random"
+					table_id: 4247575797958913952L
+				}
+			]
+		}
+		{
+			id: "925EC6D66A73EEDA"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			dependencies: ["6CEA02F8B2C266DE"]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "0243F6B724E6B7EC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					count: 16
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "CE5CED701D8C0126"
+					type: "random"
+					table_id: 4247575797958913952L
+				}
+			]
+		}
+		{
+			id: "94911AACF3E9B44C"
+			x: 1.5d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			dependencies: ["6CEA02F8B2C266DE"]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "601BF00C3EDB10EF"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					count: 2
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "295836ABEE3FD4FE"
+					type: "random"
+					table_id: 4247575797958913952L
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "minecraft:crafting_table"
+	}
 }

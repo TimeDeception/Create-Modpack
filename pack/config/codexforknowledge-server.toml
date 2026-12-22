@@ -6,3 +6,6 @@ lockRecipes = true
 # Default: 1
 # Range: 1 ~ 5
 currentChapter = 1
+#Give each player the starter kits (data/*/codexforknowledge/starter_kit/*.json) on their first join.
+#Off by default: the first quest offers the kit as an optional reward (reward tag codex/starter_kit).
+giveStarterKit = false

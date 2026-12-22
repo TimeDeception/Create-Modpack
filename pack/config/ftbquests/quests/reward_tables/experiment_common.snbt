@@ -1,0 +1,93 @@
+{
+	empty_weight: 0.0f
+	hide_tooltip: false
+	id: "351536DF130188D4"
+	loot_size: 1
+	rewards: [
+		{
+			id: "3EFD783488CD3C23"
+			type: "custom"
+			tags: ["codex/random_book/uncommon"]
+			weight: 10.0f
+		}
+		{
+			id: "094D837FC9415E15"
+			type: "custom"
+			tags: ["codex/skill_points/1"]
+			weight: 15.0f
+		}
+		{
+			id: "B1E3AA54C88A5C46"
+			type: "item"
+			item: {
+				count: 2
+				id: "numismatics:cog"
+			}
+			weight: 25.0f
+		}
+		{
+			id: "D808EC58584ED073"
+			type: "item"
+			item: {
+				count: 4
+				id: "create:brass_ingot"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "EA7D063E1E47E279"
+			type: "item"
+			item: {
+				count: 4
+				id: "minecraft:map"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "E9B902DC1B5F1B07"
+			type: "item"
+			item: {
+				count: 1
+				id: "artifacts:running_shoes"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "1C20E755B00CFB4F"
+			type: "item"
+			item: {
+				count: 1
+				id: "artifacts:lucky_scarf"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "725D6B6E7D1BE720"
+			type: "item"
+			item: {
+				count: 1
+				id: "artifacts:night_vision_goggles"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "E9A920A8C46DE59E"
+			type: "item"
+			item: {
+				count: 1
+				id: "artifacts:digging_claws"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "3F199EB482766BBE"
+			type: "item"
+			item: {
+				count: 1
+				id: "artifacts:flippers"
+			}
+			weight: 3.0f
+		}
+	]
+	use_title: false
+}
