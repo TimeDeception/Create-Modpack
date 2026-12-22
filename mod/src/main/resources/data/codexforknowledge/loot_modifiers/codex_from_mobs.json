@@ -1,0 +1,6 @@
+{
+  "type": "codexforknowledge:codex_loot",
+  "conditions": [],
+  "source": "mobs",
+  "chance": 0.01
+}

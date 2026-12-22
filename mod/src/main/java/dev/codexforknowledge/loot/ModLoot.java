@@ -15,9 +15,16 @@ public final class ModLoot {
     public static final Supplier<LootItemConditionType> WORLD_TIER =
             CONDITIONS.register("world_tier", () -> new LootItemConditionType(WorldTierCondition.CODEC));
 
+    public static final DeferredRegister<com.mojang.serialization.MapCodec<? extends net.neoforged.neoforge.common.loot.IGlobalLootModifier>> MODIFIERS =
+            DeferredRegister.create(net.neoforged.neoforge.registries.NeoForgeRegistries.Keys.GLOBAL_LOOT_MODIFIER_SERIALIZERS, CodexForKnowledge.MODID);
+
+    public static final Supplier<com.mojang.serialization.MapCodec<CodexLootModifier>> CODEX_LOOT =
+            MODIFIERS.register("codex_loot", () -> CodexLootModifier.CODEC);
+
     private ModLoot() {}
 
     public static void register(IEventBus modBus) {
         CONDITIONS.register(modBus);
+        MODIFIERS.register(modBus);
     }
 }

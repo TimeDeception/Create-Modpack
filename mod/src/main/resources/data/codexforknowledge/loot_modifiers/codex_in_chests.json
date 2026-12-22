@@ -1,0 +1,6 @@
+{
+  "type": "codexforknowledge:codex_loot",
+  "conditions": [],
+  "source": "chests",
+  "chance": 0.12
+}
