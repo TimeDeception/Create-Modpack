@@ -1,0 +1,210 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_new_age"
+	group: "57D1DA837E867B25"
+	id: "6F7F9A29A6717B8C"
+	images: [ ]
+	order_index: 12
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "39FDC8BD3A67E38F"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_new_age:redstone_magnet"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["701A98691241E3F8"]
+			tags: ["codex/mod/create_new_age"]
+			tasks: [
+				{
+					id: "6488402C9023A725"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_new_age:redstone_magnet"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "332D37F13CA06F09"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/create_new_age/clean_power"]
+				}
+				{
+					id: "4E7DC254EEF52B12"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "60EA57E31DBB7B93"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_new_age:generator_coil"
+			}
+			shape: "hexagon"
+			dependencies: ["39FDC8BD3A67E38F"]
+			tags: ["codex/mod/create_new_age"]
+			tasks: [
+				{
+					id: "077C3FE1D74C5C9F"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/create_new_age/clean_power"]
+				}
+				{
+					id: "0BDD04DCBB13FBFA"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_new_age:generator_coil"
+					}
+					count: 1
+				}
+				{
+					id: "7D41E956D541C2F3"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_new_age:carbon_brushes"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "093777677AB43B66"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "16501FB173E79B62"
+			x: 4.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "create_new_age:stirling_engine"
+			}
+			dependencies: ["60EA57E31DBB7B93"]
+			tags: ["codex/mod/create_new_age"]
+			tasks: [
+				{
+					id: "19887A066A241161"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_new_age:basic_solar_heating_plate"
+					}
+					count: 4
+				}
+				{
+					id: "50A71B7B38C204AB"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_new_age:stirling_engine"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "343BC523D5F0962C"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "7BBB4AD3115F8AD3"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "272FD8ADC277736A"
+			x: 4.0d
+			y: 0.875d
+			icon: {
+				count: 1
+				id: "create_new_age:basic_motor"
+			}
+			dependencies: ["60EA57E31DBB7B93"]
+			tags: ["codex/mod/create_new_age"]
+			tasks: [
+				{
+					id: "53FF04BD846BB7BD"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_new_age:basic_motor"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "687C0D3FB8882658"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "0A67424A07DBD88F"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_new_age:basic_energiser"
+			}
+			dependencies: ["272FD8ADC277736A"]
+			tags: ["codex/mod/create_new_age"]
+			tasks: [
+				{
+					id: "0AB8ED9E5CA6C1DA"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_new_age:basic_energiser"
+					}
+					count: 1
+				}
+				{
+					id: "0FC3DCA71D0E7F0D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_new_age:overcharged_iron"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "767CA2D4C1FB30E2"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "create_new_age:basic_solar_heating_plate"
+	}
+}

@@ -1,0 +1,74 @@
+# Chapter One · Submodule 1: Create + Integrated Dynamics, early storage (D3 default)
+# Integrated Dynamics is a Chapter Two mod: this submodule opens only its early-storage part.
+
+[chapter]
+key = "sub_integrated_dynamics"
+group = "chapter_one"
+title = "Integrated Dynamics: Early Storage Network"
+subtitle = "Create + Integrated Dynamics: one terminal for every chest."
+icon = "integratedterminals:part_terminal_storage"
+order = 10
+
+[[quests]]
+key = "menril"
+title = "Blue-Leaved Trees"
+description = [
+  "Menril trees have blue leaves and logs that bleed resin. Gather some logs.",
+  "",
+  "Integrated Dynamics belongs to Chapter Two, but its early storage opens now. Your reward is its guide book, and opening it teaches Menril Processing.",
+]
+icon = "integrateddynamics:menril_log"
+depends = ["create_core:kinetics"]
+tags = ["codex/mod/integrateddynamics"]
+tasks = [{ type = "item", item = "integrateddynamics:menril_log", count = 8 }]
+rewards = [{ type = "item", item = "integrateddynamics:on_the_dynamics_of_integration" }]
+
+[[quests]]
+key = "read_guide"
+title = "On the Dynamics of Integration"
+description = ["Open the guide book to learn Menril Processing: the squeezer, the drying basin and the wrench."]
+icon = "integrateddynamics:on_the_dynamics_of_integration"
+depends = ["menril"]
+tags = ["codex/mod/integrateddynamics"]
+tasks = [{ type = "custom", tags = ["codex/knows/codexforknowledge/integrateddynamics/menril"], title = "Know: Menril Processing" }]
+rewards = [{ type = "xp", amount = 50 }]
+
+[[quests]]
+key = "crystals"
+title = "Squeeze and Dry"
+description = [
+  "Squeeze menril logs into resin, then dry the resin in a drying basin to grow crystalized menril.",
+  "",
+  "Your reward is the Codex: Storage Network.",
+]
+icon = "integrateddynamics:crystalized_menril_chunk"
+depends = ["read_guide"]
+tags = ["codex/mod/integrateddynamics"]
+tasks = [
+  { type = "item", item = "integrateddynamics:squeezer" },
+  { type = "item", item = "integrateddynamics:drying_basin" },
+  { type = "item", item = "integrateddynamics:crystalized_menril_chunk", count = 16 },
+]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/integrateddynamics/storage_network"], title = "Codex: Storage Network" },
+  { type = "xp", amount = 100 },
+]
+
+[[quests]]
+key = "early_storage"
+title = "Every Chest at Once"
+description = [
+  "Read the Storage Network Codex. Then cable your chests together, put an item interface on each one, and add a storage terminal.",
+  "",
+  "One screen shows every item. Belts and funnels can feed it from your Create lines.",
+]
+icon = "integratedterminals:part_terminal_storage"
+depends = ["crystals"]
+tags = ["codex/mod/integrateddynamics"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/integrateddynamics/storage_network"], title = "Know: Storage Network" },
+  { type = "item", item = "integrateddynamics:cable", count = 8 },
+  { type = "item", item = "integratedtunnels:part_interface_item", count = 2 },
+  { type = "item", item = "integratedterminals:part_terminal_storage" },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]

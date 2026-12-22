@@ -8,6 +8,7 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
 import java.util.function.IntPredicate;
+import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -46,28 +47,77 @@ public final class LockRules {
             KnowledgeIndex index,
             List<Chapter> chapters,
             Set<ResourceLocation> taughtRecipes,
-            Set<Item> exemptItems) {
+            Set<Item> exemptItems,
+            Map<ResourceLocation, ResourceLocation> machineRecipes) {
 
         public static World build(Map<ResourceLocation, KnowledgeEntry> entries, Collection<Chapter> chapters,
-                                  Collection<RecipeHolder<?>> recipes) {
+                                  Collection<RecipeHolder<?>> recipes, HolderLookup.Provider registries) {
             KnowledgeIndex index = KnowledgeIndex.build(entries, recipes);
-            Set<ResourceLocation> taught = new HashSet<>();
+            Set<ResourceLocation> taught = new HashSet<>(materialRecipes(entries, recipes, registries));
             for (RecipeHolder<?> r : recipes) {
                 if (!index.entriesFor(r.id()).isEmpty()) taught.add(r.id());
             }
-            return new World(Map.copyOf(entries), index, List.copyOf(chapters), Set.copyOf(taught), Set.copyOf(LockRules.exemptItems(entries)));
+            return new World(Map.copyOf(entries), index, List.copyOf(chapters), Set.copyOf(taught), Set.copyOf(LockRules.exemptItems(entries)),
+                    Map.copyOf(LockRules.machineRecipes(entries, recipes, registries)));
         }
     }
 
     /** Per-player, per-query state. {@code hasChapterStage} is true when the player may use chapter N's mods anyway. */
     public record Player(Set<ResourceLocation> known, int currentChapter, IntPredicate hasChapterStage, boolean enabled) {}
 
-    /** Items exempt from chapter-wide locks: every entry's machines (own entry lock) and guide items (taught_by). */
+    /**
+     * Items exempt from chapter-wide locks: every entry's machines (own entry lock), materials (always open) and guide
+     * items (taught_by).
+     */
     public static Set<Item> exemptItems(Map<ResourceLocation, KnowledgeEntry> entries) {
         Set<Item> out = new HashSet<>();
         for (KnowledgeEntry entry : entries.values()) {
             entry.machines().forEach(id -> BuiltInRegistries.ITEM.getOptional(id).ifPresent(out::add));
+            entry.materials().forEach(id -> BuiltInRegistries.ITEM.getOptional(id).ifPresent(out::add));
             entry.taughtBy().forEach(t -> BuiltInRegistries.ITEM.getOptional(t.item()).ifPresent(out::add));
+        }
+        return out;
+    }
+
+    /** Recipes that make an entry's materials: exempt from chapter locks (materials are Common). */
+    public static Set<ResourceLocation> materialRecipes(Map<ResourceLocation, KnowledgeEntry> entries,
+                                                        Collection<RecipeHolder<?>> recipes, HolderLookup.Provider registries) {
+        Set<Item> materials = new HashSet<>();
+        entries.values().forEach(e -> e.materials().forEach(id -> BuiltInRegistries.ITEM.getOptional(id).ifPresent(materials::add)));
+        Set<ResourceLocation> out = new HashSet<>();
+        if (materials.isEmpty()) return out;
+        for (RecipeHolder<?> r : recipes) {
+            try {
+                var result = r.value().getResultItem(registries);
+                if (!result.isEmpty() && materials.contains(result.getItem())) out.add(r.id());
+            } catch (RuntimeException specialRecipe) {
+                // recipes that can't name a result without inputs never make a listed material
+            }
+        }
+        return out;
+    }
+
+    /**
+     * Recipes (of any type: mechanical crafting, sequenced assembly, ...) whose result is an entry's machine, mapped to
+     * that entry. Shown locked until it's learned: the machine itself can't be used before then anyway.
+     */
+    public static Map<ResourceLocation, ResourceLocation> machineRecipes(Map<ResourceLocation, KnowledgeEntry> entries,
+                                                                       Collection<RecipeHolder<?>> recipes, HolderLookup.Provider registries) {
+        Map<Item, ResourceLocation> machineEntry = new java.util.HashMap<>();
+        entries.forEach((id, e) -> {
+            if (!e.tier().knownByDefault()) {
+                e.machines().forEach(m -> BuiltInRegistries.ITEM.getOptional(m).ifPresent(item -> machineEntry.putIfAbsent(item, id)));
+            }
+        });
+        Map<ResourceLocation, ResourceLocation> out = new java.util.HashMap<>();
+        if (machineEntry.isEmpty()) return out;
+        for (RecipeHolder<?> r : recipes) {
+            try {
+                var result = r.value().getResultItem(registries);
+                if (!result.isEmpty() && machineEntry.containsKey(result.getItem())) out.put(r.id(), machineEntry.get(result.getItem()));
+            } catch (RuntimeException specialRecipe) {
+                // recipes that can't name a result without inputs never make a listed machine
+            }
         }
         return out;
     }
@@ -79,6 +129,10 @@ public final class LockRules {
             if (entry != null && !entry.tier().knownByDefault() && !player.known().contains(entryId)) {
                 return Optional.of(new EntryLock(entryId, entry));
             }
+        }
+        ResourceLocation machineOf = world.machineRecipes().get(recipeId);
+        if (machineOf != null && !player.known().contains(machineOf)) {
+            return Optional.of(new EntryLock(machineOf, world.entries().get(machineOf)));
         }
         if (world.taughtRecipes().contains(recipeId)) return Optional.empty(); // taught = governed by its entry only
         return chapterLock(recipeId.getNamespace(), world, player);

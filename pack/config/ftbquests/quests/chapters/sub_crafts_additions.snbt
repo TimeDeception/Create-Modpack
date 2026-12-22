@@ -1,0 +1,181 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_crafts_additions"
+	group: "57D1DA837E867B25"
+	id: "700848D021F47135"
+	images: [ ]
+	order_index: 11
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6076B8D7377918F1"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createaddition:rolling_mill"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["17EE14CAB7F6DC37"]
+			tags: ["codex/mod/createaddition"]
+			tasks: [
+				{
+					id: "3F3783497FC330FB"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:rolling_mill"
+					}
+					count: 1
+				}
+				{
+					id: "24829C407199DA49"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:copper_wire"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "3347474375AB1B6C"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/createaddition/electricity"]
+				}
+				{
+					id: "75242F95DED8DA17"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "76CE47830377F77B"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createaddition:alternator"
+			}
+			shape: "hexagon"
+			dependencies: ["6076B8D7377918F1"]
+			tags: ["codex/mod/createaddition"]
+			tasks: [
+				{
+					id: "6734151A3B52A0E1"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/createaddition/electricity"]
+				}
+				{
+					id: "74C3E9AAA3630034"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:alternator"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "79F6F2BFE0ED0573"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "1E9B733599E04137"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createaddition:modular_accumulator"
+			}
+			dependencies: ["76CE47830377F77B"]
+			tags: ["codex/mod/createaddition"]
+			tasks: [
+				{
+					id: "5E94AAFF6649A00C"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:connector"
+					}
+					count: 4
+				}
+				{
+					id: "03DBC0DF2BBD3DAC"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:copper_spool"
+					}
+					count: 1
+				}
+				{
+					id: "3A693FFF9E3960FB"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:modular_accumulator"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "1698C6D3469CED35"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "1C91D07DDF66989B"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "04791CB32B8FD06E"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createaddition:electric_motor"
+			}
+			dependencies: ["1E9B733599E04137"]
+			tags: ["codex/mod/createaddition"]
+			tasks: [
+				{
+					id: "670C4ADE5E315B01"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:electric_motor"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "6EE51A9B81CB879B"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "createaddition:alternator"
+	}
+}

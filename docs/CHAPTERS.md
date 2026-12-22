@@ -26,6 +26,30 @@ Libraries and quality-of-life or client mods (EMI, Jade, graves, minimap) are ne
 - **Current chapter:** set in the SERVER config, `config/codexforknowledge-server.toml` → `currentChapter` (default 1).
 - **Testing or admin bypass:** `/astages add <player> codex.chapter.2` lifts Chapter 2's locks for that player.
 
+## Chapter One progress
+
+| Part | Status |
+|---|---|
+| Getting Started (10 quests) | done: `quests/00_getting_started.toml` |
+| **Create Core** (13 quests, 5 knowledge entries) | done: `quests/10_create_core.toml`, `knowledge/create/*.json` |
+| Bonus: What's that Recipe?? (7 quests, 2 reward tables) | done: `quests/90_whats_that_recipe.toml` |
+| **Submodule 1: Storage Network** (Create + Integrated Dynamics, 5 quests) | done: entries `integrateddynamics/menril` (taught by the ID guide) and `storage_network`; menril materials open even though ID is chapter-locked |
+| **Submodule 2: First Electricity** (Create + Crafts & Additions, 5 quests) | done: entry `createaddition/electricity` (alternator, motor, accumulator, connectors, spools); opens after Crafting at Scale |
+| **Submodule 3: Clean Power** (Create + New Age, 6 quests) | done: `create_new_age/clean_power` (Uncommon: basic motors, generator coil, brushes, solar heating, Stirling engine, basic energiser) and `advanced_power` (Rare, locked until a later chapter: advanced/reinforced machines, reactor) |
+| **Submodule 6: The Mint** (Create + Numismatics, 5 quests) | done: coins are pressed with Create (CoinCraft); the Banking Guide teaches `numismatics/banking` (vendor, depositors, bank terminal, blaze banker, salepoint) |
+| **Submodule 7: Open a Shop** (Create + Marketplace, 2 quests) | done: `create_marketplace/shops` (Registration Book) |
+| **Submodules 4–5, 8–18** (Smart Storage, Pack for the Road, Enchanting Line, Gear Forging, Gear That Grows, Artifice, Farm Automation, Candy Shop, First Flight, Clockwork Implants, Fluids and Dyes, Create Builder, Out and About) | done: `quests/25`–`37`, one Uncommon entry each (Clockware also has a Rare masterwork entry). Apotheosis, Bonded and Enchantment Industry are taught by their own guides. Found artifacts always work; only crafting them needs the Codex |
+| **Mastery** (82 quests) | done: `quests/40_mastery.toml`. Ranks for 20 mods with B4 coin rewards plus skill points; **Eight Paths** (any 8 of 18 submodules) → **Foundations Laid** (goal: Chapter One complete) |
+
+All 18 submodules are written. In the quest book they're named **mod: what it covers**, e.g. "Integrated Dynamics: Early Storage Network" or "Stuff 'N Additions: Jetpacks, Drills & Drones". Rank quests moved out of the submodule chapters into Mastery.
+
+Create Core entries:
+- **Kinetics Basics** (Common): the gateway that submodule Codices require. Taught by the first Create quest.
+- **Brass Working** (Uncommon): brass casing, funnels, tunnels, smart chute and fluid pipe, speed controller, sequenced gearshift, stockpile switch, content observer, display link and board, elevator pulley, redstone link.
+- **Mechanical Crafting**, **Deployers** (deployer, mechanical arm, brass hand) and **Trains** (track, station, signal, observer, controls, schedule, railway casing): each Uncommon, each requires Brass Working.
+
+The Codex books come from quests: The Brass Age → Brass Working; reading it → Mechanical Crafting and Deployers; Precision → Trains. Mastery quests: Apprentice (25%: 1 cog, 1 skill point) and Journeyman (50%: 1 crown, 2 skill points).
+
 ## Chapter One: Create core + submodules
 
 Survival in 1.0 is **Chapter One** only. It is Create, plus **submodules** that introduce other mods through what they let you build *with* Create (decided 2026-12-21).

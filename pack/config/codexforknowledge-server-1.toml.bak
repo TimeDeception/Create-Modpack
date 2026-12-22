@@ -1,3 +1,11 @@
 #Hide and block recipes until the player has learned them from a Codex.
 #Turn off while building content to see every recipe.
 lockRecipes = true
+#The newest released chapter (1.0 = 1). Mods of later chapters are locked as a whole
+#(see data/*/codexforknowledge/chapter/*.json and docs/CHAPTERS.md).
+# Default: 1
+# Range: 1 ~ 5
+currentChapter = 1
+#Give each player the starter kits (data/*/codexforknowledge/starter_kit/*.json) on their first join.
+#Off by default: the first quest offers the kit as an optional reward (reward tag codex/starter_kit).
+giveStarterKit = false

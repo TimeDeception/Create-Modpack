@@ -1,0 +1,10 @@
+# Folders in the quest book's chapter list, in this order.
+[[groups]]
+key = "chapter_one"
+title = "Chapter One: Foundations"
+icon = "create:cogwheel"
+
+[[groups]]
+key = "bonus"
+title = "Bonus"
+icon = "minecraft:crafting_table"

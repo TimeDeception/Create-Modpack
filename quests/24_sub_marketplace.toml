@@ -1,0 +1,43 @@
+# Chapter One · Submodule 7: Create + Marketplace, open a shop (feeds companies, Milestone 11)
+
+[chapter]
+key = "sub_marketplace"
+group = "chapter_one"
+title = "Marketplace: Shops & Market Board"
+subtitle = "Create + Marketplace: put your shop on the server's market board."
+icon = "create_marketplace:registration_book"
+order = 14
+
+[[quests]]
+key = "shopfront"
+title = "A Shopfront"
+description = [
+  "Line up a few vendors and stock them. Several vendors together make a shop.",
+  "",
+  "Your reward is the Codex: Shops and the Market Board.",
+]
+icon = "numismatics:vendor"
+depends = ["sub_numismatics:vendor"]
+tags = ["codex/mod/create_marketplace"]
+tasks = [{ type = "item", item = "numismatics:vendor", count = 3 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_marketplace/shops"], title = "Codex: Shops and the Market Board" },
+  { type = "xp", amount = 100 },
+]
+
+[[quests]]
+key = "register"
+title = "On the Map"
+description = [
+  "Read the Shops Codex, then craft a Registration Book and register your shop.",
+  "",
+  "Every player can find it on the market board, and travel to it.",
+]
+icon = "create_marketplace:registration_book"
+depends = ["shopfront"]
+tags = ["codex/mod/create_marketplace"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/create_marketplace/shops"], title = "Know: Shops" },
+  { type = "item", item = "create_marketplace:registration_book" },
+]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "xp", amount = 150 }]

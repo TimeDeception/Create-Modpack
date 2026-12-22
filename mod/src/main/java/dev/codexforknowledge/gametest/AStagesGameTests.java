@@ -43,7 +43,7 @@ public final class AStagesGameTests {
     public static void guideItemsAreExemptFromChapterLocks(GameTestHelper helper) {
         var guide = new dev.codexforknowledge.knowledge.KnowledgeEntry("codexforknowledge", dev.codexforknowledge.knowledge.Tier.UNCOMMON,
                 java.util.Optional.empty(), java.util.List.of(), java.util.List.of(), java.util.List.of(net.minecraft.resources.ResourceLocation.withDefaultNamespace("loom")),
-                java.util.List.of(), java.util.List.of(new dev.codexforknowledge.knowledge.TaughtBy(CodexForKnowledge.id("codex"), java.util.Optional.empty())), 1);
+                java.util.List.of(), java.util.List.of(), java.util.List.of(new dev.codexforknowledge.knowledge.TaughtBy(CodexForKnowledge.id("codex"), java.util.Optional.empty())), 1);
         var exempt = AStagesCompat.exemptItems(java.util.Map.of(CodexForKnowledge.id("test/guide"), guide));
         helper.assertTrue(exempt.contains(dev.codexforknowledge.registry.ModItems.CODEX.get()), "guide item not exempt: " + exempt);
         helper.assertTrue(exempt.contains(net.minecraft.world.item.Items.LOOM), "machine not exempt: " + exempt);

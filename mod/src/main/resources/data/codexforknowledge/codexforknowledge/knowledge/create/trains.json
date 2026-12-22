@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "mod": "create",
+  "tier": "uncommon",
+  "title": "Trains",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/brass_working"
+  ],
+  "machines": [
+    "create:track",
+    "create:track_station",
+    "create:track_signal",
+    "create:track_observer",
+    "create:controls",
+    "create:schedule",
+    "create:railway_casing"
+  ],
+  "recipes": [
+    "create:crafting/kinetics/track_station",
+    "create:crafting/kinetics/track_signal",
+    "create:crafting/kinetics/track_observer",
+    "create:crafting/kinetics/track_observer_from_other_plates",
+    "create:crafting/kinetics/controls",
+    "create:crafting/kinetics/schedule"
+  ]
+}

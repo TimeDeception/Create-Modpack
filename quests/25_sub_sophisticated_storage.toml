@@ -1,0 +1,54 @@
+# Chapter One · Submodule 4: Create + Sophisticated Storage
+# Chests, barrels and tier upgrades are Common; upgrades and the storage controller need the Codex.
+
+[chapter]
+key = "sub_sophisticated_storage"
+group = "chapter_one"
+title = "Sophisticated Storage: Upgrades & Controller"
+subtitle = "Create + Sophisticated Storage: chests that sort, compact and feed your lines."
+icon = "sophisticatedstorage:controller"
+order = 15
+
+[[quests]]
+key = "barrels"
+title = "Better Barrels"
+description = [
+  "Sophisticated barrels and chests hold more, and grow with tier upgrades. Funnels and chutes work with them like any chest.",
+  "",
+  "Your reward is the Codex: Storage Upgrades.",
+]
+icon = "sophisticatedstorage:barrel"
+depends = ["create_core:kinetics"]
+tags = ["codex/mod/sophisticatedstorage"]
+tasks = [{ type = "item", item = "sophisticatedstorage:barrel", count = 4 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/sophisticatedstorage/upgrades"], title = "Codex: Storage Upgrades" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "compacting"
+title = "Squeeze It In"
+description = ["Read the Storage Upgrades Codex. A compacting upgrade turns nuggets into ingots and ingots into blocks as they arrive."]
+icon = "sophisticatedstorage:compacting_upgrade"
+depends = ["barrels"]
+tags = ["codex/mod/sophisticatedstorage"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/sophisticatedstorage/upgrades"], title = "Know: Storage Upgrades" },
+  { type = "item", item = "sophisticatedstorage:compacting_upgrade" },
+]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "controller"
+title = "One Wall of Storage"
+description = [
+  "A storage controller joins every connected chest and barrel into one inventory.",
+  "",
+  "Point a Create funnel at the controller and your whole wall fills itself.",
+]
+icon = "sophisticatedstorage:controller"
+depends = ["compacting"]
+tags = ["codex/mod/sophisticatedstorage"]
+tasks = [{ type = "item", item = "sophisticatedstorage:controller" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]

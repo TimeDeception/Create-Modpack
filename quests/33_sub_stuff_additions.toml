@@ -1,0 +1,62 @@
+# Chapter One · Submodule 14: Create + Stuff 'N Additions. Brass/copper/zinc tools are Common.
+
+[chapter]
+key = "sub_stuff_additions"
+group = "chapter_one"
+title = "Stuff 'N Additions: Jetpacks, Drills & Drones"
+subtitle = "Create + Stuff 'N Additions: jetpacks, drills and a drone of your own."
+icon = "create_sa:brass_jetpack_chestplate"
+order = 23
+
+[[quests]]
+key = "tank"
+title = "Fuel Up"
+description = [
+  "Everything here runs on pressure. A fueling tank holds it.",
+  "",
+  "Your reward is the Codex: First Flight.",
+]
+icon = "create_sa:small_fueling_tank"
+depends = ["create_core:power"]
+tags = ["codex/mod/create_sa"]
+tasks = [{ type = "item", item = "create_sa:small_fueling_tank" }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_sa/first_flight"], title = "Codex: First Flight" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "jetpack"
+title = "Lift Off"
+description = ["Read the First Flight Codex, then build an andesite jetpack on a mechanical crafter. Fill it and jump."]
+icon = "create_sa:andesite_jetpack_chestplate"
+depends = ["tank", "create_core:crafters"]
+tags = ["codex/mod/create_sa"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/create_sa/first_flight"], title = "Know: First Flight" },
+  { type = "item", item = "create_sa:andesite_jetpack_chestplate" },
+]
+rewards = [{ type = "xp", amount = 150 }]
+
+[[quests]]
+key = "drill"
+title = "Hand Drill"
+description = ["A portable drill digs fast and runs on the same pressure as your jetpack."]
+icon = "create_sa:portable_drill"
+depends = ["tank"]
+tags = ["codex/mod/create_sa"]
+tasks = [{ type = "item", item = "create_sa:portable_drill" }]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "drone"
+title = "A Helping Drone"
+description = ["A brass drone and its controller: a small flying helper for carrying things."]
+icon = "create_sa:brass_drone_item"
+depends = ["jetpack"]
+tags = ["codex/mod/create_sa"]
+tasks = [
+  { type = "item", item = "create_sa:brass_drone_item" },
+  { type = "item", item = "create_sa:drone_controller" },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 200 }]

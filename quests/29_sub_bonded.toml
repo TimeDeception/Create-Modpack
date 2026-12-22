@@ -1,0 +1,52 @@
+# Chapter One · Submodule 10: Create + Bonded (guide: the Bonded Field Guide)
+
+[chapter]
+key = "sub_bonded"
+group = "chapter_one"
+title = "Bonded: Tools That Level Up"
+subtitle = "Create + Bonded: tools that level up the more you use them."
+icon = "bonded:tool_bench"
+order = 19
+
+[[quests]]
+key = "field_guide"
+title = "A Bond With Your Tools"
+description = [
+  "Use one tool long enough and it learns your hand. Wear in an iron pickaxe.",
+  "",
+  "Your reward is the Bonded Field Guide. Opening it teaches Gear That Grows.",
+]
+icon = "bonded:tempered_gold_ingot"
+depends = ["getting_started:iron_tools"]
+tags = ["codex/mod/bonded"]
+tasks = [{ type = "item", item = "minecraft:iron_pickaxe" }]
+rewards = [
+  { type = "item", item = "patchouli:guide_book", components = { "patchouli:book" = "bonded:field_guide" } },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "tool_bench"
+title = "The Tool Bench"
+description = ["Open the field guide, then build a tool bench: where bonded tools gain their upgrades."]
+icon = "bonded:tool_bench"
+depends = ["field_guide"]
+tags = ["codex/mod/bonded"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/bonded/bonded_gear"], title = "Know: Gear That Grows" },
+  { type = "item", item = "bonded:tool_bench" },
+]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "tempered"
+title = "Tempered Gold"
+description = ["Tempered gold is gold made tough enough for real work. A repair bench mends bonded gear without losing its levels."]
+icon = "bonded:tempered_gold_ingot"
+depends = ["tool_bench"]
+tags = ["codex/mod/bonded"]
+tasks = [
+  { type = "item", item = "bonded:tempered_gold_ingot", count = 4 },
+  { type = "item", item = "bonded:repair_bench" },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]

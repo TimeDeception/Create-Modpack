@@ -1,3 +1,635 @@
 {
+	chapter.027EDA8542D9396A.chapter_subtitle: ["Create + Aeronautics \\& Offroad: wheels, wings, and the world past the hill."]
+	chapter.027EDA8542D9396A.title: "Aeronautics \\& Offroad: Vehicles \\& Exploring"
+	chapter.032F202816A43B89.chapter_subtitle: ["Rotation, pressure, heat and brass."]
+	chapter.032F202816A43B89.title: "Create Core"
+	chapter.0336BEBE817916D8.chapter_subtitle: ["Create + Marketplace: put your shop on the server's market board."]
+	chapter.0336BEBE817916D8.title: "Marketplace: Shops \\& Market Board"
+	chapter.0520A9269E43E8B9.chapter_subtitle: ["Create + Bonded: tools that level up the more you use them."]
+	chapter.0520A9269E43E8B9.title: "Bonded: Tools That Level Up"
+	chapter.10646931E0C445F4.chapter_subtitle: ["Create + Stuff 'N Additions: jetpacks, drills and a drone of your own."]
+	chapter.10646931E0C445F4.title: "Stuff 'N Additions: Jetpacks, Drills \\& Drones"
+	chapter.10FA67D28E00EB08.chapter_subtitle: ["Create + Sophisticated Backpacks: a workshop you can wear."]
+	chapter.10FA67D28E00EB08.title: "Sophisticated Backpacks: Backpack Upgrades"
+	chapter.2F614EDA46C11EF0.chapter_subtitle: ["Create + Dragons Plus: dye by the bucket, fluids that go anywhere."]
+	chapter.2F614EDA46C11EF0.title: "Dragons Plus: Fluid Tanks \\& Bulk Dye"
+	chapter.31A5B80DC5839C38.chapter_subtitle: ["Create + Confectionery: chocolate rivers and sweets with a kick."]
+	chapter.31A5B80DC5839C38.title: "Confectionery: Chocolate \\& Candy Lines"
+	chapter.45FB6B76270A0CE8.chapter_subtitle: ["Create + Enchantment Industry: liquid experience, printed books, blazes that enchant."]
+	chapter.45FB6B76270A0CE8.title: "Enchantment Industry: Liquid XP \\& Auto-Enchanting"
+	chapter.46E74F124B0EF413.chapter_subtitle: ["Create + Deco, Encased, Connected, Copycats: factories worth looking at."]
+	chapter.46E74F124B0EF413.title: "Create Builder: Deco, Copycats \\& Connected Machines"
+	chapter.4742D446E80FA73A.chapter_subtitle: ["Bonus: hand in materials for a chance at something new."]
 	chapter.4742D446E80FA73A.title: "What's that Recipe??"
+	chapter.4839702077D81131.chapter_subtitle: ["Create + Apotheosis: affixes, gems and gear worth the world tier."]
+	chapter.4839702077D81131.title: "Apotheosis: Affixes, Gems \\& Reforging"
+	chapter.4D1AED2AB4322D87.chapter_subtitle: ["Create + Artifacts: find curious relics, then learn to make your own."]
+	chapter.4D1AED2AB4322D87.title: "Artifacts: Finding \\& Crafting Artifacts"
+	chapter.58044738D06D802B.chapter_subtitle: ["Create + Sophisticated Storage: chests that sort, compact and feed your lines."]
+	chapter.58044738D06D802B.title: "Sophisticated Storage: Upgrades \\& Controller"
+	chapter.66FB478112426BDE.chapter_subtitle: ["Gear up, look around, build something that helps."]
+	chapter.66FB478112426BDE.title: "Getting Started"
+	chapter.676F773E93C4CFD0.chapter_subtitle: ["Create + Clockware: brass and springs, fitted to you."]
+	chapter.676F773E93C4CFD0.title: "Clockware: Clockwork Implants"
+	chapter.6A08A5CCAE05B91E.chapter_subtitle: ["Create + Integrated Dynamics: one terminal for every chest."]
+	chapter.6A08A5CCAE05B91E.title: "Integrated Dynamics: Early Storage Network"
+	chapter.6C559293CE445DAD.chapter_subtitle: ["Create + Numismatics: press your own coins, open an account."]
+	chapter.6C559293CE445DAD.title: "Numismatics: Minting \\& Banking"
+	chapter.6F7F9A29A6717B8C.chapter_subtitle: ["Create + New Age: magnets, sunlight and slow-burning engines."]
+	chapter.6F7F9A29A6717B8C.title: "New Age: Generators \\& Solar Heat"
+	chapter.700848D021F47135.chapter_subtitle: ["Create + Crafts \\& Additions: rotation into power, and back again."]
+	chapter.700848D021F47135.title: "Crafts \\& Additions: First Electricity"
+	chapter.7A57FFC0A12B3E4B.chapter_subtitle: ["Create + Slice \\& Dice: fields that water, harvest and prepare themselves."]
+	chapter.7A57FFC0A12B3E4B.title: "Slice \\& Dice: Automated Farming"
+	chapter.7A7027A4C037BA73.chapter_subtitle: ["How far you've come in each mod. 80% is Master (complete); the last 20% is challenges."]
+	chapter.7A7027A4C037BA73.title: "Mastery"
+	chapter_group.57D1DA837E867B25.title: "Chapter One: Foundations"
+	chapter_group.729122D736C67D2F.title: "Bonus"
+	quest.0020E4E2A0C1C469.quest_desc: ["Reach 20% New Age mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.0020E4E2A0C1C469.title: "New Age: Apprentice"
+	quest.01061A5AA919B64A.quest_desc: ["A fragile fluid tank keeps its contents when you break it: fluids you can carry."]
+	quest.01061A5AA919B64A.title: "Handle With Care"
+	quest.02CC4A00FFC761AF.quest_desc: ["Every submodule ends with a final quest. Finish the last quest of any eight: mix and match to suit your style."]
+	quest.02CC4A00FFC761AF.quest_subtitle: "Finish any 8 of the 18 submodules"
+	quest.02CC4A00FFC761AF.title: "Eight Paths"
+	quest.04518488975B4E96.quest_desc: ["Hand in 32 Iron Ingots for a common roll."]
+	quest.04518488975B4E96.title: "Iron Experiment"
+	quest.04791CB32B8FD06E.quest_desc: ["An electric motor turns stored power back into rotation: machines that run while the water wheel rests."]
+	quest.04791CB32B8FD06E.title: "And Back Again"
+	quest.0621B1A564253D57.quest_desc: ["Every machine starts with a pickaxe. Mine some stone."]
+	quest.0621B1A564253D57.title: "Stone Age"
+	quest.067B8446B282AFD7.quest_desc: ["Reach 20% Aeronautics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.067B8446B282AFD7.title: "Aeronautics: Apprentice"
+	quest.08B38867B21F7C69.quest_desc: ["Reach 80% Aeronautics mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.08B38867B21F7C69.title: "Aeronautics: Master"
+	quest.0967FD77A67A6D97.quest_desc: ["Reach 80% Slice \\& Dice mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.0967FD77A67A6D97.title: "Slice \\& Dice: Master"
+	quest.0A22170056B7790A.quest_desc: ["Read the Trains Codex, then build a train station. The world just got smaller."]
+	quest.0A22170056B7790A.title: "All Aboard"
+	quest.0A328649639DA33D.quest_desc: ["Candy canes, pressed hard enough, make surprisingly good tools. Sell the rest at your vendor."]
+	quest.0A328649639DA33D.title: "Sweet Steel"
+	quest.0A5107F2C1087D7A.quest_desc: ["Create Core and eight submodules: your foundations are laid. A solarpunk town runs on what you've built.", "", "Chapter Two opens with the next update."]
+	quest.0A5107F2C1087D7A.quest_subtitle: "Chapter One complete"
+	quest.0A5107F2C1087D7A.title: "Foundations Laid"
+	quest.0A67424A07DBD88F.quest_desc: ["A basic energiser overcharges metals. Overcharged iron is the start of better wiring."]
+	quest.0A67424A07DBD88F.title: "Charge It"
+	quest.0A96BB574037AB98.quest_desc: ["Read the Fluid Logistics Codex. A fluid hatch lets you pour buckets straight into tanks and machines."]
+	quest.0A96BB574037AB98.title: "Fluid Hatch"
+	quest.0D5FF8DA7558AF34.quest_desc: ["Reach 20% Apotheosis mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.0D5FF8DA7558AF34.title: "Apotheosis: Apprentice"
+	quest.0D6FF1410347A90B.quest_desc: ["Reach 60% Dragons Plus mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.0D6FF1410347A90B.title: "Dragons Plus: Expert"
+	quest.0DE6CCC289A8B640.quest_desc: ["Reach 20% Create Builder mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.0DE6CCC289A8B640.title: "Create Builder: Apprentice"
+	quest.0E59D6360FDC338A.quest_desc: ["Reach 20% Offroad mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.0E59D6360FDC338A.title: "Offroad: Apprentice"
+	quest.0E6D62D55269E151.quest_desc: ["Read the Shops Codex, then craft a Registration Book and register your shop.", "", "Every player can find it on the market board, and travel to it."]
+	quest.0E6D62D55269E151.title: "On the Map"
+	quest.0ED5529A10D48A6A.quest_desc: ["Artifacts hide in dungeon and ruin chests, and inside mimics. Find one and wear it.", "", "Your reward is the Codex: Artifice."]
+	quest.0ED5529A10D48A6A.title: "Curious Relics"
+	quest.109F388BB88127EB.quest_desc: ["Copper and zinc, mixed with heat, make brass. Brass machines can sort, count and think.", "", "Your reward is the Codex: Brass Working. Read it to unlock brass casings, funnels, tunnels, smart chutes and more."]
+	quest.109F388BB88127EB.title: "The Brass Age"
+	quest.10FA476CABB0A5FA.quest_desc: ["Hand in 16 Brass Ingots for an uncommon roll."]
+	quest.10FA476CABB0A5FA.title: "Brass Experiment"
+	quest.11422A9A9F811B1B.quest_desc: ["A factory can be beautiful. Build with Create Deco: catwalks, lamps, sheet metal.", "", "Your reward is the Codex: Create Builder."]
+	quest.11422A9A9F811B1B.title: "Make It Yours"
+	quest.11BB8D597C9E76CA.quest_desc: ["Find a village, a shipwreck and some trail ruins. Mark them in your atlas."]
+	quest.11BB8D597C9E76CA.title: "Landmarks"
+	quest.125EC6D66A73EEDA.quest_desc: ["Hand in 16 Gold Ingots for an uncommon roll."]
+	quest.125EC6D66A73EEDA.title: "Gold Experiment"
+	quest.13BF7E9B4A3BA99F.quest_desc: ["Read the Backpack Upgrades Codex, then make an upgrade base: the blank every backpack upgrade starts from."]
+	quest.13BF7E9B4A3BA99F.title: "Room for Upgrades"
+	quest.13E57CF67E6F96B8.quest_desc: ["Drive (or walk) through five kinds of land."]
+	quest.13E57CF67E6F96B8.title: "Road Trip"
+	quest.14911AACF3E9B44C.quest_desc: ["Hand in 2 Precision Mechanisms for an uncommon roll."]
+	quest.14911AACF3E9B44C.title: "Precision Experiment"
+	quest.154AFE3FC9EB456A.quest_desc: ["Reach 20% Crafts \\& Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.154AFE3FC9EB456A.title: "Crafts \\& Additions: Apprentice"
+	quest.16501FB173E79B62.quest_desc: ["Solar heating plates warm in the sun. A Stirling engine turns that heat into rotation.", "", "Quiet, clean, all day long."]
+	quest.16501FB173E79B62.title: "Sunlight to Motion"
+	quest.16750ADF485F54E0.quest_desc: ["Read the Artifice Codex. Now artifacts can be crafted. Start with running shoes: speed for every errand."]
+	quest.16750ADF485F54E0.title: "Made, Not Found"
+	quest.16A27A3B8FD4EB2E.quest_desc: ["Reach 20% Numismatics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.16A27A3B8FD4EB2E.title: "Numismatics: Apprentice"
+	quest.174615DD2FD55211.quest_desc: ["A printer copies enchanted books and written books, paid for in liquid experience."]
+	quest.174615DD2FD55211.title: "Print Run"
+	quest.17DC8352595C824B.quest_desc: ["Refine any implant. Masterwork implants need deeper knowledge, found in a later chapter."]
+	quest.17DC8352595C824B.title: "Refined"
+	quest.17DC96A230A98F23.quest_desc: ["Reach 60% Sophisticated Backpacks mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.17DC96A230A98F23.title: "Sophisticated Backpacks: Expert"
+	quest.17E055BFBFC8CE3F.quest_desc: ["Walk 2,000 blocks. Somewhere along the way you'll want something faster.", "", "Your reward is the Codex: Wheels and Drills."]
+	quest.17E055BFBFC8CE3F.title: "Wanderer"
+	quest.17EE14CAB7F6DC37.quest_desc: ["Mechanical crafters chain together to build recipes too big for a crafting table."]
+	quest.17EE14CAB7F6DC37.title: "Crafting at Scale"
+	quest.1819FE2603F20F21.quest_desc: ["Bring in a harvest by hand, one last time. Grow and gather wheat.", "", "Your reward is the Codex: Farm Automation."]
+	quest.1819FE2603F20F21.title: "A Good Harvest"
+	quest.185166D767F8F84A.quest_desc: ["Reach 80% New Age mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.185166D767F8F84A.title: "New Age: Master"
+	quest.19466851006D23A0.quest_desc: ["Reach 80% Create Builder mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.19466851006D23A0.title: "Create Builder: Master"
+	quest.19ECF5DD398588D8.quest_desc: ["Reach 60% New Age mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.19ECF5DD398588D8.title: "New Age: Expert"
+	quest.1AB0C9568B47071E.quest_desc: ["Find a village. Villagers will trade in coins and post commissions later on.", "", "Mark it with a banner and right-click the banner with your Atlas to save a waypoint."]
+	quest.1AB0C9568B47071E.title: "Neighbours"
+	quest.1B0C86C4B7820C95.quest_desc: ["Reach 40% Confectionery mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.1B0C86C4B7820C95.title: "Confectionery: Journeyman"
+	quest.1BF926EF038A20E1.quest_desc: ["Your mechanical press can mint money:", "- a zinc ingot pressed becomes a Bevel", "- 4 copper sheets make a Spur", "- 4 brass sheets make a Cog", "", "Your reward is the Banking Guide. Opening it teaches Banking."]
+	quest.1BF926EF038A20E1.title: "Pressing Coins"
+	quest.1CC792707617F1E6.quest_desc: ["Reach 60% Slice \\& Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.1CC792707617F1E6.title: "Slice \\& Dice: Expert"
+	quest.1E1CA63A5D0754FF.quest_desc: ["Reach 20% Dragons Plus mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.1E1CA63A5D0754FF.title: "Dragons Plus: Apprentice"
+	quest.1E9B733599E04137.quest_desc: ["Carry power with spools of wire between connectors, and store it in a modular accumulator for the night."]
+	quest.1E9B733599E04137.title: "A Small Grid"
+	quest.1F55DD39376D2878.quest_desc: ["A vendor sells or buys a stack for a price you set. Put it by a road and fill it from your factory.", "", "This leads to the Shops submodule."]
+	quest.1F55DD39376D2878.title: "Open for Trade"
+	quest.20924206C46FB37E.quest_desc: ["A pickup upgrade fills your pack as you walk, and a feeding upgrade keeps you fed. Long trips just got easier."]
+	quest.20924206C46FB37E.title: "Field Kit"
+	quest.219B27309D18BA2B.quest_desc: ["Squeeze menril logs into resin, then dry the resin in a drying basin to grow crystalized menril.", "", "Your reward is the Codex: Storage Network."]
+	quest.219B27309D18BA2B.title: "Squeeze and Dry"
+	quest.231B12699AE3AB4F.quest_desc: ["A deployer uses items like a player would. It's the heart of sequenced assembly."]
+	quest.231B12699AE3AB4F.title: "Hands of Brass"
+	quest.2401AD4EEE009604.quest_desc: ["Read the Storage Network Codex. Then cable your chests together, put an item interface on each one, and add a storage terminal.", "", "One screen shows every item. Belts and funnels can feed it from your Create lines."]
+	quest.2401AD4EEE009604.title: "Every Chest at Once"
+	quest.245251C657FEA188.quest_desc: ["Read the Flight Codex. A propeller bearing with sails, plus an envelope full of hot air, and your contraption flies."]
+	quest.245251C657FEA188.title: "Take to the Skies"
+	quest.254E7A0ED4C89C35.quest_desc: ["Clean power first. A water wheel in a flowing stream turns all day long."]
+	quest.254E7A0ED4C89C35.title: "Power from Nature"
+	quest.25B4FD2ACC8E5805.quest_desc: ["Reach 80% Stuff 'N Additions mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.25B4FD2ACC8E5805.title: "Stuff 'N Additions: Master"
+	quest.2726CD92B0C968E7.quest_desc: ["Reach 80% Numismatics mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.2726CD92B0C968E7.title: "Numismatics: Master"
+	quest.272FD8ADC277736A.quest_desc: ["A basic motor runs machines from stored energy: no water wheel needed."]
+	quest.272FD8ADC277736A.title: "Power Back to Rotation"
+	quest.2787B418D00582AA.quest_desc: ["A slicer holds a knife and does kitchen-board work for you. Put one on a belt line and food prepares itself."]
+	quest.2787B418D00582AA.title: "The Slicer"
+	quest.27A625025C710E22.quest_desc: ["A simple reforging table rerolls an item's affixes. A Create crushing wheel helps turn spare gems into dust."]
+	quest.27A625025C710E22.title: "Reforge"
+	quest.2803A90ADE65F968.quest_desc: ["Build a furnace and smelt iron. Iron is the start of everything Create will make."]
+	quest.2803A90ADE65F968.title: "Acquire Hardware"
+	quest.287D6B9F342C8EBB.quest_desc: ["A portable drill digs fast and runs on the same pressure as your jetpack."]
+	quest.287D6B9F342C8EBB.title: "Hand Drill"
+	quest.292B0591D9035B30.quest_desc: ["Use one tool long enough and it learns your hand. Wear in an iron pickaxe.", "", "Your reward is the Bonded Field Guide. Opening it teaches Gear That Grows."]
+	quest.292B0591D9035B30.title: "A Bond With Your Tools"
+	quest.29F3953DE81300E9.quest_desc: ["Reach 40% Stuff 'N Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.29F3953DE81300E9.title: "Stuff 'N Additions: Journeyman"
+	quest.2D35EF34C506CE5D.quest_desc: ["Reach 40% New Age mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.2D35EF34C506CE5D.title: "New Age: Journeyman"
+	quest.2DC84069B6579A2E.quest_desc: ["Tempered gold is gold made tough enough for real work. A repair bench mends bonded gear without losing its levels."]
+	quest.2DC84069B6579A2E.title: "Tempered Gold"
+	quest.2DDD0CA47941AEC7.quest_desc: ["Reach 60% Create Builder mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.2DDD0CA47941AEC7.title: "Create Builder: Expert"
+	quest.30FBAE950BF7C7B1.quest_desc: ["Line up a few vendors and stock them. Several vendors together make a shop.", "", "Your reward is the Codex: Shops and the Market Board."]
+	quest.30FBAE950BF7C7B1.title: "A Shopfront"
+	quest.314E56B28A29D1F3.quest_desc: ["Reach 20% Bonded mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.314E56B28A29D1F3.title: "Bonded: Apprentice"
+	quest.3174DB0DB55ED7F8.quest_desc: ["Reach 80% Bonded mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.3174DB0DB55ED7F8.title: "Bonded: Master"
+	quest.36BBCB1F85A59B57.quest_desc: ["Reach 40% Enchantment Industry mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.36BBCB1F85A59B57.title: "Enchantment Industry: Journeyman"
+	quest.36CFA7522E72A033.quest_desc: ["Some mixes need heat. Catch a blaze in an empty blaze burner and put it under your basin."]
+	quest.36CFA7522E72A033.title: "Fire in the Basin"
+	quest.36D01A27C48A54DE.quest_desc: ["Implants need parts finer than any cog: precision mechanisms.", "", "Your reward is the Codex: Clockwork Implants."]
+	quest.36D01A27C48A54DE.title: "Fine Mechanisms"
+	quest.38753535DC263540.quest_desc: ["Claim a starter kit if you want one: the Field Notes, an Atlas and 16 empty maps.", "", "The Field Notes explain how the Atlas, Codex knowledge and locked recipes work. Skip it if you know your way around."]
+	quest.38753535DC263540.quest_subtitle: "Optional"
+	quest.38753535DC263540.title: "A Fresh Start"
+	quest.389C75FB2D029213.quest_desc: ["Reach 20% Stuff 'N Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.389C75FB2D029213.title: "Stuff 'N Additions: Apprentice"
+	quest.38B269B3C0B468E8.quest_desc: ["Read the Wheels and Drills Codex. Wheel mounts and tires turn any contraption into a vehicle."]
+	quest.38B269B3C0B468E8.title: "Four Wheels"
+	quest.38B4C4A7B05B4A82.quest_desc: ["Reach 40% Bonded mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.38B4C4A7B05B4A82.title: "Bonded: Journeyman"
+	quest.38FC2A5215724A2C.quest_desc: ["A brass drone and its controller: a small flying helper for carrying things."]
+	quest.38FC2A5215724A2C.title: "A Helping Drone"
+	quest.39FDC8BD3A67E38F.quest_desc: ["Redstone magnets are the heart of every generator. Make a few.", "", "Your reward is the Codex: Clean Power."]
+	quest.39FDC8BD3A67E38F.title: "Magnetism"
+	quest.3A3BA1FC610DE7A7.quest_desc: ["Read the First Flight Codex, then build an andesite jetpack on a mechanical crafter. Fill it and jump."]
+	quest.3A3BA1FC610DE7A7.title: "Lift Off"
+	quest.3A9DFA1EB8CE5B12.quest_desc: ["Reach 60% Clockware mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.3A9DFA1EB8CE5B12.title: "Clockware: Expert"
+	quest.3B736A435649D060.quest_desc: ["Reach 20% Sophisticated Storage mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.3B736A435649D060.title: "Sophisticated Storage: Apprentice"
+	quest.3BD65687C9D04DCC.quest_desc: ["Reach 60% Marketplace mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.3BD65687C9D04DCC.title: "Marketplace: Expert"
+	quest.3BEA6AEF0047E4D8.quest_desc: ["Build a prototype clockwork heart and fit it. Refined versions follow from the same Codex."]
+	quest.3BEA6AEF0047E4D8.title: "First Fitting"
+	quest.3C0AB913CB8936B8.quest_desc: ["Reach 40% Clockware mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.3C0AB913CB8936B8.title: "Clockware: Journeyman"
+	quest.3C57D9EB649C2A98.quest_desc: ["A storage controller joins every connected chest and barrel into one inventory.", "", "Point a Create funnel at the controller and your whole wall fills itself."]
+	quest.3C57D9EB649C2A98.title: "One Wall of Storage"
+	quest.3C7CB9FE828569E7.quest_desc: ["Hand in 32 Copper Ingots for a common roll."]
+	quest.3C7CB9FE828569E7.title: "Copper Experiment"
+	quest.3C976BF2F4A0B6AB.quest_desc: ["Reach 80% Artifacts mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.3C976BF2F4A0B6AB.title: "Artifacts: Master"
+	quest.3FDEAD9316F3C3DD.quest_desc: ["Reach 60% Aeronautics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.3FDEAD9316F3C3DD.title: "Aeronautics: Expert"
+	quest.40786F07ED080BBC.quest_desc: ["Sophisticated barrels and chests hold more, and grow with tier upgrades. Funnels and chutes work with them like any chest.", "", "Your reward is the Codex: Storage Upgrades."]
+	quest.40786F07ED080BBC.title: "Better Barrels"
+	quest.41885A592746D827.quest_desc: ["Reach 60% Enchantment Industry mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.41885A592746D827.title: "Enchantment Industry: Expert"
+	quest.41CCB87256E7DD56.quest_desc: ["Reach 60% Crafts \\& Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.41CCB87256E7DD56.title: "Crafts \\& Additions: Expert"
+	quest.42D1264D1485B36A.quest_desc: ["Reach 80% Sophisticated Backpacks mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.42D1264D1485B36A.title: "Sophisticated Backpacks: Master"
+	quest.42E616EFC4ADC738.quest_desc: ["A leather backpack carries a chest's worth of things, and can ride along on a contraption.", "", "Your reward is the Codex: Backpack Upgrades."]
+	quest.42E616EFC4ADC738.title: "A Backpack"
+	quest.431B6BD7D02D3178.quest_desc: ["Reach 60% Integrated Dynamics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.431B6BD7D02D3178.title: "Integrated Dynamics: Expert"
+	quest.43D3847DA72EBF40.quest_desc: ["Reach 60% Create mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.43D3847DA72EBF40.title: "Create: Expert"
+	quest.457BC024F1403EF8.quest_desc: ["Reach 20% Sophisticated Backpacks mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.457BC024F1403EF8.title: "Sophisticated Backpacks: Apprentice"
+	quest.470446EB14EE30B9.quest_desc: ["Reach 40% Sophisticated Backpacks mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.470446EB14EE30B9.title: "Sophisticated Backpacks: Journeyman"
+	quest.4707CAFC1118A474.quest_desc: ["Reach 80% Offroad mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.4707CAFC1118A474.title: "Offroad: Master"
+	quest.486D44779DB85F42.quest_desc: ["Menril trees have blue leaves and logs that bleed resin. Gather some logs.", "", "Integrated Dynamics belongs to Chapter Two, but its early storage opens now. Your reward is its guide book, and opening it teaches Menril Processing."]
+	quest.486D44779DB85F42.title: "Blue-Leaved Trees"
+	quest.490F6E692A602632.quest_desc: ["Reach 60% Artifacts mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.490F6E692A602632.title: "Artifacts: Expert"
+	quest.498609551FCB5C72.quest_desc: ["Reach 60% Numismatics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.498609551FCB5C72.title: "Numismatics: Expert"
+	quest.49C053FFCBFA001C.quest_desc: ["Reach 60% Offroad mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.49C053FFCBFA001C.title: "Offroad: Expert"
+	quest.49EE8AED0EBF6B12.quest_desc: ["Hand in 16 Andesite Alloy for a common roll."]
+	quest.49EE8AED0EBF6B12.title: "Andesite Experiment"
+	quest.4B90C441AFCE49FC.quest_desc: ["Reach 80% Create mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.4B90C441AFCE49FC.title: "Create: Master"
+	quest.4C529AFF36BDCC53.quest_desc: ["Monsters grow with the world tier, and their gear does too. Bring back something with an affix: a coloured name means it rolled extra power.", "", "Your reward is the Apotheosis Chronicle. Opening it teaches Gear Forging."]
+	quest.4C529AFF36BDCC53.title: "Stronger Out There"
+	quest.4CD7AD91B776610A.quest_desc: ["A gem cutting table upgrades gems, and a Sigil of Socketing adds a socket to your gear. Gems go in sockets."]
+	quest.4CD7AD91B776610A.title: "Cut and Socketed"
+	quest.4D4A47E63B327F5E.quest_desc: ["Reach 40% Aeronautics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.4D4A47E63B327F5E.title: "Aeronautics: Journeyman"
+	quest.4E357EF3214BACE1.quest_desc: ["Go see the world: a forest, a mountain and the sea.", "", "Keep your Atlas in its slot or your hotbar: it draws the map as you travel, as long as it has empty maps inside."]
+	quest.4E357EF3214BACE1.title: "New Horizons"
+	quest.4EEC559E6E9CBBD1.quest_desc: ["Reach 80% Confectionery mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.4EEC559E6E9CBBD1.title: "Confectionery: Master"
+	quest.512C7AA86E9A0A08.quest_desc: ["A kinetic battery stores rotation and lets it out later. Sunset no longer stops the line."]
+	quest.512C7AA86E9A0A08.title: "Wind It Up"
+	quest.516057D82881AC15.quest_desc: ["Reach 40% Integrated Dynamics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.516057D82881AC15.title: "Integrated Dynamics: Journeyman"
+	quest.51FFABC7A831F103.quest_desc: ["Reach 40% Dragons Plus mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.51FFABC7A831F103.title: "Dragons Plus: Journeyman"
+	quest.52524E617D331BE4.quest_desc: ["A mechanical press flattens ingots into sheets, and later packs items into blocks."]
+	quest.52524E617D331BE4.title: "Under Pressure"
+	quest.52D9809E9FA0F93D.quest_desc: ["Reach 40% Artifacts mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.52D9809E9FA0F93D.title: "Artifacts: Journeyman"
+	quest.52FB957B2F5FF1BD.quest_desc: ["Everything here runs on pressure. A fueling tank holds it.", "", "Your reward is the Codex: First Flight."]
+	quest.52FB957B2F5FF1BD.title: "Fuel Up"
+	quest.535717E25380D16C.quest_desc: ["Mix iron nuggets and andesite into Andesite Alloy: the first step into Create.", "", "This opens the Create Core chapter."]
+	quest.535717E25380D16C.title: "The First Turn"
+	quest.541AA7BB58F036E0.quest_desc: ["Reach 40% Crafts \\& Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.541AA7BB58F036E0.title: "Crafts \\& Additions: Journeyman"
+	quest.54A89F24A2BCCE8D.quest_desc: ["Read the Candy Shop Codex. Soothing hot chocolate warms more than your hands: treats here come with effects."]
+	quest.54A89F24A2BCCE8D.title: "Something Soothing"
+	quest.553BE71572A88E98.quest_desc: ["Reach 20% Artifacts mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.553BE71572A88E98.title: "Artifacts: Apprentice"
+	quest.569B74126A93E5BF.quest_desc: ["An iron pickaxe opens the ores you'll need for brass and beyond."]
+	quest.569B74126A93E5BF.title: "Isn't It Iron Pick"
+	quest.56F1793F85EF2EDD.quest_desc: ["Reach 60% Sophisticated Storage mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.56F1793F85EF2EDD.title: "Sophisticated Storage: Expert"
+	quest.5768360C6CA3ACC8.quest_desc: ["See the world from above: mountains, jungle, the open ocean, a beach and a river."]
+	quest.5768360C6CA3ACC8.title: "Far Horizons"
+	quest.57D1C74EDD2FBC1D.quest_desc: ["Stop and build something that helps: a shelter with a bed.", "", "Sleeping sets your spawn point. If you fall, your things wait in a grave where you died."]
+	quest.57D1C74EDD2FBC1D.title: "A Place to Rest"
+	quest.583AF6FED9F1601D.quest_desc: ["Reach 80% Integrated Dynamics mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.583AF6FED9F1601D.title: "Integrated Dynamics: Master"
+	quest.59FC83A0582C7A1C.quest_desc: ["Upgrade a blaze burner into a blaze enchanter. Feed it experience and a template, and it enchants whatever passes by."]
+	quest.59FC83A0582C7A1C.title: "A Blaze That Enchants"
+	quest.5AB373095A448BBC.quest_desc: ["Reach 80% Sophisticated Storage mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.5AB373095A448BBC.title: "Sophisticated Storage: Master"
+	quest.5AE9BAE4D5F8847C.quest_desc: ["Reach 20% Clockware mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.5AE9BAE4D5F8847C.title: "Clockware: Apprentice"
+	quest.5AEE33F9D9F6ABD8.quest_desc: ["Open the Banking Guide to learn about vendors, depositors and bank terminals."]
+	quest.5AEE33F9D9F6ABD8.title: "Banking"
+	quest.5BBD19AF3DAF4738.quest_desc: ["Reach 40% Slice \\& Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.5BBD19AF3DAF4738.title: "Slice \\& Dice: Journeyman"
+	quest.5BD27832D83AE524.quest_desc: ["Copycat blocks take the look of any block you give them. Hide machinery in plain sight."]
+	quest.5BD27832D83AE524.title: "Copycats"
+	quest.5C1A4240BF6C1554.quest_desc: ["Read the Storage Upgrades Codex. A compacting upgrade turns nuggets into ingots and ingots into blocks as they arrive."]
+	quest.5C1A4240BF6C1554.title: "Squeeze It In"
+	quest.5D613FC589F7F52F.quest_desc: ["Reach 20% Confectionery mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.5D613FC589F7F52F.title: "Confectionery: Apprentice"
+	quest.5DF25977C9C4FFAA.quest_desc: ["Reach 40% Marketplace mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.5DF25977C9C4FFAA.title: "Marketplace: Journeyman"
+	quest.5FE0ED6425D22D78.quest_desc: ["Read the Clockwork Implants Codex, then build a ripperdoc table: where implants are fitted."]
+	quest.5FE0ED6425D22D78.title: "The Ripperdoc Table"
+	quest.6076B8D7377918F1.quest_desc: ["A rolling mill turns ingots into rods and plates into wire: the raw stuff of electricity.", "", "Your reward is the Codex: First Electricity."]
+	quest.6076B8D7377918F1.title: "Rods and Wires"
+	quest.60980C150BE33927.quest_desc: ["Reach 20% Enchantment Industry mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.60980C150BE33927.title: "Enchantment Industry: Apprentice"
+	quest.60EA57E31DBB7B93.quest_desc: ["Read the Clean Power Codex. Magnets spun past a generator coil, touched by carbon brushes, make energy."]
+	quest.60EA57E31DBB7B93.title: "Spinning Magnets"
+	quest.60F02105A4947ECF.quest_desc: ["Reach 40% Create Builder mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.60F02105A4947ECF.title: "Create Builder: Journeyman"
+	quest.611B36C123AEF819.quest_desc: ["Reach 80% Dragons Plus mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.611B36C123AEF819.title: "Dragons Plus: Master"
+	quest.618319CA75954BAA.quest_desc: ["Reach 60% Stuff 'N Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.618319CA75954BAA.title: "Stuff 'N Additions: Expert"
+	quest.62A7FE9CBF81B96D.quest_desc: ["Open the field guide, then build a tool bench: where bonded tools gain their upgrades."]
+	quest.62A7FE9CBF81B96D.title: "The Tool Bench"
+	quest.62BC5222EF1052CE.quest_desc: ["Read the Brass Working Codex.", "", "In return you get two more Codices: Mechanical Crafting and Deployers."]
+	quest.62BC5222EF1052CE.title: "Brass Working"
+	quest.6412BB2FE29C9FE6.quest_desc: ["Open the Chronicle, then build a salvaging table: unwanted affix gear becomes materials for the gear you keep."]
+	quest.6412BB2FE29C9FE6.title: "Nothing Wasted"
+	quest.6668C7DB7B71C21D.quest_desc: ["Reach 80% Crafts \\& Additions mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.6668C7DB7B71C21D.title: "Crafts \\& Additions: Master"
+	quest.671BF18F0AB9584D.quest_desc: ["A mixer over a basin combines ingredients. Andesite alloy by the stack, and soon brass."]
+	quest.671BF18F0AB9584D.title: "Mix It Up"
+	quest.68D8089861FB2D57.quest_desc: ["Reach 40% Create mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.68D8089861FB2D57.title: "Create: Journeyman"
+	quest.69583D8A6ECDC78C.quest_desc: ["Read the Create Builder Codex. An item silo stacks under a vault for bulk storage on the cheap."]
+	quest.69583D8A6ECDC78C.title: "Item Silo"
+	quest.6BFD17B2062928DC.quest_desc: ["Reach 40% Sophisticated Storage mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.6BFD17B2062928DC.title: "Sophisticated Storage: Journeyman"
+	quest.6C42F2C0BD8739B9.quest_desc: ["Reach 40% Offroad mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.6C42F2C0BD8739B9.title: "Offroad: Journeyman"
+	quest.6CAE6C0F6A486D75.quest_desc: ["Open the handbook, then build a mechanical grindstone. It strips enchantments and pours out liquid experience."]
+	quest.6CAE6C0F6A486D75.title: "Grind It Out"
+	quest.6CEA02F8B2C266DE.quest_desc: ["Hand in spare materials and the workshop tries something new with them.", "", "Each experiment rolls one reward: a skill point, a piece of gear with an ability, a Codex you haven't read, or a useful item. Rarer materials roll better. Every experiment can be repeated."]
+	quest.6CEA02F8B2C266DE.quest_subtitle: "Bonus chapter"
+	quest.6CEA02F8B2C266DE.title: "What's that Recipe??"
+	quest.6F835CC4C5D673D9.quest_desc: ["Reach 40% Numismatics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.6F835CC4C5D673D9.title: "Numismatics: Journeyman"
+	quest.701A98691241E3F8.quest_desc: ["Everything in Create turns. Shafts carry rotation and cogwheels pass it on.", "", "Make one of each and you'll learn Kinetics Basics, the knowledge every Create add-on builds on."]
+	quest.701A98691241E3F8.title: "Kinetics Basics"
+	quest.708A3CCF3589F32B.quest_desc: ["Experience can be bottled, piped and stored like any fluid. It starts with experience nuggets.", "", "Your reward is Blaze's Enchanting Handbook. Opening it teaches the Enchanting Line."]
+	quest.708A3CCF3589F32B.title: "Liquid Experience"
+	quest.71957A01B0A7C948.quest_desc: ["Reach 60% Confectionery mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.71957A01B0A7C948.title: "Confectionery: Expert"
+	quest.734B9F15A81DFAD4.quest_desc: ["Mix cocoa, sugar and milk in a basin to make liquid chocolate, then fill and set it into bars.", "", "Your reward is the Codex: The Candy Shop."]
+	quest.734B9F15A81DFAD4.title: "Melted Chocolate"
+	quest.73969FD2504B4BD6.quest_desc: ["Mix dye into water and you get dye by the bucket, ready to colour whole belts of wool.", "", "Your reward is the Codex: Fluid Logistics."]
+	quest.73969FD2504B4BD6.title: "Dye by the Bucket"
+	quest.73BCA6F07D918F48.quest_desc: ["Reach 80% Clockware mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.73BCA6F07D918F48.title: "Clockware: Master"
+	quest.7453CB79FB35DE80.quest_desc: ["Read the Farm Automation Codex. A sprinkler fed by a pipe waters (or fertilises) the crops around it."]
+	quest.7453CB79FB35DE80.title: "Rain on Demand"
+	quest.74B162149F3B9A41.quest_desc: ["Build a precision mechanism on a sequenced assembly line.", "", "Your reward is the Codex: Trains."]
+	quest.74B162149F3B9A41.title: "Precision"
+	quest.7534B57937A755CF.quest_desc: ["Wear a piece of iron armor. Mobs grow stronger as the world tier rises, so you'll need to grow too.", "", "With armor on, it's safer to go exploring."]
+	quest.7534B57937A755CF.title: "Suit Up"
+	quest.754A20D8A6840B1C.quest_desc: ["Reach 60% Bonded mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.754A20D8A6840B1C.title: "Bonded: Expert"
+	quest.75D1019AA0954B2D.quest_desc: ["A bank terminal holds your money safely. A card pays from your account at any vendor or depositor."]
+	quest.75D1019AA0954B2D.title: "An Account of Your Own"
+	quest.761128A5FC328A97.quest_desc: ["Reach 80% Apotheosis mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.761128A5FC328A97.title: "Apotheosis: Master"
+	quest.767F89CE985FD220.quest_desc: ["Reach 20% Create mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.767F89CE985FD220.title: "Create: Apprentice"
+	quest.76A8F413ABF34A46.quest_desc: ["Reach 80% Marketplace mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.76A8F413ABF34A46.title: "Marketplace: Master"
+	quest.76CE47830377F77B.quest_desc: ["Read the First Electricity Codex, then build an alternator on a mechanical crafter. Rotation in, energy out."]
+	quest.76CE47830377F77B.title: "Spin to Spark"
+	quest.7831060C10D754C5.quest_desc: ["Make a stone pickaxe. Better tools, faster work."]
+	quest.7831060C10D754C5.title: "Getting an Upgrade"
+	quest.7B0EA0EDD105786D.quest_desc: ["Open the guide book to learn Menril Processing: the squeezer, the drying basin and the wrench."]
+	quest.7B0EA0EDD105786D.title: "On the Dynamics of Integration"
+	quest.7B55884160F00D47.quest_desc: ["Reach 20% Slice \\& Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.7B55884160F00D47.title: "Slice \\& Dice: Apprentice"
+	quest.7C3280512AE4A81F.quest_desc: ["Reach 20% Marketplace mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.7C3280512AE4A81F.title: "Marketplace: Apprentice"
+	quest.7CB04ACB6F3637DB.quest_desc: ["Reach 20% Integrated Dynamics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.7CB04ACB6F3637DB.title: "Integrated Dynamics: Apprentice"
+	quest.7CF70950988566D9.quest_desc: ["Reach 60% Apotheosis mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.7CF70950988566D9.title: "Apotheosis: Expert"
+	quest.7F15C35933B7F40D.quest_desc: ["Reach 80% Enchantment Industry mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.7F15C35933B7F40D.title: "Enchantment Industry: Master"
+	quest.7F52832EF5182FFB.quest_desc: ["Reach 40% Apotheosis mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.7F52832EF5182FFB.title: "Apotheosis: Journeyman"
+	reward.0046D986F2B7CCCC.title: "Codex: Trains"
+	reward.028937E15247D0BD.title: "Codex: Artifice"
+	reward.033160F9AF94ABE3.title: "1 skill point"
+	reward.0366C734C07F64A9.title: "Codex: Brass Working"
+	reward.03D31962D7EE288D.title: "2 skill points"
+	reward.0602F21DA69D4A63.title: "Field Notes, Atlas and 16 empty maps"
+	reward.0650D791FBBB67A7.title: "3 skill points"
+	reward.06BB44AAB21204ED.title: "Codex: Farm Automation"
+	reward.073B4698DE49E453.title: "Learn: Kinetics Basics"
+	reward.07F4631C284BAAC5.title: "2 skill points"
+	reward.08DC031B4068829C.title: "1 skill point"
+	reward.09033DCBC2F7D459.title: "3 skill points"
+	reward.0916B95298FCC508.title: "1 skill point"
+	reward.0921ACC7CAD032E4.title: "3 skill points"
+	reward.094D837FC9415E15.title: "1 skill point"
+	reward.0DC88D4EE4B4EA4D.title: "1 skill point"
+	reward.1093DD9A39EBDC3C.title: "1 skill point"
+	reward.10E499F0C76AE408.title: "1 skill point"
+	reward.110D99BBD5214305.title: "2 skill points"
+	reward.124CDC6E57B23013.title: "1 skill point"
+	reward.14E6DF84114A8D75.title: "2 skill points"
+	reward.14E858CE5227F942.title: "3 skill points"
+	reward.158C360962509681.title: "2 skill points"
+	reward.18C10E6E6A4F7D44.title: "3 skill points"
+	reward.195C3DD722BE6F7B.title: "1 skill point"
+	reward.1AFE6D0549239394.title: "1 skill point"
+	reward.1BF4D04437974F01.title: "1 skill point"
+	reward.1CBF9C4450991002.title: "1 skill point"
+	reward.1CE1752A56B4620F.title: "1 skill point"
+	reward.1D88E14FA5FAFA92.title: "1 skill point"
+	reward.1DAFE82CA5B06034.title: "3 skill points"
+	reward.1DC5A6D3592EA1D5.title: "1 skill point"
+	reward.214CDB30459FC6EA.title: "2 skill points"
+	reward.23E7212EED19F62D.title: "3 skill points"
+	reward.2432935546F64AD7.title: "1 skill point"
+	reward.2566081BE022363B.title: "3 skill points"
+	reward.270D77789D16B17E.title: "1 skill point"
+	reward.275FBF6544CC7B70.title: "2 skill points"
+	reward.2771AC1F31977D2C.title: "1 skill point"
+	reward.282C2A3AAEF33A51.title: "Codex: Backpack Upgrades"
+	reward.2A7CF8034AB177CF.title: "2 skill points"
+	reward.2B7518024B88C310.title: "3 skill points"
+	reward.2B9BCD766F73AEAA.title: "3 skill points"
+	reward.2E4E218E551ADB24.title: "Codex: First Flight"
+	reward.3072CC7DFCD7DD44.title: "1 skill point"
+	reward.30C24478183B34AE.title: "2 skill points"
+	reward.30CEB9EE6CECE2C4.title: "3 skill points"
+	reward.330CBF8F09AAA471.title: "3 skill points"
+	reward.332D37F13CA06F09.title: "Codex: Clean Power"
+	reward.332E17DF7174C163.title: "Codex: Clockwork Implants"
+	reward.3347474375AB1B6C.title: "Codex: First Electricity"
+	reward.34F56605731A0E86.title: "Codex: Fluid Logistics"
+	reward.39A2E6FAAB63F189.title: "3 skill points"
+	reward.3A500CF70C39B02F.title: "1 skill point"
+	reward.3BFF0357BCB0D864.title: "2 skill points"
+	reward.3D5F01D2D7C294F6.title: "2 skill points"
+	reward.3D6BB7A9312DE933.title: "1 skill point"
+	reward.3DE4E12695DB9233.title: "1 skill point"
+	reward.3EFD783488CD3C23.title: "A Codex you don't know yet"
+	reward.3F0F96DCE49D99E2.title: "Codex: Shops and the Market Board"
+	reward.4060A2F925C75CE8.title: "2 skill points"
+	reward.40AD099BE09D73B1.title: "2 skill points"
+	reward.449A74D629C53587.title: "1 skill point"
+	reward.44ABA2D475229AEB.title: "1 skill point"
+	reward.45CF714D7C576813.title: "Codex: The Candy Shop"
+	reward.487B326819EE2E9F.title: "2 skill points"
+	reward.48A11176D09EA002.title: "3 skill points"
+	reward.48D5B82CE25B6337.title: "1 skill point"
+	reward.4A3F316422441F8C.title: "Codex: Deployers"
+	reward.4C73EAB07E937360.title: "3 skill points"
+	reward.4DA68614411F6338.title: "1 skill point"
+	reward.50643792F98E44E5.title: "1 skill point"
+	reward.50CFBB2D3A59F94D.title: "2 skill points"
+	reward.5140A15E982A4D37.title: "1 skill point"
+	reward.5194A0B7DAF9693C.title: "1 skill point"
+	reward.51A2012E6F41ECBB.title: "2 skill points"
+	reward.5308F4ED3570E846.title: "Codex: Create Builder"
+	reward.55260FA135299353.title: "3 skill points"
+	reward.565B226632024BAB.title: "Codex: Storage Upgrades"
+	reward.57920AF5A91AB8B9.title: "3 skill points"
+	reward.5B256A4F63E01267.title: "Codex: Wheels and Drills"
+	reward.5D196D6DFE957C58.title: "Codex: Mechanical Crafting"
+	reward.5DE9873FA047AAF5.title: "1 skill point"
+	reward.5E818BFABCCAF7B6.title: "1 skill point"
+	reward.5E98B70118BF97AD.title: "2 skill points"
+	reward.5FE07277659493D6.title: "1 skill point"
+	reward.61883703BD254251.title: "3 skill points"
+	reward.630D7380DD3DC73B.title: "A Codex you don't know yet"
+	reward.6826B9742BB02C1E.title: "3 skill points"
+	reward.6872D4419096790A.title: "Codex: Flight"
+	reward.698EE8489333A67B.title: "1 skill point"
+	reward.6A9D21948269D28B.title: "2 skill points"
+	reward.6AC082091A120B05.title: "1 skill point"
+	reward.6B151C18B267B1F2.title: "2 skill points"
+	reward.6E45DB4CAEF1948A.title: "1 skill point"
+	reward.6FD4ED8DB68F412B.title: "2 skill points"
+	reward.7079A65D68D0C4C6.title: "2 skill points"
+	reward.709EE973A126C7F8.title: "1 skill point"
+	reward.7585747679E2662D.title: "1 skill point"
+	reward.75F49E886565A5B9.title: "1 skill point"
+	reward.7A9160165B4F433A.title: "2 skill points"
+	reward.7B06BC460709887E.title: "1 skill point"
+	reward.7B39436FDEA86081.title: "1 skill point"
+	reward.7B3AE6170DA9E970.title: "3 skill points"
+	reward.7BEB48A89E68B90E.title: "1 skill point"
+	reward.7F06BFF528B1D2B5.title: "Codex: Storage Network"
+	reward.7F2CFDBEC7EF844F.title: "A random Rare Codex"
+	reward.7FBF3A4245C14C5E.title: "3 skill points"
+	reward_table.351536DF130188D4.title: "Common experiment"
+	reward_table.3AF26BAF01E32FA0.title: "Uncommon experiment"
+	task.0083D6DB5EA7B191.title: "80% Marketplace mastery"
+	task.0305E515A7FF0742.title: "60% Aeronautics mastery"
+	task.03F6BE1CB9BD5463.title: "Know: Wheels and Drills"
+	task.05F69BAFE5D384F6.title: "60% Slice \\& Dice mastery"
+	task.063A0DD4163C66B9.title: "The deep ocean"
+	task.077C3FE1D74C5C9F.title: "Know: Clean Power"
+	task.088E216B79372694.title: "40% Aeronautics mastery"
+	task.0A134D8700B7F21E.title: "A forest"
+	task.0A3F2AE83BE87549.title: "20% Offroad mastery"
+	task.0B7C202E4E45B19F.title: "80% Create Builder mastery"
+	task.0C7D6F600AD44A94.title: "Know: Gear That Grows"
+	task.0C8934E3DA9C52DA.title: "Know: The Candy Shop"
+	task.0D12995389700E68.title: "60% Dragons Plus mastery"
+	task.0D1D8F0AC36981D0.title: "A jungle"
+	task.0DB6230B178F1A11.title: "Know: Farm Automation"
+	task.0F0560926F6DB3CC.title: "Know: Trains"
+	task.0FB9CF6402C99997.title: "20% Crafts \\& Additions mastery"
+	task.0FF1255483976077.title: "60% New Age mastery"
+	task.1076E3262A805A44.title: "20% Apotheosis mastery"
+	task.11C40F1DB5CA1161.title: "Know: Gear Forging"
+	task.11DC49CB949B6DF6.title: "60% Integrated Dynamics mastery"
+	task.1396F1F4482E80C4.title: "40% New Age mastery"
+	task.14948692AD60697D.title: "20% Marketplace mastery"
+	task.14FBE603AA01728E.title: "60% Bonded mastery"
+	task.1582E5EA6279BDE1.title: "20% Bonded mastery"
+	task.16519C15B01D3DFF.title: "A forest"
+	task.1767B2C65B8010ED.title: "40% Clockware mastery"
+	task.181F5D3C88752067.title: "The badlands"
+	task.1956B4816F185C43.title: "Mountains"
+	task.1A62E5343BC15249.title: "Know: Backpack Upgrades"
+	task.1BC55237134BC4CA.title: "40% Create mastery"
+	task.1C81FEA186C8FBC3.title: "20% New Age mastery"
+	task.1E1FDC7FFE703795.title: "A mountain"
+	task.1F6C067CD9EF78CA.title: "40% Crafts \\& Additions mastery"
+	task.1F99CA9F008801A0.title: "60% Confectionery mastery"
+	task.2038A1D57268A2CC.title: "20% Clockware mastery"
+	task.212D4655948039A8.title: "A beach"
+	task.2151A90908D618E5.title: "80% Confectionery mastery"
+	task.22F1569642848683.title: "80% Numismatics mastery"
+	task.254273DA5A2EEC84.title: "20% Artifacts mastery"
+	task.254AFB8BA7E1B6E9.title: "Know: Menril Processing"
+	task.261293CFC5B36F1F.title: "60% Marketplace mastery"
+	task.269320A089258F65.title: "Know: First Flight"
+	task.28A8861BC840CF6C.title: "60% Clockware mastery"
+	task.2901392B3A1CC872.title: "40% Bonded mastery"
+	task.29E358491DA2DE06.title: "40% Marketplace mastery"
+	task.2A51A8869EE5BE06.title: "Know: Banking"
+	task.2C0D60A51E2354BC.title: "60% Numismatics mastery"
+	task.2D702043EA92973D.title: "20% Confectionery mastery"
+	task.2E6D64651F4E75E9.title: "60% Enchantment Industry mastery"
+	task.2FA28D570BFB077C.title: "40% Slice \\& Dice mastery"
+	task.2FC12D2E08ED2297.title: "A shipwreck"
+	task.309E12E81328B2ED.title: "80% Apotheosis mastery"
+	task.30A638292348C2E8.title: "Know: Create Builder"
+	task.31BFBEE0DBC662FD.title: "40% Sophisticated Backpacks mastery"
+	task.32A614430C0D3643.title: "60% Stuff 'N Additions mastery"
+	task.35576AE3C7EC2A1E.title: "20% Stuff 'N Additions mastery"
+	task.356168E4D0E4086A.title: "40% Artifacts mastery"
+	task.35ED4B4B5F3686AC.title: "80% Bonded mastery"
+	task.3636167D87DC4696.title: "40% Sophisticated Storage mastery"
+	task.37716CD2416CB9CC.title: "20% Create Builder mastery"
+	task.3824506D7670CD21.title: "Find any artifact"
+	task.3BC8B9E7C8352C2F.title: "40% Dragons Plus mastery"
+	task.3E49D92741EA0E8C.title: "40% Numismatics mastery"
+	task.3EEEF6F6E9ED7FD6.title: "20% Slice \\& Dice mastery"
+	task.4396994387E28A55.title: "40% Create Builder mastery"
+	task.441C1FE950B363B5.title: "Know: Storage Upgrades"
+	task.446F3F91B9865AC2.title: "80% Create mastery"
+	task.46967D4D05B8A99A.title: "Know: Storage Network"
+	task.46A05F779F9C27E0.title: "80% Sophisticated Backpacks mastery"
+	task.479B19E91E618BF4.title: "Know: Flight"
+	task.47C6A800803F9CE3.title: "20% Integrated Dynamics mastery"
+	task.4864E23B11D86EAA.title: "60% Artifacts mastery"
+	task.4A2056F7B09C1EE5.title: "20% Enchantment Industry mastery"
+	task.4C1BD1A67DB0DE59.title: "Know: Shops"
+	task.4CD90DA39CF1658C.title: "Know: Artifice"
+	task.4CFB9B8C5E5A66C5.title: "Know: Brass Working"
+	task.4D028A3357613D41.title: "80% Offroad mastery"
+	task.4D58C084CF63E804.title: "Trail ruins"
+	task.4D5A0DE0A776289B.title: "80% Artifacts mastery"
+	task.4DB75490C219AC38.title: "80% Clockware mastery"
+	task.4F3154EDC027D6AF.title: "Got it"
+	task.4F3F8C73002C80C8.title: "40% Integrated Dynamics mastery"
+	task.51219C9938DEF2BE.title: "The sea"
+	task.5168F3586F3C92DB.title: "80% Slice \\& Dice mastery"
+	task.519E2B87F0DF654C.title: "80% New Age mastery"
+	task.51A470EDD312C820.title: "80% Integrated Dynamics mastery"
+	task.525FB5E1C32DA9AE.title: "A village"
+	task.538D32B956DCDF34.title: "60% Apotheosis mastery"
+	task.54C90745A4ED2DF2.title: "Know: The Enchanting Line"
+	task.558A6EDF2D1DC684.title: "A taiga"
+	task.563713890F2B0B69.title: "60% Offroad mastery"
+	task.577E38A2DF9789EA.title: "80% Aeronautics mastery"
+	task.588B9ACCD8B788AF.title: "A savanna"
+	task.5AA3D1E36BA4697F.title: "60% Sophisticated Backpacks mastery"
+	task.5BB3BE882709B072.title: "40% Stuff 'N Additions mastery"
+	task.5C9BEAA5B51686FD.title: "Know: Clockwork Implants"
+	task.5D63BF863994E173.title: "40% Enchantment Industry mastery"
+	task.5FC7A8F17AC78763.title: "Walk 2,000 blocks"
+	task.6094E99F52067F48.title: "80% Stuff 'N Additions mastery"
+	task.609C6AB7636D9279.title: "80% Dragons Plus mastery"
+	task.60A6CEA2318E2A7E.title: "40% Apotheosis mastery"
+	task.61572DE92AF78BFF.title: "Any village"
+	task.61B80027BB0BA454.title: "40% Offroad mastery"
+	task.625814CCF273F8F4.title: "Claim it (or don't)"
+	task.6330A26EABBC0B51.title: "20% Create mastery"
+	task.64435D91664A8BFE.title: "80% Enchantment Industry mastery"
+	task.64760A6118E3D5DA.title: "20% Dragons Plus mastery"
+	task.66194D626D365581.title: "A desert"
+	task.6678F15B1DD9CDE0.title: "40% Confectionery mastery"
+	task.6734151A3B52A0E1.title: "Know: First Electricity"
+	task.68DF83B343CF5B4B.title: "20% Aeronautics mastery"
+	task.6BFB62B3D5E732AA.title: "60% Create mastery"
+	task.6E8156D94EEF467F.title: "20% Sophisticated Backpacks mastery"
+	task.6F2662F9D9B3B8C4.title: "60% Create Builder mastery"
+	task.7039FCB281FA2437.title: "20% Numismatics mastery"
+	task.708742C0326B111D.title: "20% Sophisticated Storage mastery"
+	task.708907E9E37C4F5D.title: "80% Sophisticated Storage mastery"
+	task.7096F15A071A49AA.title: "60% Sophisticated Storage mastery"
+	task.777A5B2F8B190997.title: "Know: Fluid Logistics"
+	task.778D2FBBD65243CF.title: "A river"
+	task.78B6313EDC279F62.title: "60% Crafts \\& Additions mastery"
+	task.7C0340A570844067.title: "80% Crafts \\& Additions mastery"
 }

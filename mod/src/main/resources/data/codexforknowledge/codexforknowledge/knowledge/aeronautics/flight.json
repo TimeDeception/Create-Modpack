@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aeronautics"
+    }
+  ],
+  "mod": "aeronautics",
+  "tier": "uncommon",
+  "title": "Flight",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "aeronautics:propeller_bearing",
+    "aeronautics:gyroscopic_propeller_bearing",
+    "aeronautics:smart_propeller",
+    "aeronautics:adjustable_burner",
+    "aeronautics:steam_vent"
+  ],
+  "recipes": [
+    "aeronautics:propeller_bearing",
+    "aeronautics:gyroscopic_propeller_bearing",
+    "aeronautics:smart_propeller",
+    "aeronautics:adjustable_burner",
+    "aeronautics:steam_vent"
+  ]
+}

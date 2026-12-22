@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "mod": "create",
+  "tier": "uncommon",
+  "title": "Brass Working",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "create:brass_casing",
+    "create:brass_funnel",
+    "create:brass_tunnel",
+    "create:smart_chute",
+    "create:smart_fluid_pipe",
+    "create:rotation_speed_controller",
+    "create:sequenced_gearshift",
+    "create:stockpile_switch",
+    "create:content_observer",
+    "create:display_link",
+    "create:display_board",
+    "create:elevator_pulley",
+    "create:redstone_link"
+  ],
+  "recipes": [
+    "create:crafting/logistics/brass_funnel",
+    "create:crafting/logistics/brass_tunnel",
+    "create:crafting/kinetics/smart_chute",
+    "create:crafting/kinetics/smart_fluid_pipe",
+    "create:crafting/kinetics/rotation_speed_controller",
+    "create:crafting/kinetics/sequenced_gearshift",
+    "create:crafting/logistics/stockpile_switch",
+    "create:crafting/logistics/content_observer",
+    "create:crafting/logistics/display_link",
+    "create:crafting/kinetics/display_board",
+    "create:crafting/kinetics/elevator_pulley",
+    "create:crafting/logistics/redstone_link"
+  ]
+}

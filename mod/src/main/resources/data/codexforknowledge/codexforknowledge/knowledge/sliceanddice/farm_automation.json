@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "sliceanddice"
+    }
+  ],
+  "mod": "sliceanddice",
+  "tier": "uncommon",
+  "title": "Farm Automation",
+  "mastery": 2,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "sliceanddice:slicer",
+    "sliceanddice:sprinkler"
+  ],
+  "recipes": [
+    "sliceanddice:slicer",
+    "sliceanddice:sprinkler"
+  ]
+}

@@ -1,0 +1,122 @@
+# Bonus chapter · What's that Recipe?? (design input, 2026-12-21)
+# Hand in materials, get a chance at something new: a skill point, an ability (gear), a Codex or an item.
+# Classes join the tables in Milestone 7. Adopts the chapter created in the editor (its id is kept).
+
+[chapter]
+key = "whats_that_recipe"
+group = "bonus"
+id = "4742D446E80FA73A"
+title = "What's that Recipe??"
+subtitle = "Bonus: hand in materials for a chance at something new."
+icon = "minecraft:crafting_table"
+order = 99
+
+[[reward_tables]]
+key = "experiment_common"
+title = "Common experiment"
+rewards = [
+  { weight = 10, type = "custom", tags = ["codex/random_book/uncommon"], title = "A Codex you don't know yet" },
+  { weight = 15, type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" },
+  { weight = 25, type = "item", item = "numismatics:cog", count = 2 },
+  { weight = 20, type = "item", item = "create:brass_ingot", count = 4 },
+  { weight = 15, type = "item", item = "minecraft:map", count = 4 },
+  { weight = 3, type = "item", item = "artifacts:running_shoes" },
+  { weight = 3, type = "item", item = "artifacts:lucky_scarf" },
+  { weight = 3, type = "item", item = "artifacts:night_vision_goggles" },
+  { weight = 3, type = "item", item = "artifacts:digging_claws" },
+  { weight = 3, type = "item", item = "artifacts:flippers" },
+]
+
+[[reward_tables]]
+key = "experiment_uncommon"
+title = "Uncommon experiment"
+rewards = [
+  { weight = 20, type = "custom", tags = ["codex/random_book/uncommon"], title = "A Codex you don't know yet" },
+  { weight = 20, type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" },
+  { weight = 15, type = "item", item = "numismatics:crown", count = 1 },
+  { weight = 10, type = "item", item = "create:precision_mechanism", count = 1 },
+  { weight = 4, type = "item", item = "artifacts:crystal_heart" },
+  { weight = 4, type = "item", item = "artifacts:power_glove" },
+  { weight = 4, type = "item", item = "artifacts:cloud_in_a_bottle" },
+  { weight = 4, type = "item", item = "artifacts:vampiric_glove" },
+  { weight = 4, type = "item", item = "artifacts:feral_claws" },
+]
+
+[[quests]]
+key = "intro"
+title = "What's that Recipe??"
+subtitle = "Bonus chapter"
+description = [
+  "Hand in spare materials and the workshop tries something new with them.",
+  "",
+  "Each experiment rolls one reward: a skill point, a piece of gear with an ability, a Codex you haven't read, or a useful item. Rarer materials roll better. Every experiment can be repeated.",
+]
+icon = "minecraft:crafting_table"
+optional = true
+tasks = [{ type = "checkmark", title = "Got it" }]
+
+[[quests]]
+key = "andesite"
+title = "Andesite Experiment"
+description = ["Hand in 16 Andesite Alloy for a common roll."]
+icon = "create:andesite_alloy"
+depends = ["intro"]
+optional = true
+repeatable = true
+tasks = [{ type = "item", item = "create:andesite_alloy", count = 16, consume = true }]
+rewards = [{ type = "random", table = "experiment_common" }]
+
+[[quests]]
+key = "iron"
+title = "Iron Experiment"
+description = ["Hand in 32 Iron Ingots for a common roll."]
+icon = "minecraft:iron_ingot"
+depends = ["intro"]
+optional = true
+repeatable = true
+tasks = [{ type = "item", item = "minecraft:iron_ingot", count = 32, consume = true }]
+rewards = [{ type = "random", table = "experiment_common" }]
+
+[[quests]]
+key = "copper"
+title = "Copper Experiment"
+description = ["Hand in 32 Copper Ingots for a common roll."]
+icon = "minecraft:copper_ingot"
+depends = ["intro"]
+optional = true
+repeatable = true
+tasks = [{ type = "item", item = "minecraft:copper_ingot", count = 32, consume = true }]
+rewards = [{ type = "random", table = "experiment_common" }]
+
+[[quests]]
+key = "brass"
+title = "Brass Experiment"
+description = ["Hand in 16 Brass Ingots for an uncommon roll."]
+icon = "create:brass_ingot"
+depends = ["intro"]
+optional = true
+repeatable = true
+tasks = [{ type = "item", item = "create:brass_ingot", count = 16, consume = true }]
+rewards = [{ type = "random", table = "experiment_uncommon" }]
+
+[[quests]]
+key = "gold"
+title = "Gold Experiment"
+description = ["Hand in 16 Gold Ingots for an uncommon roll."]
+icon = "minecraft:gold_ingot"
+depends = ["intro"]
+optional = true
+repeatable = true
+tasks = [{ type = "item", item = "minecraft:gold_ingot", count = 16, consume = true }]
+rewards = [{ type = "random", table = "experiment_uncommon" }]
+
+[[quests]]
+key = "precision"
+title = "Precision Experiment"
+description = ["Hand in 2 Precision Mechanisms for an uncommon roll."]
+icon = "create:precision_mechanism"
+depends = ["intro"]
+optional = true
+repeatable = true
+tasks = [{ type = "item", item = "create:precision_mechanism", count = 2, consume = true }]
+rewards = [{ type = "random", table = "experiment_uncommon" }]

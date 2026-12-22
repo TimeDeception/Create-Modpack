@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_new_age"
+    }
+  ],
+  "mod": "create_new_age",
+  "tier": "uncommon",
+  "title": "Clean Power",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "create_new_age:basic_motor",
+    "create_new_age:basic_motor_extension",
+    "create_new_age:generator_coil",
+    "create_new_age:carbon_brushes",
+    "create_new_age:basic_solar_heating_plate",
+    "create_new_age:heater",
+    "create_new_age:stirling_engine",
+    "create_new_age:basic_energiser",
+    "create_new_age:electrical_connector"
+  ],
+  "recipes": [
+    "create_new_age:shaped/basic_motor",
+    "create_new_age:shaped/basic_motor_extension",
+    "create_new_age:shaped/generator_coil",
+    "create_new_age:shaped/carbon_brushes",
+    "create_new_age:shaped/basic_solar_heating_plate",
+    "create_new_age:shaped/heater",
+    "create_new_age:shaped/stirling_engine",
+    "create_new_age:shapeless/basic_energiser",
+    "create_new_age:shaped/electrical_connector"
+  ]
+}

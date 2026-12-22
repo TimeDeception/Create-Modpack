@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "sophisticatedbackpacks"
+    }
+  ],
+  "mod": "sophisticatedbackpacks",
+  "tier": "uncommon",
+  "title": "Backpack Upgrades",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "sophisticatedbackpacks:upgrade_base",
+    "sophisticatedbackpacks:pickup_upgrade",
+    "sophisticatedbackpacks:filter_upgrade",
+    "sophisticatedbackpacks:crafting_upgrade",
+    "sophisticatedbackpacks:feeding_upgrade",
+    "sophisticatedbackpacks:restock_upgrade",
+    "sophisticatedbackpacks:deposit_upgrade",
+    "sophisticatedbackpacks:refill_upgrade",
+    "sophisticatedbackpacks:tool_swapper_upgrade",
+    "sophisticatedbackpacks:magnet_upgrade",
+    "sophisticatedbackpacks:smelting_upgrade"
+  ],
+  "recipes": [
+    "sophisticatedbackpacks:upgrade_base",
+    "sophisticatedbackpacks:pickup_upgrade",
+    "sophisticatedbackpacks:filter_upgrade",
+    "sophisticatedbackpacks:crafting_upgrade",
+    "sophisticatedbackpacks:feeding_upgrade",
+    "sophisticatedbackpacks:restock_upgrade",
+    "sophisticatedbackpacks:deposit_upgrade",
+    "sophisticatedbackpacks:refill_upgrade",
+    "sophisticatedbackpacks:tool_swapper_upgrade",
+    "sophisticatedbackpacks:smelting_upgrade"
+  ]
+}

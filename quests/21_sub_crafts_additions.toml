@@ -1,0 +1,67 @@
+# Chapter One · Submodule 2: Create + Crafts & Additions, first electricity
+# The alternator and electric motor are mechanical-crafting recipes, so this opens after "Crafting at Scale".
+
+[chapter]
+key = "sub_crafts_additions"
+group = "chapter_one"
+title = "Crafts & Additions: First Electricity"
+subtitle = "Create + Crafts & Additions: rotation into power, and back again."
+icon = "createaddition:alternator"
+order = 11
+
+[[quests]]
+key = "rolling"
+title = "Rods and Wires"
+description = [
+  "A rolling mill turns ingots into rods and plates into wire: the raw stuff of electricity.",
+  "",
+  "Your reward is the Codex: First Electricity.",
+]
+icon = "createaddition:rolling_mill"
+depends = ["create_core:crafters"]
+tags = ["codex/mod/createaddition"]
+tasks = [
+  { type = "item", item = "createaddition:rolling_mill" },
+  { type = "item", item = "createaddition:copper_wire", count = 8 },
+]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/createaddition/electricity"], title = "Codex: First Electricity" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "alternator"
+title = "Spin to Spark"
+description = ["Read the First Electricity Codex, then build an alternator on a mechanical crafter. Rotation in, energy out."]
+icon = "createaddition:alternator"
+depends = ["rolling"]
+tags = ["codex/mod/createaddition"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/createaddition/electricity"], title = "Know: First Electricity" },
+  { type = "item", item = "createaddition:alternator" },
+]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "grid"
+title = "A Small Grid"
+description = ["Carry power with spools of wire between connectors, and store it in a modular accumulator for the night."]
+icon = "createaddition:modular_accumulator"
+depends = ["alternator"]
+tags = ["codex/mod/createaddition"]
+tasks = [
+  { type = "item", item = "createaddition:connector", count = 4 },
+  { type = "item", item = "createaddition:copper_spool" },
+  { type = "item", item = "createaddition:modular_accumulator" },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]
+
+[[quests]]
+key = "motor"
+title = "And Back Again"
+description = ["An electric motor turns stored power back into rotation: machines that run while the water wheel rests."]
+icon = "createaddition:electric_motor"
+depends = ["grid"]
+tags = ["codex/mod/createaddition"]
+tasks = [{ type = "item", item = "createaddition:electric_motor" }]
+rewards = [{ type = "xp", amount = 150 }]

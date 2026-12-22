@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_new_age"
+    }
+  ],
+  "mod": "create_new_age",
+  "tier": "rare",
+  "title": "Advanced Power",
+  "mastery": 4,
+  "requires": [
+    "codexforknowledge:create_new_age/clean_power"
+  ],
+  "machines": [
+    "create_new_age:advanced_motor",
+    "create_new_age:advanced_motor_extension",
+    "create_new_age:reinforced_motor",
+    "create_new_age:advanced_energiser",
+    "create_new_age:reinforced_energiser",
+    "create_new_age:advanced_solar_heating_plate",
+    "create_new_age:heat_pump",
+    "create_new_age:heat_pipe",
+    "create_new_age:reactor_casing",
+    "create_new_age:reactor_rod",
+    "create_new_age:reactor_glass",
+    "create_new_age:reactor_heat_vent",
+    "create_new_age:reactor_fuel_acceptor",
+    "create_new_age:nuclear_fuel"
+  ],
+  "recipes": [
+    "create_new_age:shaped/advanced_motor",
+    "create_new_age:shaped/advanced_energiser",
+    "create_new_age:shaped/reinforced_energiser",
+    "create_new_age:shaped/advanced_solar_heating_plate",
+    "create_new_age:shaped/heat_pump",
+    "create_new_age:shaped/heat_pipe",
+    "create_new_age:shaped/heat_pipe_mirrored",
+    "create_new_age:shaped/reactor_glass",
+    "create_new_age:shapeless/reactor_heat_vent",
+    "create_new_age:shaped/reactor_fuel_acceptor"
+  ]
+}

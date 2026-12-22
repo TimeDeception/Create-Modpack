@@ -1,0 +1,84 @@
+{
+	empty_weight: 0.0f
+	hide_tooltip: false
+	id: "3AF26BAF01E32FA0"
+	loot_size: 1
+	rewards: [
+		{
+			id: "630D7380DD3DC73B"
+			type: "custom"
+			tags: ["codex/random_book/uncommon"]
+			weight: 20.0f
+		}
+		{
+			id: "7A9160165B4F433A"
+			type: "custom"
+			tags: ["codex/skill_points/2"]
+			weight: 20.0f
+		}
+		{
+			id: "0AFA0483842DB4A1"
+			type: "item"
+			item: {
+				count: 1
+				id: "numismatics:crown"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "21A14B5DEA0B93BA"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "75723132D1CCC08A"
+			type: "item"
+			item: {
+				count: 1
+				id: "artifacts:crystal_heart"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "62CC977E620940CB"
+			type: "item"
+			item: {
+				count: 1
+				id: "artifacts:power_glove"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "550296D7D4E08C7A"
+			type: "item"
+			item: {
+				count: 1
+				id: "artifacts:cloud_in_a_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "118DBF21F129BB25"
+			type: "item"
+			item: {
+				count: 1
+				id: "artifacts:vampiric_glove"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "31043C55A8E9E139"
+			type: "item"
+			item: {
+				count: 1
+				id: "artifacts:feral_claws"
+			}
+			weight: 4.0f
+		}
+	]
+	use_title: false
+}

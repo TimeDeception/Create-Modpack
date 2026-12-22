@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bonded"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "patchouli"
+    }
+  ],
+  "mod": "bonded",
+  "tier": "uncommon",
+  "title": "Gear That Grows",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "taught_by": [
+    {
+      "item": "patchouli:guide_book",
+      "patchouli_book": "bonded:field_guide"
+    }
+  ],
+  "machines": [
+    "bonded:tool_bench",
+    "bonded:repair_bench"
+  ],
+  "recipes": [
+    "bonded:tool_bench",
+    "bonded:repair_bench",
+    "bonded:tempered_gold_ingot"
+  ]
+}

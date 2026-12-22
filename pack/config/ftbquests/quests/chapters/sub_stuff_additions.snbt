@@ -1,0 +1,163 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_stuff_additions"
+	group: "57D1DA837E867B25"
+	id: "10646931E0C445F4"
+	images: [ ]
+	order_index: 23
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "52FB957B2F5FF1BD"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_sa:small_fueling_tank"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["254E7A0ED4C89C35"]
+			tags: ["codex/mod/create_sa"]
+			tasks: [
+				{
+					id: "677A959CAC194858"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_sa:small_fueling_tank"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "2E4E218E551ADB24"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/create_sa/first_flight"]
+				}
+				{
+					id: "30BE106F5971F9EC"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "3A3BA1FC610DE7A7"
+			x: 2.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "create_sa:andesite_jetpack_chestplate"
+			}
+			shape: "hexagon"
+			dependencies: ["52FB957B2F5FF1BD", "17EE14CAB7F6DC37"]
+			tags: ["codex/mod/create_sa"]
+			tasks: [
+				{
+					id: "269320A089258F65"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/create_sa/first_flight"]
+				}
+				{
+					id: "1660420D8C33F366"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_sa:andesite_jetpack_chestplate"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "0C7D787A0B4D3D12"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "287D6B9F342C8EBB"
+			x: 2.0d
+			y: 0.875d
+			icon: {
+				count: 1
+				id: "create_sa:portable_drill"
+			}
+			dependencies: ["52FB957B2F5FF1BD"]
+			tags: ["codex/mod/create_sa"]
+			tasks: [
+				{
+					id: "0F75E653EE80FD43"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_sa:portable_drill"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "75EDBED521197309"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "38FC2A5215724A2C"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_sa:brass_drone_item"
+			}
+			dependencies: ["3A3BA1FC610DE7A7"]
+			tags: ["codex/mod/create_sa"]
+			tasks: [
+				{
+					id: "67A156EF5C84A623"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_sa:brass_drone_item"
+					}
+					count: 1
+				}
+				{
+					id: "46DE021E5240B708"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_sa:drone_controller"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "17EB271B600085DE"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "2BA3ADD70EFBED13"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "create_sa:brass_jetpack_chestplate"
+	}
+}

@@ -1,3 +1,18 @@
 {
-	chapter_groups: [ ]
+	chapter_groups: [
+		{
+			id: "57D1DA837E867B25"
+			icon: {
+				count: 1
+				id: "create:cogwheel"
+			}
+		}
+		{
+			id: "729122D736C67D2F"
+			icon: {
+				count: 1
+				id: "minecraft:crafting_table"
+			}
+		}
+	]
 }

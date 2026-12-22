@@ -1,0 +1,49 @@
+# Chapter One · Submodule 13: Create + Confectionery (food effects: decision D6, Milestone 7b)
+
+[chapter]
+key = "sub_confectionery"
+group = "chapter_one"
+title = "Confectionery: Chocolate & Candy Lines"
+subtitle = "Create + Confectionery: chocolate rivers and sweets with a kick."
+icon = "create_confectionery:bar_of_black_chocolate"
+order = 22
+
+[[quests]]
+key = "chocolate"
+title = "Melted Chocolate"
+description = [
+  "Mix cocoa, sugar and milk in a basin to make liquid chocolate, then fill and set it into bars.",
+  "",
+  "Your reward is the Codex: The Candy Shop.",
+]
+icon = "create:chocolate_bucket"
+depends = ["create_core:mixing"]
+tags = ["codex/mod/create_confectionery"]
+tasks = [{ type = "item", item = "create_confectionery:full_chocolate_bar", count = 4 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_confectionery/candy_shop"], title = "Codex: The Candy Shop" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "hot_chocolate"
+title = "Something Soothing"
+description = ["Read the Candy Shop Codex. Soothing hot chocolate warms more than your hands: treats here come with effects."]
+icon = "create_confectionery:hot_chocolate_bottle"
+depends = ["chocolate"]
+tags = ["codex/mod/create_confectionery"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/create_confectionery/candy_shop"], title = "Know: The Candy Shop" },
+  { type = "item", item = "create_confectionery:hot_chocolate_bottle" },
+]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "candy_cane"
+title = "Sweet Steel"
+description = ["Candy canes, pressed hard enough, make surprisingly good tools. Sell the rest at your vendor."]
+icon = "create_confectionery:candy_cane_pickaxe"
+depends = ["hot_chocolate"]
+tags = ["codex/mod/create_confectionery"]
+tasks = [{ type = "item", item = "create_confectionery:candy_cane_pickaxe" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]

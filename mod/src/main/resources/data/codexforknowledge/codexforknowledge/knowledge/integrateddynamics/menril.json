@@ -1,0 +1,57 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "integrateddynamics"
+    }
+  ],
+  "mod": "integrateddynamics",
+  "tier": "uncommon",
+  "title": "Menril Processing",
+  "mastery": 2,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "taught_by": [
+    {
+      "item": "integrateddynamics:on_the_dynamics_of_integration"
+    }
+  ],
+  "machines": [
+    "integrateddynamics:squeezer",
+    "integrateddynamics:drying_basin",
+    "integrateddynamics:wrench"
+  ],
+  "recipes": [
+    "integrateddynamics:crafting/squeezer",
+    "integrateddynamics:crafting/drying_basin",
+    "integrateddynamics:crafting/wrench"
+  ],
+  "materials": [
+    "integrateddynamics:menril_sapling",
+    "integrateddynamics:menril_leaves",
+    "integrateddynamics:menril_log",
+    "integrateddynamics:menril_log_filled",
+    "integrateddynamics:menril_log_stripped",
+    "integrateddynamics:menril_wood",
+    "integrateddynamics:menril_wood_stripped",
+    "integrateddynamics:menril_planks",
+    "integrateddynamics:menril_planks_stairs",
+    "integrateddynamics:menril_slab",
+    "integrateddynamics:menril_door",
+    "integrateddynamics:menril_fence",
+    "integrateddynamics:menril_fence_gate",
+    "integrateddynamics:menril_berries",
+    "integrateddynamics:menril_torch",
+    "integrateddynamics:menril_torch_stone",
+    "integrateddynamics:bucket_menril_resin",
+    "integrateddynamics:block_menril_resin",
+    "integrateddynamics:crystalized_menril_chunk",
+    "integrateddynamics:crystalized_menril_block",
+    "integrateddynamics:crystalized_menril_block_slab",
+    "integrateddynamics:crystalized_menril_block_stairs",
+    "integrateddynamics:crystalized_menril_brick",
+    "integrateddynamics:crystalized_menril_brick_slab",
+    "integrateddynamics:crystalized_menril_brick_stairs"
+  ]
+}

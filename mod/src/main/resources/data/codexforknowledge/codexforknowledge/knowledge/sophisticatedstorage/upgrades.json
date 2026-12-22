@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "sophisticatedstorage"
+    }
+  ],
+  "mod": "sophisticatedstorage",
+  "tier": "uncommon",
+  "title": "Storage Upgrades",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "sophisticatedstorage:controller",
+    "sophisticatedstorage:compacting_upgrade",
+    "sophisticatedstorage:hopper_upgrade",
+    "sophisticatedstorage:pickup_upgrade",
+    "sophisticatedstorage:filter_upgrade",
+    "sophisticatedstorage:crafting_upgrade",
+    "sophisticatedstorage:magnet_upgrade",
+    "sophisticatedstorage:feeding_upgrade",
+    "sophisticatedstorage:void_upgrade",
+    "sophisticatedstorage:smelting_upgrade",
+    "sophisticatedstorage:pump_upgrade"
+  ],
+  "recipes": [
+    "sophisticatedstorage:controller",
+    "sophisticatedstorage:compacting_upgrade",
+    "sophisticatedstorage:hopper_upgrade",
+    "sophisticatedstorage:pickup_upgrade",
+    "sophisticatedstorage:filter_upgrade",
+    "sophisticatedstorage:crafting_upgrade",
+    "sophisticatedstorage:feeding_upgrade",
+    "sophisticatedstorage:void_upgrade",
+    "sophisticatedstorage:smelting_upgrade"
+  ]
+}

@@ -1,0 +1,154 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_clockware"
+	group: "57D1DA837E867B25"
+	id: "676F773E93C4CFD0"
+	images: [ ]
+	order_index: 24
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "36D01A27C48A54DE"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["74B162149F3B9A41"]
+			tags: ["codex/mod/clockware"]
+			tasks: [
+				{
+					id: "4A13D641405E596C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "332E17DF7174C163"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/clockware/implants"]
+				}
+				{
+					id: "56C3A9B4797CEA07"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "5FE0ED6425D22D78"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "clockware:ripperdoc_table"
+			}
+			shape: "hexagon"
+			dependencies: ["36D01A27C48A54DE"]
+			tags: ["codex/mod/clockware"]
+			tasks: [
+				{
+					id: "5C9BEAA5B51686FD"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/clockware/implants"]
+				}
+				{
+					id: "6835B29B17D988EF"
+					type: "item"
+					item: {
+						count: 1
+						id: "clockware:ripperdoc_table"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "4FD2031774E98813"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "3BEA6AEF0047E4D8"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "clockware:clockwork_heart_prototype"
+			}
+			dependencies: ["5FE0ED6425D22D78"]
+			tags: ["codex/mod/clockware"]
+			tasks: [
+				{
+					id: "68A5504EE0B891C5"
+					type: "item"
+					item: {
+						count: 1
+						id: "clockware:clockwork_heart_prototype"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "54807F884556B141"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "17DC8352595C824B"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "clockware:jet_ankle_refined"
+			}
+			dependencies: ["3BEA6AEF0047E4D8"]
+			tags: ["codex/mod/clockware"]
+			tasks: [
+				{
+					id: "0AB62134B32C7321"
+					type: "item"
+					item: {
+						count: 1
+						id: "clockware:jet_ankle_refined"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "074FE57EEF5E81D3"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "4CE98E48319DCE55"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "clockware:clockwork_heart_prototype"
+	}
+}

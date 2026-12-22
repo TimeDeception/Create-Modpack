@@ -1,0 +1,62 @@
+# Chapter One · Submodule 9: Create + Apotheosis (guide: the Apotheosis Chronicle)
+
+[chapter]
+key = "sub_apotheosis"
+group = "chapter_one"
+title = "Apotheosis: Affixes, Gems & Reforging"
+subtitle = "Create + Apotheosis: affixes, gems and gear worth the world tier."
+icon = "apotheosis:reforging_table"
+order = 18
+
+[[quests]]
+key = "chronicle"
+title = "Stronger Out There"
+description = [
+  "Monsters grow with the world tier, and their gear does too. Bring back something with an affix: a coloured name means it rolled extra power.",
+  "",
+  "Your reward is the Apotheosis Chronicle. Opening it teaches Gear Forging.",
+]
+icon = "apotheosis:gem_dust"
+depends = ["getting_started:suit_up"]
+tags = ["codex/mod/apotheosis"]
+tasks = [{ type = "kill", entity = "minecraft:zombie", count = 10 }]
+rewards = [
+  { type = "item", item = "patchouli:guide_book", components = { "patchouli:book" = "apotheosis:apoth_chronicle" } },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "salvage"
+title = "Nothing Wasted"
+description = ["Open the Chronicle, then build a salvaging table: unwanted affix gear becomes materials for the gear you keep."]
+icon = "apotheosis:salvaging_table"
+depends = ["chronicle"]
+tags = ["codex/mod/apotheosis"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/apotheosis/gear_forging"], title = "Know: Gear Forging" },
+  { type = "item", item = "apotheosis:salvaging_table" },
+]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "reforge"
+title = "Reforge"
+description = ["A simple reforging table rerolls an item's affixes. A Create crushing wheel helps turn spare gems into dust."]
+icon = "apotheosis:simple_reforging_table"
+depends = ["salvage"]
+tags = ["codex/mod/apotheosis"]
+tasks = [{ type = "item", item = "apotheosis:simple_reforging_table" }]
+rewards = [{ type = "xp", amount = 150 }]
+
+[[quests]]
+key = "gems"
+title = "Cut and Socketed"
+description = ["A gem cutting table upgrades gems, and a Sigil of Socketing adds a socket to your gear. Gems go in sockets."]
+icon = "apotheosis:gem_cutting_table"
+depends = ["salvage"]
+tags = ["codex/mod/apotheosis"]
+tasks = [
+  { type = "item", item = "apotheosis:gem_cutting_table" },
+  { type = "item", item = "apotheosis:sigil_of_socketing" },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 200 }]

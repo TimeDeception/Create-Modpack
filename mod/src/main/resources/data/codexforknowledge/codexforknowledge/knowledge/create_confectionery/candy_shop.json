@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_confectionery"
+    }
+  ],
+  "mod": "create_confectionery",
+  "tier": "uncommon",
+  "title": "The Candy Shop",
+  "mastery": 2,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "create_confectionery:candy_cane_sword",
+    "create_confectionery:candy_cane_pickaxe",
+    "create_confectionery:candy_cane_axe",
+    "create_confectionery:candy_cane_shovel",
+    "create_confectionery:candy_cane_hoe"
+  ],
+  "recipes": [
+    "create_confectionery:candy_cane_sword_recipe",
+    "create_confectionery:candy_cane_pickaxe_recipe",
+    "create_confectionery:candy_cane_axe_recipe",
+    "create_confectionery:candy_cane_shovel_recipe",
+    "create_confectionery:candy_cane_hoe_recipe",
+    "create_confectionery:soothing_hot_chocolate_recipe"
+  ]
+}

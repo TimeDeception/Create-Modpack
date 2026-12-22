@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_enchantment_industry"
+    }
+  ],
+  "mod": "create_enchantment_industry",
+  "tier": "uncommon",
+  "title": "The Enchanting Line",
+  "mastery": 4,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "taught_by": [
+    {
+      "item": "create_enchantment_industry:blazes_enchanting_handbook"
+    }
+  ],
+  "machines": [
+    "create_enchantment_industry:mechanical_grindstone",
+    "create_enchantment_industry:experience_lantern",
+    "create_enchantment_industry:printer",
+    "create_enchantment_industry:infuser",
+    "create_enchantment_industry:blaze_enchanter",
+    "create_enchantment_industry:blaze_forger",
+    "create_enchantment_industry:gem_cutter",
+    "create_enchantment_industry:affix_augmentor"
+  ],
+  "recipes": [
+    "create_enchantment_industry:crafting/mechanical_grindstone",
+    "create_enchantment_industry:crafting/experience_lantern",
+    "create_enchantment_industry:crafting/printer",
+    "create_enchantment_industry:crafting/infuser",
+    "create_enchantment_industry:crafting/gem_cutter",
+    "create_enchantment_industry:crafting/affix_augmentor",
+    "create_enchantment_industry:smithing/blaze_enchanter",
+    "create_enchantment_industry:smithing/blaze_forger"
+  ]
+}

@@ -1,0 +1,60 @@
+# Chapter One · Submodule 15: Create + Clockware. Prototype and refined implants need the Codex;
+# masterwork implants are Rare (a later chapter). Chapter Five links these with Oritech (D7).
+
+[chapter]
+key = "sub_clockware"
+group = "chapter_one"
+title = "Clockware: Clockwork Implants"
+subtitle = "Create + Clockware: brass and springs, fitted to you."
+icon = "clockware:clockwork_heart_prototype"
+order = 24
+
+[[quests]]
+key = "precision"
+title = "Fine Mechanisms"
+description = [
+  "Implants need parts finer than any cog: precision mechanisms.",
+  "",
+  "Your reward is the Codex: Clockwork Implants.",
+]
+icon = "create:precision_mechanism"
+depends = ["create_core:precision"]
+tags = ["codex/mod/clockware"]
+tasks = [{ type = "item", item = "create:precision_mechanism", count = 4 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/clockware/implants"], title = "Codex: Clockwork Implants" },
+  { type = "xp", amount = 100 },
+]
+
+[[quests]]
+key = "ripperdoc"
+title = "The Ripperdoc Table"
+description = ["Read the Clockwork Implants Codex, then build a ripperdoc table: where implants are fitted."]
+icon = "clockware:ripperdoc_table"
+depends = ["precision"]
+tags = ["codex/mod/clockware"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/clockware/implants"], title = "Know: Clockwork Implants" },
+  { type = "item", item = "clockware:ripperdoc_table" },
+]
+rewards = [{ type = "xp", amount = 150 }]
+
+[[quests]]
+key = "prototype"
+title = "First Fitting"
+description = ["Build a prototype clockwork heart and fit it. Refined versions follow from the same Codex."]
+icon = "clockware:clockwork_heart_prototype"
+depends = ["ripperdoc"]
+tags = ["codex/mod/clockware"]
+tasks = [{ type = "item", item = "clockware:clockwork_heart_prototype" }]
+rewards = [{ type = "xp", amount = 150 }]
+
+[[quests]]
+key = "refined"
+title = "Refined"
+description = ["Refine any implant. Masterwork implants need deeper knowledge, found in a later chapter."]
+icon = "clockware:jet_ankle_refined"
+depends = ["prototype"]
+tags = ["codex/mod/clockware"]
+tasks = [{ type = "item", item = "clockware:jet_ankle_refined" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 200 }]
