@@ -102,6 +102,10 @@ public final class SkillCommands {
     private static int show(CommandContext<CommandSourceStack> ctx, ServerPlayer player) {
         var s = Skills.of(player);
         ctx.getSource().sendSuccess(() -> Component.translatable(P + "header", player.getDisplayName(), Skills.points(player)), false);
+        int wt = dev.codexforknowledge.tiers.WorldTiers.level(player);
+        ctx.getSource().sendSuccess(() -> Component.translatable(P + "world_tier", dev.codexforknowledge.tiers.WorldTiers.NAMES.get(wt),
+                String.format(java.util.Locale.ROOT, "%.2f", dev.codexforknowledge.tiers.WorldTiers.xpMultiplier(wt)),
+                dev.codexforknowledge.tiers.WorldTiers.maxCodexTier(wt).displayName()), false);
         for (Skill skill : Skill.values()) {
             long xp = s.xp(skill);
             int level = s.level(skill);

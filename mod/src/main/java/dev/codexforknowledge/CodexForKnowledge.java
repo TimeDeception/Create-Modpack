@@ -31,11 +31,15 @@ public class CodexForKnowledge {
         ModAttachments.register(modBus);
         ModDataComponents.register(modBus);
         ModConditions.register(modBus);
+        dev.codexforknowledge.loot.ModLoot.register(modBus);
         container.registerConfig(ModConfig.Type.SERVER, Config.SPEC);
 
         // Integrations: only touch another mod's classes after confirming it is loaded.
         if (ModList.get().isLoaded("ftbquests")) {
             dev.codexforknowledge.integration.ftbquests.FtbQuestsCompat.init();
+        }
+        if (ModList.get().isLoaded("apotheosis")) {
+            dev.codexforknowledge.integration.apotheosis.ApotheosisCompat.init();
         }
         if (ModList.get().isLoaded("astages")) {
             dev.codexforknowledge.integration.astages.AStagesCompat.init();

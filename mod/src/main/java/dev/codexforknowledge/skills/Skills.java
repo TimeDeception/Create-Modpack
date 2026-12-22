@@ -52,6 +52,7 @@ public final class Skills {
         if (base <= 0 || player instanceof FakePlayer) return 0;
         PlayerSkills s = of(player);
         double mult = 1 + (s.isActive(skill) ? ACTIVE_BONUS : 0) + Classes.xpBonus(player, skill);
+        mult *= dev.codexforknowledge.tiers.WorldTiers.xpMultiplier(player); // Milestone 8: harder worlds teach faster
         long gained = Math.max(1, Math.round(base * mult));
         int before = s.level(skill);
         long cap = Levels.totalFor(Levels.MAX_LEVEL);
