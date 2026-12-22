@@ -1,0 +1,16 @@
+{
+  "skill": "smithing",
+  "title": "Tough Skin",
+  "cost": 1,
+  "max_rank": 3,
+  "level": 3,
+  "level_step": 4,
+  "order": 0,
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ]
+}

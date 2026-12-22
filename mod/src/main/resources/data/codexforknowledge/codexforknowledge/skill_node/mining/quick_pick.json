@@ -1,0 +1,16 @@
+{
+  "skill": "mining",
+  "title": "Quick Pick",
+  "cost": 1,
+  "max_rank": 5,
+  "level": 2,
+  "level_step": 3,
+  "order": 0,
+  "modifiers": [
+    {
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

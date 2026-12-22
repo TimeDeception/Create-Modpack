@@ -1,0 +1,16 @@
+{
+  "skill": "death",
+  "title": "Thick Skull",
+  "cost": 1,
+  "max_rank": 3,
+  "level": 2,
+  "level_step": 4,
+  "order": 0,
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.1,
+      "operation": "add_value"
+    }
+  ]
+}

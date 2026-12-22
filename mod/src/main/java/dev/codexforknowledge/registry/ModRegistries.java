@@ -26,6 +26,12 @@ public final class ModRegistries {
     public static final ResourceKey<Registry<StarterKit>> STARTER_KIT =
             ResourceKey.createRegistryKey(CodexForKnowledge.id("starter_kit"));
 
+    public static final ResourceKey<Registry<dev.codexforknowledge.skills.SkillNode>> SKILL_NODE =
+            ResourceKey.createRegistryKey(CodexForKnowledge.id("skill_node"));
+
+    public static final ResourceKey<Registry<dev.codexforknowledge.skills.PlayerClass>> PLAYER_CLASS =
+            ResourceKey.createRegistryKey(CodexForKnowledge.id("class"));
+
     private ModRegistries() {}
 
     @SubscribeEvent
@@ -33,5 +39,7 @@ public final class ModRegistries {
         event.dataPackRegistry(KNOWLEDGE, KnowledgeEntry.CODEC, KnowledgeEntry.CODEC); // 3rd arg = network codec: synced
         event.dataPackRegistry(CHAPTER, Chapter.CODEC, Chapter.CODEC);
         event.dataPackRegistry(STARTER_KIT, StarterKit.CODEC); // no network codec: stays on the server
+        event.dataPackRegistry(SKILL_NODE, dev.codexforknowledge.skills.SkillNode.CODEC, dev.codexforknowledge.skills.SkillNode.CODEC);
+        event.dataPackRegistry(PLAYER_CLASS, dev.codexforknowledge.skills.PlayerClass.CODEC, dev.codexforknowledge.skills.PlayerClass.CODEC);
     }
 }

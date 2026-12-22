@@ -1,0 +1,16 @@
+{
+  "skill": "combat",
+  "title": "Heavy Hands",
+  "cost": 1,
+  "max_rank": 3,
+  "level": 4,
+  "level_step": 5,
+  "order": 1,
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "apothic_attributes"
+    }
+  ],
+  "skill": "scholarship",
+  "title": "Studious",
+  "cost": 1,
+  "max_rank": 5,
+  "level": 2,
+  "level_step": 3,
+  "order": 0,
+  "modifiers": [
+    {
+      "attribute": "apothic_attributes:experience_gained",
+      "amount": 0.05,
+      "operation": "add_value"
+    }
+  ]
+}

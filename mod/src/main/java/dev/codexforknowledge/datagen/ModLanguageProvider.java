@@ -62,6 +62,40 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".configuration.giveStarterKit", "Give starter kits on first join");
         add(M + ".configuration.currentChapter", "Current chapter");
 
+        // Skills (Milestone 7)
+        String[][] skills = {{"combat", "Combat"}, {"mining", "Mining"}, {"smithing", "Smithing"}, {"engineering", "Engineering"},
+                {"farming", "Farming & Cooking"}, {"exploration", "Exploration"}, {"scholarship", "Scholarship"}, {"death", "Death Affinity"}};
+        for (String[] sk : skills) add(M + ".skill." + sk[0], sk[1]);
+        add("key.codexforknowledge.skills", "Open skills");
+        add("key.categories.codexforknowledge", "Codex for Knowledge");
+        add(M + ".skills.title", "Skills");
+        add(M + ".skills.points", "%s skill points");
+        add(M + ".skills.xp_tooltip", "%s / %s XP to the next level");
+        add(M + ".skills.active_tooltip", "Active: +50% XP for this skill (two at most; free to change)");
+        add(M + ".skills.no_nodes", "No skill nodes for this skill yet");
+        add(M + ".skills.suggested", "Suggested classes: %s");
+        add(M + ".skills.level_up", "%s reached level %s! +%s skill point(s). Press K to spend them.");
+        add(M + ".skills.and", "%s and %s");
+        add(M + ".skills.hint", "Your %s suggest the %s.");
+        add(M + ".skills.node.rank_cost", "Rank %s/%s · %s point(s) per rank");
+        add(M + ".skills.node.per_rank", " per rank");
+        add(M + ".skills.node.level", "Needs %s level %s");
+        add(M + ".skills.node.requires", "Needs: %s");
+        add(M + ".skills.buy.ok", "Click to buy the next rank");
+        add(M + ".skills.buy.unknown", "Unknown skill node");
+        add(M + ".skills.buy.max_rank", "Fully ranked");
+        add(M + ".skills.buy.level_too_low", "Skill level too low");
+        add(M + ".skills.buy.missing_prerequisite", "Needs another node first");
+        add(M + ".skills.buy.not_enough_points", "Not enough skill points");
+        add("commands." + M + ".skills.header", "Skills of %s (%s unspent points):");
+        add("commands." + M + ".skills.line", "  %s: level %s (%s/%s XP)%s");
+        add("commands." + M + ".skills.active_mark", " ★ active");
+        add("commands." + M + ".skills.nodes", "  Nodes: %s");
+        add("commands." + M + ".skills.xp", "Added %s %s XP to %s player(s)");
+        add("commands." + M + ".skills.reset", "Reset skill nodes of %s player(s): %s points refunded");
+        add("commands." + M + ".skills.active", "Active skills set");
+        add("commands." + M + ".skills.active_invalid", "Pick one or two different skills");
+
         add(CodexForKnowledge.MODID + ".emi.locked", "Locked");
         add(CodexForKnowledge.MODID + ".emi.locked.hint", "Learn it from a Codex");
     }

@@ -1,0 +1,16 @@
+{
+  "skill": "mining",
+  "title": "Efficient Swings",
+  "cost": 1,
+  "max_rank": 3,
+  "level": 6,
+  "level_step": 5,
+  "order": 1,
+  "modifiers": [
+    {
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ]
+}

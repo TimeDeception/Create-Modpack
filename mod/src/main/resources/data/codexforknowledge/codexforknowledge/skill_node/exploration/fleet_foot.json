@@ -1,0 +1,16 @@
+{
+  "skill": "exploration",
+  "title": "Fleet Foot",
+  "cost": 1,
+  "max_rank": 3,
+  "level": 2,
+  "level_step": 4,
+  "order": 0,
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.03,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

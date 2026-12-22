@@ -1,0 +1,8 @@
+{
+  "title": "Prospector",
+  "skills": [
+    "mining",
+    "engineering"
+  ],
+  "description": "Finds the ore, then builds the line that processes it."
+}

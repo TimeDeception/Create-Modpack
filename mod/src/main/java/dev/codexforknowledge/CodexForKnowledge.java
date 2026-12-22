@@ -40,6 +40,7 @@ public class CodexForKnowledge {
         if (ModList.get().isLoaded("astages")) {
             dev.codexforknowledge.integration.astages.AStagesCompat.init();
         }
+        dev.codexforknowledge.skills.SkillXpSources.init();
         LOGGER.info("Codex for Knowledge {} loading", version());
     }
 

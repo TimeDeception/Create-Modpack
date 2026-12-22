@@ -1,0 +1,16 @@
+{
+  "skill": "exploration",
+  "title": "Soft Landing",
+  "cost": 1,
+  "max_rank": 3,
+  "level": 4,
+  "level_step": 4,
+  "order": 1,
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "codexforknowledge:gametest_only"
+    }
+  ],
+  "skill": "combat",
+  "title": "Test Tougher",
+  "cost": 1,
+  "max_rank": 1,
+  "level": 0,
+  "requires": [
+    "codexforknowledge:test/tough"
+  ],
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ]
+}
