@@ -94,7 +94,7 @@
 				{
 					id: "6330A26EABBC0B51"
 					type: "custom"
-					tags: ["codex/mastery/create/25"]
+					tags: ["codex/mastery/create/20"]
 				}
 			]
 			rewards: [
@@ -127,7 +127,7 @@
 				{
 					id: "1BC55237134BC4CA"
 					type: "custom"
-					tags: ["codex/mastery/create/50"]
+					tags: ["codex/mastery/create/40"]
 				}
 			]
 			rewards: [
@@ -160,7 +160,7 @@
 				{
 					id: "6BFB62B3D5E732AA"
 					type: "custom"
-					tags: ["codex/mastery/create/75"]
+					tags: ["codex/mastery/create/60"]
 				}
 			]
 			rewards: [
@@ -193,7 +193,7 @@
 				{
 					id: "C46F3F91B9865AC2"
 					type: "custom"
-					tags: ["codex/mastery/create/100"]
+					tags: ["codex/mastery/create/80"]
 				}
 			]
 			rewards: [
@@ -226,7 +226,7 @@
 				{
 					id: "47C6A800803F9CE3"
 					type: "custom"
-					tags: ["codex/mastery/integrateddynamics/25"]
+					tags: ["codex/mastery/integrateddynamics/20"]
 				}
 			]
 			rewards: [
@@ -259,7 +259,7 @@
 				{
 					id: "CF3F8C73002C80C8"
 					type: "custom"
-					tags: ["codex/mastery/integrateddynamics/50"]
+					tags: ["codex/mastery/integrateddynamics/40"]
 				}
 			]
 			rewards: [
@@ -292,7 +292,7 @@
 				{
 					id: "91DC49CB949B6DF6"
 					type: "custom"
-					tags: ["codex/mastery/integrateddynamics/75"]
+					tags: ["codex/mastery/integrateddynamics/60"]
 				}
 			]
 			rewards: [
@@ -325,7 +325,7 @@
 				{
 					id: "D1A470EDD312C820"
 					type: "custom"
-					tags: ["codex/mastery/integrateddynamics/100"]
+					tags: ["codex/mastery/integrateddynamics/80"]
 				}
 			]
 			rewards: [
@@ -358,7 +358,7 @@
 				{
 					id: "8FB9CF6402C99997"
 					type: "custom"
-					tags: ["codex/mastery/createaddition/25"]
+					tags: ["codex/mastery/createaddition/20"]
 				}
 			]
 			rewards: [
@@ -391,7 +391,7 @@
 				{
 					id: "9F6C067CD9EF78CA"
 					type: "custom"
-					tags: ["codex/mastery/createaddition/50"]
+					tags: ["codex/mastery/createaddition/40"]
 				}
 			]
 			rewards: [
@@ -424,7 +424,7 @@
 				{
 					id: "78B6313EDC279F62"
 					type: "custom"
-					tags: ["codex/mastery/createaddition/75"]
+					tags: ["codex/mastery/createaddition/60"]
 				}
 			]
 			rewards: [
@@ -457,7 +457,7 @@
 				{
 					id: "FC0340A570844067"
 					type: "custom"
-					tags: ["codex/mastery/createaddition/100"]
+					tags: ["codex/mastery/createaddition/80"]
 				}
 			]
 			rewards: [
@@ -490,7 +490,7 @@
 				{
 					id: "9C81FEA186C8FBC3"
 					type: "custom"
-					tags: ["codex/mastery/create_new_age/25"]
+					tags: ["codex/mastery/create_new_age/20"]
 				}
 			]
 			rewards: [
@@ -523,7 +523,7 @@
 				{
 					id: "9396F1F4482E80C4"
 					type: "custom"
-					tags: ["codex/mastery/create_new_age/50"]
+					tags: ["codex/mastery/create_new_age/40"]
 				}
 			]
 			rewards: [
@@ -556,7 +556,7 @@
 				{
 					id: "0FF1255483976077"
 					type: "custom"
-					tags: ["codex/mastery/create_new_age/75"]
+					tags: ["codex/mastery/create_new_age/60"]
 				}
 			]
 			rewards: [
@@ -589,7 +589,7 @@
 				{
 					id: "519E2B87F0DF654C"
 					type: "custom"
-					tags: ["codex/mastery/create_new_age/100"]
+					tags: ["codex/mastery/create_new_age/80"]
 				}
 			]
 			rewards: [
@@ -622,7 +622,7 @@
 				{
 					id: "F08742C0326B111D"
 					type: "custom"
-					tags: ["codex/mastery/sophisticatedstorage/25"]
+					tags: ["codex/mastery/sophisticatedstorage/20"]
 				}
 			]
 			rewards: [
@@ -655,7 +655,7 @@
 				{
 					id: "B636167D87DC4696"
 					type: "custom"
-					tags: ["codex/mastery/sophisticatedstorage/50"]
+					tags: ["codex/mastery/sophisticatedstorage/40"]
 				}
 			]
 			rewards: [
@@ -688,7 +688,7 @@
 				{
 					id: "7096F15A071A49AA"
 					type: "custom"
-					tags: ["codex/mastery/sophisticatedstorage/75"]
+					tags: ["codex/mastery/sophisticatedstorage/60"]
 				}
 			]
 			rewards: [
@@ -721,7 +721,7 @@
 				{
 					id: "F08907E9E37C4F5D"
 					type: "custom"
-					tags: ["codex/mastery/sophisticatedstorage/100"]
+					tags: ["codex/mastery/sophisticatedstorage/80"]
 				}
 			]
 			rewards: [
@@ -754,7 +754,7 @@
 				{
 					id: "EE8156D94EEF467F"
 					type: "custom"
-					tags: ["codex/mastery/sophisticatedbackpacks/25"]
+					tags: ["codex/mastery/sophisticatedbackpacks/20"]
 				}
 			]
 			rewards: [
@@ -787,7 +787,7 @@
 				{
 					id: "B1BFBEE0DBC662FD"
 					type: "custom"
-					tags: ["codex/mastery/sophisticatedbackpacks/50"]
+					tags: ["codex/mastery/sophisticatedbackpacks/40"]
 				}
 			]
 			rewards: [
@@ -820,7 +820,7 @@
 				{
 					id: "5AA3D1E36BA4697F"
 					type: "custom"
-					tags: ["codex/mastery/sophisticatedbackpacks/75"]
+					tags: ["codex/mastery/sophisticatedbackpacks/60"]
 				}
 			]
 			rewards: [
@@ -853,7 +853,7 @@
 				{
 					id: "46A05F779F9C27E0"
 					type: "custom"
-					tags: ["codex/mastery/sophisticatedbackpacks/100"]
+					tags: ["codex/mastery/sophisticatedbackpacks/80"]
 				}
 			]
 			rewards: [
@@ -886,7 +886,7 @@
 				{
 					id: "F039FCB281FA2437"
 					type: "custom"
-					tags: ["codex/mastery/numismatics/25"]
+					tags: ["codex/mastery/numismatics/20"]
 				}
 			]
 			rewards: [
@@ -919,7 +919,7 @@
 				{
 					id: "BE49D92741EA0E8C"
 					type: "custom"
-					tags: ["codex/mastery/numismatics/50"]
+					tags: ["codex/mastery/numismatics/40"]
 				}
 			]
 			rewards: [
@@ -952,7 +952,7 @@
 				{
 					id: "AC0D60A51E2354BC"
 					type: "custom"
-					tags: ["codex/mastery/numismatics/75"]
+					tags: ["codex/mastery/numismatics/60"]
 				}
 			]
 			rewards: [
@@ -985,7 +985,7 @@
 				{
 					id: "A2F1569642848683"
 					type: "custom"
-					tags: ["codex/mastery/numismatics/100"]
+					tags: ["codex/mastery/numismatics/80"]
 				}
 			]
 			rewards: [
@@ -1018,7 +1018,7 @@
 				{
 					id: "94948692AD60697D"
 					type: "custom"
-					tags: ["codex/mastery/create_marketplace/25"]
+					tags: ["codex/mastery/create_marketplace/20"]
 				}
 			]
 			rewards: [
@@ -1051,7 +1051,7 @@
 				{
 					id: "29E358491DA2DE06"
 					type: "custom"
-					tags: ["codex/mastery/create_marketplace/50"]
+					tags: ["codex/mastery/create_marketplace/40"]
 				}
 			]
 			rewards: [
@@ -1084,7 +1084,7 @@
 				{
 					id: "261293CFC5B36F1F"
 					type: "custom"
-					tags: ["codex/mastery/create_marketplace/75"]
+					tags: ["codex/mastery/create_marketplace/60"]
 				}
 			]
 			rewards: [
@@ -1117,7 +1117,7 @@
 				{
 					id: "8083D6DB5EA7B191"
 					type: "custom"
-					tags: ["codex/mastery/create_marketplace/100"]
+					tags: ["codex/mastery/create_marketplace/80"]
 				}
 			]
 			rewards: [
@@ -1150,7 +1150,7 @@
 				{
 					id: "CA2056F7B09C1EE5"
 					type: "custom"
-					tags: ["codex/mastery/create_enchantment_industry/25"]
+					tags: ["codex/mastery/create_enchantment_industry/20"]
 				}
 			]
 			rewards: [
@@ -1183,7 +1183,7 @@
 				{
 					id: "5D63BF863994E173"
 					type: "custom"
-					tags: ["codex/mastery/create_enchantment_industry/50"]
+					tags: ["codex/mastery/create_enchantment_industry/40"]
 				}
 			]
 			rewards: [
@@ -1216,7 +1216,7 @@
 				{
 					id: "2E6D64651F4E75E9"
 					type: "custom"
-					tags: ["codex/mastery/create_enchantment_industry/75"]
+					tags: ["codex/mastery/create_enchantment_industry/60"]
 				}
 			]
 			rewards: [
@@ -1249,7 +1249,7 @@
 				{
 					id: "E4435D91664A8BFE"
 					type: "custom"
-					tags: ["codex/mastery/create_enchantment_industry/100"]
+					tags: ["codex/mastery/create_enchantment_industry/80"]
 				}
 			]
 			rewards: [
@@ -1282,7 +1282,7 @@
 				{
 					id: "1076E3262A805A44"
 					type: "custom"
-					tags: ["codex/mastery/apotheosis/25"]
+					tags: ["codex/mastery/apotheosis/20"]
 				}
 			]
 			rewards: [
@@ -1315,7 +1315,7 @@
 				{
 					id: "60A6CEA2318E2A7E"
 					type: "custom"
-					tags: ["codex/mastery/apotheosis/50"]
+					tags: ["codex/mastery/apotheosis/40"]
 				}
 			]
 			rewards: [
@@ -1348,7 +1348,7 @@
 				{
 					id: "538D32B956DCDF34"
 					type: "custom"
-					tags: ["codex/mastery/apotheosis/75"]
+					tags: ["codex/mastery/apotheosis/60"]
 				}
 			]
 			rewards: [
@@ -1381,7 +1381,7 @@
 				{
 					id: "309E12E81328B2ED"
 					type: "custom"
-					tags: ["codex/mastery/apotheosis/100"]
+					tags: ["codex/mastery/apotheosis/80"]
 				}
 			]
 			rewards: [
@@ -1414,7 +1414,7 @@
 				{
 					id: "1582E5EA6279BDE1"
 					type: "custom"
-					tags: ["codex/mastery/bonded/25"]
+					tags: ["codex/mastery/bonded/20"]
 				}
 			]
 			rewards: [
@@ -1447,7 +1447,7 @@
 				{
 					id: "A901392B3A1CC872"
 					type: "custom"
-					tags: ["codex/mastery/bonded/50"]
+					tags: ["codex/mastery/bonded/40"]
 				}
 			]
 			rewards: [
@@ -1480,7 +1480,7 @@
 				{
 					id: "14FBE603AA01728E"
 					type: "custom"
-					tags: ["codex/mastery/bonded/75"]
+					tags: ["codex/mastery/bonded/60"]
 				}
 			]
 			rewards: [
@@ -1513,7 +1513,7 @@
 				{
 					id: "B5ED4B4B5F3686AC"
 					type: "custom"
-					tags: ["codex/mastery/bonded/100"]
+					tags: ["codex/mastery/bonded/80"]
 				}
 			]
 			rewards: [
@@ -1546,7 +1546,7 @@
 				{
 					id: "254273DA5A2EEC84"
 					type: "custom"
-					tags: ["codex/mastery/artifacts/25"]
+					tags: ["codex/mastery/artifacts/20"]
 				}
 			]
 			rewards: [
@@ -1579,7 +1579,7 @@
 				{
 					id: "B56168E4D0E4086A"
 					type: "custom"
-					tags: ["codex/mastery/artifacts/50"]
+					tags: ["codex/mastery/artifacts/40"]
 				}
 			]
 			rewards: [
@@ -1612,7 +1612,7 @@
 				{
 					id: "C864E23B11D86EAA"
 					type: "custom"
-					tags: ["codex/mastery/artifacts/75"]
+					tags: ["codex/mastery/artifacts/60"]
 				}
 			]
 			rewards: [
@@ -1645,7 +1645,7 @@
 				{
 					id: "CD5A0DE0A776289B"
 					type: "custom"
-					tags: ["codex/mastery/artifacts/100"]
+					tags: ["codex/mastery/artifacts/80"]
 				}
 			]
 			rewards: [
@@ -1678,7 +1678,7 @@
 				{
 					id: "3EEEF6F6E9ED7FD6"
 					type: "custom"
-					tags: ["codex/mastery/sliceanddice/25"]
+					tags: ["codex/mastery/sliceanddice/20"]
 				}
 			]
 			rewards: [
@@ -1711,7 +1711,7 @@
 				{
 					id: "AFA28D570BFB077C"
 					type: "custom"
-					tags: ["codex/mastery/sliceanddice/50"]
+					tags: ["codex/mastery/sliceanddice/40"]
 				}
 			]
 			rewards: [
@@ -1744,7 +1744,7 @@
 				{
 					id: "05F69BAFE5D384F6"
 					type: "custom"
-					tags: ["codex/mastery/sliceanddice/75"]
+					tags: ["codex/mastery/sliceanddice/60"]
 				}
 			]
 			rewards: [
@@ -1777,7 +1777,7 @@
 				{
 					id: "5168F3586F3C92DB"
 					type: "custom"
-					tags: ["codex/mastery/sliceanddice/100"]
+					tags: ["codex/mastery/sliceanddice/80"]
 				}
 			]
 			rewards: [
@@ -1810,7 +1810,7 @@
 				{
 					id: "2D702043EA92973D"
 					type: "custom"
-					tags: ["codex/mastery/create_confectionery/25"]
+					tags: ["codex/mastery/create_confectionery/20"]
 				}
 			]
 			rewards: [
@@ -1843,7 +1843,7 @@
 				{
 					id: "6678F15B1DD9CDE0"
 					type: "custom"
-					tags: ["codex/mastery/create_confectionery/50"]
+					tags: ["codex/mastery/create_confectionery/40"]
 				}
 			]
 			rewards: [
@@ -1876,7 +1876,7 @@
 				{
 					id: "9F99CA9F008801A0"
 					type: "custom"
-					tags: ["codex/mastery/create_confectionery/75"]
+					tags: ["codex/mastery/create_confectionery/60"]
 				}
 			]
 			rewards: [
@@ -1909,7 +1909,7 @@
 				{
 					id: "A151A90908D618E5"
 					type: "custom"
-					tags: ["codex/mastery/create_confectionery/100"]
+					tags: ["codex/mastery/create_confectionery/80"]
 				}
 			]
 			rewards: [
@@ -1942,7 +1942,7 @@
 				{
 					id: "B5576AE3C7EC2A1E"
 					type: "custom"
-					tags: ["codex/mastery/create_sa/25"]
+					tags: ["codex/mastery/create_sa/20"]
 				}
 			]
 			rewards: [
@@ -1975,7 +1975,7 @@
 				{
 					id: "5BB3BE882709B072"
 					type: "custom"
-					tags: ["codex/mastery/create_sa/50"]
+					tags: ["codex/mastery/create_sa/40"]
 				}
 			]
 			rewards: [
@@ -2008,7 +2008,7 @@
 				{
 					id: "32A614430C0D3643"
 					type: "custom"
-					tags: ["codex/mastery/create_sa/75"]
+					tags: ["codex/mastery/create_sa/60"]
 				}
 			]
 			rewards: [
@@ -2041,7 +2041,7 @@
 				{
 					id: "E094E99F52067F48"
 					type: "custom"
-					tags: ["codex/mastery/create_sa/100"]
+					tags: ["codex/mastery/create_sa/80"]
 				}
 			]
 			rewards: [
@@ -2074,7 +2074,7 @@
 				{
 					id: "A038A1D57268A2CC"
 					type: "custom"
-					tags: ["codex/mastery/clockware/25"]
+					tags: ["codex/mastery/clockware/20"]
 				}
 			]
 			rewards: [
@@ -2107,7 +2107,7 @@
 				{
 					id: "9767B2C65B8010ED"
 					type: "custom"
-					tags: ["codex/mastery/clockware/50"]
+					tags: ["codex/mastery/clockware/40"]
 				}
 			]
 			rewards: [
@@ -2140,7 +2140,7 @@
 				{
 					id: "28A8861BC840CF6C"
 					type: "custom"
-					tags: ["codex/mastery/clockware/75"]
+					tags: ["codex/mastery/clockware/60"]
 				}
 			]
 			rewards: [
@@ -2173,7 +2173,7 @@
 				{
 					id: "4DB75490C219AC38"
 					type: "custom"
-					tags: ["codex/mastery/clockware/100"]
+					tags: ["codex/mastery/clockware/80"]
 				}
 			]
 			rewards: [
@@ -2206,7 +2206,7 @@
 				{
 					id: "E4760A6118E3D5DA"
 					type: "custom"
-					tags: ["codex/mastery/create_dragons_plus/25"]
+					tags: ["codex/mastery/create_dragons_plus/20"]
 				}
 			]
 			rewards: [
@@ -2239,7 +2239,7 @@
 				{
 					id: "3BC8B9E7C8352C2F"
 					type: "custom"
-					tags: ["codex/mastery/create_dragons_plus/50"]
+					tags: ["codex/mastery/create_dragons_plus/40"]
 				}
 			]
 			rewards: [
@@ -2272,7 +2272,7 @@
 				{
 					id: "8D12995389700E68"
 					type: "custom"
-					tags: ["codex/mastery/create_dragons_plus/75"]
+					tags: ["codex/mastery/create_dragons_plus/60"]
 				}
 			]
 			rewards: [
@@ -2305,7 +2305,7 @@
 				{
 					id: "E09C6AB7636D9279"
 					type: "custom"
-					tags: ["codex/mastery/create_dragons_plus/100"]
+					tags: ["codex/mastery/create_dragons_plus/80"]
 				}
 			]
 			rewards: [
@@ -2338,7 +2338,7 @@
 				{
 					id: "37716CD2416CB9CC"
 					type: "custom"
-					tags: ["codex/mastery/create_connected/25"]
+					tags: ["codex/mastery/create_connected/20"]
 				}
 			]
 			rewards: [
@@ -2371,7 +2371,7 @@
 				{
 					id: "4396994387E28A55"
 					type: "custom"
-					tags: ["codex/mastery/create_connected/50"]
+					tags: ["codex/mastery/create_connected/40"]
 				}
 			]
 			rewards: [
@@ -2404,7 +2404,7 @@
 				{
 					id: "EF2662F9D9B3B8C4"
 					type: "custom"
-					tags: ["codex/mastery/create_connected/75"]
+					tags: ["codex/mastery/create_connected/60"]
 				}
 			]
 			rewards: [
@@ -2437,7 +2437,7 @@
 				{
 					id: "8B7C202E4E45B19F"
 					type: "custom"
-					tags: ["codex/mastery/create_connected/100"]
+					tags: ["codex/mastery/create_connected/80"]
 				}
 			]
 			rewards: [
@@ -2470,7 +2470,7 @@
 				{
 					id: "68DF83B343CF5B4B"
 					type: "custom"
-					tags: ["codex/mastery/aeronautics/25"]
+					tags: ["codex/mastery/aeronautics/20"]
 				}
 			]
 			rewards: [
@@ -2503,7 +2503,7 @@
 				{
 					id: "088E216B79372694"
 					type: "custom"
-					tags: ["codex/mastery/aeronautics/50"]
+					tags: ["codex/mastery/aeronautics/40"]
 				}
 			]
 			rewards: [
@@ -2536,7 +2536,7 @@
 				{
 					id: "0305E515A7FF0742"
 					type: "custom"
-					tags: ["codex/mastery/aeronautics/75"]
+					tags: ["codex/mastery/aeronautics/60"]
 				}
 			]
 			rewards: [
@@ -2569,7 +2569,7 @@
 				{
 					id: "577E38A2DF9789EA"
 					type: "custom"
-					tags: ["codex/mastery/aeronautics/100"]
+					tags: ["codex/mastery/aeronautics/80"]
 				}
 			]
 			rewards: [
@@ -2602,7 +2602,7 @@
 				{
 					id: "0A3F2AE83BE87549"
 					type: "custom"
-					tags: ["codex/mastery/offroad/25"]
+					tags: ["codex/mastery/offroad/20"]
 				}
 			]
 			rewards: [
@@ -2635,7 +2635,7 @@
 				{
 					id: "E1B80027BB0BA454"
 					type: "custom"
-					tags: ["codex/mastery/offroad/50"]
+					tags: ["codex/mastery/offroad/40"]
 				}
 			]
 			rewards: [
@@ -2668,7 +2668,7 @@
 				{
 					id: "D63713890F2B0B69"
 					type: "custom"
-					tags: ["codex/mastery/offroad/75"]
+					tags: ["codex/mastery/offroad/60"]
 				}
 			]
 			rewards: [
@@ -2701,7 +2701,7 @@
 				{
 					id: "4D028A3357613D41"
 					type: "custom"
-					tags: ["codex/mastery/offroad/100"]
+					tags: ["codex/mastery/offroad/80"]
 				}
 			]
 			rewards: [

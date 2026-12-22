@@ -28,7 +28,7 @@ Original questions and defaults:
 |---|---|
 | C1 | Create: **Common = andesite age**, **Uncommon = brass age** (brass, mechanical crafters, deployers, smart chutes, trains) |
 | C2/C4 | Submodules: basic materials are Common; the **first machine is Uncommon**; each submodule Codex **requires Create "Kinetics Basics"** |
-| B2 | **100% = released content**: mastery rescales with each chapter update |
+| B2 | **100% = released content**: mastery rescales with each chapter update. **Revised: 80% = complete (Master)**; the last 20% is challenges and puzzles (`codex/challenge/<mod>`, Grandmaster) |
 | D2 | **Chapter One complete = Create Core + any 8 of the 18 submodules** |
 
 Still open (defaults apply unless changed): B1, B3, B4, B5, C3, D1, D3, D4, D5, E1, E2.

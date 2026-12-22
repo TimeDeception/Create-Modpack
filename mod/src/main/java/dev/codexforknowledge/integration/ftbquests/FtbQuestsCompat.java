@@ -83,12 +83,11 @@ public final class FtbQuestsCompat {
     }
 
     /** Completed / total quests tagged codex/mod/&lt;mod&gt;, for this player's team. */
-    private static OptionalDouble questShare(ServerPlayer player, String mod) {
+    private static OptionalDouble questShare(ServerPlayer player, String tag) {
         var file = ServerQuestFile.getInstance();
         if (file.isEmpty()) return OptionalDouble.empty();
         var team = file.get().getTeamData(player);
         if (team.isEmpty()) return OptionalDouble.empty();
-        String tag = "codex/mod/" + mod;
         int[] counts = {0, 0}; // total, completed
         file.get().forAllQuests(q -> {
             if (q.hasTag(tag)) {

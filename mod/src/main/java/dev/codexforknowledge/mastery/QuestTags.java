@@ -7,7 +7,8 @@ import net.minecraft.resources.ResourceLocation;
 /**
  * Tags a pack author puts on FTB Quests objects to hook them into the Codex (docs/QUESTS.md):
  * <pre>
- * quest  : codex/mod/create                    -> counts toward Create mastery (quest share)
+ * quest  : codex/mod/create                    -> counts toward Create mastery (quest share, part of the regular 80%)
+ * quest  : codex/challenge/create              -> a Create challenge or puzzle (the last 20%: 80% -> 100%)
  * task   : codex/mastery/create/50             -> completes at 50% Create mastery (progress bar = current %)
  * task   : codex/knows/codexforknowledge/scribing/basics  -> completes once that entry is learned
  * reward : codex/teach/codexforknowledge/scribing/basics  -> teaches the entry

@@ -42,9 +42,9 @@ public class ModLanguageProvider extends LanguageProvider {
             String n = rank.name().toLowerCase(java.util.Locale.ROOT);
             add(M + ".rank." + n, Character.toUpperCase(n.charAt(0)) + n.substring(1));
         }
-        add("commands." + M + ".mastery.header", "Mastery of %s (knowledge / quests / crafting):");
+        add("commands." + M + ".mastery.header", "Mastery of %s (knowledge / quests / crafting / challenges). 80%% = Master, complete:");
         add("commands." + M + ".mastery.none", "  nothing yet");
-        add("commands." + M + ".mastery.line", "  %s: %s%% %s  (%s / %s / %s)");
+        add("commands." + M + ".mastery.line", "  %s: %s%% %s  (%s / %s / %s / %s)");
         add(M + ".quest.reward", "a quest reward");
         add(M + ".reward.book", "You received a Codex: %s");
         add(M + ".reward.skill_points", "+%s skill point(s) (%s unspent)");

@@ -1,6 +1,6 @@
 # Codex for Knowledge: project blueprint
 
-**Goal:** a NeoForge 1.21.1 mod that turns a 200-mod Create pack into one progression. Players unlock recipes and mod guides by finding, crafting or earning **Codex** books. The quest book gives hints and rewards **mastery** per mod, from 0 to 100%. Players grow **skills and stats** to keep pace with mobs that scale with **Apotheosis world tiers**.
+**Goal:** a NeoForge 1.21.1 mod that turns a 200-mod Create pack into one progression. Players unlock recipes and mod guides by finding, crafting or earning **Codex** books. The quest book gives hints and rewards **mastery** per mod, from 0 to 100%: regular content gives 80% (Master, complete) and challenges the last 20%. Players grow **skills and stats** to keep pace with mobs that scale with **Apotheosis world tiers**.
 
 This document covers architecture and the build order. No feature code exists yet: `mod/` is a clean skeleton that builds.
 
@@ -12,7 +12,7 @@ This document covers architecture and the build order. No feature code exists ye
 |---|---|---|---|
 | **Knowledge** | Recipes and machines are locked until learned; EMI hides locked recipes | `knowledge/` + EMI plugin | Datapack JSON defines what each Codex teaches |
 | **Codex books** | Books found in loot, crafted, or rewarded; reading one teaches its entries | `knowledge/CodexItem` + loot modifiers | Loot tables, KubeJS recipes, quest rewards |
-| **Mastery** | % per mod, ranks Novice to Master, shown in the quest book | `mastery/` | Weights per mod in JSON |
+| **Mastery** | % per mod, ranks Novice to Master (80%, complete) and Grandmaster (100%, challenges), shown in the quest book | `mastery/` | Weights per mod in JSON |
 | **Skills** | Skill points from XP and use; stat and ability upgrades; mix-and-match paths | `skills/` | Skill trees in JSON |
 | **World tier link** | Harder tiers drop higher Codex tiers, boost skill XP, unlock quest hints | `integration/apotheosis` | Apotheosis's own tier progression |
 | **Economy & companies** | Earn coins by selling and crafting for players and villagers; found a company; buy items and XP | `economy/` + Numismatics integration | Numismatics vendors, Marketplace, commission JSON |
@@ -293,6 +293,12 @@ Each step ends with something you can run. `runClient` means the dev client (`./
     - Getting Started, Create Core, all 18 submodules, the Mastery chapter (with the Chapter One goal) and the What's That Recipe bonus.
     - 22 chapters, 175 quests, 29 knowledge entries.
     - `tools/check_entries.py` checks every id against the pack's jars.
+
+**Decision (2026-12-21): mastery completion is 80%.**
+- Regular content (knowledge, quests and crafting) gives up to 80%. That rank is Master, and the mod counts as complete.
+- The last 20% comes from quests tagged `codex/challenge/<mod>` (challenges and puzzles). Finishing them gives Grandmaster (100%).
+- Rank thresholds: Novice 0, Apprentice 20, Journeyman 40, Expert 60, Master 80, Grandmaster 100.
+- The crafting share needs a set number of distinct items, not all of them: the server config `masteryCraftingTarget` (default 32).
 
 ### Milestone 7: Skills
 1. `PlayerSkills`, a skill-tree reload listener, `SkillEffects`, and re-application on login, respawn and dimension change.

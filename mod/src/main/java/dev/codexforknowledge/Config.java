@@ -21,6 +21,11 @@ public final class Config {
                      "Off by default: the first quest offers the kit as an optional reward (reward tag codex/starter_kit).")
             .define("giveStarterKit", false);
 
+    public static final ModConfigSpec.IntValue CRAFTING_TARGET = BUILDER
+            .comment("Mastery: how many distinct items of a mod a player must craft for the full crafting share",
+                     "(or all of them, if the mod has fewer). Big mods like Create make hundreds of items.")
+            .defineInRange("masteryCraftingTarget", 32, 1, 10000);
+
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private Config() {}

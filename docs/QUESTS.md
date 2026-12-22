@@ -9,6 +9,7 @@ Build quests in the normal FTB Quests editor (quest book, then the pencil icon o
 | `codex/knows/<namespace>/<path>` | a **Custom task** | Completes once the player has learned that knowledge entry |
 | `codex/teach/<namespace>/<path>` | a **Custom reward** | Teaches the entry directly |
 | `codex/book/<namespace>/<path>` | a **Custom reward** | Gives a Codex book containing the entry, which the player can lend to others |
+| `codex/challenge/<mod>` | a **quest** | A challenge or puzzle for that mod. Challenges are the last 20% of mastery (80% → 100%, Grandmaster) |
 | `codex/random_book/<tier>` | a **Custom reward** | A Codex for a random entry of that tier the player hasn't learned (entries the player can read right away first). Falls back to a skill point if none are left |
 | `codex/skill_points/<n>` | a **Custom reward** | Adds unspent skill points, which are spent in the skill tree (Milestone 7) |
 | `codex/starter_kit` | a **Custom reward** | The starter kits (Field Notes, Atlas, maps), once per player |

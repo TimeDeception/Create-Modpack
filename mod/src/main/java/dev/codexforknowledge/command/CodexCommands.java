@@ -84,7 +84,7 @@ public final class CodexCommands {
         if (results.isEmpty()) ctx.getSource().sendSuccess(() -> Component.translatable(P + "mastery.none"), false);
         for (var r : results) {
             ctx.getSource().sendSuccess(() -> Component.translatable(P + "mastery.line", r.mod(), r.percent(), r.rank().displayName(),
-                    pct(r.knowledge()), pct(r.quests()), pct(r.crafting())), false);
+                    pct(r.knowledge()), pct(r.quests()), pct(r.crafting()), pct(r.challenges())), false);
         }
         return results.size();
     }

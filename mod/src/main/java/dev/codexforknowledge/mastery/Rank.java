@@ -3,13 +3,16 @@ package dev.codexforknowledge.mastery;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 
-/** Mastery ranks per mod (blueprint section 6). */
+/** Mastery ranks per mod (blueprint section 6). Master (80%) = complete; the last 20% is challenges. */
 public enum Rank {
     NOVICE(0, ChatFormatting.GRAY),
-    APPRENTICE(25, ChatFormatting.GREEN),
-    JOURNEYMAN(50, ChatFormatting.AQUA),
-    EXPERT(75, ChatFormatting.LIGHT_PURPLE),
-    MASTER(100, ChatFormatting.GOLD);
+    APPRENTICE(20, ChatFormatting.GREEN),
+    JOURNEYMAN(40, ChatFormatting.AQUA),
+    EXPERT(60, ChatFormatting.LIGHT_PURPLE),
+    /** 80%: everything regular in the mod; counts as complete. */
+    MASTER(80, ChatFormatting.GOLD),
+    /** 100%: the mod's challenges and puzzles done too. */
+    GRANDMASTER(100, ChatFormatting.YELLOW);
 
     private final int threshold;
     private final ChatFormatting color;

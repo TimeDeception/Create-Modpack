@@ -45,10 +45,12 @@ public final class MasteryGameTests {
         helper.assertTrue(Mastery.of(player, "codexforknowledge").percent() == 0, "fresh mastery not 0");
         Knowledge.learn(player, CodexForKnowledge.id("scribing/basics"));
         int afterBasics = Mastery.of(player, "codexforknowledge").percent();
-        helper.assertTrue(afterBasics == 33, "basics should give 1/3 = 33%, got " + afterBasics);
+        helper.assertTrue(afterBasics == 26, "basics should give 1/3 of 80 = 26%, got " + afterBasics);
         Knowledge.learn(player, CodexForKnowledge.id("scribing/advanced"));
         var full = Mastery.of(player, "codexforknowledge");
-        helper.assertTrue(full.percent() == 100 && full.rank() == Rank.MASTER, "all entries should be 100% Master, got " + full);
+        // All regular content = 80% = Master (complete); the last 20% needs codex/challenge quests.
+        helper.assertTrue(full.percent() == 80 && full.rank() == Rank.MASTER, "all entries should be 80% Master, got " + full);
+        helper.assertTrue(full.challenges().isEmpty(), "challenges without FTB Quests");
         helper.succeed();
     }
 
@@ -82,9 +84,10 @@ public final class MasteryGameTests {
 
     @GameTest(template = "empty")
     public static void ranksFollowThresholds(GameTestHelper helper) {
-        helper.assertTrue(Rank.of(0) == Rank.NOVICE && Rank.of(24) == Rank.NOVICE, "novice");
-        helper.assertTrue(Rank.of(25) == Rank.APPRENTICE && Rank.of(50) == Rank.JOURNEYMAN, "apprentice/journeyman");
-        helper.assertTrue(Rank.of(75) == Rank.EXPERT && Rank.of(100) == Rank.MASTER, "expert/master");
+        helper.assertTrue(Rank.of(0) == Rank.NOVICE && Rank.of(19) == Rank.NOVICE, "novice");
+        helper.assertTrue(Rank.of(20) == Rank.APPRENTICE && Rank.of(40) == Rank.JOURNEYMAN, "apprentice/journeyman");
+        helper.assertTrue(Rank.of(60) == Rank.EXPERT && Rank.of(80) == Rank.MASTER && Rank.of(99) == Rank.MASTER, "expert/master");
+        helper.assertTrue(Rank.of(100) == Rank.GRANDMASTER, "grandmaster");
         helper.succeed();
     }
 }
