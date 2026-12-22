@@ -40,6 +40,13 @@ rewards = [
   { weight = 4, type = "item", item = "artifacts:cloud_in_a_bottle" },
   { weight = 4, type = "item", item = "artifacts:vampiric_glove" },
   { weight = 4, type = "item", item = "artifacts:feral_claws" },
+  # Class Codices (Uncommon): a shortcut to a class tier, still needing level 15 in both class skills.
+  { weight = 2, type = "custom", tags = ["codex/book/codexforknowledge/class/blacksmith/uncommon"], title = "Blacksmith Codex: Uncommon" },
+  { weight = 2, type = "custom", tags = ["codex/book/codexforknowledge/class/engineer/uncommon"], title = "Engineer Codex: Uncommon" },
+  { weight = 2, type = "custom", tags = ["codex/book/codexforknowledge/class/explorer/uncommon"], title = "Explorer Codex: Uncommon" },
+  { weight = 2, type = "custom", tags = ["codex/book/codexforknowledge/class/artisan/uncommon"], title = "Artisan Codex: Uncommon" },
+  { weight = 2, type = "custom", tags = ["codex/book/codexforknowledge/class/prospector/uncommon"], title = "Prospector Codex: Uncommon" },
+  { weight = 2, type = "custom", tags = ["codex/book/codexforknowledge/class/revenant/uncommon"], title = "Revenant Codex: Uncommon" },
 ]
 
 [[quests]]

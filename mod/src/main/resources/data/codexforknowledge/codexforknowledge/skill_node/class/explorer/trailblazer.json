@@ -1,0 +1,18 @@
+{
+  "skill": "exploration",
+  "title": "Trailblazer",
+  "cost": 2,
+  "max_rank": 3,
+  "level": 5,
+  "level_step": 5,
+  "order": 10,
+  "class": "codexforknowledge:explorer",
+  "class_tier": "common",
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.03,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

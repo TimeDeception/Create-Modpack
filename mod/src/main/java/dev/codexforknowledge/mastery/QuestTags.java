@@ -16,6 +16,10 @@ import net.minecraft.resources.ResourceLocation;
  * reward : codex/starter_kit                               -> gives the starter kits (once per player)
  * reward : codex/random_book/uncommon                      -> a Codex for a random entry of that tier the player lacks
  * reward : codex/skill_points/2                            -> adds skill points
+ * task   : codex/class_hint/codexforknowledge/blacksmith   -> completes once that class was hinted (Milestone 7c)
+ * task   : codex/skill_level/combat/15                     -> completes at Combat level 15 (progress = level)
+ * task   : codex/class_tier/uncommon/codexforknowledge/blacksmith -> completes when that class reaches the tier
+ * reward : codex/class_unlock/codexforknowledge/blacksmith -> unlocks the class (choose it on the skills screen, K)
  * </pre>
  */
 public final class QuestTags {
@@ -75,6 +79,49 @@ public final class QuestTags {
 
     public static Optional<ResourceLocation> bookReward(String tag) {
         return entry(tag, "codex/book/");
+    }
+
+    public static Optional<ResourceLocation> classHintTask(String tag) {
+        return entry(tag, "codex/class_hint/");
+    }
+
+    public static Optional<ResourceLocation> classUnlockReward(String tag) {
+        return entry(tag, "codex/class_unlock/");
+    }
+
+    public record SkillLevelTask(dev.codexforknowledge.skills.Skill skill, int level) {}
+
+    public static Optional<SkillLevelTask> skillLevelTask(String tag) {
+        String rest = after(tag, "codex/skill_level/");
+        if (rest == null) return Optional.empty();
+        int slash = rest.indexOf('/');
+        if (slash <= 0) return Optional.empty();
+        String name = rest.substring(0, slash);
+        try {
+            int level = Integer.parseInt(rest.substring(slash + 1));
+            if (level < 1 || level > dev.codexforknowledge.skills.Levels.MAX_LEVEL) return Optional.empty();
+            for (var s : dev.codexforknowledge.skills.Skill.values()) {
+                if (s.getSerializedName().equals(name)) return Optional.of(new SkillLevelTask(s, level));
+            }
+        } catch (NumberFormatException ignored) {
+        }
+        return Optional.empty();
+    }
+
+    public record ClassTierTask(dev.codexforknowledge.knowledge.Tier tier, ResourceLocation classId) {}
+
+    public static Optional<ClassTierTask> classTierTask(String tag) {
+        String rest = after(tag, "codex/class_tier/");
+        if (rest == null) return Optional.empty();
+        int slash = rest.indexOf('/');
+        if (slash <= 0) return Optional.empty();
+        String tierName = rest.substring(0, slash);
+        for (var t : dev.codexforknowledge.knowledge.Tier.values()) {
+            if (t.getSerializedName().equals(tierName)) {
+                return entry("x/" + rest.substring(slash + 1), "x/").map(id -> new ClassTierTask(t, id));
+            }
+        }
+        return Optional.empty();
     }
 
     /** "<prefix><namespace>/<path...>" -> namespace:path */

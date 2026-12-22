@@ -1,0 +1,18 @@
+{
+  "skill": "smithing",
+  "title": "Anvil-Born",
+  "cost": 2,
+  "max_rank": 3,
+  "level": 15,
+  "level_step": 5,
+  "order": 11,
+  "class": "codexforknowledge:blacksmith",
+  "class_tier": "uncommon",
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "skill": "farming",
+  "title": "Hearty Cook",
+  "cost": 2,
+  "max_rank": 3,
+  "level": 15,
+  "level_step": 5,
+  "order": 11,
+  "class": "codexforknowledge:artisan",
+  "class_tier": "uncommon",
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2.0,
+      "operation": "add_value"
+    }
+  ]
+}

@@ -49,6 +49,10 @@ public class SkillsScreen extends Screen {
         return Minecraft.getInstance().player.getData(ModAttachments.SKILLS);
     }
 
+    private dev.codexforknowledge.skills.ClassData classes() {
+        return Minecraft.getInstance().player.getData(ModAttachments.CLASSES);
+    }
+
     private int points() {
         return Minecraft.getInstance().player.getData(ModAttachments.SKILL_POINTS);
     }
@@ -58,7 +62,9 @@ public class SkillsScreen extends Screen {
         if (level == null) return List.of();
         List<Map.Entry<ResourceLocation, SkillNode>> out = new ArrayList<>();
         Skills.nodes(level.registryAccess()).ifPresent(r -> r.entrySet().forEach(e -> {
-            if (e.getValue().skill() == skill) out.add(Map.entry(e.getKey().location(), e.getValue()));
+            var n = e.getValue();
+            // Exclusive class nodes only show for players who have that class.
+            if (n.skill() == skill && n.classId().map(classes()::has).orElse(true)) out.add(Map.entry(e.getKey().location(), n));
         }));
         out.sort(Comparator.comparingInt((Map.Entry<ResourceLocation, SkillNode> e) -> e.getValue().order())
                 .thenComparingInt(e -> e.getValue().level()).thenComparing(e -> e.getKey().toString()));
@@ -69,7 +75,9 @@ public class SkillsScreen extends Screen {
     protected void init() {
         x0 = (width - W) / 2;
         y0 = (height - H) / 2;
-        snapshot = List.of(skills(), points());
+        snapshot = List.of(skills(), points(), classes());
+        addRenderableWidget(Button.builder(Component.translatable("codexforknowledge.classes.button"), b -> minecraft.setScreen(new ClassesScreen(this)))
+                .bounds(x0 + W - 8 - 70, y0 + H - 22, 70, 16).build());
         PlayerSkills s = skills();
         int y = y0 + 24;
         for (Skill skill : Skill.values()) {
@@ -95,7 +103,7 @@ public class SkillsScreen extends Screen {
             ResourceLocation id = e.getKey();
             SkillNode node = e.getValue();
             int rank = s.rank(id);
-            var check = Skills.check(s, points(), id, node);
+            var check = Skills.check(Minecraft.getInstance().player, s, classes(), points(), id, node);
             MutableComponent label = node.displayName(id).copy().append(Component.literal("  " + rank + "/" + node.maxRank())
                     .withStyle(rank >= node.maxRank() ? ChatFormatting.GOLD : ChatFormatting.GRAY));
             Button b = Button.builder(label, btn -> PacketDistributor.sendToServer(new SkillActionPayload(SkillActionPayload.Action.BUY, id.toString())))
@@ -110,8 +118,10 @@ public class SkillsScreen extends Screen {
     private Component tooltip(ResourceLocation id, SkillNode node, int rank, Skills.BuyResult check) {
         PlayerSkills s = skills();
         MutableComponent t = node.displayName(id).copy().withStyle(ChatFormatting.BOLD);
-        t.append(Component.literal("\n")).append(Component.translatable("codexforknowledge.skills.node.rank_cost", rank, node.maxRank(), node.cost())
-                .withStyle(ChatFormatting.GRAY));
+        t.append(Component.literal("\n")).append(Component.translatable("codexforknowledge.skills.node.rank_cost", rank, node.maxRank(),
+                dev.codexforknowledge.skills.Classes.effectiveCost(Minecraft.getInstance().player, classes(), node)).withStyle(ChatFormatting.GRAY));
+        node.classId().ifPresent(cid -> t.append(Component.literal("\n")).append(Component.translatable("codexforknowledge.skills.node.class_scaled",
+                String.format(Locale.ROOT, "%.2f", dev.codexforknowledge.skills.Classes.nodeScale(classes(), node))).withStyle(ChatFormatting.GOLD)));
         for (var m : node.modifiers()) {
             var attr = BuiltInRegistries.ATTRIBUTE.get(m.attribute());
             if (attr == null) continue;
@@ -140,7 +150,7 @@ public class SkillsScreen extends Screen {
 
     @Override
     public void tick() {
-        Object now = List.of(skills(), points());
+        Object now = List.of(skills(), points(), classes());
         if (!now.equals(snapshot)) rebuildWidgets();
     }
 
@@ -172,7 +182,7 @@ public class SkillsScreen extends Screen {
                 if (c != null) names.add(c.title().getString());
             }));
             g.drawString(font, Component.translatable("codexforknowledge.skills.suggested", String.join(", ", names)),
-                    x0 + LEFT_W + 8, y0 + H - 18, 0xC8A2FF);
+                    x0 + LEFT_W + 8, y0 + H - 34, 0xC8A2FF);
         }
     }
 

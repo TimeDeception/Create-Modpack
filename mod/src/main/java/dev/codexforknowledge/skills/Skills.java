@@ -51,7 +51,8 @@ public final class Skills {
     public static long addXp(ServerPlayer player, Skill skill, double base) {
         if (base <= 0 || player instanceof FakePlayer) return 0;
         PlayerSkills s = of(player);
-        long gained = Math.max(1, Math.round(base * (s.isActive(skill) ? 1 + ACTIVE_BONUS : 1)));
+        double mult = 1 + (s.isActive(skill) ? ACTIVE_BONUS : 0) + Classes.xpBonus(player, skill);
+        long gained = Math.max(1, Math.round(base * mult));
         int before = s.level(skill);
         long cap = Levels.totalFor(Levels.MAX_LEVEL);
         if (s.xp(skill) >= cap) return 0;
@@ -63,6 +64,7 @@ public final class Skills {
             player.sendSystemMessage(Component.translatable("codexforknowledge.skills.level_up",
                     skill.displayName(), after, after - before).withStyle(ChatFormatting.GREEN));
             checkHints(player);
+            Classes.tryTierUp(player);
         }
         return gained;
     }
@@ -84,25 +86,27 @@ public final class Skills {
         setActive(player, active);
     }
 
-    public enum BuyResult { OK, UNKNOWN, MAX_RANK, LEVEL_TOO_LOW, MISSING_PREREQUISITE, NOT_ENOUGH_POINTS }
+    public enum BuyResult { OK, UNKNOWN, CLASS_REQUIRED, MAX_RANK, LEVEL_TOO_LOW, MISSING_PREREQUISITE, NOT_ENOUGH_POINTS }
 
     /** Why a node can't be bought right now (OK if it can). Shared by the server and the screen. */
-    public static BuyResult check(PlayerSkills s, int points, ResourceLocation id, SkillNode node) {
+    public static BuyResult check(Player player, PlayerSkills s, ClassData classes, int points, ResourceLocation id, SkillNode node) {
         if (node == null) return BuyResult.UNKNOWN;
+        if (!Classes.canUse(classes, node)) return BuyResult.CLASS_REQUIRED;
         int next = s.rank(id) + 1;
         if (next > node.maxRank()) return BuyResult.MAX_RANK;
         if (s.level(node.skill()) < node.levelFor(next)) return BuyResult.LEVEL_TOO_LOW;
         for (ResourceLocation req : node.requires()) if (s.rank(req) < 1) return BuyResult.MISSING_PREREQUISITE;
-        if (points < node.cost()) return BuyResult.NOT_ENOUGH_POINTS;
+        if (points < Classes.effectiveCost(player, classes, node)) return BuyResult.NOT_ENOUGH_POINTS;
         return BuyResult.OK;
     }
 
     public static BuyResult buy(ServerPlayer player, ResourceLocation id) {
         SkillNode node = nodes(player.registryAccess()).map(r -> r.get(id)).orElse(null);
         PlayerSkills s = of(player);
-        BuyResult result = check(s, points(player), id, node);
+        ClassData classes = Classes.of(player);
+        BuyResult result = check(player, s, classes, points(player), id, node);
         if (result != BuyResult.OK) return result;
-        addPoints(player, -node.cost());
+        addPoints(player, -Classes.effectiveCost(player, classes, node));
         player.setData(ModAttachments.SKILLS, s.withRank(id, s.rank(id) + 1));
         SkillEffects.apply(player);
         return BuyResult.OK;
@@ -114,7 +118,8 @@ public final class Skills {
         var registry = nodes(player.registryAccess());
         int refund = 0;
         for (Map.Entry<ResourceLocation, Integer> e : s.nodes().entrySet()) {
-            int cost = registry.map(r -> r.get(e.getKey())).map(SkillNode::cost).orElse(1);
+            ClassData classes = Classes.of(player);
+            int cost = registry.map(r -> r.get(e.getKey())).map(n -> Classes.effectiveCost(player, classes, n)).orElse(1);
             refund += cost * e.getValue();
         }
         player.setData(ModAttachments.SKILLS, s.withNodes(Map.of()));

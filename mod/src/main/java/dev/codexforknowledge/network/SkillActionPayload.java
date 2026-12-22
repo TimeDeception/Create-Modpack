@@ -21,7 +21,7 @@ import net.neoforged.neoforge.network.handling.IPayloadContext;
  * ({@link Skills#buy}); the client only asks. Results come back through attachment sync.
  */
 public record SkillActionPayload(Action action, String arg) implements CustomPacketPayload {
-    public enum Action { BUY, TOGGLE_ACTIVE }
+    public enum Action { BUY, TOGGLE_ACTIVE, CHOOSE_PRIMARY, CHOOSE_SECONDARY }
 
     public static final Type<SkillActionPayload> TYPE = new Type<>(CodexForKnowledge.id("skill_action"));
     public static final StreamCodec<ByteBuf, SkillActionPayload> STREAM_CODEC = StreamCodec.composite(
@@ -44,6 +44,15 @@ public record SkillActionPayload(Action action, String arg) implements CustomPac
                     var result = Skills.buy(player, id);
                     if (result != Skills.BuyResult.OK) {
                         player.displayClientMessage(Component.translatable("codexforknowledge.skills.buy." + result.name().toLowerCase(java.util.Locale.ROOT))
+                                .withStyle(ChatFormatting.RED), true);
+                    }
+                }
+                case CHOOSE_PRIMARY, CHOOSE_SECONDARY -> {
+                    ResourceLocation id = ResourceLocation.tryParse(payload.arg());
+                    if (id == null) return;
+                    var result = dev.codexforknowledge.skills.Classes.choose(player, id, payload.action() == Action.CHOOSE_SECONDARY);
+                    if (result != dev.codexforknowledge.skills.Classes.ChooseResult.OK) {
+                        player.displayClientMessage(Component.translatable("codexforknowledge.class.choose." + result.name().toLowerCase(java.util.Locale.ROOT))
                                 .withStyle(ChatFormatting.RED), true);
                     }
                 }

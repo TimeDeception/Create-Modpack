@@ -1,0 +1,18 @@
+{
+  "skill": "smithing",
+  "title": "Master Crafter",
+  "cost": 2,
+  "max_rank": 3,
+  "level": 5,
+  "level_step": 5,
+  "order": 10,
+  "class": "codexforknowledge:artisan",
+  "class_tier": "common",
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ]
+}

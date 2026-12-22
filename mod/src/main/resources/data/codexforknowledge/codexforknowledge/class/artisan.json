@@ -4,5 +4,24 @@
     "smithing",
     "farming"
   ],
-  "description": "Crafts fine goods and food worth trading for."
+  "description": "Crafts fine goods and food worth trading for.",
+  "stats": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ],
+  "ability": "bountiful_harvest",
+  "blueprints": {
+    "uncommon": [
+      "codexforknowledge:create_confectionery/candy_shop",
+      "codexforknowledge:sliceanddice/farm_automation"
+    ]
+  }
 }

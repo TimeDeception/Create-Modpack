@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "apothic_attributes"
+    }
+  ],
+  "skill": "combat",
+  "title": "Deathless",
+  "cost": 2,
+  "max_rank": 3,
+  "level": 15,
+  "level_step": 5,
+  "order": 11,
+  "class": "codexforknowledge:revenant",
+  "class_tier": "uncommon",
+  "modifiers": [
+    {
+      "attribute": "apothic_attributes:dodge_chance",
+      "amount": 0.02,
+      "operation": "add_value"
+    }
+  ]
+}

@@ -4,5 +4,27 @@
     "death",
     "combat"
   ],
-  "description": "Has died often enough to stop fearing it."
+  "description": "Has died often enough to stop fearing it.",
+  "stats": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.1,
+      "operation": "add_value"
+    }
+  ],
+  "ability": "cheat_death",
+  "blueprints": {
+    "uncommon": [
+      "codexforknowledge:create_enchantment_industry/enchanting_line",
+      "codexforknowledge:artifacts/artifice"
+    ],
+    "rare": [
+      "codexforknowledge:clockware/masterwork"
+    ]
+  }
 }

@@ -1,0 +1,18 @@
+{
+  "skill": "scholarship",
+  "title": "Field Engineer",
+  "cost": 2,
+  "max_rank": 3,
+  "level": 15,
+  "level_step": 5,
+  "order": 11,
+  "class": "codexforknowledge:engineer",
+  "class_tier": "uncommon",
+  "modifiers": [
+    {
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ]
+}

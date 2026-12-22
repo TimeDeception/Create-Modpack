@@ -4,5 +4,24 @@
     "exploration",
     "combat"
   ],
-  "description": "Maps the world beyond the hill and brings back what's out there."
+  "description": "Maps the world beyond the hill and brings back what's out there.",
+  "stats": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.03,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ],
+  "ability": "pathfinder",
+  "blueprints": {
+    "uncommon": [
+      "codexforknowledge:offroad/wheels",
+      "codexforknowledge:aeronautics/flight"
+    ]
+  }
 }

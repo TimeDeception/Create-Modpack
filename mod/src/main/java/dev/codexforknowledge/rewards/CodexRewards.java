@@ -27,7 +27,7 @@ public final class CodexRewards {
     public static Optional<ResourceLocation> randomBook(ServerPlayer player, Tier tier) {
         var known = Knowledge.of(player);
         List<ResourceLocation> candidates = KnowledgeEntries.all(player.server.registryAccess()).entrySet().stream()
-                .filter(e -> e.getValue().tier() == tier && !known.has(e.getKey()))
+                .filter(e -> e.getValue().tier() == tier && !known.has(e.getKey()) && !e.getKey().getPath().startsWith("class/")) // Class Codices are their own track
                 .sorted(Comparator.comparing((java.util.Map.Entry<ResourceLocation, ?> e) -> e.getKey().toString()))
                 .map(java.util.Map.Entry::getKey).toList();
         if (candidates.isEmpty()) {

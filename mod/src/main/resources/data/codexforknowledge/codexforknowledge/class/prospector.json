@@ -4,5 +4,24 @@
     "mining",
     "engineering"
   ],
-  "description": "Finds the ore, then builds the line that processes it."
+  "description": "Finds the ore, then builds the line that processes it.",
+  "stats": [
+    {
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.08,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ],
+  "ability": "rich_veins",
+  "blueprints": {
+    "uncommon": [
+      "codexforknowledge:sophisticatedstorage/upgrades",
+      "codexforknowledge:create_connected/builder"
+    ]
+  }
 }

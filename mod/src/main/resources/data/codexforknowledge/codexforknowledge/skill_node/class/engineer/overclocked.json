@@ -1,0 +1,18 @@
+{
+  "skill": "engineering",
+  "title": "Overclocked",
+  "cost": 2,
+  "max_rank": 3,
+  "level": 5,
+  "level_step": 5,
+  "order": 10,
+  "class": "codexforknowledge:engineer",
+  "class_tier": "common",
+  "modifiers": [
+    {
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.06,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}
