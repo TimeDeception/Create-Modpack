@@ -1,0 +1,10 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "codexforknowledge:gametest_only"
+    }
+  ],
+  "price": 10,
+  "item": "minecraft:stick",
+  "count": 2
+}

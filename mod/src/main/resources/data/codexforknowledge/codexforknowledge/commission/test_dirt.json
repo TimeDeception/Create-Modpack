@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "codexforknowledge:gametest_only"
+    }
+  ],
+  "item": "minecraft:dirt",
+  "count": 4,
+  "pay": 100,
+  "xp": {
+    "skill": "mining",
+    "amount": 10
+  },
+  "reputation": 150,
+  "weight": 1000
+}

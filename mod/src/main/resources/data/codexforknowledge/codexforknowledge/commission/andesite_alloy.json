@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "title": "Alloy for the waterworks",
+  "item": "create:andesite_alloy",
+  "count": 16,
+  "pay": 48,
+  "xp": {
+    "skill": "engineering",
+    "amount": 40
+  },
+  "reputation": 5,
+  "weight": 10
+}

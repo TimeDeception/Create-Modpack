@@ -45,6 +45,13 @@ public final class CodexRewards {
         return Optional.of(pick);
     }
 
+    /** Whether {@link #randomBook} would give a book (not the skill-point fallback). */
+    public static boolean hasUnknown(ServerPlayer player, Tier tier) {
+        var known = Knowledge.of(player);
+        return KnowledgeEntries.all(player.server.registryAccess()).entrySet().stream()
+                .anyMatch(e -> e.getValue().tier() == tier && !known.has(e.getKey()) && !e.getKey().getPath().startsWith("class/"));
+    }
+
     public static int addSkillPoints(ServerPlayer player, int amount) {
         int total = player.getData(ModAttachments.SKILL_POINTS) + amount;
         player.setData(ModAttachments.SKILL_POINTS, total);

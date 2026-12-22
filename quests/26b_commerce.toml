@@ -1,0 +1,68 @@
+# Chapter One · Commerce: commissions, the shop and companies (Milestone 11). Light capitalism, solarpunk town.
+
+[chapter]
+key = "commerce"
+group = "chapter_one"
+title = "Commerce: Commissions & Companies"
+subtitle = "The town board: orders to fill, supplies to buy, a company to build."
+icon = "codexforknowledge:commission_board"
+order = 30
+
+[[quests]]
+key = "board"
+title = "The Town Board"
+description = [
+  "A Commission Board shows the town's orders for the day, and a small shop.",
+  "",
+  "Craft one from planks, paper and Andesite Alloy, and put it somewhere central.",
+]
+icon = "codexforknowledge:commission_board"
+depends = ["create_core:kinetics"]
+tasks = [{ type = "item", item = "codexforknowledge:commission_board" }]
+rewards = [{ type = "item", item = "numismatics:spur", count = 16 }, { type = "xp", amount = 50 }]
+
+[[quests]]
+key = "first_order"
+title = "First Order"
+description = [
+  "Deliver one of today's commissions. Each pays coins into your bank account (or your company's), plus skill XP.",
+  "",
+  "New orders appear every morning.",
+]
+icon = "minecraft:paper"
+depends = ["board"]
+tasks = [{ type = "custom", tags = ["codex/commissions/1"], title = "Deliver a commission" }]
+rewards = [{ type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "supplier"
+title = "Regular Supplier"
+description = ["Deliver ten commissions. The town starts to count on you."]
+icon = "minecraft:writable_book"
+depends = ["first_order"]
+tasks = [{ type = "custom", tags = ["codex/commissions/10"], title = "Deliver 10 commissions" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "founder"
+title = "Founder"
+description = [
+  "Start a company with /codex company create <name>, or join a friend's (they invite you; then /codex company join <name>).",
+  "",
+  "Company members share an account: commission pay goes there, and reputation from deliveries raises the company's level. Each level adds +5% to commission pay.",
+]
+icon = "minecraft:bell"
+depends = ["first_order"]
+optional = true
+tasks = [{ type = "custom", tags = ["codex/company"], title = "Be in a company" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }]
+
+[[quests]]
+key = "growing"
+title = "Growing Business"
+description = ["Raise your company to level 2: 100 reputation from deliveries."]
+icon = "minecraft:emerald"
+depends = ["founder"]
+optional = true
+tasks = [{ type = "custom", tags = ["codex/company_level/2"], title = "Company level 2" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }]

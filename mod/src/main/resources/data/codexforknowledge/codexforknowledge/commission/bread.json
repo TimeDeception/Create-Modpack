@@ -1,0 +1,12 @@
+{
+  "title": "Bread for the market",
+  "item": "minecraft:bread",
+  "count": 16,
+  "pay": 32,
+  "xp": {
+    "skill": "farming",
+    "amount": 30
+  },
+  "reputation": 5,
+  "weight": 10
+}

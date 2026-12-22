@@ -160,6 +160,52 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".gourmet.milestone", "Gourmet: %s different foods! +1 heart, for good.");
         add("commands." + M + ".skills.gourmet", "%s has tasted %s foods: %s Gourmet heart(s); next at %s");
 
+        // Economy (Milestone 11)
+        add("block.codexforknowledge.commission_board", "Commission Board");
+        add(M + ".board.commissions", "Commissions");
+        add(M + ".board.shop", "Shop");
+        add(M + ".board.deliver", "Deliver");
+        add(M + ".board.delivered", "Delivered ✔");
+        add(M + ".board.buy", "Buy (paid from your bank account)");
+        add(M + ".board.balance", "Bank: %s");
+        add(M + ".board.company", "%s · level %s · company account %s");
+        add(M + ".board.no_company", "No company: pay goes to your bank. /codex company create <name>");
+        add(M + ".board.none", "No commissions today");
+        add(M + ".board.pays", "%s× %s → %s");
+        add(M + ".board.plus_xp", " + %s %s XP");
+        add(M + ".board.resets", "New orders each morning");
+        add(M + ".board.xp_cap", "Skill XP bought today: %s/%s");
+        add(M + ".board.offer_xp", "%s %s XP");
+        add(M + ".board.offer_codex", "A %s Codex you don't know yet");
+        add(M + ".commission.ok", "Commission delivered!");
+        add(M + ".commission.unknown", "Unknown commission");
+        add(M + ".commission.not_offered", "That commission isn't offered today");
+        add(M + ".commission.done_today", "Already delivered today");
+        add(M + ".commission.missing_items", "You don't have the items");
+        add(M + ".shop.ok", "Bought!");
+        add(M + ".shop.unknown", "Unknown offer");
+        add(M + ".shop.cannot_afford", "Not enough money in your bank account");
+        add(M + ".shop.xp_cap", "You've bought all the skill XP you can today");
+        add(M + ".shop.nothing_left", "No Codex of that tier left for you to learn");
+        add(M + ".company.ok", "Done");
+        add(M + ".company.already_in_company", "You're already in a company (or they are)");
+        add(M + ".company.not_in_company", "You're not in a company");
+        add(M + ".company.bad_name", "Names are 3-24 letters, digits, spaces or ' & . -");
+        add(M + ".company.name_taken", "That name is taken");
+        add(M + ".company.not_founder", "Only the founder can do that");
+        add(M + ".company.not_invited", "You haven't been invited to that company");
+        add(M + ".company.cannot_afford", "Not enough money in your bank account");
+        add(M + ".company.no_funds", "The company account doesn't have that much");
+        add(M + ".company.invited", "You're invited to join %s: /codex company join <name>");
+        add("commands." + M + ".bank", "Bank balance: %s");
+        add("commands." + M + ".company.none", "You're not in a company. /codex company create <name>");
+        add("commands." + M + ".company.info", "%s: level %s (%s reputation), account %s, commission pay +%s%%; members: %s");
+        add("commands." + M + ".company.list", "%s companies: %s");
+        add("commands." + M + ".commission.line", "  %s: %s× %s for %s %s");
+        add("commands." + M + ".shop.line", "  %s: %s");
+        add(M + ".configuration.commissionsPerDay", "Commissions per day");
+        add(M + ".configuration.shopSkillXpPerDay", "Skill XP purchasable per day");
+
         add(CodexForKnowledge.MODID + ".emi.locked", "Locked");
         add(CodexForKnowledge.MODID + ".emi.locked.hint", "Learn it from a Codex");
     }

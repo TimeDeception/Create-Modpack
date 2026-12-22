@@ -89,7 +89,7 @@ Commissions also feed the skill system: crafting for an order gives activity XP 
 
 Still open: how an item's tier is assigned. Options: explicit per-mod lists, derived from the item's rarity component, or recipe depth. This gets decided while writing the first Codex entries in Milestone 3.
 
-**D5. Economy: mostly decided 2026-12-21.**
+**D5. Economy: decided 2026-12-21; built in Milestone 11 (2026-12-22).** Company level perks: +5% commission pay per level, with level = 1 + reputation/100 (max 10). Shop skill XP is capped at 500 a day.
 
 | Topic | Decision |
 |---|---|

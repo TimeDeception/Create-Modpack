@@ -18,6 +18,9 @@ public final class ModItems {
 
     private ModItems() {}
 
+    public static final DeferredItem<net.minecraft.world.item.BlockItem> COMMISSION_BOARD =
+            ITEMS.registerSimpleBlockItem("commission_board", ModBlocks.COMMISSION_BOARD);
+
     public static void register(IEventBus modBus) {
         ITEMS.register(modBus);
     }

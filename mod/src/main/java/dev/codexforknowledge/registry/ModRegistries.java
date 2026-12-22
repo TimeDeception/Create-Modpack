@@ -35,6 +35,12 @@ public final class ModRegistries {
     public static final ResourceKey<Registry<dev.codexforknowledge.food.FoodEffect>> FOOD_EFFECT =
             ResourceKey.createRegistryKey(CodexForKnowledge.id("food_effect"));
 
+    public static final ResourceKey<Registry<dev.codexforknowledge.economy.Commission>> COMMISSION =
+            ResourceKey.createRegistryKey(CodexForKnowledge.id("commission"));
+
+    public static final ResourceKey<Registry<dev.codexforknowledge.economy.ShopOffer>> SHOP_OFFER =
+            ResourceKey.createRegistryKey(CodexForKnowledge.id("shop_offer"));
+
     private ModRegistries() {}
 
     @SubscribeEvent
@@ -44,6 +50,8 @@ public final class ModRegistries {
         event.dataPackRegistry(STARTER_KIT, StarterKit.CODEC); // no network codec: stays on the server
         event.dataPackRegistry(SKILL_NODE, dev.codexforknowledge.skills.SkillNode.CODEC, dev.codexforknowledge.skills.SkillNode.CODEC);
         event.dataPackRegistry(FOOD_EFFECT, dev.codexforknowledge.food.FoodEffect.CODEC, dev.codexforknowledge.food.FoodEffect.CODEC);
+        event.dataPackRegistry(COMMISSION, dev.codexforknowledge.economy.Commission.CODEC, dev.codexforknowledge.economy.Commission.CODEC);
+        event.dataPackRegistry(SHOP_OFFER, dev.codexforknowledge.economy.ShopOffer.CODEC, dev.codexforknowledge.economy.ShopOffer.CODEC);
         event.dataPackRegistry(PLAYER_CLASS, dev.codexforknowledge.skills.PlayerClass.CODEC, dev.codexforknowledge.skills.PlayerClass.CODEC);
     }
 }

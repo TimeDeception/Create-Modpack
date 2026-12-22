@@ -1,0 +1,12 @@
+{
+  "title": "Fuel for the night shift",
+  "item": "minecraft:coal",
+  "count": 32,
+  "pay": 32,
+  "xp": {
+    "skill": "mining",
+    "amount": 30
+  },
+  "reputation": 5,
+  "weight": 10
+}

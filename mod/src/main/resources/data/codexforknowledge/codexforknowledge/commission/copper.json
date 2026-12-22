@@ -1,0 +1,12 @@
+{
+  "title": "Copper for the solar array",
+  "item": "minecraft:copper_ingot",
+  "count": 32,
+  "pay": 48,
+  "xp": {
+    "skill": "mining",
+    "amount": 40
+  },
+  "reputation": 5,
+  "weight": 10
+}

@@ -53,6 +53,9 @@ public final class SkillEffects {
         CodexForKnowledge.LOGGER.info("Loaded {} skill nodes, {} classes and {} food effects",
                 Skills.nodes(access).map(r -> r.size()).orElse(0), Skills.classes(access).map(r -> r.size()).orElse(0),
                 access.registry(dev.codexforknowledge.registry.ModRegistries.FOOD_EFFECT).map(r -> r.size()).orElse(0));
+        CodexForKnowledge.LOGGER.info("Economy: {} commissions, {} shop offers",
+                access.registry(dev.codexforknowledge.registry.ModRegistries.COMMISSION).map(r -> r.size()).orElse(0),
+                access.registry(dev.codexforknowledge.registry.ModRegistries.SHOP_OFFER).map(r -> r.size()).orElse(0));
     }
 
     @SubscribeEvent

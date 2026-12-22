@@ -1,0 +1,12 @@
+{
+  "title": "A feast for the workers",
+  "item": "minecraft:cooked_beef",
+  "count": 16,
+  "pay": 48,
+  "xp": {
+    "skill": "farming",
+    "amount": 40
+  },
+  "reputation": 5,
+  "weight": 10
+}

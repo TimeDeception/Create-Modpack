@@ -40,3 +40,31 @@ Commands assume you're an operator in a test world.
 2. **Chests:** open 10–15 structure chests, or run `/loot give @s loot minecraft:chests/simple_dungeon` a few dozen times. About 1 in 8 should contain a Codex, at Uncommon only while you're at Haven tier.
 3. **Higher tier:** at Frontier (`/apoth set_world_tier`), Rare Codices should start to appear.
 4. **Mob drops:** kill hostile mobs for a while. A Codex should drop roughly once per 100 kills.
+
+## Milestone 11: economy and companies
+
+**Built:**
+- **Money is your Numismatics bank account,** in spurs. The mod calls Numismatics' bank API directly (spike S4) and has no hard dependency on it.
+- **Commission Board** (crafted from planks, paper and Andesite Alloy). Right-click it for two tabs:
+  - **Commissions:** 3 orders a day, the same for everyone; there are 12 in the pool. Delivering one takes the items and pays coins, skill XP and company reputation. Each order can be delivered once per day.
+  - **Shop:** bread, torches, iron, Andesite Alloy; 100 XP for any of the 8 skills (at most 500 skill XP per day); and an Uncommon Codex you don't know yet for 1 crown. Everything is paid from your bank account.
+- **Companies:**
+  - `/codex company create <name>`; the founder sends `invite <player>`, and the invited player sends `join <name>`.
+  - Also `leave`, `info`, `list`. Any member can `deposit <spurs>`; only the founder can `withdraw <spurs>`.
+  - Commission pay goes to the company account. Reputation raises the company level (1 per 100 reputation, max 10), and each level adds +5% to commission pay.
+  - When the founder leaves, the next member becomes founder. When the last member leaves, the company closes and its balance goes to that player.
+- **Commands:** `/codex bank`, `/codex commissions [deliver <id>]`, `/codex shop [buy <id>]`.
+- **Quests:** a new chapter, "Commerce: Commissions & Companies" (5 quests).
+- **Server config:** `commissionsPerDay` (3) and `shopSkillXpPerDay` (500).
+
+**Verified by me:**
+- 47 game tests pass: deliveries (items taken, paid once a day, XP), the full company lifecycle with pay going to the company and its level bonus, and shop charging with the XP cap.
+- On the full pack, the Numismatics bank hooked up ("Economy: using Numismatics bank accounts"). 12 commissions, 13 offers, and 24 chapters / 199 quests loaded with no missing items.
+
+**You** (these use real Numismatics money, which the tests couldn't):
+1. **Board and money:** craft and place a Commission Board, then right-click it. Your bank balance should show at the top right. Get some coins and put them in your bank at a Bank Terminal (or have an operator give you coins), then check `/codex bank`.
+2. **Deliver:** carry the items for one of today's orders and click **Deliver**. The items should go, the pay should reach your bank, and the button should change to "Delivered ✔".
+3. **Shop:** buy bread and some skill XP. Your balance should drop; after 500 XP the shop should refuse more for the day.
+4. **New day:** sleep or `/time add 24000`. The orders should change.
+5. **Two players:** create a company, invite the second player, and have them join. Deliver an order as the second player: the pay should land in the company account (`/codex company info`), and only the founder can withdraw.
+6. **Look:** the board texture and the screen layout.

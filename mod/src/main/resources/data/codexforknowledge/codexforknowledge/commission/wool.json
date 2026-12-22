@@ -1,0 +1,12 @@
+{
+  "title": "Wool for the weavers",
+  "item": "minecraft:white_wool",
+  "count": 16,
+  "pay": 32,
+  "xp": {
+    "skill": "farming",
+    "amount": 25
+  },
+  "reputation": 5,
+  "weight": 6
+}

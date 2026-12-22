@@ -59,6 +59,14 @@ public final class ModAttachments {
                             .map(java.util.Set::copyOf, java.util.List::copyOf))
                     .build());
 
+    /** Commissions done today and in total, skill XP bought today (Milestone 11). Synced for the board screen. */
+    public static final Supplier<AttachmentType<dev.codexforknowledge.economy.CommerceData>> COMMERCE = ATTACHMENTS.register("commerce",
+            () -> AttachmentType.builder(() -> dev.codexforknowledge.economy.CommerceData.EMPTY)
+                    .serialize(dev.codexforknowledge.economy.CommerceData.CODEC)
+                    .copyOnDeath()
+                    .sync(ModAttachments::toOwnerClient, dev.codexforknowledge.economy.CommerceData.STREAM_CODEC)
+                    .build());
+
     /** Biomes this player has been to (Exploration XP for each new one). Server-only, kept through death. */
     public static final Supplier<AttachmentType<java.util.Set<net.minecraft.resources.ResourceLocation>>> VISITED_BIOMES = ATTACHMENTS.register("visited_biomes",
             () -> AttachmentType.<java.util.Set<net.minecraft.resources.ResourceLocation>>builder(() -> java.util.Set.of())
