@@ -45,6 +45,10 @@ public final class SkillCommands {
 
     @SubscribeEvent
     static void register(RegisterCommandsEvent event) {
+        event.getDispatcher().register(Commands.literal("codex").then(Commands.literal("gourmet")
+                .executes(ctx -> gourmet(ctx, ctx.getSource().getPlayerOrException()))
+                .then(Commands.argument("player", EntityArgument.player()).requires(s -> s.hasPermission(2))
+                        .executes(ctx -> gourmet(ctx, EntityArgument.getPlayer(ctx, "player"))))));
         event.getDispatcher().register(Commands.literal("codex").then(Commands.literal("skills")
                 .executes(ctx -> show(ctx, ctx.getSource().getPlayerOrException()))
                 .then(Commands.argument("player", EntityArgument.player()).requires(s -> s.hasPermission(2))
@@ -84,6 +88,15 @@ public final class SkillCommands {
         boolean ok = Skills.setActive(ctx.getSource().getPlayerOrException(), skills);
         ctx.getSource().sendSuccess(() -> Component.translatable(P + (ok ? "active" : "active_invalid")), false);
         return ok ? 1 : 0;
+    }
+
+    private static int gourmet(CommandContext<CommandSourceStack> ctx, ServerPlayer player) {
+        int n = dev.codexforknowledge.food.Gourmet.eaten(player).size();
+        int reached = dev.codexforknowledge.food.Gourmet.milestonesReached(n);
+        var milestones = dev.codexforknowledge.food.Gourmet.MILESTONES;
+        String next = reached < milestones.length ? String.valueOf(milestones[reached]) : "-";
+        ctx.getSource().sendSuccess(() -> Component.translatable(P + "gourmet", player.getDisplayName(), n, reached, next), false);
+        return n;
     }
 
     private static int show(CommandContext<CommandSourceStack> ctx, ServerPlayer player) {

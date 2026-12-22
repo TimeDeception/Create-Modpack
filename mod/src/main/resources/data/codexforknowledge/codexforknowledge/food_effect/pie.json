@@ -1,0 +1,10 @@
+{
+  "tag": "c:foods/pie",
+  "effects": [
+    {
+      "effect": "minecraft:luck",
+      "duration": 1200,
+      "amplifier": 0
+    }
+  ]
+}

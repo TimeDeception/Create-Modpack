@@ -1,0 +1,10 @@
+{
+  "tag": "c:foods/soup",
+  "effects": [
+    {
+      "effect": "minecraft:regeneration",
+      "duration": 160,
+      "amplifier": 0
+    }
+  ]
+}

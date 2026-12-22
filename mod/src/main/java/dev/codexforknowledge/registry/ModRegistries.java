@@ -32,6 +32,9 @@ public final class ModRegistries {
     public static final ResourceKey<Registry<dev.codexforknowledge.skills.PlayerClass>> PLAYER_CLASS =
             ResourceKey.createRegistryKey(CodexForKnowledge.id("class"));
 
+    public static final ResourceKey<Registry<dev.codexforknowledge.food.FoodEffect>> FOOD_EFFECT =
+            ResourceKey.createRegistryKey(CodexForKnowledge.id("food_effect"));
+
     private ModRegistries() {}
 
     @SubscribeEvent
@@ -40,6 +43,7 @@ public final class ModRegistries {
         event.dataPackRegistry(CHAPTER, Chapter.CODEC, Chapter.CODEC);
         event.dataPackRegistry(STARTER_KIT, StarterKit.CODEC); // no network codec: stays on the server
         event.dataPackRegistry(SKILL_NODE, dev.codexforknowledge.skills.SkillNode.CODEC, dev.codexforknowledge.skills.SkillNode.CODEC);
+        event.dataPackRegistry(FOOD_EFFECT, dev.codexforknowledge.food.FoodEffect.CODEC, dev.codexforknowledge.food.FoodEffect.CODEC);
         event.dataPackRegistry(PLAYER_CLASS, dev.codexforknowledge.skills.PlayerClass.CODEC, dev.codexforknowledge.skills.PlayerClass.CODEC);
     }
 }

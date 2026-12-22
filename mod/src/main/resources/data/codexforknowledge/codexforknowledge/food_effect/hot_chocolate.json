@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_confectionery"
+    }
+  ],
+  "items": [
+    "create_confectionery:hot_chocolate_bottle"
+  ],
+  "effects": [
+    {
+      "effect": "minecraft:regeneration",
+      "duration": 200,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:resistance",
+      "duration": 600,
+      "amplifier": 0
+    }
+  ],
+  "first_taste": [
+    {
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.5
+    }
+  ]
+}
