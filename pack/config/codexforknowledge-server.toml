@@ -14,3 +14,10 @@ giveStarterKit = false
 # Default: 32
 # Range: 1 ~ 10000
 masteryCraftingTarget = 32
+#Price of changing a class slot (the first pick is free). Free if this item isn't in the pack.
+classChangeItem = "numismatics:crown"
+# Default: 1
+# Range: 0 ~ 64
+classChangeCount = 1
+#Open the secondary class slot for everyone (normally: Master, 80%, in any mod).
+secondaryClassAlwaysOpen = false

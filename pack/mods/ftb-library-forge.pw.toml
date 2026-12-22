@@ -10,7 +10,6 @@ x-prismlauncher-version-number = '[NEOFORGE][1.21.11] FTB Library 2111.1.1'
 hash = '74f01c5288fa370996e18260597b46ec58bc4c55'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 10116940

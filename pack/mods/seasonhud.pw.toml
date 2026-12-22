@@ -10,7 +10,6 @@ x-prismlauncher-version-number = 'seasonhud-neoforge-1.21.1-2.0.12'
 hash = '4812994d16ece2b52154b2491da9d74b3b37df01'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 9594886

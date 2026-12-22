@@ -68,3 +68,27 @@ Commands assume you're an operator in a test world.
 4. **New day:** sleep or `/time add 24000`. The orders should change.
 5. **Two players:** create a company, invite the second player, and have them join. Deliver an order as the second player: the pay should land in the company account (`/codex company info`), and only the founder can withdraw.
 6. **Look:** the board texture and the screen layout.
+
+## Milestone 10: pack integration and release prep
+
+**Built:**
+- **Version:** 1.0.0-beta.2, for both the mod and the pack.
+- **Pack fixes in `tools/sync_from_prism.py`:**
+  - CurseForge entries had `url = ''`, which made packwiz-installer fail outright, so a fresh install or a Docker server could not download the pack at all. Fixed.
+  - Metadata is now always checked against the jar's hash. Stale metadata is replaced by the jar's Modrinth download, found by exact hash.
+  - Config backups (`*.bak`) are no longer shipped.
+- **Configs:** Integrated Dynamics' free guide on spawn is off (from Milestone 9).
+- **Packages** in `dist/`:
+  - `CodexForKnowledge-1.0.0-beta.2-client.mrpack` (10 MB; import into Prism; mods download on import)
+  - `CodexForKnowledge-1.0.0-beta.2-server.zip` (336 MB; 179 server mods; 29 client-only mods left out)
+  - `…-sides.txt`, the client-only list
+
+**Verified by me:**
+- **Docker server from the packwiz pack**, with `docker-compose.yml`, `EULA=TRUE` set for this local test only, and a 3 GB heap. From an empty data folder it installed the pack (179 mods), started in 30 s and reported healthy. All 53 knowledge entries, 35 skill nodes, 6 classes, 13 food effects, 12 commissions, 13 shop offers and 199 quests loaded, and the Numismatics bank was hooked up.
+  - One finding: on this NixOS machine the container couldn't reach the host's port 8080 over Docker's bridge network (the firewall), so I used host networking for the test. Your real server pulls the pack from GitHub Pages and isn't affected.
+- **Fresh client install** with the official packwiz-installer-bootstrap, headless: all 522 files downloaded with exit code 0. The 208 mods match your instance exactly, plus 21 resource packs and 6 shader packs.
+
+**You:**
+1. **Import the client:** in Prism, *Add Instance → Import* `dist/CodexForKnowledge-1.0.0-beta.2-client.mrpack`. Give it 3 GB, launch, and create a world.
+2. **Two-player test:** start the Docker server for real. Copy `server/.env.example` to `.env`, set `EULA=TRUE` yourself, and set `PACKWIZ_URL` to your GitHub Pages URL once Pages is on (see the end of this note). Run `docker compose up -d`, then join with two clients and run the Milestone 11 company test.
+3. **KubeJS bindings** from the blueprint (`Codex.learn` and the like) are **not** built. Everything is reachable through commands and quest tags. Tell me if you want scripts to call the mod directly.

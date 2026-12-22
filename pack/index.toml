@@ -142,7 +142,7 @@ hash = "dae026d4419175e0fecdd856ac27adcfead736d6474b76cbbb0654a8d7676929"
 
 [[files]]
 file = "config/betterdays-common.toml"
-hash = "9f478ccb45ab78ed746e6fa0e0dcf5f009a713d48e8ac5d8e2da8a7bf85dd97f"
+hash = "14849136783096ce0b7bb2007a4c6e00f9001b193d2213bcd9b21e2e500c07c6"
 
 [[files]]
 file = "config/bonded/bonded-client.toml"
@@ -169,20 +169,8 @@ file = "config/chunky/config.json"
 hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
 
 [[files]]
-file = "config/codexforknowledge-server-1.toml.bak"
-hash = "3827dc0fd43b132f94a0e8de7e9c2558ab4075ac656a7ef49f16f53ca55cd3c3"
-
-[[files]]
-file = "config/codexforknowledge-server-2.toml.bak"
-hash = "7ae8eb2d55bb77967b1fd67990a7172fa7a1c2884c0427ede4b425eaa60bdf4d"
-
-[[files]]
-file = "config/codexforknowledge-server-3.toml.bak"
-hash = "165950c6122a9fdb951167812350247e0f2d7950065c21c97109d2ef6a69f06e"
-
-[[files]]
 file = "config/codexforknowledge-server.toml"
-hash = "8fea1d486b21641362a4c646482ef95d41eb71bdb339afbe4113c0f9e4de8ee8"
+hash = "de6e22029802984d83506f8554611f7f6bb6bdd4487054ef09c89fb639c7679a"
 
 [[files]]
 file = "config/colorwheel-client.toml"
@@ -541,6 +529,10 @@ file = "config/ftbquests/quests/chapters/choose_a_path.snbt"
 hash = "a1497730a36a4e30dde3977442643a85e1f588209341499e996ae65b87fdd9b7"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/commerce.snbt"
+hash = "7560b69ca9863e6793e4c8cb391a7acd64939b71019aa188edbc1745dd831107"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/create_core.snbt"
 hash = "e4f72512088f44e32732132ea085a1e2bea3799991128de1ad9054e3c590c69c"
 
@@ -634,7 +626,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f98e046592863a85dd4e73dd9e2820a8d5ed0d9c6936997285b01345902c51f4"
+hash = "19ce6c899c54d77ddd2d8fd1d328cedc926dbe409bdfe4960859791ba00a5af0"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/experiment_common.snbt"
@@ -690,7 +682,7 @@ hash = "5f20f408508ed582fb6548b6f4c81d056946d7e4c4260851c54cc892bc4d19a8"
 
 [[files]]
 file = "config/integrateddynamics-common.toml"
-hash = "aae41f4c74d676a3a8fa416d6cc9f18d562a87d5a33ae4635d471a999a5816ba"
+hash = "ab341cfafd58474c667de04a0fc5965fb23c02419c8f7ea4c59d1554b90db9ba"
 
 [[files]]
 file = "config/integrateddynamicscompat-common.toml"
@@ -1283,7 +1275,7 @@ metafile = true
 
 [[files]]
 file = "mods/betterdays.pw.toml"
-hash = "66853be621206f33f9ecb0da80d109869511c42380ed068a047d88e9e649951f"
+hash = "7197db5dc99ab15389ea657225d2506f3dfe2462b9a9af44dc9a220cc7a706b7"
 metafile = true
 
 [[files]]
@@ -1332,8 +1324,8 @@ hash = "3b5df3897be1d098cbc602020dc69d85442596fc62983c8862d46c1da1a8039d"
 metafile = true
 
 [[files]]
-file = "mods/codexforknowledge-1.0.0-beta.1.jar"
-hash = "35150ebfe245351f2151152cacba30e30b567fcccee3e253c96e5ceb5ca4571c"
+file = "mods/codexforknowledge-1.0.0-beta.2.jar"
+hash = "4f600fb3bb0cb1a492dca2b69765a639478e5d182a77e119de5838b355e5a689"
 
 [[files]]
 file = "mods/collective.pw.toml"
@@ -1817,17 +1809,17 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-library-forge.pw.toml"
-hash = "c902e4be04bc222daf444352908b5aaa23659bd8a8218afa98e63cb08473b9bd"
+hash = "42dc605aa9776cf4347024c09949dd8d1ad240f9d3c84af86f4038151c4d7cb1"
 metafile = true
 
 [[files]]
 file = "mods/ftb-quests-forge.pw.toml"
-hash = "bfc73a59c86017b5e75c27c382b92c8cb7d7b05829449837dbcdbffd5e65e0d2"
+hash = "6516159a5d02e7c452dabd739c018d68e78f28986f9da55b646644b1f2c18218"
 metafile = true
 
 [[files]]
 file = "mods/ftb-teams-forge.pw.toml"
-hash = "2082d3a6d3d0b7e465f3e7b4f89189d9ce025041bfd61e6ddfc62d5cdcd86827"
+hash = "a571ef075e6298b50e58491db8366fd34671946bfb0205d7aff9168770463e00"
 metafile = true
 
 [[files]]
@@ -1837,7 +1829,7 @@ metafile = true
 
 [[files]]
 file = "mods/gabous-libs.pw.toml"
-hash = "58163f5fc4c31466dcf50b7d2a74d72bf49a3350127df1faacbfa2fe7b740200"
+hash = "b0312bdcdc74a9828f9dcdcc9f027953a119ebebf3c94eac79067a3c84d2d5c1"
 metafile = true
 
 [[files]]
@@ -1847,7 +1839,7 @@ metafile = true
 
 [[files]]
 file = "mods/glitchcore.pw.toml"
-hash = "8a05dd0fec662d9bd29b40a9e8b51312a50662781ff3f4460ad90d57d274d8bc"
+hash = "3cd324e788781fe6d143b26f3c95670f454eb3a15f5ddda8eec00f59c10ae619"
 metafile = true
 
 [[files]]
@@ -2112,7 +2104,7 @@ metafile = true
 
 [[files]]
 file = "mods/seasonhud.pw.toml"
-hash = "92082dacc19fd1317c93fe27d63c7b2ef74f360655b8d9c5f296872f91f73f91"
+hash = "06d4a754f541d92896b0a1f1fc370238e3a2a4d8928d51cb244e915038f23e39"
 metafile = true
 
 [[files]]
@@ -2122,7 +2114,7 @@ metafile = true
 
 [[files]]
 file = "mods/serene-seasons.pw.toml"
-hash = "ff6dee7a745b376eb92417589e4d01e9d6cf2f184ba87a0373aed03e746186a9"
+hash = "05affe0b132757a097c04e41504e6e770c551ec431c9cb5008768f711b82b0c1"
 metafile = true
 
 [[files]]
@@ -2177,7 +2169,7 @@ metafile = true
 
 [[files]]
 file = "mods/structure-compass.pw.toml"
-hash = "3536dab6f67f6e3bc0308d2ab149fb961ecb0c86e5352011758a4d116d2c7b5e"
+hash = "7ec82c4f38c8612486a9644fa079508bb1d0e6b3c3f9c7bb66ab14267757ced1"
 metafile = true
 
 [[files]]

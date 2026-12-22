@@ -13,6 +13,7 @@ The side decision is the same one tools/prism/build_packs.py uses
 (side-overrides.json, then Modrinth server_side, else both).
 Finishes with `packwiz refresh` to rebuild index.toml.
 """
+import urllib.request
 import argparse, hashlib, json, os, re, shutil, subprocess, sys, tomllib
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -75,17 +76,43 @@ def sync_dir(inst_game, kind, cache, overrides):
         if meta:
             m = tomllib.load(open(meta, "rb"))
             dl = m.get("download", {})
-            ok = dl.get("mode") == "metadata:curseforge" or (
-                dl.get("hash-format") == "sha512" and dl.get("hash") == hashlib.sha512(open(p, "rb").read()).hexdigest()
-            ) or dl.get("hash-format") == "sha1" and dl.get("hash") == sha1(p)
+            ok = (dl.get("hash-format") == "sha512" and dl.get("hash") == hashlib.sha512(open(p, "rb").read()).hexdigest()
+                  ) or (dl.get("hash-format") == "sha1" and dl.get("hash") == sha1(p))
             if ok:  # metadata still describes this exact file
                 text = set_side(open(meta).read(), side)
+                # Prism writes url = '' for CurseForge files; packwiz-installer then treats '' as a URL and fails.
+                text = re.sub(r"(?m)^url = ''\n", "", text)
                 open(os.path.join(dst, os.path.basename(meta)), "w").write(text)
                 n_meta += 1
                 continue
-        shutil.copy2(p, os.path.join(dst, f))  # no (matching) metadata: ship the file itself
+        # Stale or missing metadata: find this exact jar on Modrinth by hash; else ship the file itself.
+        mr = modrinth_meta(p, f, side) if kind == "mods" else None
+        if mr:
+            open(os.path.join(dst, mr[0]), "w").write(mr[1])
+            n_meta += 1
+            continue
+        shutil.copy2(p, os.path.join(dst, f))
         n_file += 1
     print(f"{kind:14} {n_meta:4} by metadata, {n_file:3} as files")
+
+
+def modrinth_meta(path, filename, side):
+    """A packwiz .pw.toml for this exact jar if Modrinth has it (looked up by sha1), else None."""
+    digest = sha1(path)
+    try:
+        req = urllib.request.Request(f"https://api.modrinth.com/v2/version_file/{digest}?algorithm=sha1",
+                                     headers={"User-Agent": "codex-for-knowledge-pack-tools"})
+        v = json.load(urllib.request.urlopen(req, timeout=20))
+    except Exception:
+        return None
+    file = next((x for x in v.get("files", []) if x.get("hashes", {}).get("sha1") == digest), None)
+    if not file:
+        return None
+    slug = re.sub(r"[^a-z0-9-]+", "-", os.path.splitext(filename)[0].lower()).strip("-")
+    text = (f"name = {json.dumps(os.path.splitext(filename)[0])}\nfilename = {json.dumps(filename)}\nside = {json.dumps(side)}\n\n"
+            f"[download]\nurl = {json.dumps(file['url'])}\nhash-format = \"sha512\"\nhash = {json.dumps(file['hashes']['sha512'])}\n\n"
+            f"[update.modrinth]\nmod-id = {json.dumps(v['project_id'])}\nversion = {json.dumps(v['id'])}\n")
+    return slug + ".pw.toml", text
 
 
 def sync_files(inst_game):
@@ -99,7 +126,7 @@ def sync_files(inst_game):
             dirs[:] = [x for x in dirs if os.path.normpath(os.path.join(rel, x)) not in SKIP_CONFIG]
             dirs[:] = [x for x in dirs if x not in SKIP_DIRS_ANYWHERE]
             for f in files:
-                if os.path.normpath(os.path.join(rel, f)) in SKIP_FILES:
+                if os.path.normpath(os.path.join(rel, f)) in SKIP_FILES or f.endswith((".bak", ".old", "~")):
                     continue
                 s = os.path.join(root, f)
                 t = os.path.join(dst, os.path.relpath(s, src))

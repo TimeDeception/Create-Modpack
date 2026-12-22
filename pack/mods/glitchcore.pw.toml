@@ -11,7 +11,6 @@ x-prismlauncher-version-number = 'GlitchCore NeoForge 1.21.1-2.1.0.2'
 hash = 'a31c3f36330f19aa538add3d727782a62c9c30ad'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 8109792

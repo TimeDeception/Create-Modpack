@@ -10,7 +10,6 @@ x-prismlauncher-version-number = '[NEOFORGE][1.21.11] FTB Teams 2111.1.1'
 hash = '9c831fbbbccf2178827c3ccf278b2f2a0ce57306'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 9434081

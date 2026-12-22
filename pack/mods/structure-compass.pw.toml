@@ -11,7 +11,6 @@ x-prismlauncher-version-number = 'StructureCompass-1.21.1-4.2.1.jar'
 hash = 'e1204b7f9e2650b1a1969efb043586d90bddd063'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 8439673
