@@ -1,0 +1,190 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_numismatics"
+	group: "57D1DA837E867B25"
+	id: "6C559293CE445DAD"
+	images: [ ]
+	order_index: 13
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1BF926EF038A20E1"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "numismatics:bevel"
+			}
+			size: 1.5d
+			dependencies: ["52524E617D331BE4"]
+			tags: ["codex/mod/numismatics"]
+			tasks: [
+				{
+					id: "BB380B1E5286CD99"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					count: 4
+				}
+				{
+					id: "ADBD1C564838A654"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "5FEB4877F1509129"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:banking_guide"
+					}
+				}
+				{
+					id: "4A2869D83A551667"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "5AEE33F9D9F6ABD8"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "numismatics:banking_guide"
+			}
+			shape: "hexagon"
+			dependencies: ["1BF926EF038A20E1"]
+			tags: ["codex/mod/numismatics"]
+			tasks: [
+				{
+					id: "AA51A8869EE5BE06"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/numismatics/banking"]
+				}
+			]
+			rewards: [
+				{
+					id: "DAF449A529EBA2D6"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "75D1019AA0954B2D"
+			x: 4.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "numismatics:bank_terminal"
+			}
+			dependencies: ["5AEE33F9D9F6ABD8"]
+			tags: ["codex/mod/numismatics"]
+			tasks: [
+				{
+					id: "ACDFE20412D482BF"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:bank_terminal"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "E3311F4365E2F20F"
+					type: "item"
+					item: {
+						count: 8
+						id: "numismatics:spur"
+					}
+				}
+				{
+					id: "2D865DC10A04CCB2"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "9F55DD39376D2878"
+			x: 4.0d
+			y: 0.875d
+			icon: {
+				count: 1
+				id: "numismatics:vendor"
+			}
+			dependencies: ["5AEE33F9D9F6ABD8"]
+			tags: ["codex/mod/numismatics"]
+			tasks: [
+				{
+					id: "18ED723972B8FE29"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:vendor"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "AEF48F5565835FD0"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "AF3537D12001CCB1"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "9DC3DF6B4606D361"
+			x: 2.0d
+			y: -3.5d
+			icon: {
+				count: 1
+				id: "numismatics:crown"
+			}
+			shape: "octagon"
+			dependencies: ["1BF926EF038A20E1"]
+			tags: ["codex/mod/numismatics"]
+			tasks: [
+				{
+					id: "FF5E72B5F74189B0"
+					type: "custom"
+					tags: ["codex/mastery/numismatics/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "5410A404D63B272C"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "numismatics:cog"
+	}
+}

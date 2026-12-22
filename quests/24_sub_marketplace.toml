@@ -2,6 +2,7 @@
 
 [chapter]
 key = "sub_marketplace"
+group = "chapter_one"
 title = "Submodule: Open a Shop"
 subtitle = "Create + Marketplace: put your shop on the server's market board."
 icon = "create_marketplace:registration_book"
@@ -16,8 +17,6 @@ description = [
   "Your reward is the Codex: Shops and the Market Board.",
 ]
 icon = "numismatics:vendor"
-x = 0
-y = 0
 depends = ["sub_numismatics:vendor"]
 tags = ["codex/mod/create_marketplace"]
 tasks = [{ type = "item", item = "numismatics:vendor", count = 3 }]
@@ -35,8 +34,6 @@ description = [
   "Every player can find it on the market board, and travel to it.",
 ]
 icon = "create_marketplace:registration_book"
-x = 1.5
-y = 0
 depends = ["shopfront"]
 tags = ["codex/mod/create_marketplace"]
 tasks = [

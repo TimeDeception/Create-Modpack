@@ -3,6 +3,7 @@
 
 [chapter]
 key = "create_core"
+group = "chapter_one"
 title = "Create Core"
 subtitle = "Rotation, pressure, heat and brass."
 icon = "create:cogwheel"
@@ -19,8 +20,6 @@ description = [
   "Make one of each and you'll learn Kinetics Basics, the knowledge every Create add-on builds on.",
 ]
 icon = "create:shaft"
-x = 0
-y = 0
 depends = ["getting_started:first_turn"]
 tags = ["codex/mod/create"]
 tasks = [
@@ -37,8 +36,6 @@ key = "power"
 title = "Power from Nature"
 description = ["Clean power first. A water wheel in a flowing stream turns all day long."]
 icon = "create:water_wheel"
-x = 1.5
-y = -1
 depends = ["kinetics"]
 tags = ["codex/mod/create"]
 tasks = [{ type = "item", item = "create:water_wheel" }]
@@ -49,8 +46,6 @@ key = "press"
 title = "Under Pressure"
 description = ["A mechanical press flattens ingots into sheets, and later packs items into blocks."]
 icon = "create:mechanical_press"
-x = 1.5
-y = 1
 depends = ["kinetics"]
 tags = ["codex/mod/create"]
 tasks = [{ type = "item", item = "create:mechanical_press" }]
@@ -61,8 +56,6 @@ key = "mixing"
 title = "Mix It Up"
 description = ["A mixer over a basin combines ingredients. Andesite alloy by the stack, and soon brass."]
 icon = "create:mechanical_mixer"
-x = 3
-y = 1
 depends = ["press"]
 tags = ["codex/mod/create"]
 tasks = [
@@ -76,8 +69,6 @@ key = "heat"
 title = "Fire in the Basin"
 description = ["Some mixes need heat. Catch a blaze in an empty blaze burner and put it under your basin."]
 icon = "create:blaze_burner"
-x = 4.5
-y = 1
 depends = ["mixing"]
 tags = ["codex/mod/create"]
 tasks = [{ type = "item", item = "create:blaze_burner" }]
@@ -93,8 +84,6 @@ description = [
   "Your reward is the Codex: Brass Working. Read it to unlock brass casings, funnels, tunnels, smart chutes and more.",
 ]
 icon = "create:brass_ingot"
-x = 6
-y = 1
 depends = ["heat"]
 tags = ["codex/mod/create"]
 tasks = [{ type = "item", item = "create:brass_ingot", count = 4 }]
@@ -112,8 +101,6 @@ description = [
   "In return you get two more Codices: Mechanical Crafting and Deployers.",
 ]
 icon = "create:brass_casing"
-x = 7.5
-y = 1
 depends = ["brass"]
 tags = ["codex/mod/create"]
 tasks = [{ type = "custom", tags = ["codex/knows/codexforknowledge/create/brass_working"], title = "Know: Brass Working" }]
@@ -127,8 +114,6 @@ key = "crafters"
 title = "Crafting at Scale"
 description = ["Mechanical crafters chain together to build recipes too big for a crafting table."]
 icon = "create:mechanical_crafter"
-x = 9
-y = 0
 depends = ["brass_working"]
 tags = ["codex/mod/create"]
 tasks = [{ type = "item", item = "create:mechanical_crafter", count = 4 }]
@@ -139,8 +124,6 @@ key = "deployers"
 title = "Hands of Brass"
 description = ["A deployer uses items like a player would. It's the heart of sequenced assembly."]
 icon = "create:deployer"
-x = 9
-y = 2
 depends = ["brass_working"]
 tags = ["codex/mod/create"]
 tasks = [{ type = "item", item = "create:deployer" }]
@@ -155,8 +138,6 @@ description = [
   "Your reward is the Codex: Trains.",
 ]
 icon = "create:precision_mechanism"
-x = 10.5
-y = 2
 depends = ["deployers"]
 tags = ["codex/mod/create"]
 tasks = [{ type = "item", item = "create:precision_mechanism" }]
@@ -170,8 +151,6 @@ key = "all_aboard"
 title = "All Aboard"
 description = ["Read the Trains Codex, then build a train station. The world just got smaller."]
 icon = "create:track_station"
-x = 12
-y = 2
 depends = ["precision"]
 tags = ["codex/mod/create"]
 tasks = [
@@ -186,8 +165,6 @@ key = "apprentice"
 title = "Create: Apprentice"
 description = ["Reach 25% Create mastery: knowledge learned, Create quests done and Create items crafted all count. Check with /codex mastery."]
 icon = "create:andesite_casing"
-x = 3
-y = -2.5
 depends = ["kinetics"]
 tags = ["codex/mod/create"]
 tasks = [{ type = "custom", tags = ["codex/mastery/create/25"], title = "25% Create mastery" }]
@@ -201,8 +178,6 @@ key = "journeyman"
 title = "Create: Journeyman"
 description = ["Reach 50% Create mastery."]
 icon = "create:brass_casing"
-x = 6
-y = -2.5
 depends = ["apprentice"]
 tags = ["codex/mod/create"]
 tasks = [{ type = "custom", tags = ["codex/mastery/create/50"], title = "50% Create mastery" }]

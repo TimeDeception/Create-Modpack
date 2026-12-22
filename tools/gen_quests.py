@@ -159,6 +159,73 @@ def build_tables(spec, ck, lang):
     return ids, out
 
 
+def style(q, entry):
+    """Consistent look (quests/README.md): explicit shape/size in the spec always win."""
+    tags = [t for task in q.get("tasks", []) for t in task.get("tags", [])]
+    rtags = [t for r in q.get("rewards", []) for t in r.get("tags", [])]
+    shape, size = None, None
+    if any(t.startswith("codex/mastery/") for t in tags):
+        shape = "octagon"
+    elif any(t.startswith("codex/knows/") for t in tags) or any(t.startswith(("codex/book/", "codex/teach/")) for t in rtags):
+        shape = "hexagon"
+    elif q.get("repeatable"):
+        shape = "rsquare"
+    elif q.get("optional"):
+        shape = "square"
+    if q.get("goal"):
+        shape, size = "diamond", 1.25
+    if entry:
+        size = 1.5
+    return q.get("shape", shape), q.get("size", size)
+
+
+COL, ROW = 2.0, 1.75  # grid spacing in quest-book units (entry quests are 1.5 wide)
+
+
+def is_side(q):
+    """Mastery checks sit on a track above the main path (optional quests stay in the flow, drawn square)."""
+    return any(
+        t.startswith("codex/mastery/") for task in q.get("tasks", []) for t in task.get("tags", []))
+
+
+def auto_layout(qs):
+    """Left-to-right layout: column = dependency depth, rows centred and ordered by parents (fewer crossings).
+    A quest with x/y in its spec keeps them (fine-tuning)."""
+    by_key = {q["key"]: q for q in qs}
+    depth = {}
+
+    def d(k, seen=()):
+        if k in depth:
+            return depth[k]
+        assert k not in seen, f"dependency cycle at {k}"
+        internal = [x for x in by_key[k].get("depends", []) if ":" not in x]
+        depth[k] = 1 + max((d(x, seen + (k,)) for x in internal), default=-1)
+        return depth[k]
+
+    pos = {}
+    main = [q for q in qs if not is_side(q)]
+    for col in sorted({d(q["key"]) for q in main}):
+        column = [q for q in main if d(q["key"]) == col]
+
+        def parent_y(q):
+            ys = [pos[x][1] for x in q.get("depends", []) if x in pos]
+            return sum(ys) / len(ys) if ys else 0
+
+        column.sort(key=lambda q: (parent_y(q), qs.index(q)))
+        n = len(column)
+        for i, q in enumerate(column):
+            pos[q["key"]] = (col * COL, (i - (n - 1) / 2) * ROW)
+    top = min((y for _, y in pos.values()), default=0) - 1.5 * ROW
+    used = set()
+    for q in (q for q in qs if is_side(q)):
+        col = max(d(q["key"]), 1)
+        while col in used:
+            col += 1
+        used.add(col)
+        pos[q["key"]] = (col * COL, top)
+    return {k: (by_key[k].get("x", x), by_key[k].get("y", y)) for k, (x, y) in pos.items()}
+
+
 def build_chapter(spec, chapter_ids):
     c = spec["chapter"]
     ck = c["key"]
@@ -170,6 +237,7 @@ def build_chapter(spec, chapter_ids):
         lang[f"chapter.{cid}.chapter_subtitle"] = [c["subtitle"]]
     table_ids, tables = build_tables(spec, ck, lang)
     quests, keys = [], {q["key"] for q in spec.get("quests", [])}
+    layout = auto_layout(spec.get("quests", []))
     for q in spec.get("quests", []):
         qk = q["key"]
         assert KEY.match(qk), f"{ck}: bad quest key {qk!r}"
@@ -181,13 +249,16 @@ def build_chapter(spec, chapter_ids):
             if dc == ck and dq not in keys:
                 raise ValueError(f"{ck}/{qk}: unknown dependency {dep!r}")
             deps.append(oid(dc, dq))
-        d = {"id": qid, "x": D(q.get("x", 0)), "y": D(q.get("y", 0))}
+        x, y = layout[qk]
+        d = {"id": qid, "x": D(x), "y": D(y)}
         if q.get("icon"):
             d["icon"] = item(q["icon"])
-        if q.get("shape"):
-            d["shape"] = q["shape"]
-        if q.get("size"):
-            d["size"] = D(q["size"])
+        entry = not any(":" not in dep for dep in q.get("depends", []))  # no dependency inside this chapter
+        shape, size = style(q, entry)
+        if shape:
+            d["shape"] = shape
+        if size:
+            d["size"] = D(size)
         if deps:
             d["dependencies"] = deps
         if q.get("optional"):
@@ -210,7 +281,7 @@ def build_chapter(spec, chapter_ids):
         "default_hide_dependency_lines": False,
         "default_quest_shape": c.get("default_shape", ""),
         "filename": ck,
-        "group": "",
+        "group": oid("group", c["group"]) if c.get("group") else "",
         "id": cid,
         "images": [],
         "order_index": c.get("order", 0),
@@ -224,6 +295,37 @@ def build_chapter(spec, chapter_ids):
     return ck, chapter, lang, tables
 
 
+def build_groups(lang):
+    """quests/_groups.toml -> chapter_groups entries (ordered). Titles go to lang chapter_group.<id>.title."""
+    path = os.path.join(SPECS, "_groups.toml")
+    if not os.path.exists(path):
+        return []
+    out = []
+    for g in tomllib.load(open(path, "rb")).get("groups", []):
+        gid = oid("group", g["key"])
+        entry = {"id": gid}
+        if g.get("icon"):
+            entry["icon"] = item(g["icon"])
+        out.append(entry)
+        lang[f"chapter_group.{gid}.title"] = g["title"]
+    return out
+
+
+def split_top_level(list_body):
+    """Split the inside of an SNBT list into its top-level { ... } elements (keeps hand-made groups intact)."""
+    parts, depth, start = [], 0, None
+    for i, ch in enumerate(list_body):
+        if ch == "{":
+            if depth == 0:
+                start = i
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+            if depth == 0 and start is not None:
+                parts.append(list_body[start:i + 1])
+    return parts
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--instance", default=DEFAULT_INSTANCE)
@@ -231,13 +333,15 @@ def main():
     a = ap.parse_args()
     built, generated_lang, chapter_ids, all_tables = [], {}, set(), []
     for f in sorted(os.listdir(SPECS)):
-        if f.endswith(".toml"):
+        if f.endswith(".toml") and not f.startswith("_"):
             spec = tomllib.load(open(os.path.join(SPECS, f), "rb"))
             ck, chapter, lang, tables = build_chapter(spec, chapter_ids)
             built.append((ck, chapter))
             all_tables += tables
             generated_lang.update(lang)
-    print(f"{len(built)} chapters, {sum(len(c['quests']) for _, c in built)} quests, {len(all_tables)} reward tables valid")
+    groups = build_groups(generated_lang)
+    print(f"{len(built)} chapters, {sum(len(c['quests']) for _, c in built)} quests, {len(all_tables)} reward tables, "
+          f"{len(groups)} chapter groups valid")
     if a.check:
         return
     qdir = os.path.join(a.instance, "minecraft", "config", "ftbquests", "quests")
@@ -247,6 +351,16 @@ def main():
     os.makedirs(os.path.join(qdir, "reward_tables"), exist_ok=True)
     for tk, table in all_tables:
         open(os.path.join(qdir, "reward_tables", tk + ".snbt"), "w").write(snbt(table) + "\n")
+    # Chapter groups: ours first (in order), then any made in the editor.
+    groups_path = os.path.join(qdir, "chapter_groups.snbt")
+    ours_ids = {g["id"] for g in groups}
+    kept = []
+    if os.path.exists(groups_path):
+        text = open(groups_path).read()
+        body = text[text.find("[") + 1:text.rfind("]")] if "[" in text else ""
+        kept = [blk for blk in split_top_level(body) if not any(f'"{i}"' in blk for i in ours_ids)]
+    inner = [snbt(g, 2) for g in groups] + [blk.strip() for blk in kept]
+    open(groups_path, "w").write("{\n\tchapter_groups: [\n" + "\n".join("\t\t" + x for x in inner) + "\n\t]\n}\n")
     # Lang: keep every existing key that isn't ours, then add ours.
     lang_path = os.path.join(qdir, "lang", "en_us.snbt")
     os.makedirs(os.path.dirname(lang_path), exist_ok=True)

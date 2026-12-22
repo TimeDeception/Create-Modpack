@@ -3,6 +3,7 @@
 
 [chapter]
 key = "sub_crafts_additions"
+group = "chapter_one"
 title = "Submodule: First Electricity"
 subtitle = "Create + Crafts & Additions: rotation into power, and back again."
 icon = "createaddition:alternator"
@@ -17,8 +18,6 @@ description = [
   "Your reward is the Codex: First Electricity.",
 ]
 icon = "createaddition:rolling_mill"
-x = 0
-y = 0
 depends = ["create_core:crafters"]
 tags = ["codex/mod/createaddition"]
 tasks = [
@@ -35,8 +34,6 @@ key = "alternator"
 title = "Spin to Spark"
 description = ["Read the First Electricity Codex, then build an alternator on a mechanical crafter. Rotation in, energy out."]
 icon = "createaddition:alternator"
-x = 1.5
-y = 0
 depends = ["rolling"]
 tags = ["codex/mod/createaddition"]
 tasks = [
@@ -50,8 +47,6 @@ key = "grid"
 title = "A Small Grid"
 description = ["Carry power with spools of wire between connectors, and store it in a modular accumulator for the night."]
 icon = "createaddition:modular_accumulator"
-x = 3
-y = 0
 depends = ["alternator"]
 tags = ["codex/mod/createaddition"]
 tasks = [
@@ -66,8 +61,6 @@ key = "motor"
 title = "And Back Again"
 description = ["An electric motor turns stored power back into rotation: machines that run while the water wheel rests."]
 icon = "createaddition:electric_motor"
-x = 4.5
-y = 0
 depends = ["grid"]
 tags = ["codex/mod/createaddition"]
 tasks = [{ type = "item", item = "createaddition:electric_motor" }]
@@ -78,8 +71,6 @@ key = "apprentice"
 title = "Crafts & Additions: Apprentice"
 description = ["Reach 25% Crafts & Additions mastery."]
 icon = "createaddition:copper_spool"
-x = 3
-y = -1.5
 depends = ["rolling"]
 tags = ["codex/mod/createaddition"]
 tasks = [{ type = "custom", tags = ["codex/mastery/createaddition/25"], title = "25% Crafts & Additions mastery" }]

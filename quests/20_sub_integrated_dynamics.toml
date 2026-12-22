@@ -3,6 +3,7 @@
 
 [chapter]
 key = "sub_integrated_dynamics"
+group = "chapter_one"
 title = "Submodule: Storage Network"
 subtitle = "Create + Integrated Dynamics: one terminal for every chest."
 icon = "integratedterminals:part_terminal_storage"
@@ -17,8 +18,6 @@ description = [
   "Integrated Dynamics belongs to Chapter Two, but its early storage opens now. Your reward is its guide book, and opening it teaches Menril Processing.",
 ]
 icon = "integrateddynamics:menril_log"
-x = 0
-y = 0
 depends = ["create_core:kinetics"]
 tags = ["codex/mod/integrateddynamics"]
 tasks = [{ type = "item", item = "integrateddynamics:menril_log", count = 8 }]
@@ -29,8 +28,6 @@ key = "read_guide"
 title = "On the Dynamics of Integration"
 description = ["Open the guide book to learn Menril Processing: the squeezer, the drying basin and the wrench."]
 icon = "integrateddynamics:on_the_dynamics_of_integration"
-x = 1.5
-y = 0
 depends = ["menril"]
 tags = ["codex/mod/integrateddynamics"]
 tasks = [{ type = "custom", tags = ["codex/knows/codexforknowledge/integrateddynamics/menril"], title = "Know: Menril Processing" }]
@@ -45,8 +42,6 @@ description = [
   "Your reward is the Codex: Storage Network.",
 ]
 icon = "integrateddynamics:crystalized_menril_chunk"
-x = 3
-y = 0
 depends = ["read_guide"]
 tags = ["codex/mod/integrateddynamics"]
 tasks = [
@@ -68,8 +63,6 @@ description = [
   "One screen shows every item. Belts and funnels can feed it from your Create lines.",
 ]
 icon = "integratedterminals:part_terminal_storage"
-x = 4.5
-y = 0
 depends = ["crystals"]
 tags = ["codex/mod/integrateddynamics"]
 tasks = [
@@ -85,8 +78,6 @@ key = "apprentice"
 title = "Integrated Dynamics: Apprentice"
 description = ["Reach 25% Integrated Dynamics mastery. Check with /codex mastery."]
 icon = "integrateddynamics:cable"
-x = 3
-y = -1.5
 depends = ["read_guide"]
 tags = ["codex/mod/integrateddynamics"]
 tasks = [{ type = "custom", tags = ["codex/mastery/integrateddynamics/25"], title = "25% Integrated Dynamics mastery" }]

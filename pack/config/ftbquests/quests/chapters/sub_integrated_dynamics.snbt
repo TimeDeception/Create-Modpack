@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "sub_integrated_dynamics"
-	group: ""
+	group: "57D1DA837E867B25"
 	id: "EA08A5CCAE05B91E"
 	images: [ ]
 	order_index: 10
@@ -17,6 +17,7 @@
 				count: 1
 				id: "integrateddynamics:menril_log"
 			}
+			size: 1.5d
 			dependencies: ["F01A98691241E3F8"]
 			tags: ["codex/mod/integrateddynamics"]
 			tasks: [
@@ -43,12 +44,13 @@
 		}
 		{
 			id: "FB0EA0EDD105786D"
-			x: 1.5d
+			x: 2.0d
 			y: 0.0d
 			icon: {
 				count: 1
 				id: "integrateddynamics:on_the_dynamics_of_integration"
 			}
+			shape: "hexagon"
 			dependencies: ["C86D44779DB85F42"]
 			tags: ["codex/mod/integrateddynamics"]
 			tasks: [
@@ -68,12 +70,13 @@
 		}
 		{
 			id: "A19B27309D18BA2B"
-			x: 3.0d
+			x: 4.0d
 			y: 0.0d
 			icon: {
 				count: 1
 				id: "integrateddynamics:crystalized_menril_chunk"
 			}
+			shape: "hexagon"
 			dependencies: ["FB0EA0EDD105786D"]
 			tags: ["codex/mod/integrateddynamics"]
 			tasks: [
@@ -120,12 +123,13 @@
 		}
 		{
 			id: "A401AD4EEE009604"
-			x: 4.5d
+			x: 6.0d
 			y: 0.0d
 			icon: {
 				count: 1
 				id: "integratedterminals:part_terminal_storage"
 			}
+			shape: "hexagon"
 			dependencies: ["A19B27309D18BA2B"]
 			tags: ["codex/mod/integrateddynamics"]
 			tasks: [
@@ -180,12 +184,13 @@
 		}
 		{
 			id: "1F5EFF32ADDD2806"
-			x: 3.0d
-			y: -1.5d
+			x: 4.0d
+			y: -2.625d
 			icon: {
 				count: 1
 				id: "integrateddynamics:cable"
 			}
+			shape: "octagon"
 			dependencies: ["FB0EA0EDD105786D"]
 			tags: ["codex/mod/integrateddynamics"]
 			tasks: [

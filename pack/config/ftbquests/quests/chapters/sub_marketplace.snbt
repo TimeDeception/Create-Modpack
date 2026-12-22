@@ -1,0 +1,96 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_marketplace"
+	group: "57D1DA837E867B25"
+	id: "8336BEBE817916D8"
+	images: [ ]
+	order_index: 14
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "30FBAE950BF7C7B1"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "numismatics:vendor"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["9F55DD39376D2878"]
+			tags: ["codex/mod/create_marketplace"]
+			tasks: [
+				{
+					id: "C14D5D06CF5E9EBC"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:vendor"
+					}
+					count: 3
+				}
+			]
+			rewards: [
+				{
+					id: "BF0F96DCE49D99E2"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/create_marketplace/shops"]
+				}
+				{
+					id: "BDAB7281B0499920"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "0E6D62D55269E151"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_marketplace:registration_book"
+			}
+			shape: "hexagon"
+			dependencies: ["30FBAE950BF7C7B1"]
+			tags: ["codex/mod/create_marketplace"]
+			tasks: [
+				{
+					id: "4C1BD1A67DB0DE59"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/create_marketplace/shops"]
+				}
+				{
+					id: "4AB62E852D33E726"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_marketplace:registration_book"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "C65B29949528B443"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "813C9442287F4DE9"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "create_marketplace:registration_book"
+	}
+}

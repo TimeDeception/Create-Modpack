@@ -4,6 +4,7 @@
 
 [chapter]
 key = "sub_new_age"
+group = "chapter_one"
 title = "Submodule: Clean Power"
 subtitle = "Create + New Age: magnets, sunlight and slow-burning engines."
 icon = "create_new_age:basic_solar_heating_plate"
@@ -18,8 +19,6 @@ description = [
   "Your reward is the Codex: Clean Power.",
 ]
 icon = "create_new_age:redstone_magnet"
-x = 0
-y = 0
 depends = ["create_core:kinetics"]
 tags = ["codex/mod/create_new_age"]
 tasks = [{ type = "item", item = "create_new_age:redstone_magnet", count = 4 }]
@@ -33,8 +32,6 @@ key = "generator"
 title = "Spinning Magnets"
 description = ["Read the Clean Power Codex. Magnets spun past a generator coil, touched by carbon brushes, make energy."]
 icon = "create_new_age:generator_coil"
-x = 1.5
-y = 0
 depends = ["magnets"]
 tags = ["codex/mod/create_new_age"]
 tasks = [
@@ -53,8 +50,6 @@ description = [
   "Quiet, clean, all day long.",
 ]
 icon = "create_new_age:stirling_engine"
-x = 3
-y = -1
 depends = ["generator"]
 tags = ["codex/mod/create_new_age"]
 tasks = [
@@ -68,8 +63,6 @@ key = "motor"
 title = "Power Back to Rotation"
 description = ["A basic motor runs machines from stored energy: no water wheel needed."]
 icon = "create_new_age:basic_motor"
-x = 3
-y = 1
 depends = ["generator"]
 tags = ["codex/mod/create_new_age"]
 tasks = [{ type = "item", item = "create_new_age:basic_motor" }]
@@ -80,8 +73,6 @@ key = "energiser"
 title = "Charge It"
 description = ["A basic energiser overcharges metals. Overcharged iron is the start of better wiring."]
 icon = "create_new_age:basic_energiser"
-x = 4.5
-y = 1
 depends = ["motor"]
 tags = ["codex/mod/create_new_age"]
 tasks = [
@@ -95,8 +86,6 @@ key = "apprentice"
 title = "New Age: Apprentice"
 description = ["Reach 25% New Age mastery."]
 icon = "create_new_age:basic_motor_extension"
-x = 1.5
-y = -2
 depends = ["magnets"]
 tags = ["codex/mod/create_new_age"]
 tasks = [{ type = "custom", tags = ["codex/mastery/create_new_age/25"], title = "25% New Age mastery" }]

@@ -6,22 +6,38 @@
 	chapter.4742D446E80FA73A.title: "What's that Recipe??"
 	chapter.66FB478112426BDE.chapter_subtitle: ["Gear up, look around, build something that helps."]
 	chapter.66FB478112426BDE.title: "Getting Started"
+	chapter.6C559293CE445DAD.chapter_subtitle: ["Create + Numismatics: press your own coins, open an account."]
+	chapter.6C559293CE445DAD.title: "Submodule: The Mint"
+	chapter.8336BEBE817916D8.chapter_subtitle: ["Create + Marketplace: put your shop on the server's market board."]
+	chapter.8336BEBE817916D8.title: "Submodule: Open a Shop"
 	chapter.EA08A5CCAE05B91E.chapter_subtitle: ["Create + Integrated Dynamics: one terminal for every chest."]
 	chapter.EA08A5CCAE05B91E.title: "Submodule: Storage Network"
+	chapter.EF7F9A29A6717B8C.chapter_subtitle: ["Create + New Age: magnets, sunlight and slow-burning engines."]
+	chapter.EF7F9A29A6717B8C.title: "Submodule: Clean Power"
 	chapter.F00848D021F47135.chapter_subtitle: ["Create + Crafts & Additions: rotation into power, and back again."]
 	chapter.F00848D021F47135.title: "Submodule: First Electricity"
+	chapter_group.57D1DA837E867B25.title: "Chapter One: Foundations"
+	chapter_group.F29122D736C67D2F.title: "Bonus"
+	quest.0E6D62D55269E151.quest_desc: ["Read the Shops Codex, then craft a Registration Book and register your shop.", "", "Every player can find it on the market board, and travel to it."]
+	quest.0E6D62D55269E151.title: "On the Map"
 	quest.10FA476CABB0A5FA.quest_desc: ["Hand in 16 Brass Ingots for an uncommon roll."]
 	quest.10FA476CABB0A5FA.title: "Brass Experiment"
 	quest.17EE14CAB7F6DC37.quest_desc: ["Mechanical crafters chain together to build recipes too big for a crafting table."]
 	quest.17EE14CAB7F6DC37.title: "Crafting at Scale"
+	quest.1BF926EF038A20E1.quest_desc: ["Your mechanical press can mint money:", "- a zinc ingot pressed becomes a Bevel", "- 4 copper sheets make a Spur", "- 4 brass sheets make a Cog", "", "Your reward is the Banking Guide. Opening it teaches Banking."]
+	quest.1BF926EF038A20E1.title: "Pressing Coins"
 	quest.1E9B733599E04137.quest_desc: ["Carry power with spools of wire between connectors, and store it in a modular accumulator for the night."]
 	quest.1E9B733599E04137.title: "A Small Grid"
 	quest.1F5EFF32ADDD2806.quest_desc: ["Reach 25% Integrated Dynamics mastery. Check with /codex mastery."]
 	quest.1F5EFF32ADDD2806.title: "Integrated Dynamics: Apprentice"
 	quest.231B12699AE3AB4F.quest_desc: ["A deployer uses items like a player would. It's the heart of sequenced assembly."]
 	quest.231B12699AE3AB4F.title: "Hands of Brass"
+	quest.30FBAE950BF7C7B1.quest_desc: ["Line up a few vendors and stock them. Several vendors together make a shop.", "", "Your reward is the Codex: Shops and the Market Board."]
+	quest.30FBAE950BF7C7B1.title: "A Shopfront"
 	quest.36CFA7522E72A033.quest_desc: ["Some mixes need heat. Catch a blaze in an empty blaze burner and put it under your basin."]
 	quest.36CFA7522E72A033.title: "Fire in the Basin"
+	quest.39FDC8BD3A67E38F.quest_desc: ["Redstone magnets are the heart of every generator. Make a few.", "", "Your reward is the Codex: Clean Power."]
+	quest.39FDC8BD3A67E38F.title: "Magnetism"
 	quest.3C7CB9FE828569E7.quest_desc: ["Hand in 32 Copper Ingots for a common roll."]
 	quest.3C7CB9FE828569E7.title: "Copper Experiment"
 	quest.4E357EF3214BACE1.quest_desc: ["Go see the world: a forest, a mountain and the sea.", "", "Keep your Atlas in its slot or your hotbar: it draws the map as you travel, as long as it has empty maps inside."]
@@ -34,6 +50,8 @@
 	quest.535717E25380D16C.title: "The First Turn"
 	quest.569B74126A93E5BF.quest_desc: ["An iron pickaxe opens the ores you'll need for brass and beyond."]
 	quest.569B74126A93E5BF.title: "Isn't It Iron Pick"
+	quest.5AEE33F9D9F6ABD8.quest_desc: ["Open the Banking Guide to learn about vendors, depositors and bank terminals."]
+	quest.5AEE33F9D9F6ABD8.title: "Banking"
 	quest.6076B8D7377918F1.quest_desc: ["A rolling mill turns ingots into rods and plates into wire: the raw stuff of electricity.", "", "Your reward is the Codex: First Electricity."]
 	quest.6076B8D7377918F1.title: "Rods and Wires"
 	quest.671BF18F0AB9584D.quest_desc: ["A mixer over a basin combines ingredients. Andesite alloy by the stack, and soon brass."]
@@ -41,6 +59,8 @@
 	quest.6CEA02F8B2C266DE.quest_desc: ["Hand in spare materials and the workshop tries something new with them.", "", "Each experiment rolls one reward: a skill point, a piece of gear with an ability, a Codex you haven't read, or a useful item. Rarer materials roll better. Every experiment can be repeated."]
 	quest.6CEA02F8B2C266DE.quest_subtitle: "Bonus chapter"
 	quest.6CEA02F8B2C266DE.title: "What's that Recipe??"
+	quest.75D1019AA0954B2D.quest_desc: ["A bank terminal holds your money safely. A card pays from your account at any vendor or depositor."]
+	quest.75D1019AA0954B2D.title: "An Account of Your Own"
 	quest.7831060C10D754C5.quest_desc: ["Make a stone pickaxe. Better tools, faster work."]
 	quest.7831060C10D754C5.title: "Getting an Upgrade"
 	quest.84518488975B4E96.quest_desc: ["Hand in 32 Iron Ingots for a common roll."]
@@ -51,14 +71,24 @@
 	quest.8621B1A564253D57.title: "Stone Age"
 	quest.8A22170056B7790A.quest_desc: ["Read the Trains Codex, then build a train station. The world just got smaller."]
 	quest.8A22170056B7790A.title: "All Aboard"
+	quest.8A67424A07DBD88F.quest_desc: ["A basic energiser overcharges metals. Overcharged iron is the start of better wiring."]
+	quest.8A67424A07DBD88F.title: "Charge It"
 	quest.909F388BB88127EB.quest_desc: ["Copper and zinc, mixed with heat, make brass. Brass machines can sort, count and think.", "", "Your reward is the Codex: Brass Working. Read it to unlock brass casings, funnels, tunnels, smart chutes and more."]
 	quest.909F388BB88127EB.title: "The Brass Age"
 	quest.925EC6D66A73EEDA.quest_desc: ["Hand in 16 Gold Ingots for an uncommon roll."]
 	quest.925EC6D66A73EEDA.title: "Gold Experiment"
+	quest.92C73CE068A2F046.quest_desc: ["Reach 25% New Age mastery."]
+	quest.92C73CE068A2F046.title: "New Age: Apprentice"
 	quest.94911AACF3E9B44C.quest_desc: ["Hand in 2 Precision Mechanisms for an uncommon roll."]
 	quest.94911AACF3E9B44C.title: "Precision Experiment"
+	quest.96501FB173E79B62.quest_desc: ["Solar heating plates warm in the sun. A Stirling engine turns that heat into rotation.", "", "Quiet, clean, all day long."]
+	quest.96501FB173E79B62.title: "Sunlight to Motion"
 	quest.9AB0C9568B47071E.quest_desc: ["Find a village. Villagers will trade in coins and post commissions later on.", "", "Mark it with a banner and right-click the banner with your Atlas to save a waypoint."]
 	quest.9AB0C9568B47071E.title: "Neighbours"
+	quest.9DC3DF6B4606D361.quest_desc: ["Reach 25% Numismatics mastery."]
+	quest.9DC3DF6B4606D361.title: "Numismatics: Apprentice"
+	quest.9F55DD39376D2878.quest_desc: ["A vendor sells or buys a stack for a price you set. Put it by a road and fill it from your factory.", "", "This leads to the Shops submodule."]
+	quest.9F55DD39376D2878.title: "Open for Trade"
 	quest.A19B27309D18BA2B.quest_desc: ["Squeeze menril logs into resin, then dry the resin in a drying basin to grow crystalized menril.", "", "Your reward is the Codex: Storage Network."]
 	quest.A19B27309D18BA2B.title: "Squeeze and Dry"
 	quest.A2F807A942DE3F42.quest_desc: ["Reach 25% Create mastery: knowledge learned, Create quests done and Create items crafted all count. Check with /codex mastery."]
@@ -67,6 +97,8 @@
 	quest.A401AD4EEE009604.title: "Every Chest at Once"
 	quest.A54E7A0ED4C89C35.quest_desc: ["Clean power first. A water wheel in a flowing stream turns all day long."]
 	quest.A54E7A0ED4C89C35.title: "Power from Nature"
+	quest.A72FD8ADC277736A.quest_desc: ["A basic motor runs machines from stored energy: no water wheel needed."]
+	quest.A72FD8ADC277736A.title: "Power Back to Rotation"
 	quest.A803A90ADE65F968.quest_desc: ["Build a furnace and smelt iron. Iron is the start of everything Create will make."]
 	quest.A803A90ADE65F968.title: "Acquire Hardware"
 	quest.B8753535DC263540.quest_desc: ["Claim a starter kit if you want one: the Field Notes, an Atlas and 16 empty maps.", "", "The Field Notes explain how the Atlas, Codex knowledge and locked recipes work. Skip it if you know your way around."]
@@ -78,6 +110,8 @@
 	quest.C9EE8AED0EBF6B12.title: "Andesite Experiment"
 	quest.D7D1C74EDD2FBC1D.quest_desc: ["Stop and build something that helps: a shelter with a bed.", "", "Sleeping sets your spawn point. If you fall, your things wait in a grave where you died."]
 	quest.D7D1C74EDD2FBC1D.title: "A Place to Rest"
+	quest.E0EA57E31DBB7B93.quest_desc: ["Read the Clean Power Codex. Magnets spun past a generator coil, touched by carbon brushes, make energy."]
+	quest.E0EA57E31DBB7B93.title: "Spinning Magnets"
 	quest.E2BC5222EF1052CE.quest_desc: ["Read the Brass Working Codex.", "", "In return you get two more Codices: Mechanical Crafting and Deployers."]
 	quest.E2BC5222EF1052CE.title: "Brass Working"
 	quest.E5C79D7929D5AA2C.quest_desc: ["Reach 25% Crafts & Additions mastery."]
@@ -101,12 +135,16 @@
 	reward.3347474375AB1B6C.title: "Codex: First Electricity"
 	reward.3EFD783488CD3C23.title: "A Codex you don't know yet"
 	reward.4A3F316422441F8C.title: "Codex: Deployers"
+	reward.5410A404D63B272C.title: "1 skill point"
 	reward.630D7380DD3DC73B.title: "A Codex you don't know yet"
 	reward.7A9160165B4F433A.title: "2 skill points"
 	reward.7F06BFF528B1D2B5.title: "Codex: Storage Network"
 	reward.8046D986F2B7CCCC.title: "Codex: Trains"
 	reward.8602F21DA69D4A63.title: "Field Notes, Atlas and 16 empty maps"
+	reward.8E6156122BED6D99.title: "1 skill point"
 	reward.9CA2984791AB5BEA.title: "1 skill point"
+	reward.B32D37F13CA06F09.title: "Codex: Clean Power"
+	reward.BF0F96DCE49D99E2.title: "Codex: Shops and the Market Board"
 	reward.DD196D6DFE957C58.title: "Codex: Mechanical Crafting"
 	reward_table.351536DF130188D4.title: "Common experiment"
 	reward_table.3AF26BAF01E32FA0.title: "Uncommon experiment"
@@ -114,15 +152,20 @@
 	task.254AFB8BA7E1B6E9.title: "Know: Menril Processing"
 	task.3D69B24F85268838.title: "25% Create mastery"
 	task.407EA6E48FB23A1D.title: "25% Integrated Dynamics mastery"
+	task.4C1BD1A67DB0DE59.title: "Know: Shops"
 	task.4CFB9B8C5E5A66C5.title: "Know: Brass Working"
 	task.51219C9938DEF2BE.title: "The sea"
 	task.61572DE92AF78BFF.title: "Any village"
+	task.877C3FE1D74C5C9F.title: "Know: Clean Power"
+	task.96458F7B6F5FECC4.title: "25% New Age mastery"
 	task.96519C15B01D3DFF.title: "A forest"
 	task.9E1FDC7FFE703795.title: "A mountain"
+	task.AA51A8869EE5BE06.title: "Know: Banking"
 	task.B4F1FAC2895E3CBB.title: "50% Create mastery"
 	task.C6967D4D05B8A99A.title: "Know: Storage Network"
 	task.CF3154EDC027D6AF.title: "Got it"
 	task.DDFCB9930DC83780.title: "25% Crafts & Additions mastery"
 	task.E25814CCF273F8F4.title: "Claim it (or don't)"
 	task.E734151A3B52A0E1.title: "Know: First Electricity"
+	task.FF5E72B5F74189B0.title: "25% Numismatics mastery"
 }

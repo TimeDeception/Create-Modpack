@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "whats_that_recipe"
-	group: ""
+	group: "F29122D736C67D2F"
 	id: "4742D446E80FA73A"
 	images: [ ]
 	order_index: 99
@@ -17,6 +17,8 @@
 				count: 1
 				id: "minecraft:crafting_table"
 			}
+			shape: "square"
+			size: 1.5d
 			optional: true
 			tasks: [
 				{
@@ -28,12 +30,13 @@
 		}
 		{
 			id: "C9EE8AED0EBF6B12"
-			x: -1.5d
-			y: 1.5d
+			x: 2.0d
+			y: -4.375d
 			icon: {
 				count: 1
 				id: "create:andesite_alloy"
 			}
+			shape: "rsquare"
 			dependencies: ["6CEA02F8B2C266DE"]
 			optional: true
 			can_repeat: true
@@ -59,12 +62,13 @@
 		}
 		{
 			id: "84518488975B4E96"
-			x: 0.0d
-			y: 1.5d
+			x: 2.0d
+			y: -2.625d
 			icon: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
+			shape: "rsquare"
 			dependencies: ["6CEA02F8B2C266DE"]
 			optional: true
 			can_repeat: true
@@ -90,12 +94,13 @@
 		}
 		{
 			id: "3C7CB9FE828569E7"
-			x: 1.5d
-			y: 1.5d
+			x: 2.0d
+			y: -0.875d
 			icon: {
 				count: 1
 				id: "minecraft:copper_ingot"
 			}
+			shape: "rsquare"
 			dependencies: ["6CEA02F8B2C266DE"]
 			optional: true
 			can_repeat: true
@@ -121,12 +126,13 @@
 		}
 		{
 			id: "10FA476CABB0A5FA"
-			x: -1.5d
-			y: 3.0d
+			x: 2.0d
+			y: 0.875d
 			icon: {
 				count: 1
 				id: "create:brass_ingot"
 			}
+			shape: "rsquare"
 			dependencies: ["6CEA02F8B2C266DE"]
 			optional: true
 			can_repeat: true
@@ -152,12 +158,13 @@
 		}
 		{
 			id: "925EC6D66A73EEDA"
-			x: 0.0d
-			y: 3.0d
+			x: 2.0d
+			y: 2.625d
 			icon: {
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
+			shape: "rsquare"
 			dependencies: ["6CEA02F8B2C266DE"]
 			optional: true
 			can_repeat: true
@@ -183,12 +190,13 @@
 		}
 		{
 			id: "94911AACF3E9B44C"
-			x: 1.5d
-			y: 3.0d
+			x: 2.0d
+			y: 4.375d
 			icon: {
 				count: 1
 				id: "create:precision_mechanism"
 			}
+			shape: "rsquare"
 			dependencies: ["6CEA02F8B2C266DE"]
 			optional: true
 			can_repeat: true

@@ -3,6 +3,7 @@
 
 [chapter]
 key = "sub_numismatics"
+group = "chapter_one"
 title = "Submodule: The Mint"
 subtitle = "Create + Numismatics: press your own coins, open an account."
 icon = "numismatics:cog"
@@ -20,8 +21,6 @@ description = [
   "Your reward is the Banking Guide. Opening it teaches Banking.",
 ]
 icon = "numismatics:bevel"
-x = 0
-y = 0
 depends = ["create_core:press"]
 tags = ["codex/mod/numismatics"]
 tasks = [
@@ -35,8 +34,6 @@ key = "banking"
 title = "Banking"
 description = ["Open the Banking Guide to learn about vendors, depositors and bank terminals."]
 icon = "numismatics:banking_guide"
-x = 1.5
-y = 0
 depends = ["mint"]
 tags = ["codex/mod/numismatics"]
 tasks = [{ type = "custom", tags = ["codex/knows/codexforknowledge/numismatics/banking"], title = "Know: Banking" }]
@@ -47,8 +44,6 @@ key = "account"
 title = "An Account of Your Own"
 description = ["A bank terminal holds your money safely. A card pays from your account at any vendor or depositor."]
 icon = "numismatics:bank_terminal"
-x = 3
-y = -1
 depends = ["banking"]
 tags = ["codex/mod/numismatics"]
 tasks = [{ type = "item", item = "numismatics:bank_terminal" }]
@@ -63,8 +58,6 @@ description = [
   "This leads to the Shops submodule.",
 ]
 icon = "numismatics:vendor"
-x = 3
-y = 1
 depends = ["banking"]
 tags = ["codex/mod/numismatics"]
 tasks = [{ type = "item", item = "numismatics:vendor" }]
@@ -75,8 +68,6 @@ key = "apprentice"
 title = "Numismatics: Apprentice"
 description = ["Reach 25% Numismatics mastery."]
 icon = "numismatics:crown"
-x = 1.5
-y = -2
 depends = ["mint"]
 tags = ["codex/mod/numismatics"]
 tasks = [{ type = "custom", tags = ["codex/mastery/numismatics/25"], title = "25% Numismatics mastery" }]

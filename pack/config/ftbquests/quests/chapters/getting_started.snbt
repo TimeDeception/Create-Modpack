@@ -12,11 +12,13 @@
 		{
 			id: "B8753535DC263540"
 			x: 0.0d
-			y: 0.0d
+			y: -0.875d
 			icon: {
 				count: 1
 				id: "minecraft:written_book"
 			}
+			shape: "square"
+			size: 1.5d
 			optional: true
 			tasks: [
 				{
@@ -34,12 +36,13 @@
 		}
 		{
 			id: "8621B1A564253D57"
-			x: 2.0d
-			y: 0.0d
+			x: 0.0d
+			y: 0.875d
 			icon: {
 				count: 1
 				id: "minecraft:cobblestone"
 			}
+			size: 1.5d
 			tasks: [
 				{
 					id: "A4E88EE496E26E58"
@@ -58,7 +61,7 @@
 		}
 		{
 			id: "7831060C10D754C5"
-			x: 3.5d
+			x: 2.0d
 			y: 0.0d
 			icon: {
 				count: 1
@@ -83,7 +86,7 @@
 		}
 		{
 			id: "A803A90ADE65F968"
-			x: 5.0d
+			x: 4.0d
 			y: 0.0d
 			icon: {
 				count: 1
@@ -108,8 +111,8 @@
 		}
 		{
 			id: "569B74126A93E5BF"
-			x: 6.5d
-			y: -1.0d
+			x: 6.0d
+			y: -1.75d
 			icon: {
 				count: 1
 				id: "minecraft:iron_pickaxe"
@@ -133,8 +136,8 @@
 		}
 		{
 			id: "F534B57937A755CF"
-			x: 6.5d
-			y: 1.0d
+			x: 6.0d
+			y: 0.0d
 			icon: {
 				count: 1
 				id: "minecraft:iron_chestplate"
@@ -158,8 +161,8 @@
 		}
 		{
 			id: "4E357EF3214BACE1"
-			x: 8.5d
-			y: 2.0d
+			x: 8.0d
+			y: 0.0d
 			icon: {
 				count: 1
 				id: "minecraft:filled_map"
@@ -200,8 +203,8 @@
 		}
 		{
 			id: "9AB0C9568B47071E"
-			x: 10.0d
-			y: 2.0d
+			x: 8.0d
+			y: 1.75d
 			icon: {
 				count: 1
 				id: "minecraft:bell"
@@ -232,8 +235,8 @@
 		}
 		{
 			id: "D7D1C74EDD2FBC1D"
-			x: 5.0d
-			y: 2.0d
+			x: 6.0d
+			y: 1.75d
 			icon: {
 				count: 1
 				id: "minecraft:red_bed"
@@ -257,8 +260,8 @@
 		}
 		{
 			id: "535717E25380D16C"
-			x: 8.5d
-			y: -1.0d
+			x: 8.0d
+			y: -1.75d
 			icon: {
 				count: 1
 				id: "create:andesite_alloy"

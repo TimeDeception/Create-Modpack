@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "gear"
 	filename: "create_core"
-	group: ""
+	group: "57D1DA837E867B25"
 	id: "032F202816A43B89"
 	images: [ ]
 	order_index: 1
@@ -17,6 +17,8 @@
 				count: 1
 				id: "create:shaft"
 			}
+			shape: "hexagon"
+			size: 1.5d
 			dependencies: ["535717E25380D16C"]
 			tags: ["codex/mod/create"]
 			tasks: [
@@ -54,8 +56,8 @@
 		}
 		{
 			id: "A54E7A0ED4C89C35"
-			x: 1.5d
-			y: -1.0d
+			x: 2.0d
+			y: -0.875d
 			icon: {
 				count: 1
 				id: "create:water_wheel"
@@ -83,8 +85,8 @@
 		}
 		{
 			id: "52524E617D331BE4"
-			x: 1.5d
-			y: 1.0d
+			x: 2.0d
+			y: 0.875d
 			icon: {
 				count: 1
 				id: "create:mechanical_press"
@@ -112,8 +114,8 @@
 		}
 		{
 			id: "671BF18F0AB9584D"
-			x: 3.0d
-			y: 1.0d
+			x: 4.0d
+			y: 0.0d
 			icon: {
 				count: 1
 				id: "create:mechanical_mixer"
@@ -150,8 +152,8 @@
 		}
 		{
 			id: "36CFA7522E72A033"
-			x: 4.5d
-			y: 1.0d
+			x: 6.0d
+			y: 0.0d
 			icon: {
 				count: 1
 				id: "create:blaze_burner"
@@ -179,12 +181,13 @@
 		}
 		{
 			id: "909F388BB88127EB"
-			x: 6.0d
-			y: 1.0d
+			x: 8.0d
+			y: 0.0d
 			icon: {
 				count: 1
 				id: "create:brass_ingot"
 			}
+			shape: "hexagon"
 			dependencies: ["36CFA7522E72A033"]
 			tags: ["codex/mod/create"]
 			tasks: [
@@ -213,12 +216,13 @@
 		}
 		{
 			id: "E2BC5222EF1052CE"
-			x: 7.5d
-			y: 1.0d
+			x: 10.0d
+			y: 0.0d
 			icon: {
 				count: 1
 				id: "create:brass_casing"
 			}
+			shape: "hexagon"
 			dependencies: ["909F388BB88127EB"]
 			tags: ["codex/mod/create"]
 			tasks: [
@@ -243,8 +247,8 @@
 		}
 		{
 			id: "17EE14CAB7F6DC37"
-			x: 9.0d
-			y: 0.0d
+			x: 12.0d
+			y: -0.875d
 			icon: {
 				count: 1
 				id: "create:mechanical_crafter"
@@ -272,8 +276,8 @@
 		}
 		{
 			id: "231B12699AE3AB4F"
-			x: 9.0d
-			y: 2.0d
+			x: 12.0d
+			y: 0.875d
 			icon: {
 				count: 1
 				id: "create:deployer"
@@ -301,12 +305,13 @@
 		}
 		{
 			id: "F4B162149F3B9A41"
-			x: 10.5d
-			y: 2.0d
+			x: 14.0d
+			y: 0.0d
 			icon: {
 				count: 1
 				id: "create:precision_mechanism"
 			}
+			shape: "hexagon"
 			dependencies: ["231B12699AE3AB4F"]
 			tags: ["codex/mod/create"]
 			tasks: [
@@ -335,12 +340,13 @@
 		}
 		{
 			id: "8A22170056B7790A"
-			x: 12.0d
-			y: 2.0d
+			x: 16.0d
+			y: 0.0d
 			icon: {
 				count: 1
 				id: "create:track_station"
 			}
+			shape: "hexagon"
 			dependencies: ["F4B162149F3B9A41"]
 			tags: ["codex/mod/create"]
 			tasks: [
@@ -369,12 +375,13 @@
 		}
 		{
 			id: "A2F807A942DE3F42"
-			x: 3.0d
-			y: -2.5d
+			x: 2.0d
+			y: -3.5d
 			icon: {
 				count: 1
 				id: "create:andesite_casing"
 			}
+			shape: "octagon"
 			dependencies: ["F01A98691241E3F8"]
 			tags: ["codex/mod/create"]
 			tasks: [
@@ -402,12 +409,13 @@
 		}
 		{
 			id: "5011852154540275"
-			x: 6.0d
-			y: -2.5d
+			x: 4.0d
+			y: -3.5d
 			icon: {
 				count: 1
 				id: "create:brass_casing"
 			}
+			shape: "octagon"
 			dependencies: ["A2F807A942DE3F42"]
 			tags: ["codex/mod/create"]
 			tasks: [

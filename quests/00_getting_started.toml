@@ -20,8 +20,6 @@ description = [
   "The Field Notes explain how the Atlas, Codex knowledge and locked recipes work. Skip it if you know your way around.",
 ]
 icon = "minecraft:written_book"
-x = 0
-y = 0
 optional = true
 tasks = [{ type = "checkmark", title = "Claim it (or don't)" }]
 rewards = [{ type = "custom", tags = ["codex/starter_kit"], title = "Field Notes, Atlas and 16 empty maps" }]
@@ -31,8 +29,6 @@ key = "stone_age"
 title = "Stone Age"
 description = ["Every machine starts with a pickaxe. Mine some stone."]
 icon = "minecraft:cobblestone"
-x = 2
-y = 0
 tasks = [{ type = "advancement", advancement = "minecraft:story/mine_stone" }]
 rewards = [{ type = "xp", amount = 20 }]
 
@@ -41,8 +37,6 @@ key = "upgrade"
 title = "Getting an Upgrade"
 description = ["Make a stone pickaxe. Better tools, faster work."]
 icon = "minecraft:stone_pickaxe"
-x = 3.5
-y = 0
 depends = ["stone_age"]
 tasks = [{ type = "advancement", advancement = "minecraft:story/upgrade_tools" }]
 rewards = [{ type = "xp", amount = 30 }]
@@ -52,8 +46,6 @@ key = "hardware"
 title = "Acquire Hardware"
 description = ["Build a furnace and smelt iron. Iron is the start of everything Create will make."]
 icon = "minecraft:iron_ingot"
-x = 5
-y = 0
 depends = ["upgrade"]
 tasks = [{ type = "advancement", advancement = "minecraft:story/smelt_iron" }]
 rewards = [{ type = "xp", amount = 50 }]
@@ -63,8 +55,6 @@ key = "iron_tools"
 title = "Isn't It Iron Pick"
 description = ["An iron pickaxe opens the ores you'll need for brass and beyond."]
 icon = "minecraft:iron_pickaxe"
-x = 6.5
-y = -1
 depends = ["hardware"]
 tasks = [{ type = "advancement", advancement = "minecraft:story/iron_tools" }]
 rewards = [{ type = "xp", amount = 50 }]
@@ -78,8 +68,6 @@ description = [
   "With armor on, it's safer to go exploring.",
 ]
 icon = "minecraft:iron_chestplate"
-x = 6.5
-y = 1
 depends = ["hardware"]
 tasks = [{ type = "advancement", advancement = "minecraft:story/obtain_armor" }]
 rewards = [{ type = "xp", amount = 50 }]
@@ -94,8 +82,6 @@ description = [
   "Keep your Atlas in its slot or your hotbar: it draws the map as you travel, as long as it has empty maps inside.",
 ]
 icon = "minecraft:filled_map"
-x = 8.5
-y = 2
 depends = ["suit_up"]
 tasks = [
   { type = "biome", biome = "#minecraft:is_forest", title = "A forest" },
@@ -113,8 +99,6 @@ description = [
   "Mark it with a banner and right-click the banner with your Atlas to save a waypoint.",
 ]
 icon = "minecraft:bell"
-x = 10
-y = 2
 depends = ["suit_up"]
 tasks = [{ type = "structure", structure = "#minecraft:village", title = "Any village" }]
 rewards = [{ type = "item", item = "minecraft:map", count = 8 }, { type = "xp", amount = 100 }]
@@ -129,8 +113,6 @@ description = [
   "Sleeping sets your spawn point. If you fall, your things wait in a grave where you died.",
 ]
 icon = "minecraft:red_bed"
-x = 5
-y = 2
 depends = ["hardware"]
 tasks = [{ type = "advancement", advancement = "minecraft:adventure/sleep_in_bed" }]
 rewards = [{ type = "xp", amount = 50 }]
@@ -144,8 +126,6 @@ description = [
   "This opens the Create Core chapter.",
 ]
 icon = "create:andesite_alloy"
-x = 8.5
-y = -1
 depends = ["iron_tools"]
 tags = ["codex/mod/create"]
 tasks = [{ type = "item", item = "create:andesite_alloy", count = 1 }]

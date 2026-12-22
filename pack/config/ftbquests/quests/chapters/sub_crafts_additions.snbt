@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "sub_crafts_additions"
-	group: ""
+	group: "57D1DA837E867B25"
 	id: "F00848D021F47135"
 	images: [ ]
 	order_index: 11
@@ -17,6 +17,8 @@
 				count: 1
 				id: "createaddition:rolling_mill"
 			}
+			shape: "hexagon"
+			size: 1.5d
 			dependencies: ["17EE14CAB7F6DC37"]
 			tags: ["codex/mod/createaddition"]
 			tasks: [
@@ -54,12 +56,13 @@
 		}
 		{
 			id: "F6CE47830377F77B"
-			x: 1.5d
+			x: 2.0d
 			y: 0.0d
 			icon: {
 				count: 1
 				id: "createaddition:alternator"
 			}
+			shape: "hexagon"
 			dependencies: ["6076B8D7377918F1"]
 			tags: ["codex/mod/createaddition"]
 			tasks: [
@@ -88,7 +91,7 @@
 		}
 		{
 			id: "1E9B733599E04137"
-			x: 3.0d
+			x: 4.0d
 			y: 0.0d
 			icon: {
 				count: 1
@@ -143,7 +146,7 @@
 		}
 		{
 			id: "84791CB32B8FD06E"
-			x: 4.5d
+			x: 6.0d
 			y: 0.0d
 			icon: {
 				count: 1
@@ -172,12 +175,13 @@
 		}
 		{
 			id: "E5C79D7929D5AA2C"
-			x: 3.0d
-			y: -1.5d
+			x: 2.0d
+			y: -2.625d
 			icon: {
 				count: 1
 				id: "createaddition:copper_spool"
 			}
+			shape: "octagon"
 			dependencies: ["6076B8D7377918F1"]
 			tags: ["codex/mod/createaddition"]
 			tasks: [

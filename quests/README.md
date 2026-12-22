@@ -43,3 +43,18 @@ rewards = [
   { type = "command", command = "/say hi {p}" },
 ]
 ```
+
+## Layout and look (automatic)
+
+The generator places and styles every quest, so all chapters read the same way:
+
+- **Layout:** left to right. A quest's column is its dependency depth; quests in a column are centred and ordered by where their parents sit, to keep lines from crossing. Mastery checks sit on a track above the main path. Set `x`/`y` on a quest only to fine-tune it.
+- **Shapes:**
+  - The **chapter's entry quest** (no dependency inside the chapter) is drawn larger.
+  - **Hexagon:** a Codex or knowledge step (a `codex/knows/` task, or a Codex/teach reward).
+  - **Octagon:** a mastery rank.
+  - **Square:** optional.
+  - **Rounded square:** repeatable.
+  - **Diamond:** a `goal = true` milestone.
+  - Set `shape`/`size` on a quest to override any of these.
+- **Groups:** `_groups.toml` defines the folders in the chapter list (in order). A chapter joins one with `group = "<key>"`. Chapters without a group show at the top. Groups made in the in-game editor are kept.
