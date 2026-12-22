@@ -4,7 +4,7 @@
 [chapter]
 key = "sub_numismatics"
 group = "chapter_one"
-title = "Submodule: The Mint"
+title = "Numismatics: Minting & Banking"
 subtitle = "Create + Numismatics: press your own coins, open an account."
 icon = "numismatics:cog"
 order = 13

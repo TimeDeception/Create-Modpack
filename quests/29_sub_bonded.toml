@@ -3,7 +3,7 @@
 [chapter]
 key = "sub_bonded"
 group = "chapter_one"
-title = "Submodule: Gear That Grows"
+title = "Bonded: Tools That Level Up"
 subtitle = "Create + Bonded: tools that level up the more you use them."
 icon = "bonded:tool_bench"
 order = 19
@@ -16,11 +16,14 @@ description = [
   "",
   "Your reward is the Bonded Field Guide. Opening it teaches Gear That Grows.",
 ]
-icon = "bonded:bonded_field_guide"
+icon = "bonded:tempered_gold_ingot"
 depends = ["getting_started:iron_tools"]
 tags = ["codex/mod/bonded"]
 tasks = [{ type = "item", item = "minecraft:iron_pickaxe" }]
-rewards = [{ type = "item", item = "bonded:bonded_field_guide" }, { type = "xp", amount = 75 }]
+rewards = [
+  { type = "item", item = "patchouli:guide_book", components = { "patchouli:book" = "bonded:field_guide" } },
+  { type = "xp", amount = 75 },
+]
 
 [[quests]]
 key = "tool_bench"

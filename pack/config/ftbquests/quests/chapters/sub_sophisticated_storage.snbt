@@ -19,11 +19,11 @@
 			}
 			shape: "hexagon"
 			size: 1.5d
-			dependencies: ["F01A98691241E3F8"]
+			dependencies: ["701A98691241E3F8"]
 			tags: ["codex/mod/sophisticatedstorage"]
 			tasks: [
 				{
-					id: "DC9843423F17CD49"
+					id: "5C9843423F17CD49"
 					type: "item"
 					item: {
 						count: 1
@@ -39,7 +39,7 @@
 					tags: ["codex/book/codexforknowledge/sophisticatedstorage/upgrades"]
 				}
 				{
-					id: "B61F4C8D98ED859D"
+					id: "361F4C8D98ED859D"
 					type: "xp"
 					xp: 75
 				}
@@ -58,12 +58,12 @@
 			tags: ["codex/mod/sophisticatedstorage"]
 			tasks: [
 				{
-					id: "C41C1FE950B363B5"
+					id: "441C1FE950B363B5"
 					type: "custom"
 					tags: ["codex/knows/codexforknowledge/sophisticatedstorage/upgrades"]
 				}
 				{
-					id: "B6941151A7196F8D"
+					id: "36941151A7196F8D"
 					type: "item"
 					item: {
 						count: 1
@@ -74,14 +74,14 @@
 			]
 			rewards: [
 				{
-					id: "F9EB3B0C2441BE6C"
+					id: "79EB3B0C2441BE6C"
 					type: "xp"
 					xp: 100
 				}
 			]
 		}
 		{
-			id: "BC57D9EB649C2A98"
+			id: "3C57D9EB649C2A98"
 			x: 4.0d
 			y: 0.0d
 			icon: {
@@ -92,7 +92,7 @@
 			tags: ["codex/mod/sophisticatedstorage"]
 			tasks: [
 				{
-					id: "A7D1CFB87EB4FFF5"
+					id: "27D1CFB87EB4FFF5"
 					type: "item"
 					item: {
 						count: 1

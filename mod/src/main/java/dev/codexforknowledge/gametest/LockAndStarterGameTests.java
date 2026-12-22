@@ -51,6 +51,10 @@ public final class LockAndStarterGameTests {
         var learned = player(Set.of(ENTRY), true);
         helper.assertTrue(LockRules.recipe(TABLE, w, learned).isEmpty(), "learned recipe still locked");
         helper.assertTrue(LockRules.item(Items.LOOM, w, learned).isEmpty(), "learned machine still locked");
+        // A recipe that makes the machine shows locked even though the entry doesn't list it (any recipe type).
+        var loom = ResourceLocation.withDefaultNamespace("loom");
+        helper.assertTrue(LockRules.recipe(loom, w, p).orElse(null) instanceof LockRules.EntryLock, "machine's recipe not locked");
+        helper.assertTrue(LockRules.recipe(loom, w, learned).isEmpty(), "learned machine's recipe still locked");
         helper.succeed();
     }
 

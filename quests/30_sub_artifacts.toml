@@ -3,7 +3,7 @@
 [chapter]
 key = "sub_artifacts"
 group = "chapter_one"
-title = "Submodule: Artifice"
+title = "Artifacts: Finding & Crafting Artifacts"
 subtitle = "Create + Artifacts: find curious relics, then learn to make your own."
 icon = "artifacts:power_glove"
 order = 20

@@ -65,3 +65,5 @@ The generator places and styles every quest, so all chapters read the same way:
 - **Item components on a reward:** `components = { "patchouli:book" = "apotheosis:apoth_chronicle" }`, e.g. to hand out a Patchouli guide.
 - **`min_deps = N`:** the quest opens when any N of its dependencies are done (FTB `min_required_dependencies`).
 - **Check ids:** `python3 tools/check_entries.py` checks every item and recipe in the knowledge entries and every item in these specs against the instance's mod jars.
+- **Check on a real server too:** after a full-pack server boot and clean stop, any item FTB couldn't find is saved as `ftbquests:missing_item`. To list them: `grep -rho '"ftbquests:missing_item": "[^"]*"' config/ftbquests/quests | sort | uniq -c`. `check_entries.py` can't catch everything this way finds: an item model in a jar doesn't prove the item exists. Bonded's "field guide", for example, is really a Patchouli book.
+- **Ids:** the generator keeps every id between 2 and 7FFFFFFFFFFFFFFF. FTB reads ids as signed numbers and silently replaces bigger ones with random ids on every load.

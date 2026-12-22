@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "sub_stuff_additions"
 	group: "57D1DA837E867B25"
-	id: "90646931E0C445F4"
+	id: "10646931E0C445F4"
 	images: [ ]
 	order_index: 23
 	progression_mode: "default"
@@ -19,7 +19,7 @@
 			}
 			shape: "hexagon"
 			size: 1.5d
-			dependencies: ["A54E7A0ED4C89C35"]
+			dependencies: ["254E7A0ED4C89C35"]
 			tags: ["codex/mod/create_sa"]
 			tasks: [
 				{
@@ -39,14 +39,14 @@
 					tags: ["codex/book/codexforknowledge/create_sa/first_flight"]
 				}
 				{
-					id: "B0BE106F5971F9EC"
+					id: "30BE106F5971F9EC"
 					type: "xp"
 					xp: 75
 				}
 			]
 		}
 		{
-			id: "BA3BA1FC610DE7A7"
+			id: "3A3BA1FC610DE7A7"
 			x: 2.0d
 			y: -0.875d
 			icon: {
@@ -63,7 +63,7 @@
 					tags: ["codex/knows/codexforknowledge/create_sa/first_flight"]
 				}
 				{
-					id: "9660420D8C33F366"
+					id: "1660420D8C33F366"
 					type: "item"
 					item: {
 						count: 1
@@ -117,11 +117,11 @@
 				count: 1
 				id: "create_sa:brass_drone_item"
 			}
-			dependencies: ["BA3BA1FC610DE7A7"]
+			dependencies: ["3A3BA1FC610DE7A7"]
 			tags: ["codex/mod/create_sa"]
 			tasks: [
 				{
-					id: "E7A156EF5C84A623"
+					id: "67A156EF5C84A623"
 					type: "item"
 					item: {
 						count: 1
@@ -130,7 +130,7 @@
 					count: 1
 				}
 				{
-					id: "C6DE021E5240B708"
+					id: "46DE021E5240B708"
 					type: "item"
 					item: {
 						count: 1
@@ -141,7 +141,7 @@
 			]
 			rewards: [
 				{
-					id: "97EB271B600085DE"
+					id: "17EB271B600085DE"
 					type: "item"
 					item: {
 						count: 1
@@ -149,7 +149,7 @@
 					}
 				}
 				{
-					id: "ABA3ADD70EFBED13"
+					id: "2BA3ADD70EFBED13"
 					type: "xp"
 					xp: 200
 				}

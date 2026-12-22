@@ -3,7 +3,7 @@
 [chapter]
 key = "sub_apotheosis"
 group = "chapter_one"
-title = "Submodule: Gear Forging"
+title = "Apotheosis: Affixes, Gems & Reforging"
 subtitle = "Create + Apotheosis: affixes, gems and gear worth the world tier."
 icon = "apotheosis:reforging_table"
 order = 18

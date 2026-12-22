@@ -3,7 +3,7 @@
 [chapter]
 key = "sub_marketplace"
 group = "chapter_one"
-title = "Submodule: Open a Shop"
+title = "Marketplace: Shops & Market Board"
 subtitle = "Create + Marketplace: put your shop on the server's market board."
 icon = "create_marketplace:registration_book"
 order = 14

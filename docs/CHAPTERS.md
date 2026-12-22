@@ -41,7 +41,7 @@ Libraries and quality-of-life or client mods (EMI, Jade, graves, minimap) are ne
 | **Submodules 4–5, 8–18** (Smart Storage, Pack for the Road, Enchanting Line, Gear Forging, Gear That Grows, Artifice, Farm Automation, Candy Shop, First Flight, Clockwork Implants, Fluids and Dyes, Create Builder, Out and About) | done: `quests/25`–`37`, one Uncommon entry each (Clockware also has a Rare masterwork entry). Apotheosis, Bonded and Enchantment Industry are taught by their own guides. Found artifacts always work; only crafting them needs the Codex |
 | **Mastery** (82 quests) | done: `quests/40_mastery.toml`. Ranks for 20 mods with B4 coin rewards plus skill points; **Eight Paths** (any 8 of 18 submodules) → **Foundations Laid** (goal: Chapter One complete) |
 
-All 18 submodules are written. Rank quests moved out of the submodule chapters into Mastery.
+All 18 submodules are written. In the quest book they're named **mod: what it covers**, e.g. "Integrated Dynamics: Early Storage Network" or "Stuff 'N Additions: Jetpacks, Drills & Drones". Rank quests moved out of the submodule chapters into Mastery.
 
 Create Core entries:
 - **Kinetics Basics** (Common): the gateway that submodule Codices require. Taught by the first Create quest.

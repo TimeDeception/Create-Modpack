@@ -21,9 +21,21 @@ REWARD_TYPES = {"item", "xp", "xp_levels", "custom", "command", "random"}
 
 
 def oid(*parts):
-    """Stable 16-hex FTB id from spec keys."""
-    h = hashlib.sha1(("codexforknowledge:" + "/".join(parts)).encode()).hexdigest()[:16].upper()
-    return h if h.strip("0") else "1" + h[1:]
+    """Stable 16-hex FTB id from spec keys.
+
+    FTB parses ids with the signed Long.parseLong(hex, 16): an id of 8000000000000000 or more fails to parse, and FTB
+    silently replaces it with a random id on every load (breaking lang titles, groups and references). So the top bit
+    is always cleared; ids that were already below it are unchanged. 0 and 1 are reserved by FTB.
+    """
+    v = int(hashlib.sha1(("codexforknowledge:" + "/".join(parts)).encode()).hexdigest()[:16], 16) & 0x7FFF_FFFF_FFFF_FFFF
+    return f"{max(v, 2):016X}"
+
+
+def check_id(hex_id, where):
+    """Every id written must be one FTB keeps (see oid)."""
+    v = int(hex_id, 16)
+    if not 2 <= v < (1 << 63):
+        raise ValueError(f"{where}: id {hex_id} is outside FTB's range (must be 2..7FFFFFFFFFFFFFFF)")
 
 
 # --- SNBT writer -------------------------------------------------------------------------------------------
@@ -355,6 +367,26 @@ def main():
             all_tables += tables
             generated_lang.update(lang)
     groups = build_groups(generated_lang)
+
+    def ids_in(v, where):
+        if isinstance(v, dict):
+            for k, x in v.items():
+                if k == "id" and isinstance(x, str) and re.fullmatch(r"[0-9A-F]{16}", x):
+                    check_id(x, where)
+                elif k == "dependencies":
+                    for dep in x:
+                        check_id(dep, where + " dependency")
+                else:
+                    ids_in(x, where)
+        elif isinstance(v, list):
+            for x in v:
+                ids_in(x, where)
+
+    for ck, chapter in built:
+        ids_in(chapter, ck)
+    ids_in(groups, "chapter groups")
+    for t in all_tables:
+        ids_in(t, "reward table")
     print(f"{len(built)} chapters, {sum(len(c['quests']) for _, c in built)} quests, {len(all_tables)} reward tables, "
           f"{len(groups)} chapter groups valid")
     if a.check:

@@ -4,7 +4,7 @@
 [chapter]
 key = "sub_builder"
 group = "chapter_one"
-title = "Submodule: Create Builder"
+title = "Create Builder: Deco, Copycats & Connected Machines"
 subtitle = "Create + Deco, Encased, Connected, Copycats: factories worth looking at."
 icon = "create_connected:item_silo"
 order = 26

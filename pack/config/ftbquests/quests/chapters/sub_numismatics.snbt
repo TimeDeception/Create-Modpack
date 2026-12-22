@@ -22,7 +22,7 @@
 			tags: ["codex/mod/numismatics"]
 			tasks: [
 				{
-					id: "BB380B1E5286CD99"
+					id: "3B380B1E5286CD99"
 					type: "item"
 					item: {
 						count: 1
@@ -31,7 +31,7 @@
 					count: 4
 				}
 				{
-					id: "ADBD1C564838A654"
+					id: "2DBD1C564838A654"
 					type: "item"
 					item: {
 						count: 1
@@ -69,14 +69,14 @@
 			tags: ["codex/mod/numismatics"]
 			tasks: [
 				{
-					id: "AA51A8869EE5BE06"
+					id: "2A51A8869EE5BE06"
 					type: "custom"
 					tags: ["codex/knows/codexforknowledge/numismatics/banking"]
 				}
 			]
 			rewards: [
 				{
-					id: "DAF449A529EBA2D6"
+					id: "5AF449A529EBA2D6"
 					type: "xp"
 					xp: 50
 				}
@@ -94,7 +94,7 @@
 			tags: ["codex/mod/numismatics"]
 			tasks: [
 				{
-					id: "ACDFE20412D482BF"
+					id: "2CDFE20412D482BF"
 					type: "item"
 					item: {
 						count: 1
@@ -105,7 +105,7 @@
 			]
 			rewards: [
 				{
-					id: "E3311F4365E2F20F"
+					id: "63311F4365E2F20F"
 					type: "item"
 					item: {
 						count: 8
@@ -120,7 +120,7 @@
 			]
 		}
 		{
-			id: "9F55DD39376D2878"
+			id: "1F55DD39376D2878"
 			x: 4.0d
 			y: 0.875d
 			icon: {
@@ -142,7 +142,7 @@
 			]
 			rewards: [
 				{
-					id: "AEF48F5565835FD0"
+					id: "2EF48F5565835FD0"
 					type: "item"
 					item: {
 						count: 1
@@ -150,7 +150,7 @@
 					}
 				}
 				{
-					id: "AF3537D12001CCB1"
+					id: "2F3537D12001CCB1"
 					type: "xp"
 					xp: 100
 				}

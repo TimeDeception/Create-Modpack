@@ -4,7 +4,7 @@
 [chapter]
 key = "sub_clockware"
 group = "chapter_one"
-title = "Submodule: Clockwork Implants"
+title = "Clockware: Clockwork Implants"
 subtitle = "Create + Clockware: brass and springs, fitted to you."
 icon = "clockware:clockwork_heart_prototype"
 order = 24

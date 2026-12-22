@@ -3,7 +3,7 @@
 [chapter]
 key = "sub_dragons_plus"
 group = "chapter_one"
-title = "Submodule: Fluids and Dyes"
+title = "Dragons Plus: Fluid Tanks & Bulk Dye"
 subtitle = "Create + Dragons Plus: dye by the bucket, fluids that go anywhere."
 icon = "create_dragons_plus:fluid_hatch"
 order = 25

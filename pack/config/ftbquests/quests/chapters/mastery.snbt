@@ -3,14 +3,14 @@
 	default_quest_shape: ""
 	filename: "mastery"
 	group: "57D1DA837E867B25"
-	id: "FA7027A4C037BA73"
+	id: "7A7027A4C037BA73"
 	images: [ ]
 	order_index: 40
 	progression_mode: "default"
 	quest_links: [ ]
 	quests: [
 		{
-			id: "82CC4A00FFC761AF"
+			id: "02CC4A00FFC761AF"
 			x: 4.5d
 			y: -3.5d
 			icon: {
@@ -18,11 +18,11 @@
 				id: "minecraft:compass"
 			}
 			size: 1.5d
-			dependencies: ["A401AD4EEE009604", "84791CB32B8FD06E", "8A67424A07DBD88F", "BC57D9EB649C2A98", "A0924206C46FB37E", "9F55DD39376D2878", "0E6D62D55269E151", "D9FC83A0582C7A1C", "4CD7AD91B776610A", "2DC84069B6579A2E", "16750ADF485F54E0", "A787B418D00582AA", "8A328649639DA33D", "38FC2A5215724A2C", "17DC8352595C824B", "01061A5AA919B64A", "D12C7AA86E9A0A08", "5768360C6CA3ACC8"]
+			dependencies: ["2401AD4EEE009604", "04791CB32B8FD06E", "0A67424A07DBD88F", "3C57D9EB649C2A98", "20924206C46FB37E", "1F55DD39376D2878", "0E6D62D55269E151", "59FC83A0582C7A1C", "4CD7AD91B776610A", "2DC84069B6579A2E", "16750ADF485F54E0", "2787B418D00582AA", "0A328649639DA33D", "38FC2A5215724A2C", "17DC8352595C824B", "01061A5AA919B64A", "512C7AA86E9A0A08", "5768360C6CA3ACC8"]
 			min_required_dependencies: 8
 			tasks: [
 				{
-					id: "9BF9F211ADC6DE5F"
+					id: "1BF9F211ADC6DE5F"
 					type: "checkmark"
 				}
 			]
@@ -43,7 +43,7 @@
 			]
 		}
 		{
-			id: "8A5107F2C1087D7A"
+			id: "0A5107F2C1087D7A"
 			x: 9.0d
 			y: -3.5d
 			icon: {
@@ -52,7 +52,7 @@
 			}
 			shape: "diamond"
 			size: 1.25d
-			dependencies: ["82CC4A00FFC761AF", "8A22170056B7790A", "F4B162149F3B9A41"]
+			dependencies: ["02CC4A00FFC761AF", "0A22170056B7790A", "74B162149F3B9A41"]
 			tasks: [
 				{
 					id: "004406EC992EADD2"
@@ -99,7 +99,7 @@
 			]
 			rewards: [
 				{
-					id: "A60346A9B92F01A1"
+					id: "260346A9B92F01A1"
 					type: "item"
 					item: {
 						count: 1
@@ -132,7 +132,7 @@
 			]
 			rewards: [
 				{
-					id: "EBC99F8F7E852D91"
+					id: "6BC99F8F7E852D91"
 					type: "item"
 					item: {
 						count: 1
@@ -140,7 +140,7 @@
 					}
 				}
 				{
-					id: "8DC88D4EE4B4EA4D"
+					id: "0DC88D4EE4B4EA4D"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
@@ -165,7 +165,7 @@
 			]
 			rewards: [
 				{
-					id: "D1D96494E3BF79BD"
+					id: "51D96494E3BF79BD"
 					type: "item"
 					item: {
 						count: 2
@@ -173,14 +173,14 @@
 					}
 				}
 				{
-					id: "D1A2012E6F41ECBB"
+					id: "51A2012E6F41ECBB"
 					type: "custom"
 					tags: ["codex/skill_points/2"]
 				}
 			]
 		}
 		{
-			id: "CB90C441AFCE49FC"
+			id: "4B90C441AFCE49FC"
 			x: 6.0d
 			y: 0.0d
 			icon: {
@@ -191,14 +191,14 @@
 			dependencies: ["43D3847DA72EBF40"]
 			tasks: [
 				{
-					id: "C46F3F91B9865AC2"
+					id: "446F3F91B9865AC2"
 					type: "custom"
 					tags: ["codex/mastery/create/80"]
 				}
 			]
 			rewards: [
 				{
-					id: "EBB91281EE7F6F91"
+					id: "6BB91281EE7F6F91"
 					type: "item"
 					item: {
 						count: 1
@@ -213,7 +213,7 @@
 			]
 		}
 		{
-			id: "FCB04ACB6F3637DB"
+			id: "7CB04ACB6F3637DB"
 			x: 0.0d
 			y: 1.5d
 			icon: {
@@ -231,7 +231,7 @@
 			]
 			rewards: [
 				{
-					id: "D813B5C32BB79C20"
+					id: "5813B5C32BB79C20"
 					type: "item"
 					item: {
 						count: 1
@@ -254,10 +254,10 @@
 				id: "integrateddynamics:cable"
 			}
 			shape: "octagon"
-			dependencies: ["FCB04ACB6F3637DB"]
+			dependencies: ["7CB04ACB6F3637DB"]
 			tasks: [
 				{
-					id: "CF3F8C73002C80C8"
+					id: "4F3F8C73002C80C8"
 					type: "custom"
 					tags: ["codex/mastery/integrateddynamics/40"]
 				}
@@ -272,14 +272,14 @@
 					}
 				}
 				{
-					id: "BDE4E12695DB9233"
+					id: "3DE4E12695DB9233"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
 			]
 		}
 		{
-			id: "C31B6BD7D02D3178"
+			id: "431B6BD7D02D3178"
 			x: 4.0d
 			y: 1.5d
 			icon: {
@@ -290,14 +290,14 @@
 			dependencies: ["516057D82881AC15"]
 			tasks: [
 				{
-					id: "91DC49CB949B6DF6"
+					id: "11DC49CB949B6DF6"
 					type: "custom"
 					tags: ["codex/mastery/integrateddynamics/60"]
 				}
 			]
 			rewards: [
 				{
-					id: "8D9B485F9E119171"
+					id: "0D9B485F9E119171"
 					type: "item"
 					item: {
 						count: 2
@@ -312,7 +312,7 @@
 			]
 		}
 		{
-			id: "D83AF6FED9F1601D"
+			id: "583AF6FED9F1601D"
 			x: 6.0d
 			y: 1.5d
 			icon: {
@@ -320,17 +320,17 @@
 				id: "integrateddynamics:cable"
 			}
 			shape: "octagon"
-			dependencies: ["C31B6BD7D02D3178"]
+			dependencies: ["431B6BD7D02D3178"]
 			tasks: [
 				{
-					id: "D1A470EDD312C820"
+					id: "51A470EDD312C820"
 					type: "custom"
 					tags: ["codex/mastery/integrateddynamics/80"]
 				}
 			]
 			rewards: [
 				{
-					id: "AB642D34623702B1"
+					id: "2B642D34623702B1"
 					type: "item"
 					item: {
 						count: 1
@@ -345,7 +345,7 @@
 			]
 		}
 		{
-			id: "954AFE3FC9EB456A"
+			id: "154AFE3FC9EB456A"
 			x: 0.0d
 			y: 3.0d
 			icon: {
@@ -356,7 +356,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "8FB9CF6402C99997"
+					id: "0FB9CF6402C99997"
 					type: "custom"
 					tags: ["codex/mastery/createaddition/20"]
 				}
@@ -378,7 +378,7 @@
 			]
 		}
 		{
-			id: "D41AA7BB58F036E0"
+			id: "541AA7BB58F036E0"
 			x: 2.0d
 			y: 3.0d
 			icon: {
@@ -386,10 +386,10 @@
 				id: "createaddition:copper_spool"
 			}
 			shape: "octagon"
-			dependencies: ["954AFE3FC9EB456A"]
+			dependencies: ["154AFE3FC9EB456A"]
 			tasks: [
 				{
-					id: "9F6C067CD9EF78CA"
+					id: "1F6C067CD9EF78CA"
 					type: "custom"
 					tags: ["codex/mastery/createaddition/40"]
 				}
@@ -404,14 +404,14 @@
 					}
 				}
 				{
-					id: "DE818BFABCCAF7B6"
+					id: "5E818BFABCCAF7B6"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
 			]
 		}
 		{
-			id: "C1CCB87256E7DD56"
+			id: "41CCB87256E7DD56"
 			x: 4.0d
 			y: 3.0d
 			icon: {
@@ -419,7 +419,7 @@
 				id: "createaddition:copper_spool"
 			}
 			shape: "octagon"
-			dependencies: ["D41AA7BB58F036E0"]
+			dependencies: ["541AA7BB58F036E0"]
 			tasks: [
 				{
 					id: "78B6313EDC279F62"
@@ -444,7 +444,7 @@
 			]
 		}
 		{
-			id: "E668C7DB7B71C21D"
+			id: "6668C7DB7B71C21D"
 			x: 6.0d
 			y: 3.0d
 			icon: {
@@ -452,10 +452,10 @@
 				id: "createaddition:copper_spool"
 			}
 			shape: "octagon"
-			dependencies: ["C1CCB87256E7DD56"]
+			dependencies: ["41CCB87256E7DD56"]
 			tasks: [
 				{
-					id: "FC0340A570844067"
+					id: "7C0340A570844067"
 					type: "custom"
 					tags: ["codex/mastery/createaddition/80"]
 				}
@@ -470,7 +470,7 @@
 					}
 				}
 				{
-					id: "89033DCBC2F7D459"
+					id: "09033DCBC2F7D459"
 					type: "custom"
 					tags: ["codex/skill_points/3"]
 				}
@@ -488,14 +488,14 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "9C81FEA186C8FBC3"
+					id: "1C81FEA186C8FBC3"
 					type: "custom"
 					tags: ["codex/mastery/create_new_age/20"]
 				}
 			]
 			rewards: [
 				{
-					id: "84375BAC400AAD4D"
+					id: "04375BAC400AAD4D"
 					type: "item"
 					item: {
 						count: 1
@@ -503,7 +503,7 @@
 					}
 				}
 				{
-					id: "FBEB48A89E68B90E"
+					id: "7BEB48A89E68B90E"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
@@ -521,14 +521,14 @@
 			dependencies: ["0020E4E2A0C1C469"]
 			tasks: [
 				{
-					id: "9396F1F4482E80C4"
+					id: "1396F1F4482E80C4"
 					type: "custom"
 					tags: ["codex/mastery/create_new_age/40"]
 				}
 			]
 			rewards: [
 				{
-					id: "81F5B29FF60A1AF0"
+					id: "01F5B29FF60A1AF0"
 					type: "item"
 					item: {
 						count: 1
@@ -561,7 +561,7 @@
 			]
 			rewards: [
 				{
-					id: "F16C9D2FB6B97B4E"
+					id: "716C9D2FB6B97B4E"
 					type: "item"
 					item: {
 						count: 2
@@ -569,14 +569,14 @@
 					}
 				}
 				{
-					id: "EB151C18B267B1F2"
+					id: "6B151C18B267B1F2"
 					type: "custom"
 					tags: ["codex/skill_points/2"]
 				}
 			]
 		}
 		{
-			id: "985166D767F8F84A"
+			id: "185166D767F8F84A"
 			x: 6.0d
 			y: 4.5d
 			icon: {
@@ -594,7 +594,7 @@
 			]
 			rewards: [
 				{
-					id: "FDA37327711FAC19"
+					id: "7DA37327711FAC19"
 					type: "item"
 					item: {
 						count: 1
@@ -609,7 +609,7 @@
 			]
 		}
 		{
-			id: "BB736A435649D060"
+			id: "3B736A435649D060"
 			x: 0.0d
 			y: 6.0d
 			icon: {
@@ -620,7 +620,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "F08742C0326B111D"
+					id: "708742C0326B111D"
 					type: "custom"
 					tags: ["codex/mastery/sophisticatedstorage/20"]
 				}
@@ -650,17 +650,17 @@
 				id: "sophisticatedstorage:barrel"
 			}
 			shape: "octagon"
-			dependencies: ["BB736A435649D060"]
+			dependencies: ["3B736A435649D060"]
 			tasks: [
 				{
-					id: "B636167D87DC4696"
+					id: "3636167D87DC4696"
 					type: "custom"
 					tags: ["codex/mastery/sophisticatedstorage/40"]
 				}
 			]
 			rewards: [
 				{
-					id: "F29C01756D3C8B74"
+					id: "729C01756D3C8B74"
 					type: "item"
 					item: {
 						count: 1
@@ -668,14 +668,14 @@
 					}
 				}
 				{
-					id: "EAC082091A120B05"
+					id: "6AC082091A120B05"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
 			]
 		}
 		{
-			id: "D6F1793F85EF2EDD"
+			id: "56F1793F85EF2EDD"
 			x: 4.0d
 			y: 6.0d
 			icon: {
@@ -701,14 +701,14 @@
 					}
 				}
 				{
-					id: "DE98B70118BF97AD"
+					id: "5E98B70118BF97AD"
 					type: "custom"
 					tags: ["codex/skill_points/2"]
 				}
 			]
 		}
 		{
-			id: "DAB373095A448BBC"
+			id: "5AB373095A448BBC"
 			x: 6.0d
 			y: 6.0d
 			icon: {
@@ -716,10 +716,10 @@
 				id: "sophisticatedstorage:barrel"
 			}
 			shape: "octagon"
-			dependencies: ["D6F1793F85EF2EDD"]
+			dependencies: ["56F1793F85EF2EDD"]
 			tasks: [
 				{
-					id: "F08907E9E37C4F5D"
+					id: "708907E9E37C4F5D"
 					type: "custom"
 					tags: ["codex/mastery/sophisticatedstorage/80"]
 				}
@@ -734,7 +734,7 @@
 					}
 				}
 				{
-					id: "98C10E6E6A4F7D44"
+					id: "18C10E6E6A4F7D44"
 					type: "custom"
 					tags: ["codex/skill_points/3"]
 				}
@@ -752,14 +752,14 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "EE8156D94EEF467F"
+					id: "6E8156D94EEF467F"
 					type: "custom"
 					tags: ["codex/mastery/sophisticatedbackpacks/20"]
 				}
 			]
 			rewards: [
 				{
-					id: "BCD1A50A98009223"
+					id: "3CD1A50A98009223"
 					type: "item"
 					item: {
 						count: 1
@@ -785,7 +785,7 @@
 			dependencies: ["457BC024F1403EF8"]
 			tasks: [
 				{
-					id: "B1BFBEE0DBC662FD"
+					id: "31BFBEE0DBC662FD"
 					type: "custom"
 					tags: ["codex/mastery/sophisticatedbackpacks/40"]
 				}
@@ -800,7 +800,7 @@
 					}
 				}
 				{
-					id: "C49A74D629C53587"
+					id: "449A74D629C53587"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
@@ -825,7 +825,7 @@
 			]
 			rewards: [
 				{
-					id: "988D51266D43E4D8"
+					id: "188D51266D43E4D8"
 					type: "item"
 					item: {
 						count: 2
@@ -833,7 +833,7 @@
 					}
 				}
 				{
-					id: "AA7CF8034AB177CF"
+					id: "2A7CF8034AB177CF"
 					type: "custom"
 					tags: ["codex/skill_points/2"]
 				}
@@ -858,7 +858,7 @@
 			]
 			rewards: [
 				{
-					id: "E3AE7985ABF05BA9"
+					id: "63AE7985ABF05BA9"
 					type: "item"
 					item: {
 						count: 1
@@ -866,7 +866,7 @@
 					}
 				}
 				{
-					id: "E826B9742BB02C1E"
+					id: "6826B9742BB02C1E"
 					type: "custom"
 					tags: ["codex/skill_points/3"]
 				}
@@ -884,7 +884,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "F039FCB281FA2437"
+					id: "7039FCB281FA2437"
 					type: "custom"
 					tags: ["codex/mastery/numismatics/20"]
 				}
@@ -899,14 +899,14 @@
 					}
 				}
 				{
-					id: "9DC5A6D3592EA1D5"
+					id: "1DC5A6D3592EA1D5"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
 			]
 		}
 		{
-			id: "EF835CC4C5D673D9"
+			id: "6F835CC4C5D673D9"
 			x: 2.0d
 			y: 9.0d
 			icon: {
@@ -917,7 +917,7 @@
 			dependencies: ["16A27A3B8FD4EB2E"]
 			tasks: [
 				{
-					id: "BE49D92741EA0E8C"
+					id: "3E49D92741EA0E8C"
 					type: "custom"
 					tags: ["codex/mastery/numismatics/40"]
 				}
@@ -932,14 +932,14 @@
 					}
 				}
 				{
-					id: "88DC031B4068829C"
+					id: "08DC031B4068829C"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
 			]
 		}
 		{
-			id: "C98609551FCB5C72"
+			id: "498609551FCB5C72"
 			x: 4.0d
 			y: 9.0d
 			icon: {
@@ -947,10 +947,10 @@
 				id: "numismatics:cog"
 			}
 			shape: "octagon"
-			dependencies: ["EF835CC4C5D673D9"]
+			dependencies: ["6F835CC4C5D673D9"]
 			tasks: [
 				{
-					id: "AC0D60A51E2354BC"
+					id: "2C0D60A51E2354BC"
 					type: "custom"
 					tags: ["codex/mastery/numismatics/60"]
 				}
@@ -965,7 +965,7 @@
 					}
 				}
 				{
-					id: "A14CDB30459FC6EA"
+					id: "214CDB30459FC6EA"
 					type: "custom"
 					tags: ["codex/skill_points/2"]
 				}
@@ -980,17 +980,17 @@
 				id: "numismatics:cog"
 			}
 			shape: "octagon"
-			dependencies: ["C98609551FCB5C72"]
+			dependencies: ["498609551FCB5C72"]
 			tasks: [
 				{
-					id: "A2F1569642848683"
+					id: "22F1569642848683"
 					type: "custom"
 					tags: ["codex/mastery/numismatics/80"]
 				}
 			]
 			rewards: [
 				{
-					id: "AA40DDB8851E914A"
+					id: "2A40DDB8851E914A"
 					type: "item"
 					item: {
 						count: 1
@@ -998,7 +998,7 @@
 					}
 				}
 				{
-					id: "E1883703BD254251"
+					id: "61883703BD254251"
 					type: "custom"
 					tags: ["codex/skill_points/3"]
 				}
@@ -1016,14 +1016,14 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "94948692AD60697D"
+					id: "14948692AD60697D"
 					type: "custom"
 					tags: ["codex/mastery/create_marketplace/20"]
 				}
 			]
 			rewards: [
 				{
-					id: "F8988A4E4BC77514"
+					id: "78988A4E4BC77514"
 					type: "item"
 					item: {
 						count: 1
@@ -1031,14 +1031,14 @@
 					}
 				}
 				{
-					id: "D140A15E982A4D37"
+					id: "5140A15E982A4D37"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
 			]
 		}
 		{
-			id: "DDF25977C9C4FFAA"
+			id: "5DF25977C9C4FFAA"
 			x: 2.0d
 			y: 10.5d
 			icon: {
@@ -1056,7 +1056,7 @@
 			]
 			rewards: [
 				{
-					id: "DA0EEAF2F80B5D9D"
+					id: "5A0EEAF2F80B5D9D"
 					type: "item"
 					item: {
 						count: 1
@@ -1071,7 +1071,7 @@
 			]
 		}
 		{
-			id: "BBD65687C9D04DCC"
+			id: "3BD65687C9D04DCC"
 			x: 4.0d
 			y: 10.5d
 			icon: {
@@ -1079,7 +1079,7 @@
 				id: "create_marketplace:registration_book"
 			}
 			shape: "octagon"
-			dependencies: ["DDF25977C9C4FFAA"]
+			dependencies: ["5DF25977C9C4FFAA"]
 			tasks: [
 				{
 					id: "261293CFC5B36F1F"
@@ -1097,14 +1097,14 @@
 					}
 				}
 				{
-					id: "83D31962D7EE288D"
+					id: "03D31962D7EE288D"
 					type: "custom"
 					tags: ["codex/skill_points/2"]
 				}
 			]
 		}
 		{
-			id: "F6A8F413ABF34A46"
+			id: "76A8F413ABF34A46"
 			x: 6.0d
 			y: 10.5d
 			icon: {
@@ -1112,10 +1112,10 @@
 				id: "create_marketplace:registration_book"
 			}
 			shape: "octagon"
-			dependencies: ["BBD65687C9D04DCC"]
+			dependencies: ["3BD65687C9D04DCC"]
 			tasks: [
 				{
-					id: "8083D6DB5EA7B191"
+					id: "0083D6DB5EA7B191"
 					type: "custom"
 					tags: ["codex/mastery/create_marketplace/80"]
 				}
@@ -1130,7 +1130,7 @@
 					}
 				}
 				{
-					id: "C8A11176D09EA002"
+					id: "48A11176D09EA002"
 					type: "custom"
 					tags: ["codex/skill_points/3"]
 				}
@@ -1148,7 +1148,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "CA2056F7B09C1EE5"
+					id: "4A2056F7B09C1EE5"
 					type: "custom"
 					tags: ["codex/mastery/create_enchantment_industry/20"]
 				}
@@ -1163,14 +1163,14 @@
 					}
 				}
 				{
-					id: "8916B95298FCC508"
+					id: "0916B95298FCC508"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
 			]
 		}
 		{
-			id: "B6BBCB1F85A59B57"
+			id: "36BBCB1F85A59B57"
 			x: 2.0d
 			y: 12.0d
 			icon: {
@@ -1188,7 +1188,7 @@
 			]
 			rewards: [
 				{
-					id: "A7EA4FB0FD2B06FB"
+					id: "27EA4FB0FD2B06FB"
 					type: "item"
 					item: {
 						count: 1
@@ -1211,7 +1211,7 @@
 				id: "create_enchantment_industry:mechanical_grindstone"
 			}
 			shape: "octagon"
-			dependencies: ["B6BBCB1F85A59B57"]
+			dependencies: ["36BBCB1F85A59B57"]
 			tasks: [
 				{
 					id: "2E6D64651F4E75E9"
@@ -1247,7 +1247,7 @@
 			dependencies: ["41885A592746D827"]
 			tasks: [
 				{
-					id: "E4435D91664A8BFE"
+					id: "64435D91664A8BFE"
 					type: "custom"
 					tags: ["codex/mastery/create_enchantment_industry/80"]
 				}
@@ -1287,7 +1287,7 @@
 			]
 			rewards: [
 				{
-					id: "AFCC8CA701AA5DF3"
+					id: "2FCC8CA701AA5DF3"
 					type: "item"
 					item: {
 						count: 1
@@ -1320,7 +1320,7 @@
 			]
 			rewards: [
 				{
-					id: "82BC074065813B20"
+					id: "02BC074065813B20"
 					type: "item"
 					item: {
 						count: 1
@@ -1353,7 +1353,7 @@
 			]
 			rewards: [
 				{
-					id: "F61DCDF0B60771D2"
+					id: "761DCDF0B60771D2"
 					type: "item"
 					item: {
 						count: 2
@@ -1368,7 +1368,7 @@
 			]
 		}
 		{
-			id: "F61128A5FC328A97"
+			id: "761128A5FC328A97"
 			x: 6.0d
 			y: 13.5d
 			icon: {
@@ -1401,7 +1401,7 @@
 			]
 		}
 		{
-			id: "B14E56B28A29D1F3"
+			id: "314E56B28A29D1F3"
 			x: 9.0d
 			y: 0.0d
 			icon: {
@@ -1427,7 +1427,7 @@
 					}
 				}
 				{
-					id: "924CDC6E57B23013"
+					id: "124CDC6E57B23013"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
@@ -1442,17 +1442,17 @@
 				id: "bonded:tool_bench"
 			}
 			shape: "octagon"
-			dependencies: ["B14E56B28A29D1F3"]
+			dependencies: ["314E56B28A29D1F3"]
 			tasks: [
 				{
-					id: "A901392B3A1CC872"
+					id: "2901392B3A1CC872"
 					type: "custom"
 					tags: ["codex/mastery/bonded/40"]
 				}
 			]
 			rewards: [
 				{
-					id: "D47B423E38C86F7C"
+					id: "547B423E38C86F7C"
 					type: "item"
 					item: {
 						count: 1
@@ -1460,7 +1460,7 @@
 					}
 				}
 				{
-					id: "90E499F0C76AE408"
+					id: "10E499F0C76AE408"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
@@ -1493,14 +1493,14 @@
 					}
 				}
 				{
-					id: "D0CFBB2D3A59F94D"
+					id: "50CFBB2D3A59F94D"
 					type: "custom"
 					tags: ["codex/skill_points/2"]
 				}
 			]
 		}
 		{
-			id: "B174DB0DB55ED7F8"
+			id: "3174DB0DB55ED7F8"
 			x: 15.0d
 			y: 0.0d
 			icon: {
@@ -1511,7 +1511,7 @@
 			dependencies: ["754A20D8A6840B1C"]
 			tasks: [
 				{
-					id: "B5ED4B4B5F3686AC"
+					id: "35ED4B4B5F3686AC"
 					type: "custom"
 					tags: ["codex/mastery/bonded/80"]
 				}
@@ -1526,14 +1526,14 @@
 					}
 				}
 				{
-					id: "B30CBF8F09AAA471"
+					id: "330CBF8F09AAA471"
 					type: "custom"
 					tags: ["codex/skill_points/3"]
 				}
 			]
 		}
 		{
-			id: "D53BE71572A88E98"
+			id: "553BE71572A88E98"
 			x: 9.0d
 			y: 1.5d
 			icon: {
@@ -1551,7 +1551,7 @@
 			]
 			rewards: [
 				{
-					id: "BD96631C7FB2086F"
+					id: "3D96631C7FB2086F"
 					type: "item"
 					item: {
 						count: 1
@@ -1566,7 +1566,7 @@
 			]
 		}
 		{
-			id: "D2D9809E9FA0F93D"
+			id: "52D9809E9FA0F93D"
 			x: 11.0d
 			y: 1.5d
 			icon: {
@@ -1574,10 +1574,10 @@
 				id: "artifacts:power_glove"
 			}
 			shape: "octagon"
-			dependencies: ["D53BE71572A88E98"]
+			dependencies: ["553BE71572A88E98"]
 			tasks: [
 				{
-					id: "B56168E4D0E4086A"
+					id: "356168E4D0E4086A"
 					type: "custom"
 					tags: ["codex/mastery/artifacts/40"]
 				}
@@ -1592,14 +1592,14 @@
 					}
 				}
 				{
-					id: "C4ABA2D475229AEB"
+					id: "44ABA2D475229AEB"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
 			]
 		}
 		{
-			id: "C90F6E692A602632"
+			id: "490F6E692A602632"
 			x: 13.0d
 			y: 1.5d
 			icon: {
@@ -1607,10 +1607,10 @@
 				id: "artifacts:power_glove"
 			}
 			shape: "octagon"
-			dependencies: ["D2D9809E9FA0F93D"]
+			dependencies: ["52D9809E9FA0F93D"]
 			tasks: [
 				{
-					id: "C864E23B11D86EAA"
+					id: "4864E23B11D86EAA"
 					type: "custom"
 					tags: ["codex/mastery/artifacts/60"]
 				}
@@ -1640,17 +1640,17 @@
 				id: "artifacts:power_glove"
 			}
 			shape: "octagon"
-			dependencies: ["C90F6E692A602632"]
+			dependencies: ["490F6E692A602632"]
 			tasks: [
 				{
-					id: "CD5A0DE0A776289B"
+					id: "4D5A0DE0A776289B"
 					type: "custom"
 					tags: ["codex/mastery/artifacts/80"]
 				}
 			]
 			rewards: [
 				{
-					id: "A2F5AD0151BEF896"
+					id: "22F5AD0151BEF896"
 					type: "item"
 					item: {
 						count: 1
@@ -1658,7 +1658,7 @@
 					}
 				}
 				{
-					id: "AB9BCD766F73AEAA"
+					id: "2B9BCD766F73AEAA"
 					type: "custom"
 					tags: ["codex/skill_points/3"]
 				}
@@ -1709,14 +1709,14 @@
 			dependencies: ["7B55884160F00D47"]
 			tasks: [
 				{
-					id: "AFA28D570BFB077C"
+					id: "2FA28D570BFB077C"
 					type: "custom"
 					tags: ["codex/mastery/sliceanddice/40"]
 				}
 			]
 			rewards: [
 				{
-					id: "E9D1AC0C644999AC"
+					id: "69D1AC0C644999AC"
 					type: "item"
 					item: {
 						count: 1
@@ -1724,14 +1724,14 @@
 					}
 				}
 				{
-					id: "995C3DD722BE6F7B"
+					id: "195C3DD722BE6F7B"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
 			]
 		}
 		{
-			id: "9CC792707617F1E6"
+			id: "1CC792707617F1E6"
 			x: 13.0d
 			y: 3.0d
 			icon: {
@@ -1757,7 +1757,7 @@
 					}
 				}
 				{
-					id: "910D99BBD5214305"
+					id: "110D99BBD5214305"
 					type: "custom"
 					tags: ["codex/skill_points/2"]
 				}
@@ -1772,7 +1772,7 @@
 				id: "sliceanddice:slicer"
 			}
 			shape: "octagon"
-			dependencies: ["9CC792707617F1E6"]
+			dependencies: ["1CC792707617F1E6"]
 			tasks: [
 				{
 					id: "5168F3586F3C92DB"
@@ -1797,7 +1797,7 @@
 			]
 		}
 		{
-			id: "DD613FC589F7F52F"
+			id: "5D613FC589F7F52F"
 			x: 9.0d
 			y: 4.5d
 			icon: {
@@ -1815,7 +1815,7 @@
 			]
 			rewards: [
 				{
-					id: "96DCA480575B65B8"
+					id: "16DCA480575B65B8"
 					type: "item"
 					item: {
 						count: 1
@@ -1830,7 +1830,7 @@
 			]
 		}
 		{
-			id: "9B0C86C4B7820C95"
+			id: "1B0C86C4B7820C95"
 			x: 11.0d
 			y: 4.5d
 			icon: {
@@ -1838,7 +1838,7 @@
 				id: "create_confectionery:bar_of_black_chocolate"
 			}
 			shape: "octagon"
-			dependencies: ["DD613FC589F7F52F"]
+			dependencies: ["5D613FC589F7F52F"]
 			tasks: [
 				{
 					id: "6678F15B1DD9CDE0"
@@ -1848,7 +1848,7 @@
 			]
 			rewards: [
 				{
-					id: "A76B455941B3321F"
+					id: "276B455941B3321F"
 					type: "item"
 					item: {
 						count: 1
@@ -1856,14 +1856,14 @@
 					}
 				}
 				{
-					id: "A432935546F64AD7"
+					id: "2432935546F64AD7"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
 			]
 		}
 		{
-			id: "F1957A01B0A7C948"
+			id: "71957A01B0A7C948"
 			x: 13.0d
 			y: 4.5d
 			icon: {
@@ -1871,10 +1871,10 @@
 				id: "create_confectionery:bar_of_black_chocolate"
 			}
 			shape: "octagon"
-			dependencies: ["9B0C86C4B7820C95"]
+			dependencies: ["1B0C86C4B7820C95"]
 			tasks: [
 				{
-					id: "9F99CA9F008801A0"
+					id: "1F99CA9F008801A0"
 					type: "custom"
 					tags: ["codex/mastery/create_confectionery/60"]
 				}
@@ -1889,14 +1889,14 @@
 					}
 				}
 				{
-					id: "BD5F01D2D7C294F6"
+					id: "3D5F01D2D7C294F6"
 					type: "custom"
 					tags: ["codex/skill_points/2"]
 				}
 			]
 		}
 		{
-			id: "CEEC559E6E9CBBD1"
+			id: "4EEC559E6E9CBBD1"
 			x: 15.0d
 			y: 4.5d
 			icon: {
@@ -1904,10 +1904,10 @@
 				id: "create_confectionery:bar_of_black_chocolate"
 			}
 			shape: "octagon"
-			dependencies: ["F1957A01B0A7C948"]
+			dependencies: ["71957A01B0A7C948"]
 			tasks: [
 				{
-					id: "A151A90908D618E5"
+					id: "2151A90908D618E5"
 					type: "custom"
 					tags: ["codex/mastery/create_confectionery/80"]
 				}
@@ -1940,14 +1940,14 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "B5576AE3C7EC2A1E"
+					id: "35576AE3C7EC2A1E"
 					type: "custom"
 					tags: ["codex/mastery/create_sa/20"]
 				}
 			]
 			rewards: [
 				{
-					id: "D8BA69396EEBE489"
+					id: "58BA69396EEBE489"
 					type: "item"
 					item: {
 						count: 1
@@ -1955,7 +1955,7 @@
 					}
 				}
 				{
-					id: "D0643792F98E44E5"
+					id: "50643792F98E44E5"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
@@ -1988,14 +1988,14 @@
 					}
 				}
 				{
-					id: "FB39436FDEA86081"
+					id: "7B39436FDEA86081"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
 			]
 		}
 		{
-			id: "E18319CA75954BAA"
+			id: "618319CA75954BAA"
 			x: 13.0d
 			y: 6.0d
 			icon: {
@@ -2013,7 +2013,7 @@
 			]
 			rewards: [
 				{
-					id: "D0C58181712CFBD9"
+					id: "50C58181712CFBD9"
 					type: "item"
 					item: {
 						count: 2
@@ -2028,7 +2028,7 @@
 			]
 		}
 		{
-			id: "A5B4FD2ACC8E5805"
+			id: "25B4FD2ACC8E5805"
 			x: 15.0d
 			y: 6.0d
 			icon: {
@@ -2036,10 +2036,10 @@
 				id: "create_sa:andesite_jetpack_chestplate"
 			}
 			shape: "octagon"
-			dependencies: ["E18319CA75954BAA"]
+			dependencies: ["618319CA75954BAA"]
 			tasks: [
 				{
-					id: "E094E99F52067F48"
+					id: "6094E99F52067F48"
 					type: "custom"
 					tags: ["codex/mastery/create_sa/80"]
 				}
@@ -2061,7 +2061,7 @@
 			]
 		}
 		{
-			id: "DAE9BAE4D5F8847C"
+			id: "5AE9BAE4D5F8847C"
 			x: 9.0d
 			y: 7.5d
 			icon: {
@@ -2072,7 +2072,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "A038A1D57268A2CC"
+					id: "2038A1D57268A2CC"
 					type: "custom"
 					tags: ["codex/mastery/clockware/20"]
 				}
@@ -2102,17 +2102,17 @@
 				id: "clockware:clockwork_heart_prototype"
 			}
 			shape: "octagon"
-			dependencies: ["DAE9BAE4D5F8847C"]
+			dependencies: ["5AE9BAE4D5F8847C"]
 			tasks: [
 				{
-					id: "9767B2C65B8010ED"
+					id: "1767B2C65B8010ED"
 					type: "custom"
 					tags: ["codex/mastery/clockware/40"]
 				}
 			]
 			rewards: [
 				{
-					id: "97DC26A9FF1100DD"
+					id: "17DC26A9FF1100DD"
 					type: "item"
 					item: {
 						count: 1
@@ -2127,7 +2127,7 @@
 			]
 		}
 		{
-			id: "BA9DFA1EB8CE5B12"
+			id: "3A9DFA1EB8CE5B12"
 			x: 13.0d
 			y: 7.5d
 			icon: {
@@ -2153,7 +2153,7 @@
 					}
 				}
 				{
-					id: "94E6DF84114A8D75"
+					id: "14E6DF84114A8D75"
 					type: "custom"
 					tags: ["codex/skill_points/2"]
 				}
@@ -2168,7 +2168,7 @@
 				id: "clockware:clockwork_heart_prototype"
 			}
 			shape: "octagon"
-			dependencies: ["BA9DFA1EB8CE5B12"]
+			dependencies: ["3A9DFA1EB8CE5B12"]
 			tasks: [
 				{
 					id: "4DB75490C219AC38"
@@ -2178,7 +2178,7 @@
 			]
 			rewards: [
 				{
-					id: "B948EC7662845181"
+					id: "3948EC7662845181"
 					type: "item"
 					item: {
 						count: 1
@@ -2186,7 +2186,7 @@
 					}
 				}
 				{
-					id: "CC73EAB07E937360"
+					id: "4C73EAB07E937360"
 					type: "custom"
 					tags: ["codex/skill_points/3"]
 				}
@@ -2204,7 +2204,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "E4760A6118E3D5DA"
+					id: "64760A6118E3D5DA"
 					type: "custom"
 					tags: ["codex/mastery/create_dragons_plus/20"]
 				}
@@ -2226,7 +2226,7 @@
 			]
 		}
 		{
-			id: "D1FFABC7A831F103"
+			id: "51FFABC7A831F103"
 			x: 11.0d
 			y: 9.0d
 			icon: {
@@ -2244,7 +2244,7 @@
 			]
 			rewards: [
 				{
-					id: "C2B032B751731E66"
+					id: "42B032B751731E66"
 					type: "item"
 					item: {
 						count: 1
@@ -2259,7 +2259,7 @@
 			]
 		}
 		{
-			id: "8D6FF1410347A90B"
+			id: "0D6FF1410347A90B"
 			x: 13.0d
 			y: 9.0d
 			icon: {
@@ -2267,17 +2267,17 @@
 				id: "create_dragons_plus:fluid_hatch"
 			}
 			shape: "octagon"
-			dependencies: ["D1FFABC7A831F103"]
+			dependencies: ["51FFABC7A831F103"]
 			tasks: [
 				{
-					id: "8D12995389700E68"
+					id: "0D12995389700E68"
 					type: "custom"
 					tags: ["codex/mastery/create_dragons_plus/60"]
 				}
 			]
 			rewards: [
 				{
-					id: "DEBC4E7B9DD448B3"
+					id: "5EBC4E7B9DD448B3"
 					type: "item"
 					item: {
 						count: 2
@@ -2292,7 +2292,7 @@
 			]
 		}
 		{
-			id: "E11B36C123AEF819"
+			id: "611B36C123AEF819"
 			x: 15.0d
 			y: 9.0d
 			icon: {
@@ -2300,17 +2300,17 @@
 				id: "create_dragons_plus:fluid_hatch"
 			}
 			shape: "octagon"
-			dependencies: ["8D6FF1410347A90B"]
+			dependencies: ["0D6FF1410347A90B"]
 			tasks: [
 				{
-					id: "E09C6AB7636D9279"
+					id: "609C6AB7636D9279"
 					type: "custom"
 					tags: ["codex/mastery/create_dragons_plus/80"]
 				}
 			]
 			rewards: [
 				{
-					id: "E5FB70E0C9A1F16B"
+					id: "65FB70E0C9A1F16B"
 					type: "item"
 					item: {
 						count: 1
@@ -2325,7 +2325,7 @@
 			]
 		}
 		{
-			id: "8DE6CCC289A8B640"
+			id: "0DE6CCC289A8B640"
 			x: 9.0d
 			y: 10.5d
 			icon: {
@@ -2351,7 +2351,7 @@
 					}
 				}
 				{
-					id: "B072CC7DFCD7DD44"
+					id: "3072CC7DFCD7DD44"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
@@ -2366,7 +2366,7 @@
 				id: "create_connected:item_silo"
 			}
 			shape: "octagon"
-			dependencies: ["8DE6CCC289A8B640"]
+			dependencies: ["0DE6CCC289A8B640"]
 			tasks: [
 				{
 					id: "4396994387E28A55"
@@ -2376,7 +2376,7 @@
 			]
 			rewards: [
 				{
-					id: "947C13B6632E8A9F"
+					id: "147C13B6632E8A9F"
 					type: "item"
 					item: {
 						count: 1
@@ -2402,14 +2402,14 @@
 			dependencies: ["60F02105A4947ECF"]
 			tasks: [
 				{
-					id: "EF2662F9D9B3B8C4"
+					id: "6F2662F9D9B3B8C4"
 					type: "custom"
 					tags: ["codex/mastery/create_connected/60"]
 				}
 			]
 			rewards: [
 				{
-					id: "F4AA7DEA39E61161"
+					id: "74AA7DEA39E61161"
 					type: "item"
 					item: {
 						count: 2
@@ -2417,7 +2417,7 @@
 					}
 				}
 				{
-					id: "A75FBF6544CC7B70"
+					id: "275FBF6544CC7B70"
 					type: "custom"
 					tags: ["codex/skill_points/2"]
 				}
@@ -2435,14 +2435,14 @@
 			dependencies: ["2DDD0CA47941AEC7"]
 			tasks: [
 				{
-					id: "8B7C202E4E45B19F"
+					id: "0B7C202E4E45B19F"
 					type: "custom"
 					tags: ["codex/mastery/create_connected/80"]
 				}
 			]
 			rewards: [
 				{
-					id: "A9A873DCBBF31760"
+					id: "29A873DCBBF31760"
 					type: "item"
 					item: {
 						count: 1
@@ -2450,7 +2450,7 @@
 					}
 				}
 				{
-					id: "D7920AF5A91AB8B9"
+					id: "57920AF5A91AB8B9"
 					type: "custom"
 					tags: ["codex/skill_points/3"]
 				}
@@ -2475,7 +2475,7 @@
 			]
 			rewards: [
 				{
-					id: "E49744CBD61A6BF2"
+					id: "649744CBD61A6BF2"
 					type: "item"
 					item: {
 						count: 1
@@ -2516,7 +2516,7 @@
 					}
 				}
 				{
-					id: "CDA68614411F6338"
+					id: "4DA68614411F6338"
 					type: "custom"
 					tags: ["codex/skill_points/1"]
 				}
@@ -2574,7 +2574,7 @@
 			]
 			rewards: [
 				{
-					id: "CBACC78E626AD7B8"
+					id: "4BACC78E626AD7B8"
 					type: "item"
 					item: {
 						count: 1
@@ -2582,7 +2582,7 @@
 					}
 				}
 				{
-					id: "94E858CE5227F942"
+					id: "14E858CE5227F942"
 					type: "custom"
 					tags: ["codex/skill_points/3"]
 				}
@@ -2633,7 +2633,7 @@
 			dependencies: ["0E59D6360FDC338A"]
 			tasks: [
 				{
-					id: "E1B80027BB0BA454"
+					id: "61B80027BB0BA454"
 					type: "custom"
 					tags: ["codex/mastery/offroad/40"]
 				}
@@ -2655,7 +2655,7 @@
 			]
 		}
 		{
-			id: "C9C053FFCBFA001C"
+			id: "49C053FFCBFA001C"
 			x: 13.0d
 			y: 13.5d
 			icon: {
@@ -2666,7 +2666,7 @@
 			dependencies: ["6C42F2C0BD8739B9"]
 			tasks: [
 				{
-					id: "D63713890F2B0B69"
+					id: "563713890F2B0B69"
 					type: "custom"
 					tags: ["codex/mastery/offroad/60"]
 				}
@@ -2681,14 +2681,14 @@
 					}
 				}
 				{
-					id: "C060A2F925C75CE8"
+					id: "4060A2F925C75CE8"
 					type: "custom"
 					tags: ["codex/skill_points/2"]
 				}
 			]
 		}
 		{
-			id: "C707CAFC1118A474"
+			id: "4707CAFC1118A474"
 			x: 15.0d
 			y: 13.5d
 			icon: {
@@ -2696,7 +2696,7 @@
 				id: "offroad:wheel_mount"
 			}
 			shape: "octagon"
-			dependencies: ["C9C053FFCBFA001C"]
+			dependencies: ["49C053FFCBFA001C"]
 			tasks: [
 				{
 					id: "4D028A3357613D41"
@@ -2714,7 +2714,7 @@
 					}
 				}
 				{
-					id: "8650D791FBBB67A7"
+					id: "0650D791FBBB67A7"
 					type: "custom"
 					tags: ["codex/skill_points/3"]
 				}

@@ -10,19 +10,19 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "A92B0591D9035B30"
+			id: "292B0591D9035B30"
 			x: 0.0d
 			y: 0.0d
 			icon: {
 				count: 1
-				id: "bonded:bonded_field_guide"
+				id: "bonded:tempered_gold_ingot"
 			}
 			size: 1.5d
 			dependencies: ["569B74126A93E5BF"]
 			tags: ["codex/mod/bonded"]
 			tasks: [
 				{
-					id: "BC089BEF9A9B45BE"
+					id: "3C089BEF9A9B45BE"
 					type: "item"
 					item: {
 						count: 1
@@ -33,11 +33,14 @@
 			]
 			rewards: [
 				{
-					id: "80FC7E5402C99FBA"
+					id: "00FC7E5402C99FBA"
 					type: "item"
 					item: {
 						count: 1
-						id: "bonded:bonded_field_guide"
+						id: "patchouli:guide_book"
+						components: {
+							"patchouli:book": "bonded:field_guide"
+						}
 					}
 				}
 				{
@@ -48,7 +51,7 @@
 			]
 		}
 		{
-			id: "E2A7FE9CBF81B96D"
+			id: "62A7FE9CBF81B96D"
 			x: 2.0d
 			y: 0.0d
 			icon: {
@@ -56,11 +59,11 @@
 				id: "bonded:tool_bench"
 			}
 			shape: "hexagon"
-			dependencies: ["A92B0591D9035B30"]
+			dependencies: ["292B0591D9035B30"]
 			tags: ["codex/mod/bonded"]
 			tasks: [
 				{
-					id: "8C7D6F600AD44A94"
+					id: "0C7D6F600AD44A94"
 					type: "custom"
 					tags: ["codex/knows/codexforknowledge/bonded/bonded_gear"]
 				}
@@ -76,7 +79,7 @@
 			]
 			rewards: [
 				{
-					id: "CB9883ED385D5E6C"
+					id: "4B9883ED385D5E6C"
 					type: "xp"
 					xp: 100
 				}
@@ -90,11 +93,11 @@
 				count: 1
 				id: "bonded:tempered_gold_ingot"
 			}
-			dependencies: ["E2A7FE9CBF81B96D"]
+			dependencies: ["62A7FE9CBF81B96D"]
 			tags: ["codex/mod/bonded"]
 			tasks: [
 				{
-					id: "D04387D26772FDF0"
+					id: "504387D26772FDF0"
 					type: "item"
 					item: {
 						count: 1
@@ -103,7 +106,7 @@
 					count: 4
 				}
 				{
-					id: "D464192B40227253"
+					id: "5464192B40227253"
 					type: "item"
 					item: {
 						count: 1
@@ -114,7 +117,7 @@
 			]
 			rewards: [
 				{
-					id: "BD5451448822CBED"
+					id: "3D5451448822CBED"
 					type: "item"
 					item: {
 						count: 1
@@ -122,7 +125,7 @@
 					}
 				}
 				{
-					id: "917E8CA399E6D264"
+					id: "117E8CA399E6D264"
 					type: "xp"
 					xp: 150
 				}

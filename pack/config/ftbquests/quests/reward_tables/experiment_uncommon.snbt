@@ -17,7 +17,7 @@
 			weight: 20.0f
 		}
 		{
-			id: "8AFA0483842DB4A1"
+			id: "0AFA0483842DB4A1"
 			type: "item"
 			item: {
 				count: 1
@@ -26,7 +26,7 @@
 			weight: 15.0f
 		}
 		{
-			id: "A1A14B5DEA0B93BA"
+			id: "21A14B5DEA0B93BA"
 			type: "item"
 			item: {
 				count: 1
@@ -35,7 +35,7 @@
 			weight: 10.0f
 		}
 		{
-			id: "F5723132D1CCC08A"
+			id: "75723132D1CCC08A"
 			type: "item"
 			item: {
 				count: 1
@@ -62,7 +62,7 @@
 			weight: 4.0f
 		}
 		{
-			id: "918DBF21F129BB25"
+			id: "118DBF21F129BB25"
 			type: "item"
 			item: {
 				count: 1
@@ -71,7 +71,7 @@
 			weight: 4.0f
 		}
 		{
-			id: "B1043C55A8E9E139"
+			id: "31043C55A8E9E139"
 			type: "item"
 			item: {
 				count: 1

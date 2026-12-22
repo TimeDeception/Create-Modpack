@@ -23,7 +23,7 @@
 			tags: ["codex/mod/create_dragons_plus"]
 			tasks: [
 				{
-					id: "FF80D91BCD28FE8A"
+					id: "7F80D91BCD28FE8A"
 					type: "item"
 					item: {
 						count: 1
@@ -39,14 +39,14 @@
 					tags: ["codex/book/codexforknowledge/create_dragons_plus/fluid_logistics"]
 				}
 				{
-					id: "F65C8AD46175D2A0"
+					id: "765C8AD46175D2A0"
 					type: "xp"
 					xp: 75
 				}
 			]
 		}
 		{
-			id: "8A96BB574037AB98"
+			id: "0A96BB574037AB98"
 			x: 2.0d
 			y: 0.0d
 			icon: {
@@ -88,7 +88,7 @@
 				count: 1
 				id: "create_dragons_plus:fragile_fluid_tank"
 			}
-			dependencies: ["8A96BB574037AB98"]
+			dependencies: ["0A96BB574037AB98"]
 			tags: ["codex/mod/create_dragons_plus"]
 			tasks: [
 				{
@@ -103,7 +103,7 @@
 			]
 			rewards: [
 				{
-					id: "8BFFA6A965AF1657"
+					id: "0BFFA6A965AF1657"
 					type: "item"
 					item: {
 						count: 1

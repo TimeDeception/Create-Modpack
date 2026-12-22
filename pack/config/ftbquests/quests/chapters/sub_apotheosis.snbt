@@ -3,14 +3,14 @@
 	default_quest_shape: ""
 	filename: "sub_apotheosis"
 	group: "57D1DA837E867B25"
-	id: "C839702077D81131"
+	id: "4839702077D81131"
 	images: [ ]
 	order_index: 18
 	progression_mode: "default"
 	quest_links: [ ]
 	quests: [
 		{
-			id: "CC529AFF36BDCC53"
+			id: "4C529AFF36BDCC53"
 			x: 0.0d
 			y: 0.0d
 			icon: {
@@ -18,7 +18,7 @@
 				id: "apotheosis:gem_dust"
 			}
 			size: 1.5d
-			dependencies: ["F534B57937A755CF"]
+			dependencies: ["7534B57937A755CF"]
 			tags: ["codex/mod/apotheosis"]
 			tasks: [
 				{
@@ -41,7 +41,7 @@
 					}
 				}
 				{
-					id: "B9D5A6E666D73D47"
+					id: "39D5A6E666D73D47"
 					type: "xp"
 					xp: 75
 				}
@@ -56,11 +56,11 @@
 				id: "apotheosis:salvaging_table"
 			}
 			shape: "hexagon"
-			dependencies: ["CC529AFF36BDCC53"]
+			dependencies: ["4C529AFF36BDCC53"]
 			tags: ["codex/mod/apotheosis"]
 			tasks: [
 				{
-					id: "91C40F1DB5CA1161"
+					id: "11C40F1DB5CA1161"
 					type: "custom"
 					tags: ["codex/knows/codexforknowledge/apotheosis/gear_forging"]
 				}
@@ -76,14 +76,14 @@
 			]
 			rewards: [
 				{
-					id: "800399D63BD9CBC1"
+					id: "000399D63BD9CBC1"
 					type: "xp"
 					xp: 100
 				}
 			]
 		}
 		{
-			id: "A7A625025C710E22"
+			id: "27A625025C710E22"
 			x: 4.0d
 			y: -0.875d
 			icon: {
@@ -94,7 +94,7 @@
 			tags: ["codex/mod/apotheosis"]
 			tasks: [
 				{
-					id: "FED4DD02DA8DF25D"
+					id: "7ED4DD02DA8DF25D"
 					type: "item"
 					item: {
 						count: 1
@@ -105,7 +105,7 @@
 			]
 			rewards: [
 				{
-					id: "C8B885DC5DE68D94"
+					id: "48B885DC5DE68D94"
 					type: "xp"
 					xp: 150
 				}
@@ -143,7 +143,7 @@
 			]
 			rewards: [
 				{
-					id: "C35DDE154F22D3E5"
+					id: "435DDE154F22D3E5"
 					type: "item"
 					item: {
 						count: 1
@@ -151,7 +151,7 @@
 					}
 				}
 				{
-					id: "A5784B7A6B379870"
+					id: "25784B7A6B379870"
 					type: "xp"
 					xp: 200
 				}

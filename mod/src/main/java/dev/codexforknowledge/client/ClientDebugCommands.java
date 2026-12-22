@@ -14,6 +14,7 @@ import net.neoforged.neoforge.client.event.RegisterClientCommandsEvent;
 /**
  * /codexclient knowledge: prints what THIS client has received through attachment sync. Compare with the
  * server's /codex list to verify sync after login, death and dimension changes.
+ * /codexclient why &lt;recipe id&gt;: whether EMI shows that recipe as locked, and why.
  */
 @EventBusSubscriber(modid = CodexForKnowledge.MODID, value = Dist.CLIENT)
 public final class ClientDebugCommands {
@@ -29,6 +30,17 @@ public final class ClientDebugCommands {
                     ctx.getSource().sendSystemMessage(Component.literal("[client copy] " + known.size() + " learned: "
                             + (known.isEmpty() ? "-" : String.join(", ", known.stream().map(ResourceLocation::toString).toList()))));
                     return known.size();
-                })));
+                }))
+                .then(Commands.literal("why").then(Commands.argument("recipe", net.minecraft.commands.arguments.ResourceLocationArgument.id())
+                        .executes(ctx -> {
+                            var id = ctx.getArgument("recipe", ResourceLocation.class);
+                            var lock = ClientLocks.recipe(id);
+                            ctx.getSource().sendSystemMessage(Component.literal("[client] " + id + ": ").append(lock
+                                    .<Component>map(l -> Component.literal("LOCKED - ").append(l instanceof dev.codexforknowledge.knowledge.LockRules.EntryLock e
+                                            ? e.title() : ((dev.codexforknowledge.knowledge.LockRules.ChapterLock) l).title()))
+                                    .orElse(Component.literal("open")))
+                                    .append(Component.literal("  " + ClientLocks.status())));
+                            return lock.isPresent() ? 1 : 0;
+                        }))));
     }
 }

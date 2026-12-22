@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "sub_marketplace"
 	group: "57D1DA837E867B25"
-	id: "8336BEBE817916D8"
+	id: "0336BEBE817916D8"
 	images: [ ]
 	order_index: 14
 	progression_mode: "default"
@@ -19,11 +19,11 @@
 			}
 			shape: "hexagon"
 			size: 1.5d
-			dependencies: ["9F55DD39376D2878"]
+			dependencies: ["1F55DD39376D2878"]
 			tags: ["codex/mod/create_marketplace"]
 			tasks: [
 				{
-					id: "C14D5D06CF5E9EBC"
+					id: "414D5D06CF5E9EBC"
 					type: "item"
 					item: {
 						count: 1
@@ -34,12 +34,12 @@
 			]
 			rewards: [
 				{
-					id: "BF0F96DCE49D99E2"
+					id: "3F0F96DCE49D99E2"
 					type: "custom"
 					tags: ["codex/book/codexforknowledge/create_marketplace/shops"]
 				}
 				{
-					id: "BDAB7281B0499920"
+					id: "3DAB7281B0499920"
 					type: "xp"
 					xp: 100
 				}
@@ -74,7 +74,7 @@
 			]
 			rewards: [
 				{
-					id: "C65B29949528B443"
+					id: "465B29949528B443"
 					type: "item"
 					item: {
 						count: 1
@@ -82,7 +82,7 @@
 					}
 				}
 				{
-					id: "813C9442287F4DE9"
+					id: "013C9442287F4DE9"
 					type: "xp"
 					xp: 150
 				}

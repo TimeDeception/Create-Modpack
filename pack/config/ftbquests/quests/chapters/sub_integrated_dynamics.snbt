@@ -3,14 +3,14 @@
 	default_quest_shape: ""
 	filename: "sub_integrated_dynamics"
 	group: "57D1DA837E867B25"
-	id: "EA08A5CCAE05B91E"
+	id: "6A08A5CCAE05B91E"
 	images: [ ]
 	order_index: 10
 	progression_mode: "default"
 	quest_links: [ ]
 	quests: [
 		{
-			id: "C86D44779DB85F42"
+			id: "486D44779DB85F42"
 			x: 0.0d
 			y: 0.0d
 			icon: {
@@ -18,11 +18,11 @@
 				id: "integrateddynamics:menril_log"
 			}
 			size: 1.5d
-			dependencies: ["F01A98691241E3F8"]
+			dependencies: ["701A98691241E3F8"]
 			tags: ["codex/mod/integrateddynamics"]
 			tasks: [
 				{
-					id: "FEDA26B7B60D6109"
+					id: "7EDA26B7B60D6109"
 					type: "item"
 					item: {
 						count: 1
@@ -33,7 +33,7 @@
 			]
 			rewards: [
 				{
-					id: "8CE1D22B04FF9DA4"
+					id: "0CE1D22B04FF9DA4"
 					type: "item"
 					item: {
 						count: 1
@@ -43,7 +43,7 @@
 			]
 		}
 		{
-			id: "FB0EA0EDD105786D"
+			id: "7B0EA0EDD105786D"
 			x: 2.0d
 			y: 0.0d
 			icon: {
@@ -51,7 +51,7 @@
 				id: "integrateddynamics:on_the_dynamics_of_integration"
 			}
 			shape: "hexagon"
-			dependencies: ["C86D44779DB85F42"]
+			dependencies: ["486D44779DB85F42"]
 			tags: ["codex/mod/integrateddynamics"]
 			tasks: [
 				{
@@ -69,7 +69,7 @@
 			]
 		}
 		{
-			id: "A19B27309D18BA2B"
+			id: "219B27309D18BA2B"
 			x: 4.0d
 			y: 0.0d
 			icon: {
@@ -77,11 +77,11 @@
 				id: "integrateddynamics:crystalized_menril_chunk"
 			}
 			shape: "hexagon"
-			dependencies: ["FB0EA0EDD105786D"]
+			dependencies: ["7B0EA0EDD105786D"]
 			tags: ["codex/mod/integrateddynamics"]
 			tasks: [
 				{
-					id: "D15899DB67896CF3"
+					id: "515899DB67896CF3"
 					type: "item"
 					item: {
 						count: 1
@@ -99,7 +99,7 @@
 					count: 1
 				}
 				{
-					id: "A0231459B57ABF51"
+					id: "20231459B57ABF51"
 					type: "item"
 					item: {
 						count: 1
@@ -122,7 +122,7 @@
 			]
 		}
 		{
-			id: "A401AD4EEE009604"
+			id: "2401AD4EEE009604"
 			x: 6.0d
 			y: 0.0d
 			icon: {
@@ -130,16 +130,16 @@
 				id: "integratedterminals:part_terminal_storage"
 			}
 			shape: "hexagon"
-			dependencies: ["A19B27309D18BA2B"]
+			dependencies: ["219B27309D18BA2B"]
 			tags: ["codex/mod/integrateddynamics"]
 			tasks: [
 				{
-					id: "C6967D4D05B8A99A"
+					id: "46967D4D05B8A99A"
 					type: "custom"
 					tags: ["codex/knows/codexforknowledge/integrateddynamics/storage_network"]
 				}
 				{
-					id: "CE29B8A3670E4E5B"
+					id: "4E29B8A3670E4E5B"
 					type: "item"
 					item: {
 						count: 1
@@ -176,7 +176,7 @@
 					}
 				}
 				{
-					id: "F9A505F905680666"
+					id: "79A505F905680666"
 					type: "xp"
 					xp: 150
 				}

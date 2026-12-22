@@ -52,6 +52,14 @@ public final class ClientLocks {
         return w == null || p == null ? Optional.empty() : LockRules.item(item, w, p);
     }
 
+    /** One line for debugging: is the lock data built, and are locks on. */
+    public static String status() {
+        var w = world();
+        var p = player();
+        return "(world " + (w == null ? "not built" : w.entries().size() + " entries, " + w.machineRecipes().size() + " machine recipes")
+                + ", player " + (p == null ? "not ready" : (p.enabled() ? "locks on" : "locks OFF (lockRecipes false or no AStages)")) + ")";
+    }
+
     private static LockRules.World world() {
         var w = world;
         if (w != null) return w;

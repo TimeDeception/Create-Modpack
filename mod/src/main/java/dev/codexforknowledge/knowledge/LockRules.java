@@ -47,7 +47,8 @@ public final class LockRules {
             KnowledgeIndex index,
             List<Chapter> chapters,
             Set<ResourceLocation> taughtRecipes,
-            Set<Item> exemptItems) {
+            Set<Item> exemptItems,
+            Map<ResourceLocation, ResourceLocation> machineRecipes) {
 
         public static World build(Map<ResourceLocation, KnowledgeEntry> entries, Collection<Chapter> chapters,
                                   Collection<RecipeHolder<?>> recipes, HolderLookup.Provider registries) {
@@ -56,7 +57,8 @@ public final class LockRules {
             for (RecipeHolder<?> r : recipes) {
                 if (!index.entriesFor(r.id()).isEmpty()) taught.add(r.id());
             }
-            return new World(Map.copyOf(entries), index, List.copyOf(chapters), Set.copyOf(taught), Set.copyOf(LockRules.exemptItems(entries)));
+            return new World(Map.copyOf(entries), index, List.copyOf(chapters), Set.copyOf(taught), Set.copyOf(LockRules.exemptItems(entries)),
+                    Map.copyOf(LockRules.machineRecipes(entries, recipes, registries)));
         }
     }
 
@@ -95,6 +97,31 @@ public final class LockRules {
         return out;
     }
 
+    /**
+     * Recipes (of any type: mechanical crafting, sequenced assembly, ...) whose result is an entry's machine, mapped to
+     * that entry. Shown locked until it's learned: the machine itself can't be used before then anyway.
+     */
+    public static Map<ResourceLocation, ResourceLocation> machineRecipes(Map<ResourceLocation, KnowledgeEntry> entries,
+                                                                       Collection<RecipeHolder<?>> recipes, HolderLookup.Provider registries) {
+        Map<Item, ResourceLocation> machineEntry = new java.util.HashMap<>();
+        entries.forEach((id, e) -> {
+            if (!e.tier().knownByDefault()) {
+                e.machines().forEach(m -> BuiltInRegistries.ITEM.getOptional(m).ifPresent(item -> machineEntry.putIfAbsent(item, id)));
+            }
+        });
+        Map<ResourceLocation, ResourceLocation> out = new java.util.HashMap<>();
+        if (machineEntry.isEmpty()) return out;
+        for (RecipeHolder<?> r : recipes) {
+            try {
+                var result = r.value().getResultItem(registries);
+                if (!result.isEmpty() && machineEntry.containsKey(result.getItem())) out.put(r.id(), machineEntry.get(result.getItem()));
+            } catch (RuntimeException specialRecipe) {
+                // recipes that can't name a result without inputs never make a listed machine
+            }
+        }
+        return out;
+    }
+
     public static Optional<Lock> recipe(ResourceLocation recipeId, World world, Player player) {
         if (!player.enabled()) return Optional.empty();
         for (ResourceLocation entryId : world.index().entriesFor(recipeId)) {
@@ -102,6 +129,10 @@ public final class LockRules {
             if (entry != null && !entry.tier().knownByDefault() && !player.known().contains(entryId)) {
                 return Optional.of(new EntryLock(entryId, entry));
             }
+        }
+        ResourceLocation machineOf = world.machineRecipes().get(recipeId);
+        if (machineOf != null && !player.known().contains(machineOf)) {
+            return Optional.of(new EntryLock(machineOf, world.entries().get(machineOf)));
         }
         if (world.taughtRecipes().contains(recipeId)) return Optional.empty(); // taught = governed by its entry only
         return chapterLock(recipeId.getNamespace(), world, player);

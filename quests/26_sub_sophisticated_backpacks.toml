@@ -4,7 +4,7 @@
 [chapter]
 key = "sub_sophisticated_backpacks"
 group = "chapter_one"
-title = "Submodule: Pack for the Road"
+title = "Sophisticated Backpacks: Backpack Upgrades"
 subtitle = "Create + Sophisticated Backpacks: a workshop you can wear."
 icon = "sophisticatedbackpacks:backpack"
 order = 16

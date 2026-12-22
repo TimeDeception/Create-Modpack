@@ -39,7 +39,7 @@
 					tags: ["codex/book/codexforknowledge/create_confectionery/candy_shop"]
 				}
 				{
-					id: "DD53BF19021D1BA3"
+					id: "5D53BF19021D1BA3"
 					type: "xp"
 					xp: 75
 				}
@@ -58,12 +58,12 @@
 			tags: ["codex/mod/create_confectionery"]
 			tasks: [
 				{
-					id: "8C8934E3DA9C52DA"
+					id: "0C8934E3DA9C52DA"
 					type: "custom"
 					tags: ["codex/knows/codexforknowledge/create_confectionery/candy_shop"]
 				}
 				{
-					id: "A3C83680C2003530"
+					id: "23C83680C2003530"
 					type: "item"
 					item: {
 						count: 1
@@ -74,14 +74,14 @@
 			]
 			rewards: [
 				{
-					id: "86B0CC46DFCE8136"
+					id: "06B0CC46DFCE8136"
 					type: "xp"
 					xp: 100
 				}
 			]
 		}
 		{
-			id: "8A328649639DA33D"
+			id: "0A328649639DA33D"
 			x: 4.0d
 			y: 0.0d
 			icon: {
@@ -103,7 +103,7 @@
 			]
 			rewards: [
 				{
-					id: "908BE7E3F9F3A08C"
+					id: "108BE7E3F9F3A08C"
 					type: "item"
 					item: {
 						count: 1

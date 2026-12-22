@@ -1,0 +1,3 @@
+#Hide and block recipes until the player has learned them from a Codex.
+#Turn off while building content to see every recipe.
+lockRecipes = true

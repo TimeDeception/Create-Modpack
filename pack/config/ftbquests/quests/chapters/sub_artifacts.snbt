@@ -10,7 +10,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "8ED5529A10D48A6A"
+			id: "0ED5529A10D48A6A"
 			x: 0.0d
 			y: 0.0d
 			icon: {
@@ -36,7 +36,7 @@
 					tags: ["codex/book/codexforknowledge/artifacts/artifice"]
 				}
 				{
-					id: "EFDF6D2FCF4705A8"
+					id: "6FDF6D2FCF4705A8"
 					type: "xp"
 					xp: 100
 				}
@@ -51,11 +51,11 @@
 				id: "artifacts:running_shoes"
 			}
 			shape: "hexagon"
-			dependencies: ["8ED5529A10D48A6A"]
+			dependencies: ["0ED5529A10D48A6A"]
 			tags: ["codex/mod/artifacts"]
 			tasks: [
 				{
-					id: "CCD90DA39CF1658C"
+					id: "4CD90DA39CF1658C"
 					type: "custom"
 					tags: ["codex/knows/codexforknowledge/artifacts/artifice"]
 				}
@@ -71,7 +71,7 @@
 			]
 			rewards: [
 				{
-					id: "A41CBA89A24347B0"
+					id: "241CBA89A24347B0"
 					type: "item"
 					item: {
 						count: 1

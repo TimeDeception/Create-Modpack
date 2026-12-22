@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "sub_enchantment_industry"
 	group: "57D1DA837E867B25"
-	id: "C5FB6B76270A0CE8"
+	id: "45FB6B76270A0CE8"
 	images: [ ]
 	order_index: 17
 	progression_mode: "default"
@@ -22,7 +22,7 @@
 			tags: ["codex/mod/create_enchantment_industry"]
 			tasks: [
 				{
-					id: "F665D53270CD2C49"
+					id: "7665D53270CD2C49"
 					type: "item"
 					item: {
 						count: 1
@@ -33,7 +33,7 @@
 			]
 			rewards: [
 				{
-					id: "BDBC759DE2FFD2FC"
+					id: "3DBC759DE2FFD2FC"
 					type: "item"
 					item: {
 						count: 1
@@ -41,7 +41,7 @@
 					}
 				}
 				{
-					id: "B0D255D5074CF2F7"
+					id: "30D255D5074CF2F7"
 					type: "xp"
 					xp: 75
 				}
@@ -60,7 +60,7 @@
 			tags: ["codex/mod/create_enchantment_industry"]
 			tasks: [
 				{
-					id: "D4C90745A4ED2DF2"
+					id: "54C90745A4ED2DF2"
 					type: "custom"
 					tags: ["codex/knows/codexforknowledge/create_enchantment_industry/enchanting_line"]
 				}
@@ -112,7 +112,7 @@
 			]
 		}
 		{
-			id: "D9FC83A0582C7A1C"
+			id: "59FC83A0582C7A1C"
 			x: 4.0d
 			y: 0.875d
 			icon: {
@@ -123,7 +123,7 @@
 			tags: ["codex/mod/create_enchantment_industry"]
 			tasks: [
 				{
-					id: "D5DE7FB7C256350B"
+					id: "55DE7FB7C256350B"
 					type: "item"
 					item: {
 						count: 1

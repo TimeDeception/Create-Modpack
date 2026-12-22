@@ -4,7 +4,7 @@
 [chapter]
 key = "sub_sophisticated_storage"
 group = "chapter_one"
-title = "Submodule: Smart Storage"
+title = "Sophisticated Storage: Upgrades & Controller"
 subtitle = "Create + Sophisticated Storage: chests that sort, compact and feed your lines."
 icon = "sophisticatedstorage:controller"
 order = 15

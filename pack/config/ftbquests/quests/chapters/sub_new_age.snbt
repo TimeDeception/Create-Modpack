@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "sub_new_age"
 	group: "57D1DA837E867B25"
-	id: "EF7F9A29A6717B8C"
+	id: "6F7F9A29A6717B8C"
 	images: [ ]
 	order_index: 12
 	progression_mode: "default"
@@ -19,11 +19,11 @@
 			}
 			shape: "hexagon"
 			size: 1.5d
-			dependencies: ["F01A98691241E3F8"]
+			dependencies: ["701A98691241E3F8"]
 			tags: ["codex/mod/create_new_age"]
 			tasks: [
 				{
-					id: "E488402C9023A725"
+					id: "6488402C9023A725"
 					type: "item"
 					item: {
 						count: 1
@@ -34,19 +34,19 @@
 			]
 			rewards: [
 				{
-					id: "B32D37F13CA06F09"
+					id: "332D37F13CA06F09"
 					type: "custom"
 					tags: ["codex/book/codexforknowledge/create_new_age/clean_power"]
 				}
 				{
-					id: "CE7DC254EEF52B12"
+					id: "4E7DC254EEF52B12"
 					type: "xp"
 					xp: 75
 				}
 			]
 		}
 		{
-			id: "E0EA57E31DBB7B93"
+			id: "60EA57E31DBB7B93"
 			x: 2.0d
 			y: 0.0d
 			icon: {
@@ -58,7 +58,7 @@
 			tags: ["codex/mod/create_new_age"]
 			tasks: [
 				{
-					id: "877C3FE1D74C5C9F"
+					id: "077C3FE1D74C5C9F"
 					type: "custom"
 					tags: ["codex/knows/codexforknowledge/create_new_age/clean_power"]
 				}
@@ -90,18 +90,18 @@
 			]
 		}
 		{
-			id: "96501FB173E79B62"
+			id: "16501FB173E79B62"
 			x: 4.0d
 			y: -0.875d
 			icon: {
 				count: 1
 				id: "create_new_age:stirling_engine"
 			}
-			dependencies: ["E0EA57E31DBB7B93"]
+			dependencies: ["60EA57E31DBB7B93"]
 			tags: ["codex/mod/create_new_age"]
 			tasks: [
 				{
-					id: "99887A066A241161"
+					id: "19887A066A241161"
 					type: "item"
 					item: {
 						count: 1
@@ -110,7 +110,7 @@
 					count: 4
 				}
 				{
-					id: "D0A71B7B38C204AB"
+					id: "50A71B7B38C204AB"
 					type: "item"
 					item: {
 						count: 1
@@ -121,7 +121,7 @@
 			]
 			rewards: [
 				{
-					id: "B43BC523D5F0962C"
+					id: "343BC523D5F0962C"
 					type: "item"
 					item: {
 						count: 1
@@ -129,25 +129,25 @@
 					}
 				}
 				{
-					id: "FBBB4AD3115F8AD3"
+					id: "7BBB4AD3115F8AD3"
 					type: "xp"
 					xp: 150
 				}
 			]
 		}
 		{
-			id: "A72FD8ADC277736A"
+			id: "272FD8ADC277736A"
 			x: 4.0d
 			y: 0.875d
 			icon: {
 				count: 1
 				id: "create_new_age:basic_motor"
 			}
-			dependencies: ["E0EA57E31DBB7B93"]
+			dependencies: ["60EA57E31DBB7B93"]
 			tags: ["codex/mod/create_new_age"]
 			tasks: [
 				{
-					id: "D3FF04BD846BB7BD"
+					id: "53FF04BD846BB7BD"
 					type: "item"
 					item: {
 						count: 1
@@ -158,21 +158,21 @@
 			]
 			rewards: [
 				{
-					id: "E87C0D3FB8882658"
+					id: "687C0D3FB8882658"
 					type: "xp"
 					xp: 100
 				}
 			]
 		}
 		{
-			id: "8A67424A07DBD88F"
+			id: "0A67424A07DBD88F"
 			x: 6.0d
 			y: 0.0d
 			icon: {
 				count: 1
 				id: "create_new_age:basic_energiser"
 			}
-			dependencies: ["A72FD8ADC277736A"]
+			dependencies: ["272FD8ADC277736A"]
 			tags: ["codex/mod/create_new_age"]
 			tasks: [
 				{
@@ -185,7 +185,7 @@
 					count: 1
 				}
 				{
-					id: "8FC3DCA71D0E7F0D"
+					id: "0FC3DCA71D0E7F0D"
 					type: "item"
 					item: {
 						count: 1

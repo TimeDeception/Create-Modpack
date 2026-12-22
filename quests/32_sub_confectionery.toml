@@ -3,7 +3,7 @@
 [chapter]
 key = "sub_confectionery"
 group = "chapter_one"
-title = "Submodule: The Candy Shop"
+title = "Confectionery: Chocolate & Candy Lines"
 subtitle = "Create + Confectionery: chocolate rivers and sweets with a kick."
 icon = "create_confectionery:bar_of_black_chocolate"
 order = 22

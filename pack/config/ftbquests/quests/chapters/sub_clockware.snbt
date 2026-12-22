@@ -10,7 +10,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "B6D01A27C48A54DE"
+			id: "36D01A27C48A54DE"
 			x: 0.0d
 			y: 0.0d
 			icon: {
@@ -19,7 +19,7 @@
 			}
 			shape: "hexagon"
 			size: 1.5d
-			dependencies: ["F4B162149F3B9A41"]
+			dependencies: ["74B162149F3B9A41"]
 			tags: ["codex/mod/clockware"]
 			tasks: [
 				{
@@ -34,7 +34,7 @@
 			]
 			rewards: [
 				{
-					id: "B32E17DF7174C163"
+					id: "332E17DF7174C163"
 					type: "custom"
 					tags: ["codex/book/codexforknowledge/clockware/implants"]
 				}
@@ -46,7 +46,7 @@
 			]
 		}
 		{
-			id: "DFE0ED6425D22D78"
+			id: "5FE0ED6425D22D78"
 			x: 2.0d
 			y: 0.0d
 			icon: {
@@ -54,7 +54,7 @@
 				id: "clockware:ripperdoc_table"
 			}
 			shape: "hexagon"
-			dependencies: ["B6D01A27C48A54DE"]
+			dependencies: ["36D01A27C48A54DE"]
 			tags: ["codex/mod/clockware"]
 			tasks: [
 				{
@@ -81,14 +81,14 @@
 			]
 		}
 		{
-			id: "BBEA6AEF0047E4D8"
+			id: "3BEA6AEF0047E4D8"
 			x: 4.0d
 			y: 0.0d
 			icon: {
 				count: 1
 				id: "clockware:clockwork_heart_prototype"
 			}
-			dependencies: ["DFE0ED6425D22D78"]
+			dependencies: ["5FE0ED6425D22D78"]
 			tags: ["codex/mod/clockware"]
 			tasks: [
 				{
@@ -117,7 +117,7 @@
 				count: 1
 				id: "clockware:jet_ankle_refined"
 			}
-			dependencies: ["BBEA6AEF0047E4D8"]
+			dependencies: ["3BEA6AEF0047E4D8"]
 			tags: ["codex/mod/clockware"]
 			tasks: [
 				{

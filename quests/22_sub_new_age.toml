@@ -5,7 +5,7 @@
 [chapter]
 key = "sub_new_age"
 group = "chapter_one"
-title = "Submodule: Clean Power"
+title = "New Age: Generators & Solar Heat"
 subtitle = "Create + New Age: magnets, sunlight and slow-burning engines."
 icon = "create_new_age:basic_solar_heating_plate"
 order = 12

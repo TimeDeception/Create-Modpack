@@ -4,7 +4,7 @@
 [chapter]
 key = "sub_integrated_dynamics"
 group = "chapter_one"
-title = "Submodule: Storage Network"
+title = "Integrated Dynamics: Early Storage Network"
 subtitle = "Create + Integrated Dynamics: one terminal for every chest."
 icon = "integratedterminals:part_terminal_storage"
 order = 10

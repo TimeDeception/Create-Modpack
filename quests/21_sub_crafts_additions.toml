@@ -4,7 +4,7 @@
 [chapter]
 key = "sub_crafts_additions"
 group = "chapter_one"
-title = "Submodule: First Electricity"
+title = "Crafts & Additions: First Electricity"
 subtitle = "Create + Crafts & Additions: rotation into power, and back again."
 icon = "createaddition:alternator"
 order = 11

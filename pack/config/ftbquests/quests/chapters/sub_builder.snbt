@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "sub_builder"
 	group: "57D1DA837E867B25"
-	id: "C6E74F124B0EF413"
+	id: "46E74F124B0EF413"
 	images: [ ]
 	order_index: 26
 	progression_mode: "default"
@@ -19,7 +19,7 @@
 			}
 			shape: "hexagon"
 			size: 1.5d
-			dependencies: ["F01A98691241E3F8"]
+			dependencies: ["701A98691241E3F8"]
 			tags: ["codex/mod/create_connected"]
 			tasks: [
 				{
@@ -77,7 +77,7 @@
 			]
 		}
 		{
-			id: "E9583D8A6ECDC78C"
+			id: "69583D8A6ECDC78C"
 			x: 2.0d
 			y: 0.875d
 			icon: {
@@ -112,18 +112,18 @@
 			]
 		}
 		{
-			id: "D12C7AA86E9A0A08"
+			id: "512C7AA86E9A0A08"
 			x: 4.0d
 			y: 0.0d
 			icon: {
 				count: 1
 				id: "create_connected:kinetic_battery"
 			}
-			dependencies: ["E9583D8A6ECDC78C"]
+			dependencies: ["69583D8A6ECDC78C"]
 			tags: ["codex/mod/create_connected"]
 			tasks: [
 				{
-					id: "8FA356B397260528"
+					id: "0FA356B397260528"
 					type: "item"
 					item: {
 						count: 1
@@ -142,7 +142,7 @@
 					}
 				}
 				{
-					id: "A2B64915E1BA75B9"
+					id: "22B64915E1BA75B9"
 					type: "xp"
 					xp: 150
 				}

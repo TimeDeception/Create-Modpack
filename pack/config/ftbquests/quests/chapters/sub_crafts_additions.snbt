@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "sub_crafts_additions"
 	group: "57D1DA837E867B25"
-	id: "F00848D021F47135"
+	id: "700848D021F47135"
 	images: [ ]
 	order_index: 11
 	progression_mode: "default"
@@ -48,14 +48,14 @@
 					tags: ["codex/book/codexforknowledge/createaddition/electricity"]
 				}
 				{
-					id: "F5242F95DED8DA17"
+					id: "75242F95DED8DA17"
 					type: "xp"
 					xp: 75
 				}
 			]
 		}
 		{
-			id: "F6CE47830377F77B"
+			id: "76CE47830377F77B"
 			x: 2.0d
 			y: 0.0d
 			icon: {
@@ -67,12 +67,12 @@
 			tags: ["codex/mod/createaddition"]
 			tasks: [
 				{
-					id: "E734151A3B52A0E1"
+					id: "6734151A3B52A0E1"
 					type: "custom"
 					tags: ["codex/knows/codexforknowledge/createaddition/electricity"]
 				}
 				{
-					id: "F4C3E9AAA3630034"
+					id: "74C3E9AAA3630034"
 					type: "item"
 					item: {
 						count: 1
@@ -97,7 +97,7 @@
 				count: 1
 				id: "createaddition:modular_accumulator"
 			}
-			dependencies: ["F6CE47830377F77B"]
+			dependencies: ["76CE47830377F77B"]
 			tags: ["codex/mod/createaddition"]
 			tasks: [
 				{
@@ -110,7 +110,7 @@
 					count: 4
 				}
 				{
-					id: "83DBC0DF2BBD3DAC"
+					id: "03DBC0DF2BBD3DAC"
 					type: "item"
 					item: {
 						count: 1
@@ -130,7 +130,7 @@
 			]
 			rewards: [
 				{
-					id: "9698C6D3469CED35"
+					id: "1698C6D3469CED35"
 					type: "item"
 					item: {
 						count: 1
@@ -145,7 +145,7 @@
 			]
 		}
 		{
-			id: "84791CB32B8FD06E"
+			id: "04791CB32B8FD06E"
 			x: 6.0d
 			y: 0.0d
 			icon: {
@@ -156,7 +156,7 @@
 			tags: ["codex/mod/createaddition"]
 			tasks: [
 				{
-					id: "E70C4ADE5E315B01"
+					id: "670C4ADE5E315B01"
 					type: "item"
 					item: {
 						count: 1

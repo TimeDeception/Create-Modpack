@@ -19,11 +19,11 @@
 			}
 			shape: "hexagon"
 			size: 1.5d
-			dependencies: ["F01A98691241E3F8"]
+			dependencies: ["701A98691241E3F8"]
 			tags: ["codex/mod/sliceanddice"]
 			tasks: [
 				{
-					id: "AC2597AC7574C649"
+					id: "2C2597AC7574C649"
 					type: "item"
 					item: {
 						count: 1
@@ -34,12 +34,12 @@
 			]
 			rewards: [
 				{
-					id: "86BB44AAB21204ED"
+					id: "06BB44AAB21204ED"
 					type: "custom"
 					tags: ["codex/book/codexforknowledge/sliceanddice/farm_automation"]
 				}
 				{
-					id: "8BFA4CBA029B70F7"
+					id: "0BFA4CBA029B70F7"
 					type: "xp"
 					xp: 75
 				}
@@ -63,7 +63,7 @@
 					tags: ["codex/knows/codexforknowledge/sliceanddice/farm_automation"]
 				}
 				{
-					id: "D2100B8E10452629"
+					id: "52100B8E10452629"
 					type: "item"
 					item: {
 						count: 1
@@ -74,14 +74,14 @@
 			]
 			rewards: [
 				{
-					id: "86F7FF22BE1ACC4B"
+					id: "06F7FF22BE1ACC4B"
 					type: "xp"
 					xp: 100
 				}
 			]
 		}
 		{
-			id: "A787B418D00582AA"
+			id: "2787B418D00582AA"
 			x: 4.0d
 			y: 0.0d
 			icon: {
@@ -92,7 +92,7 @@
 			tags: ["codex/mod/sliceanddice"]
 			tasks: [
 				{
-					id: "A25DE1494928CFDA"
+					id: "225DE1494928CFDA"
 					type: "item"
 					item: {
 						count: 1
@@ -103,7 +103,7 @@
 			]
 			rewards: [
 				{
-					id: "A923228C40BD7751"
+					id: "2923228C40BD7751"
 					type: "item"
 					item: {
 						count: 1
@@ -111,7 +111,7 @@
 					}
 				}
 				{
-					id: "FA52867104334F51"
+					id: "7A52867104334F51"
 					type: "xp"
 					xp: 150
 				}

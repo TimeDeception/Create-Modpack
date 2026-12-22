@@ -3,7 +3,7 @@
 [chapter]
 key = "sub_slice_and_dice"
 group = "chapter_one"
-title = "Submodule: Farm Automation"
+title = "Slice & Dice: Automated Farming"
 subtitle = "Create + Slice & Dice: fields that water, harvest and prepare themselves."
 icon = "sliceanddice:slicer"
 order = 21

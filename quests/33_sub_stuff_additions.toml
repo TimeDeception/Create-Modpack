@@ -3,7 +3,7 @@
 [chapter]
 key = "sub_stuff_additions"
 group = "chapter_one"
-title = "Submodule: First Flight"
+title = "Stuff 'N Additions: Jetpacks, Drills & Drones"
 subtitle = "Create + Stuff 'N Additions: jetpacks, drills and a drone of your own."
 icon = "create_sa:brass_jetpack_chestplate"
 order = 23
