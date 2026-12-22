@@ -10,7 +10,6 @@ x-prismlauncher-version-number = 'NeoForge-1.9'
 hash = 'aa39c5645c0479dbd7a485432e9694c78ad6082a'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 8774265

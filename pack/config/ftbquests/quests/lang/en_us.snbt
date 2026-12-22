@@ -45,6 +45,8 @@
 	chapter.7A57FFC0A12B3E4B.title: "Slice \\& Dice: Automated Farming"
 	chapter.7A7027A4C037BA73.chapter_subtitle: ["How far you've come in each mod. 80% is Master (complete); the last 20% is challenges."]
 	chapter.7A7027A4C037BA73.title: "Mastery"
+	chapter.7C8477D045A2CC87.chapter_subtitle: ["The town board: orders to fill, supplies to buy, a company to build."]
+	chapter.7C8477D045A2CC87.title: "Commerce: Commissions \\& Companies"
 	chapter_group.57D1DA837E867B25.title: "Chapter One: Foundations"
 	chapter_group.729122D736C67D2F.title: "Bonus"
 	quest.0020E4E2A0C1C469.quest_desc: ["Reach 20% New Age mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -294,6 +296,8 @@
 	quest.4EEC559E6E9CBBD1.title: "Confectionery: Master"
 	quest.4F5B827D5F3456EB.quest_desc: ["Level Exploration and Combat to 10 to be hinted toward the Explorer. This quest unlocks the class."]
 	quest.4F5B827D5F3456EB.title: "The Explorer's Path"
+	quest.500005FE3C240279.quest_desc: ["Deliver ten commissions. The town starts to count on you."]
+	quest.500005FE3C240279.title: "Regular Supplier"
 	quest.512C7AA86E9A0A08.quest_desc: ["A kinetic battery stores rotation and lets it out later. Sunset no longer stops the line."]
 	quest.512C7AA86E9A0A08.title: "Wind It Up"
 	quest.516057D82881AC15.quest_desc: ["Reach 40% Integrated Dynamics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -328,6 +332,8 @@
 	quest.583AF6FED9F1601D.title: "Integrated Dynamics: Master"
 	quest.59FC83A0582C7A1C.quest_desc: ["Upgrade a blaze burner into a blaze enchanter. Feed it experience and a template, and it enchants whatever passes by."]
 	quest.59FC83A0582C7A1C.title: "A Blaze That Enchants"
+	quest.5A7564782CF78AA5.quest_desc: ["Raise your company to level 2: 100 reputation from deliveries."]
+	quest.5A7564782CF78AA5.title: "Growing Business"
 	quest.5AB373095A448BBC.quest_desc: ["Reach 80% Sophisticated Storage mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.5AB373095A448BBC.title: "Sophisticated Storage: Master"
 	quest.5AE76FA944FD2409.quest_desc: ["Reach level 15 in Smithing and Farming \\& Cooking. Your reward is the Uncommon Artisan Codex."]
@@ -370,10 +376,14 @@
 	quest.62BC5222EF1052CE.title: "Brass Working"
 	quest.6412BB2FE29C9FE6.quest_desc: ["Open the Chronicle, then build a salvaging table: unwanted affix gear becomes materials for the gear you keep."]
 	quest.6412BB2FE29C9FE6.title: "Nothing Wasted"
+	quest.65D84BC5B164D0AD.quest_desc: ["A Commission Board shows the town's orders for the day, and a small shop.", "", "Craft one from planks, paper and Andesite Alloy, and put it somewhere central."]
+	quest.65D84BC5B164D0AD.title: "The Town Board"
 	quest.6668C7DB7B71C21D.quest_desc: ["Reach 80% Crafts \\& Additions mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.6668C7DB7B71C21D.title: "Crafts \\& Additions: Master"
 	quest.671BF18F0AB9584D.quest_desc: ["A mixer over a basin combines ingredients. Andesite alloy by the stack, and soon brass."]
 	quest.671BF18F0AB9584D.title: "Mix It Up"
+	quest.6843F9534A3E3E36.quest_desc: ["Start a company with /codex company create <name>, or join a friend's (they invite you; then /codex company join <name>).", "", "Company members share an account: commission pay goes there, and reputation from deliveries raises the company's level. Each level adds +5% to commission pay."]
+	quest.6843F9534A3E3E36.title: "Founder"
 	quest.68D8089861FB2D57.quest_desc: ["Reach 40% Create mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.68D8089861FB2D57.title: "Create: Journeyman"
 	quest.69583D8A6ECDC78C.quest_desc: ["Read the Create Builder Codex. An item silo stacks under a vault for bulk storage on the cheap."]
@@ -435,6 +445,8 @@
 	quest.7CB04ACB6F3637DB.title: "Integrated Dynamics: Apprentice"
 	quest.7CF70950988566D9.quest_desc: ["Reach 60% Apotheosis mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.7CF70950988566D9.title: "Apotheosis: Expert"
+	quest.7EBEBF269867D9A5.quest_desc: ["Deliver one of today's commissions. Each pays coins into your bank account (or your company's), plus skill XP.", "", "New orders appear every morning."]
+	quest.7EBEBF269867D9A5.title: "First Order"
 	quest.7F15C35933B7F40D.quest_desc: ["Reach 80% Enchantment Industry mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.7F15C35933B7F40D.title: "Enchantment Industry: Master"
 	quest.7F52832EF5182FFB.quest_desc: ["Reach 40% Apotheosis mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -489,6 +501,7 @@
 	reward.2771AC1F31977D2C.title: "1 skill point"
 	reward.282C2A3AAEF33A51.title: "Codex: Backpack Upgrades"
 	reward.29D26E576B7925EA.title: "Explorer Codex: Uncommon"
+	reward.2A2BF73E6F589F8F.title: "2 skill points"
 	reward.2A7CF8034AB177CF.title: "2 skill points"
 	reward.2B7518024B88C310.title: "3 skill points"
 	reward.2B9BCD766F73AEAA.title: "3 skill points"
@@ -533,6 +546,7 @@
 	reward.51A2012E6F41ECBB.title: "2 skill points"
 	reward.51EAB28D70F30A17.title: "2 skill points"
 	reward.5308F4ED3570E846.title: "Codex: Create Builder"
+	reward.53EFBC6E7380FD93.title: "1 skill point"
 	reward.55260FA135299353.title: "3 skill points"
 	reward.565B226632024BAB.title: "Codex: Storage Upgrades"
 	reward.57920AF5A91AB8B9.title: "3 skill points"
@@ -584,6 +598,7 @@
 	task.03F6BE1CB9BD5463.title: "Know: Wheels and Drills"
 	task.05F69BAFE5D384F6.title: "60% Slice \\& Dice mastery"
 	task.063A0DD4163C66B9.title: "The deep ocean"
+	task.06C5198BDFCE3C1C.title: "Be in a company"
 	task.077C3FE1D74C5C9F.title: "Know: Clean Power"
 	task.088E216B79372694.title: "40% Aeronautics mastery"
 	task.08C0AD455B2F96BE.title: "Engineer: Uncommon"
@@ -614,6 +629,7 @@
 	task.1767B2C65B8010ED.title: "40% Clockware mastery"
 	task.181F5D3C88752067.title: "The badlands"
 	task.1956B4816F185C43.title: "Mountains"
+	task.19880ECBD403E456.title: "Deliver 10 commissions"
 	task.1A1A3544E453882E.title: "Smithing level 15"
 	task.1A62E5343BC15249.title: "Know: Backpack Upgrades"
 	task.1B4B525620B8EBEA.title: "Death Affinity level 15"
@@ -686,6 +702,7 @@
 	task.558A6EDF2D1DC684.title: "A taiga"
 	task.563713890F2B0B69.title: "60% Offroad mastery"
 	task.565FA6F7874FE010.title: "Scholarship level 15"
+	task.57559206FE6D3C86.title: "Deliver a commission"
 	task.577E38A2DF9789EA.title: "80% Aeronautics mastery"
 	task.5794FE105112A582.title: "Combat level 15"
 	task.588B9ACCD8B788AF.title: "A savanna"
@@ -726,4 +743,5 @@
 	task.78B6313EDC279F62.title: "60% Crafts \\& Additions mastery"
 	task.79D90BCB343A79D0.title: "Engineering level 15"
 	task.7C0340A570844067.title: "80% Crafts \\& Additions mastery"
+	task.7E74681A955F7000.title: "Company level 2"
 }

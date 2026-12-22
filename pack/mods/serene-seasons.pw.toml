@@ -10,7 +10,6 @@ x-prismlauncher-version-number = 'Serene Seasons NeoForge 1.21.1-10.1.0.3'
 hash = '8b9034d4c43f880b1f1ebdd3943219de0b0bc4c5'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 6182596
