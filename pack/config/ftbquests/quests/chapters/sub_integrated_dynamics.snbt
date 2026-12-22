@@ -182,32 +182,6 @@
 				}
 			]
 		}
-		{
-			id: "1F5EFF32ADDD2806"
-			x: 4.0d
-			y: -2.625d
-			icon: {
-				count: 1
-				id: "integrateddynamics:cable"
-			}
-			shape: "octagon"
-			dependencies: ["FB0EA0EDD105786D"]
-			tags: ["codex/mod/integrateddynamics"]
-			tasks: [
-				{
-					id: "407EA6E48FB23A1D"
-					type: "custom"
-					tags: ["codex/mastery/integrateddynamics/25"]
-				}
-			]
-			rewards: [
-				{
-					id: "27EBC86925E84ACC"
-					type: "custom"
-					tags: ["codex/skill_points/1"]
-				}
-			]
-		}
 	]
 	icon: {
 		count: 1

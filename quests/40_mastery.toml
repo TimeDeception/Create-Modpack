@@ -1,0 +1,905 @@
+# Chapter One · Mastery (E1): every mod's rank in one place, with rank rewards (B3/B4),
+# and the Chapter One goal (D2: Create Core + any 8 of the 18 submodules).
+# Laid out by hand: two panels of ten mods, ranks left to right.
+
+[chapter]
+key = "mastery"
+group = "chapter_one"
+title = "Mastery"
+subtitle = "How far you've come in each mod. 100% means everything released so far."
+icon = "minecraft:experience_bottle"
+order = 40
+
+[[quests]]
+key = "eight_paths"
+title = "Eight Paths"
+subtitle = "Finish any 8 of the 18 submodules"
+description = ["Every submodule ends with a final quest. Finish the last quest of any eight: mix and match to suit your style."]
+icon = "minecraft:compass"
+x = 4.5
+y = -3.5
+depends = ["sub_integrated_dynamics:early_storage", "sub_crafts_additions:motor", "sub_new_age:energiser", "sub_sophisticated_storage:controller", "sub_sophisticated_backpacks:field_kit", "sub_numismatics:vendor", "sub_marketplace:register", "sub_enchantment_industry:blaze_enchanter", "sub_apotheosis:gems", "sub_bonded:tempered", "sub_artifacts:craft", "sub_slice_and_dice:slicer", "sub_confectionery:candy_cane", "sub_stuff_additions:drone", "sub_clockware:refined", "sub_dragons_plus:fragile_tank", "sub_builder:kinetic_battery", "sub_transport:high_places"]
+min_deps = 8
+tasks = [{ type = "checkmark" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "foundations"
+title = "Foundations Laid"
+subtitle = "Chapter One complete"
+description = [
+  "Create Core and eight submodules: your foundations are laid. A solarpunk town runs on what you've built.",
+  "",
+  "Chapter Two opens with the next update.",
+]
+icon = "create:brass_casing"
+x = 9
+y = -3.5
+goal = true
+depends = ["eight_paths", "create_core:all_aboard", "create_core:precision"]
+tasks = [{ type = "checkmark" }]
+rewards = [
+  { type = "item", item = "numismatics:sun", count = 1 },
+  { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" },
+  { type = "custom", tags = ["codex/random_book/rare"], title = "A random Rare Codex" },
+]
+
+[[quests]]
+key = "create_apprentice"
+title = "Create: Apprentice"
+description = ["Reach 25% Create mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create:cogwheel"
+x = 0.0
+y = 0.0
+tasks = [{ type = "custom", tags = ["codex/mastery/create/25"], title = "25% Create mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_journeyman"
+title = "Create: Journeyman"
+description = ["Reach 50% Create mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create:cogwheel"
+x = 2.0
+y = 0.0
+depends = ["create_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create/50"], title = "50% Create mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_expert"
+title = "Create: Expert"
+description = ["Reach 75% Create mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create:cogwheel"
+x = 4.0
+y = 0.0
+depends = ["create_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create/75"], title = "75% Create mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "create_master"
+title = "Create: Master"
+description = ["Reach 100% Create mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create:cogwheel"
+x = 6.0
+y = 0.0
+depends = ["create_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create/100"], title = "100% Create mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "integrateddynamics_apprentice"
+title = "Integrated Dynamics: Apprentice"
+description = ["Reach 25% Integrated Dynamics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "integrateddynamics:cable"
+x = 0.0
+y = 1.5
+tasks = [{ type = "custom", tags = ["codex/mastery/integrateddynamics/25"], title = "25% Integrated Dynamics mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "integrateddynamics_journeyman"
+title = "Integrated Dynamics: Journeyman"
+description = ["Reach 50% Integrated Dynamics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "integrateddynamics:cable"
+x = 2.0
+y = 1.5
+depends = ["integrateddynamics_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/integrateddynamics/50"], title = "50% Integrated Dynamics mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "integrateddynamics_expert"
+title = "Integrated Dynamics: Expert"
+description = ["Reach 75% Integrated Dynamics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "integrateddynamics:cable"
+x = 4.0
+y = 1.5
+depends = ["integrateddynamics_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/integrateddynamics/75"], title = "75% Integrated Dynamics mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "integrateddynamics_master"
+title = "Integrated Dynamics: Master"
+description = ["Reach 100% Integrated Dynamics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "integrateddynamics:cable"
+x = 6.0
+y = 1.5
+depends = ["integrateddynamics_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/integrateddynamics/100"], title = "100% Integrated Dynamics mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "createaddition_apprentice"
+title = "Crafts & Additions: Apprentice"
+description = ["Reach 25% Crafts & Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "createaddition:copper_spool"
+x = 0.0
+y = 3.0
+tasks = [{ type = "custom", tags = ["codex/mastery/createaddition/25"], title = "25% Crafts & Additions mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "createaddition_journeyman"
+title = "Crafts & Additions: Journeyman"
+description = ["Reach 50% Crafts & Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "createaddition:copper_spool"
+x = 2.0
+y = 3.0
+depends = ["createaddition_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/createaddition/50"], title = "50% Crafts & Additions mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "createaddition_expert"
+title = "Crafts & Additions: Expert"
+description = ["Reach 75% Crafts & Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "createaddition:copper_spool"
+x = 4.0
+y = 3.0
+depends = ["createaddition_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/createaddition/75"], title = "75% Crafts & Additions mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "createaddition_master"
+title = "Crafts & Additions: Master"
+description = ["Reach 100% Crafts & Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "createaddition:copper_spool"
+x = 6.0
+y = 3.0
+depends = ["createaddition_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/createaddition/100"], title = "100% Crafts & Additions mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "create_new_age_apprentice"
+title = "New Age: Apprentice"
+description = ["Reach 25% New Age mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_new_age:basic_motor"
+x = 0.0
+y = 4.5
+tasks = [{ type = "custom", tags = ["codex/mastery/create_new_age/25"], title = "25% New Age mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_new_age_journeyman"
+title = "New Age: Journeyman"
+description = ["Reach 50% New Age mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_new_age:basic_motor"
+x = 2.0
+y = 4.5
+depends = ["create_new_age_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_new_age/50"], title = "50% New Age mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_new_age_expert"
+title = "New Age: Expert"
+description = ["Reach 75% New Age mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_new_age:basic_motor"
+x = 4.0
+y = 4.5
+depends = ["create_new_age_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_new_age/75"], title = "75% New Age mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "create_new_age_master"
+title = "New Age: Master"
+description = ["Reach 100% New Age mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_new_age:basic_motor"
+x = 6.0
+y = 4.5
+depends = ["create_new_age_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_new_age/100"], title = "100% New Age mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "sophisticatedstorage_apprentice"
+title = "Sophisticated Storage: Apprentice"
+description = ["Reach 25% Sophisticated Storage mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "sophisticatedstorage:barrel"
+x = 0.0
+y = 6.0
+tasks = [{ type = "custom", tags = ["codex/mastery/sophisticatedstorage/25"], title = "25% Sophisticated Storage mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "sophisticatedstorage_journeyman"
+title = "Sophisticated Storage: Journeyman"
+description = ["Reach 50% Sophisticated Storage mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "sophisticatedstorage:barrel"
+x = 2.0
+y = 6.0
+depends = ["sophisticatedstorage_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/sophisticatedstorage/50"], title = "50% Sophisticated Storage mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "sophisticatedstorage_expert"
+title = "Sophisticated Storage: Expert"
+description = ["Reach 75% Sophisticated Storage mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "sophisticatedstorage:barrel"
+x = 4.0
+y = 6.0
+depends = ["sophisticatedstorage_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/sophisticatedstorage/75"], title = "75% Sophisticated Storage mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "sophisticatedstorage_master"
+title = "Sophisticated Storage: Master"
+description = ["Reach 100% Sophisticated Storage mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "sophisticatedstorage:barrel"
+x = 6.0
+y = 6.0
+depends = ["sophisticatedstorage_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/sophisticatedstorage/100"], title = "100% Sophisticated Storage mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "sophisticatedbackpacks_apprentice"
+title = "Sophisticated Backpacks: Apprentice"
+description = ["Reach 25% Sophisticated Backpacks mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "sophisticatedbackpacks:backpack"
+x = 0.0
+y = 7.5
+tasks = [{ type = "custom", tags = ["codex/mastery/sophisticatedbackpacks/25"], title = "25% Sophisticated Backpacks mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "sophisticatedbackpacks_journeyman"
+title = "Sophisticated Backpacks: Journeyman"
+description = ["Reach 50% Sophisticated Backpacks mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "sophisticatedbackpacks:backpack"
+x = 2.0
+y = 7.5
+depends = ["sophisticatedbackpacks_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/sophisticatedbackpacks/50"], title = "50% Sophisticated Backpacks mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "sophisticatedbackpacks_expert"
+title = "Sophisticated Backpacks: Expert"
+description = ["Reach 75% Sophisticated Backpacks mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "sophisticatedbackpacks:backpack"
+x = 4.0
+y = 7.5
+depends = ["sophisticatedbackpacks_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/sophisticatedbackpacks/75"], title = "75% Sophisticated Backpacks mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "sophisticatedbackpacks_master"
+title = "Sophisticated Backpacks: Master"
+description = ["Reach 100% Sophisticated Backpacks mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "sophisticatedbackpacks:backpack"
+x = 6.0
+y = 7.5
+depends = ["sophisticatedbackpacks_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/sophisticatedbackpacks/100"], title = "100% Sophisticated Backpacks mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "numismatics_apprentice"
+title = "Numismatics: Apprentice"
+description = ["Reach 25% Numismatics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "numismatics:cog"
+x = 0.0
+y = 9.0
+tasks = [{ type = "custom", tags = ["codex/mastery/numismatics/25"], title = "25% Numismatics mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "numismatics_journeyman"
+title = "Numismatics: Journeyman"
+description = ["Reach 50% Numismatics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "numismatics:cog"
+x = 2.0
+y = 9.0
+depends = ["numismatics_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/numismatics/50"], title = "50% Numismatics mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "numismatics_expert"
+title = "Numismatics: Expert"
+description = ["Reach 75% Numismatics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "numismatics:cog"
+x = 4.0
+y = 9.0
+depends = ["numismatics_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/numismatics/75"], title = "75% Numismatics mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "numismatics_master"
+title = "Numismatics: Master"
+description = ["Reach 100% Numismatics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "numismatics:cog"
+x = 6.0
+y = 9.0
+depends = ["numismatics_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/numismatics/100"], title = "100% Numismatics mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "create_marketplace_apprentice"
+title = "Marketplace: Apprentice"
+description = ["Reach 25% Marketplace mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_marketplace:registration_book"
+x = 0.0
+y = 10.5
+tasks = [{ type = "custom", tags = ["codex/mastery/create_marketplace/25"], title = "25% Marketplace mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_marketplace_journeyman"
+title = "Marketplace: Journeyman"
+description = ["Reach 50% Marketplace mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_marketplace:registration_book"
+x = 2.0
+y = 10.5
+depends = ["create_marketplace_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_marketplace/50"], title = "50% Marketplace mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_marketplace_expert"
+title = "Marketplace: Expert"
+description = ["Reach 75% Marketplace mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_marketplace:registration_book"
+x = 4.0
+y = 10.5
+depends = ["create_marketplace_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_marketplace/75"], title = "75% Marketplace mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "create_marketplace_master"
+title = "Marketplace: Master"
+description = ["Reach 100% Marketplace mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_marketplace:registration_book"
+x = 6.0
+y = 10.5
+depends = ["create_marketplace_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_marketplace/100"], title = "100% Marketplace mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "create_enchantment_industry_apprentice"
+title = "Enchantment Industry: Apprentice"
+description = ["Reach 25% Enchantment Industry mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_enchantment_industry:mechanical_grindstone"
+x = 0.0
+y = 12.0
+tasks = [{ type = "custom", tags = ["codex/mastery/create_enchantment_industry/25"], title = "25% Enchantment Industry mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_enchantment_industry_journeyman"
+title = "Enchantment Industry: Journeyman"
+description = ["Reach 50% Enchantment Industry mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_enchantment_industry:mechanical_grindstone"
+x = 2.0
+y = 12.0
+depends = ["create_enchantment_industry_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_enchantment_industry/50"], title = "50% Enchantment Industry mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_enchantment_industry_expert"
+title = "Enchantment Industry: Expert"
+description = ["Reach 75% Enchantment Industry mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_enchantment_industry:mechanical_grindstone"
+x = 4.0
+y = 12.0
+depends = ["create_enchantment_industry_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_enchantment_industry/75"], title = "75% Enchantment Industry mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "create_enchantment_industry_master"
+title = "Enchantment Industry: Master"
+description = ["Reach 100% Enchantment Industry mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_enchantment_industry:mechanical_grindstone"
+x = 6.0
+y = 12.0
+depends = ["create_enchantment_industry_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_enchantment_industry/100"], title = "100% Enchantment Industry mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "apotheosis_apprentice"
+title = "Apotheosis: Apprentice"
+description = ["Reach 25% Apotheosis mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "apotheosis:gem_dust"
+x = 0.0
+y = 13.5
+tasks = [{ type = "custom", tags = ["codex/mastery/apotheosis/25"], title = "25% Apotheosis mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "apotheosis_journeyman"
+title = "Apotheosis: Journeyman"
+description = ["Reach 50% Apotheosis mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "apotheosis:gem_dust"
+x = 2.0
+y = 13.5
+depends = ["apotheosis_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/apotheosis/50"], title = "50% Apotheosis mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "apotheosis_expert"
+title = "Apotheosis: Expert"
+description = ["Reach 75% Apotheosis mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "apotheosis:gem_dust"
+x = 4.0
+y = 13.5
+depends = ["apotheosis_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/apotheosis/75"], title = "75% Apotheosis mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "apotheosis_master"
+title = "Apotheosis: Master"
+description = ["Reach 100% Apotheosis mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "apotheosis:gem_dust"
+x = 6.0
+y = 13.5
+depends = ["apotheosis_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/apotheosis/100"], title = "100% Apotheosis mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "bonded_apprentice"
+title = "Bonded: Apprentice"
+description = ["Reach 25% Bonded mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "bonded:tool_bench"
+x = 9.0
+y = 0.0
+tasks = [{ type = "custom", tags = ["codex/mastery/bonded/25"], title = "25% Bonded mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "bonded_journeyman"
+title = "Bonded: Journeyman"
+description = ["Reach 50% Bonded mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "bonded:tool_bench"
+x = 11.0
+y = 0.0
+depends = ["bonded_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/bonded/50"], title = "50% Bonded mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "bonded_expert"
+title = "Bonded: Expert"
+description = ["Reach 75% Bonded mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "bonded:tool_bench"
+x = 13.0
+y = 0.0
+depends = ["bonded_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/bonded/75"], title = "75% Bonded mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "bonded_master"
+title = "Bonded: Master"
+description = ["Reach 100% Bonded mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "bonded:tool_bench"
+x = 15.0
+y = 0.0
+depends = ["bonded_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/bonded/100"], title = "100% Bonded mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "artifacts_apprentice"
+title = "Artifacts: Apprentice"
+description = ["Reach 25% Artifacts mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "artifacts:power_glove"
+x = 9.0
+y = 1.5
+tasks = [{ type = "custom", tags = ["codex/mastery/artifacts/25"], title = "25% Artifacts mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "artifacts_journeyman"
+title = "Artifacts: Journeyman"
+description = ["Reach 50% Artifacts mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "artifacts:power_glove"
+x = 11.0
+y = 1.5
+depends = ["artifacts_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/artifacts/50"], title = "50% Artifacts mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "artifacts_expert"
+title = "Artifacts: Expert"
+description = ["Reach 75% Artifacts mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "artifacts:power_glove"
+x = 13.0
+y = 1.5
+depends = ["artifacts_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/artifacts/75"], title = "75% Artifacts mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "artifacts_master"
+title = "Artifacts: Master"
+description = ["Reach 100% Artifacts mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "artifacts:power_glove"
+x = 15.0
+y = 1.5
+depends = ["artifacts_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/artifacts/100"], title = "100% Artifacts mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "sliceanddice_apprentice"
+title = "Slice & Dice: Apprentice"
+description = ["Reach 25% Slice & Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "sliceanddice:slicer"
+x = 9.0
+y = 3.0
+tasks = [{ type = "custom", tags = ["codex/mastery/sliceanddice/25"], title = "25% Slice & Dice mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "sliceanddice_journeyman"
+title = "Slice & Dice: Journeyman"
+description = ["Reach 50% Slice & Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "sliceanddice:slicer"
+x = 11.0
+y = 3.0
+depends = ["sliceanddice_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/sliceanddice/50"], title = "50% Slice & Dice mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "sliceanddice_expert"
+title = "Slice & Dice: Expert"
+description = ["Reach 75% Slice & Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "sliceanddice:slicer"
+x = 13.0
+y = 3.0
+depends = ["sliceanddice_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/sliceanddice/75"], title = "75% Slice & Dice mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "sliceanddice_master"
+title = "Slice & Dice: Master"
+description = ["Reach 100% Slice & Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "sliceanddice:slicer"
+x = 15.0
+y = 3.0
+depends = ["sliceanddice_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/sliceanddice/100"], title = "100% Slice & Dice mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "create_confectionery_apprentice"
+title = "Confectionery: Apprentice"
+description = ["Reach 25% Confectionery mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_confectionery:bar_of_black_chocolate"
+x = 9.0
+y = 4.5
+tasks = [{ type = "custom", tags = ["codex/mastery/create_confectionery/25"], title = "25% Confectionery mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_confectionery_journeyman"
+title = "Confectionery: Journeyman"
+description = ["Reach 50% Confectionery mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_confectionery:bar_of_black_chocolate"
+x = 11.0
+y = 4.5
+depends = ["create_confectionery_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_confectionery/50"], title = "50% Confectionery mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_confectionery_expert"
+title = "Confectionery: Expert"
+description = ["Reach 75% Confectionery mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_confectionery:bar_of_black_chocolate"
+x = 13.0
+y = 4.5
+depends = ["create_confectionery_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_confectionery/75"], title = "75% Confectionery mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "create_confectionery_master"
+title = "Confectionery: Master"
+description = ["Reach 100% Confectionery mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_confectionery:bar_of_black_chocolate"
+x = 15.0
+y = 4.5
+depends = ["create_confectionery_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_confectionery/100"], title = "100% Confectionery mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "create_sa_apprentice"
+title = "Stuff 'N Additions: Apprentice"
+description = ["Reach 25% Stuff 'N Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_sa:andesite_jetpack_chestplate"
+x = 9.0
+y = 6.0
+tasks = [{ type = "custom", tags = ["codex/mastery/create_sa/25"], title = "25% Stuff 'N Additions mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_sa_journeyman"
+title = "Stuff 'N Additions: Journeyman"
+description = ["Reach 50% Stuff 'N Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_sa:andesite_jetpack_chestplate"
+x = 11.0
+y = 6.0
+depends = ["create_sa_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_sa/50"], title = "50% Stuff 'N Additions mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_sa_expert"
+title = "Stuff 'N Additions: Expert"
+description = ["Reach 75% Stuff 'N Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_sa:andesite_jetpack_chestplate"
+x = 13.0
+y = 6.0
+depends = ["create_sa_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_sa/75"], title = "75% Stuff 'N Additions mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "create_sa_master"
+title = "Stuff 'N Additions: Master"
+description = ["Reach 100% Stuff 'N Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_sa:andesite_jetpack_chestplate"
+x = 15.0
+y = 6.0
+depends = ["create_sa_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_sa/100"], title = "100% Stuff 'N Additions mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "clockware_apprentice"
+title = "Clockware: Apprentice"
+description = ["Reach 25% Clockware mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "clockware:clockwork_heart_prototype"
+x = 9.0
+y = 7.5
+tasks = [{ type = "custom", tags = ["codex/mastery/clockware/25"], title = "25% Clockware mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "clockware_journeyman"
+title = "Clockware: Journeyman"
+description = ["Reach 50% Clockware mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "clockware:clockwork_heart_prototype"
+x = 11.0
+y = 7.5
+depends = ["clockware_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/clockware/50"], title = "50% Clockware mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "clockware_expert"
+title = "Clockware: Expert"
+description = ["Reach 75% Clockware mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "clockware:clockwork_heart_prototype"
+x = 13.0
+y = 7.5
+depends = ["clockware_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/clockware/75"], title = "75% Clockware mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "clockware_master"
+title = "Clockware: Master"
+description = ["Reach 100% Clockware mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "clockware:clockwork_heart_prototype"
+x = 15.0
+y = 7.5
+depends = ["clockware_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/clockware/100"], title = "100% Clockware mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "create_dragons_plus_apprentice"
+title = "Dragons Plus: Apprentice"
+description = ["Reach 25% Dragons Plus mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_dragons_plus:fluid_hatch"
+x = 9.0
+y = 9.0
+tasks = [{ type = "custom", tags = ["codex/mastery/create_dragons_plus/25"], title = "25% Dragons Plus mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_dragons_plus_journeyman"
+title = "Dragons Plus: Journeyman"
+description = ["Reach 50% Dragons Plus mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_dragons_plus:fluid_hatch"
+x = 11.0
+y = 9.0
+depends = ["create_dragons_plus_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_dragons_plus/50"], title = "50% Dragons Plus mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_dragons_plus_expert"
+title = "Dragons Plus: Expert"
+description = ["Reach 75% Dragons Plus mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_dragons_plus:fluid_hatch"
+x = 13.0
+y = 9.0
+depends = ["create_dragons_plus_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_dragons_plus/75"], title = "75% Dragons Plus mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "create_dragons_plus_master"
+title = "Dragons Plus: Master"
+description = ["Reach 100% Dragons Plus mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_dragons_plus:fluid_hatch"
+x = 15.0
+y = 9.0
+depends = ["create_dragons_plus_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_dragons_plus/100"], title = "100% Dragons Plus mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "create_connected_apprentice"
+title = "Create Builder: Apprentice"
+description = ["Reach 25% Create Builder mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_connected:item_silo"
+x = 9.0
+y = 10.5
+tasks = [{ type = "custom", tags = ["codex/mastery/create_connected/25"], title = "25% Create Builder mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_connected_journeyman"
+title = "Create Builder: Journeyman"
+description = ["Reach 50% Create Builder mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_connected:item_silo"
+x = 11.0
+y = 10.5
+depends = ["create_connected_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_connected/50"], title = "50% Create Builder mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "create_connected_expert"
+title = "Create Builder: Expert"
+description = ["Reach 75% Create Builder mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_connected:item_silo"
+x = 13.0
+y = 10.5
+depends = ["create_connected_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_connected/75"], title = "75% Create Builder mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "create_connected_master"
+title = "Create Builder: Master"
+description = ["Reach 100% Create Builder mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "create_connected:item_silo"
+x = 15.0
+y = 10.5
+depends = ["create_connected_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_connected/100"], title = "100% Create Builder mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "aeronautics_apprentice"
+title = "Aeronautics: Apprentice"
+description = ["Reach 25% Aeronautics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "aeronautics:propeller_bearing"
+x = 9.0
+y = 12.0
+tasks = [{ type = "custom", tags = ["codex/mastery/aeronautics/25"], title = "25% Aeronautics mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "aeronautics_journeyman"
+title = "Aeronautics: Journeyman"
+description = ["Reach 50% Aeronautics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "aeronautics:propeller_bearing"
+x = 11.0
+y = 12.0
+depends = ["aeronautics_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/aeronautics/50"], title = "50% Aeronautics mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "aeronautics_expert"
+title = "Aeronautics: Expert"
+description = ["Reach 75% Aeronautics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "aeronautics:propeller_bearing"
+x = 13.0
+y = 12.0
+depends = ["aeronautics_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/aeronautics/75"], title = "75% Aeronautics mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "aeronautics_master"
+title = "Aeronautics: Master"
+description = ["Reach 100% Aeronautics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "aeronautics:propeller_bearing"
+x = 15.0
+y = 12.0
+depends = ["aeronautics_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/aeronautics/100"], title = "100% Aeronautics mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "offroad_apprentice"
+title = "Offroad: Apprentice"
+description = ["Reach 25% Offroad mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "offroad:wheel_mount"
+x = 9.0
+y = 13.5
+tasks = [{ type = "custom", tags = ["codex/mastery/offroad/25"], title = "25% Offroad mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "offroad_journeyman"
+title = "Offroad: Journeyman"
+description = ["Reach 50% Offroad mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "offroad:wheel_mount"
+x = 11.0
+y = 13.5
+depends = ["offroad_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/offroad/50"], title = "50% Offroad mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "offroad_expert"
+title = "Offroad: Expert"
+description = ["Reach 75% Offroad mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "offroad:wheel_mount"
+x = 13.0
+y = 13.5
+depends = ["offroad_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/offroad/75"], title = "75% Offroad mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "offroad_master"
+title = "Offroad: Master"
+description = ["Reach 100% Offroad mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "offroad:wheel_mount"
+x = 15.0
+y = 13.5
+depends = ["offroad_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/offroad/100"], title = "100% Offroad mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]

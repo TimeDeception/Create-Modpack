@@ -1,0 +1,103 @@
+# Chapter One · Submodule 18: Create + Aeronautics & Offroad, transportation (D4: mostly exploring)
+
+[chapter]
+key = "sub_transport"
+group = "chapter_one"
+title = "Submodule: Out and About"
+subtitle = "Create + Aeronautics & Offroad: wheels, wings, and the world past the hill."
+icon = "aeronautics:propeller_bearing"
+order = 27
+
+[[quests]]
+key = "wander"
+title = "Wanderer"
+description = [
+  "Walk 2,000 blocks. Somewhere along the way you'll want something faster.",
+  "",
+  "Your reward is the Codex: Wheels and Drills.",
+]
+icon = "minecraft:leather_boots"
+depends = ["getting_started:new_horizons"]
+tags = ["codex/mod/offroad"]
+tasks = [{ type = "stat", stat = "minecraft:walk_one_cm", value = 200000, title = "Walk 2,000 blocks" }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/offroad/wheels"], title = "Codex: Wheels and Drills" },
+  { type = "item", item = "numismatics:spur", count = 8 },
+]
+
+[[quests]]
+key = "wheels"
+title = "Four Wheels"
+description = ["Read the Wheels and Drills Codex. Wheel mounts and tires turn any contraption into a vehicle."]
+icon = "offroad:wheel_mount"
+depends = ["wander"]
+tags = ["codex/mod/offroad"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/offroad/wheels"], title = "Know: Wheels and Drills" },
+  { type = "item", item = "offroad:wheel_mount", count = 4 },
+  { type = "item", item = "offroad:tire", count = 4 },
+]
+rewards = [{ type = "xp", amount = 150 }]
+
+[[quests]]
+key = "road_trip"
+title = "Road Trip"
+description = ["Drive (or walk) through five kinds of land."]
+icon = "minecraft:map"
+depends = ["wheels"]
+tags = ["codex/mod/offroad"]
+tasks = [
+  { type = "biome", biome = "#minecraft:is_forest", title = "A forest" },
+  { type = "biome", biome = "#minecraft:is_taiga", title = "A taiga" },
+  { type = "biome", biome = "#minecraft:is_savanna", title = "A savanna" },
+  { type = "biome", biome = "#minecraft:is_badlands", title = "The badlands" },
+  { type = "biome", biome = "minecraft:desert", title = "A desert" },
+]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/aeronautics/flight"], title = "Codex: Flight" },
+  { type = "item", item = "numismatics:cog", count = 1 },
+]
+
+[[quests]]
+key = "landmarks"
+title = "Landmarks"
+description = ["Find a village, a shipwreck and some trail ruins. Mark them in your atlas."]
+icon = "map_atlases:atlas"
+depends = ["wander"]
+tags = ["codex/mod/offroad"]
+tasks = [
+  { type = "structure", structure = "#minecraft:village", title = "A village" },
+  { type = "structure", structure = "minecraft:shipwreck", title = "A shipwreck" },
+  { type = "structure", structure = "minecraft:trail_ruins", title = "Trail ruins" },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]
+
+[[quests]]
+key = "propeller"
+title = "Take to the Skies"
+description = ["Read the Flight Codex. A propeller bearing with sails, plus an envelope full of hot air, and your contraption flies."]
+icon = "aeronautics:propeller_bearing"
+depends = ["road_trip"]
+tags = ["codex/mod/aeronautics"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/aeronautics/flight"], title = "Know: Flight" },
+  { type = "item", item = "aeronautics:propeller_bearing" },
+  { type = "item", item = "aeronautics:white_envelope", count = 4 },
+]
+rewards = [{ type = "item", item = "aeronautics:andesite_propeller", count = 2 }, { type = "xp", amount = 200 }]
+
+[[quests]]
+key = "high_places"
+title = "Far Horizons"
+description = ["See the world from above: mountains, jungle, the open ocean, a beach and a river."]
+icon = "minecraft:filled_map"
+depends = ["propeller"]
+tags = ["codex/mod/aeronautics"]
+tasks = [
+  { type = "biome", biome = "#minecraft:is_mountain", title = "Mountains" },
+  { type = "biome", biome = "#minecraft:is_jungle", title = "A jungle" },
+  { type = "biome", biome = "#minecraft:is_deep_ocean", title = "The deep ocean" },
+  { type = "biome", biome = "#minecraft:is_beach", title = "A beach" },
+  { type = "biome", biome = "#minecraft:is_river", title = "A river" },
+]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "item", item = "aeronautics:white_envelope", count = 8 }]

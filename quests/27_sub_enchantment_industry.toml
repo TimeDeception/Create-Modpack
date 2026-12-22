@@ -1,0 +1,56 @@
+# Chapter One · Submodule 8: Create + Enchantment Industry (guide: Blaze's Enchanting Handbook)
+
+[chapter]
+key = "sub_enchantment_industry"
+group = "chapter_one"
+title = "Submodule: The Enchanting Line"
+subtitle = "Create + Enchantment Industry: liquid experience, printed books, blazes that enchant."
+icon = "create_enchantment_industry:blaze_enchanter"
+order = 17
+
+[[quests]]
+key = "handbook"
+title = "Liquid Experience"
+description = [
+  "Experience can be bottled, piped and stored like any fluid. It starts with experience nuggets.",
+  "",
+  "Your reward is Blaze's Enchanting Handbook. Opening it teaches the Enchanting Line.",
+]
+icon = "create_enchantment_industry:blazes_enchanting_handbook"
+depends = ["create_core:heat"]
+tags = ["codex/mod/create_enchantment_industry"]
+tasks = [{ type = "item", item = "create:experience_nugget", count = 16 }]
+rewards = [{ type = "item", item = "create_enchantment_industry:blazes_enchanting_handbook" }, { type = "xp", amount = 75 }]
+
+[[quests]]
+key = "grindstone"
+title = "Grind It Out"
+description = ["Open the handbook, then build a mechanical grindstone. It strips enchantments and pours out liquid experience."]
+icon = "create_enchantment_industry:mechanical_grindstone"
+depends = ["handbook"]
+tags = ["codex/mod/create_enchantment_industry"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/create_enchantment_industry/enchanting_line"], title = "Know: The Enchanting Line" },
+  { type = "item", item = "create_enchantment_industry:mechanical_grindstone" },
+]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "printer"
+title = "Print Run"
+description = ["A printer copies enchanted books and written books, paid for in liquid experience."]
+icon = "create_enchantment_industry:printer"
+depends = ["grindstone"]
+tags = ["codex/mod/create_enchantment_industry"]
+tasks = [{ type = "item", item = "create_enchantment_industry:printer" }]
+rewards = [{ type = "xp", amount = 150 }]
+
+[[quests]]
+key = "blaze_enchanter"
+title = "A Blaze That Enchants"
+description = ["Upgrade a blaze burner into a blaze enchanter. Feed it experience and a template, and it enchants whatever passes by."]
+icon = "create_enchantment_industry:blaze_enchanter"
+depends = ["grindstone"]
+tags = ["codex/mod/create_enchantment_industry"]
+tasks = [{ type = "item", item = "create_enchantment_industry:blaze_enchanter" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 200 }]

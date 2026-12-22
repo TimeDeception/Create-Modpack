@@ -1,0 +1,39 @@
+# Chapter One · Submodule 11: Create + Artifacts. Found artifacts always work; crafting them needs the Codex.
+
+[chapter]
+key = "sub_artifacts"
+group = "chapter_one"
+title = "Submodule: Artifice"
+subtitle = "Create + Artifacts: find curious relics, then learn to make your own."
+icon = "artifacts:power_glove"
+order = 20
+
+[[quests]]
+key = "find"
+title = "Curious Relics"
+description = [
+  "Artifacts hide in dungeon and ruin chests, and inside mimics. Find one and wear it.",
+  "",
+  "Your reward is the Codex: Artifice.",
+]
+icon = "artifacts:lucky_scarf"
+depends = ["getting_started:new_horizons"]
+tags = ["codex/mod/artifacts"]
+tasks = [{ type = "advancement", advancement = "artifacts:amateur_archaeologist", title = "Find any artifact" }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/artifacts/artifice"], title = "Codex: Artifice" },
+  { type = "xp", amount = 100 },
+]
+
+[[quests]]
+key = "craft"
+title = "Made, Not Found"
+description = ["Read the Artifice Codex. Now artifacts can be crafted. Start with running shoes: speed for every errand."]
+icon = "artifacts:running_shoes"
+depends = ["find"]
+tags = ["codex/mod/artifacts"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/artifacts/artifice"], title = "Know: Artifice" },
+  { type = "item", item = "artifacts:running_shoes" },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]

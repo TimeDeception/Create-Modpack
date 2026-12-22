@@ -58,3 +58,10 @@ The generator places and styles every quest, so all chapters read the same way:
   - **Diamond:** a `goal = true` milestone.
   - Set `shape`/`size` on a quest to override any of these.
 - **Groups:** `_groups.toml` defines the folders in the chapter list (in order). A chapter joins one with `group = "<key>"`. Chapters without a group show at the top. Groups made in the in-game editor are kept.
+
+## More fields
+
+- **`stat` task:** `{ type = "stat", stat = "minecraft:walk_one_cm", value = 200000 }` (any `minecraft:custom` statistic).
+- **Item components on a reward:** `components = { "patchouli:book" = "apotheosis:apoth_chronicle" }`, e.g. to hand out a Patchouli guide.
+- **`min_deps = N`:** the quest opens when any N of its dependencies are done (FTB `min_required_dependencies`).
+- **Check ids:** `python3 tools/check_entries.py` checks every item and recipe in the knowledge entries and every item in these specs against the instance's mod jars.

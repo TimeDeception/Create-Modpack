@@ -1,0 +1,93 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_artifacts"
+	group: "57D1DA837E867B25"
+	id: "4D1AED2AB4322D87"
+	images: [ ]
+	order_index: 20
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "8ED5529A10D48A6A"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "artifacts:lucky_scarf"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["4E357EF3214BACE1"]
+			tags: ["codex/mod/artifacts"]
+			tasks: [
+				{
+					id: "3824506D7670CD21"
+					type: "advancement"
+					advancement: "artifacts:amateur_archaeologist"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "028937E15247D0BD"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/artifacts/artifice"]
+				}
+				{
+					id: "EFDF6D2FCF4705A8"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "16750ADF485F54E0"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "artifacts:running_shoes"
+			}
+			shape: "hexagon"
+			dependencies: ["8ED5529A10D48A6A"]
+			tags: ["codex/mod/artifacts"]
+			tasks: [
+				{
+					id: "CCD90DA39CF1658C"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/artifacts/artifice"]
+				}
+				{
+					id: "56F85795AAB2B0D3"
+					type: "item"
+					item: {
+						count: 1
+						id: "artifacts:running_shoes"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "A41CBA89A24347B0"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "1F5DEB3BC9E4E91A"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "artifacts:power_glove"
+	}
+}

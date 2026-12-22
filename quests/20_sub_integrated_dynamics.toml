@@ -72,13 +72,3 @@ tasks = [
   { type = "item", item = "integratedterminals:part_terminal_storage" },
 ]
 rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]
-
-[[quests]]
-key = "apprentice"
-title = "Integrated Dynamics: Apprentice"
-description = ["Reach 25% Integrated Dynamics mastery. Check with /codex mastery."]
-icon = "integrateddynamics:cable"
-depends = ["read_guide"]
-tags = ["codex/mod/integrateddynamics"]
-tasks = [{ type = "custom", tags = ["codex/mastery/integrateddynamics/25"], title = "25% Integrated Dynamics mastery" }]
-rewards = [{ type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]

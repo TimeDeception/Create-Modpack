@@ -1,0 +1,61 @@
+# Chapter One · Submodule 17: Create Builder (Deco, Encased, Connected, Copycats+, Factory).
+# Building blocks are Common; Connected's machines need the Codex.
+
+[chapter]
+key = "sub_builder"
+group = "chapter_one"
+title = "Submodule: Create Builder"
+subtitle = "Create + Deco, Encased, Connected, Copycats: factories worth looking at."
+icon = "create_connected:item_silo"
+order = 26
+
+[[quests]]
+key = "deco"
+title = "Make It Yours"
+description = [
+  "A factory can be beautiful. Build with Create Deco: catwalks, lamps, sheet metal.",
+  "",
+  "Your reward is the Codex: Create Builder.",
+]
+icon = "createdeco:andesite_catwalk"
+depends = ["create_core:kinetics"]
+tags = ["codex/mod/create_connected"]
+tasks = [{ type = "item", item = "createdeco:andesite_catwalk", count = 8 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_connected/builder"], title = "Codex: Create Builder" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "copycats"
+title = "Copycats"
+description = ["Copycat blocks take the look of any block you give them. Hide machinery in plain sight."]
+icon = "copycats:copycat_block"
+depends = ["deco"]
+optional = true
+tags = ["codex/mod/create_connected"]
+tasks = [{ type = "item", item = "copycats:copycat_block", count = 4 }]
+rewards = [{ type = "xp", amount = 75 }]
+
+[[quests]]
+key = "silo"
+title = "Item Silo"
+description = ["Read the Create Builder Codex. An item silo stacks under a vault for bulk storage on the cheap."]
+icon = "create_connected:item_silo"
+depends = ["deco"]
+tags = ["codex/mod/create_connected"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/create_connected/builder"], title = "Know: Create Builder" },
+  { type = "item", item = "create_connected:item_silo" },
+]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "kinetic_battery"
+title = "Wind It Up"
+description = ["A kinetic battery stores rotation and lets it out later. Sunset no longer stops the line."]
+icon = "create_connected:kinetic_battery"
+depends = ["silo"]
+tags = ["codex/mod/create_connected"]
+tasks = [{ type = "item", item = "create_connected:kinetic_battery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]

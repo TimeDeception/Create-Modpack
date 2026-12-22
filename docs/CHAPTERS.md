@@ -38,7 +38,10 @@ Libraries and quality-of-life or client mods (EMI, Jade, graves, minimap) are ne
 | **Submodule 3: Clean Power** (Create + New Age, 6 quests) | done: `create_new_age/clean_power` (Uncommon: basic motors, generator coil, brushes, solar heating, Stirling engine, basic energiser) and `advanced_power` (Rare, locked until a later chapter: advanced/reinforced machines, reactor) |
 | **Submodule 6: The Mint** (Create + Numismatics, 5 quests) | done: coins are pressed with Create (CoinCraft); the Banking Guide teaches `numismatics/banking` (vendor, depositors, bank terminal, blaze banker, salepoint) |
 | **Submodule 7: Open a Shop** (Create + Marketplace, 2 quests) | done: `create_marketplace/shops` (Registration Book) |
-| Submodules 4, 5, 8–18 | next |
+| **Submodules 4–5, 8–18** (Smart Storage, Pack for the Road, Enchanting Line, Gear Forging, Gear That Grows, Artifice, Farm Automation, Candy Shop, First Flight, Clockwork Implants, Fluids and Dyes, Create Builder, Out and About) | done: `quests/25`–`37`, one Uncommon entry each (Clockware also has a Rare masterwork entry). Apotheosis, Bonded and Enchantment Industry are taught by their own guides. Found artifacts always work; only crafting them needs the Codex |
+| **Mastery** (82 quests) | done: `quests/40_mastery.toml`. Ranks for 20 mods with B4 coin rewards plus skill points; **Eight Paths** (any 8 of 18 submodules) → **Foundations Laid** (goal: Chapter One complete) |
+
+All 18 submodules are written. Rank quests moved out of the submodule chapters into Mastery.
 
 Create Core entries:
 - **Kinetics Basics** (Common): the gateway that submodule Codices require. Taught by the first Create quest.

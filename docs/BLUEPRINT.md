@@ -279,7 +279,7 @@ Each step ends with something you can run. `runClient` means the dev client (`./
   - **Atlas Curios slot:** the Codex mod defines a dedicated slot, and Map Atlases scans every curios slot, so the atlas keeps working there.
   - 21 game tests pass. Mock players now get unique names, because commands resolve players by name.
 
-### Milestone 6: Mastery and the quest book (systems done 2026-12-21; content waits on the Chapter One questions)
+### Milestone 6: Mastery and the quest book (systems and Chapter One content done 2026-12-21; awaiting in-game checks)
 1. `ModMastery` scoring with JSON weights, cached and recomputed when its inputs change.
 2. FTB Quests task and reward handlers (from S3).
 3. One sample chapter (Create, Novice to Apprentice) with hints and a Codex reward.
@@ -289,7 +289,10 @@ Each step ends with something you can run. `runClient` means the dev client (`./
   - `/codex mastery`.
   - FTB tags (docs/QUESTS.md): mastery and knows tasks; teach and book rewards.
   - 25 game tests pass.
-  - The sample Create chapter is waiting on docs/CHAPTER-1-QUESTIONS.md.
+  - Chapter One content (docs/CHAPTERS.md):
+    - Getting Started, Create Core, all 18 submodules, the Mastery chapter (with the Chapter One goal) and the What's That Recipe bonus.
+    - 22 chapters, 175 quests, 29 knowledge entries.
+    - `tools/check_entries.py` checks every id against the pack's jars.
 
 ### Milestone 7: Skills
 1. `PlayerSkills`, a skill-tree reload listener, `SkillEffects`, and re-application on login, respawn and dimension change.

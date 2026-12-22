@@ -10,13 +10,13 @@ only objects this tool generated are replaced: chapters and quests made by hand 
 
 Spec format: see quests/README.md.
 """
-import argparse, hashlib, os, re, sys, tomllib
+import argparse, hashlib, json, os, re, sys, tomllib
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SPECS = os.path.join(REPO, "quests")
 DEFAULT_INSTANCE = os.environ.get("PRISM_INSTANCE", os.path.expanduser("~/.local/share/PrismLauncher/instances/1.21.1"))
 KEY = re.compile(r"^[a-z0-9_]+$")
-TASK_TYPES = {"checkmark", "item", "advancement", "biome", "structure", "custom", "kill", "dimension"}
+TASK_TYPES = {"checkmark", "item", "advancement", "biome", "structure", "custom", "kill", "dimension", "stat"}
 REWARD_TYPES = {"item", "xp", "xp_levels", "custom", "command", "random"}
 
 
@@ -45,6 +45,11 @@ def id_as_long(hex_id):
     return L(v - (1 << 64) if v >= (1 << 63) else v)
 
 
+def snbt_key(k):
+    """Bare keys may use [A-Za-z0-9._+-]; anything else (e.g. a component id like patchouli:book) is quoted."""
+    return k if re.fullmatch(r"[A-Za-z0-9._+-]+", k) else json.dumps(k)
+
+
 def snbt(v, indent=0):
     pad, inner = "\t" * indent, "\t" * (indent + 1)
     if isinstance(v, bool):
@@ -70,7 +75,7 @@ def snbt(v, indent=0):
     if isinstance(v, dict):
         if not v:
             return "{ }"
-        return "{\n" + "\n".join(f"{inner}{k}: {snbt(x, indent + 1)}" for k, x in v.items()) + "\n" + pad + "}"
+        return "{\n" + "\n".join(f"{inner}{snbt_key(k)}: {snbt(x, indent + 1)}" for k, x in v.items()) + "\n" + pad + "}"
     raise TypeError(type(v))
 
 
@@ -83,8 +88,11 @@ def parse_lang(text):
 
 
 # --- spec -> FTB objects ------------------------------------------------------------------------------------
-def item(spec, count=1):
-    return {"count": count, "id": spec}
+def item(spec, count=1, components=None):
+    d = {"count": count, "id": spec}
+    if components:
+        d["components"] = dict(components)
+    return d
 
 
 def build_task(ch, q, i, t, lang):
@@ -110,6 +118,9 @@ def build_task(ch, q, i, t, lang):
         d["value"] = t.get("count", 1)
     elif typ == "dimension":
         d["dimension"] = t["dimension"]
+    elif typ == "stat":
+        d["stat"] = t["stat"]  # a minecraft:custom stat, e.g. minecraft:walk_one_cm
+        d["value"] = t["value"]
     if t.get("tags"):
         d["tags"] = list(t["tags"])
     if t.get("title"):
@@ -128,7 +139,7 @@ def build_reward(ch, q, i, r, lang, tables=None):
             raise ValueError(f"{ch}/{q}: unknown reward table {r.get('table')!r}")
         d["table_id"] = id_as_long(tables[r["table"]])
     if typ == "item":
-        d["item"] = item(r["item"], r.get("count", 1))
+        d["item"] = item(r["item"], r.get("count", 1), r.get("components"))
     elif typ in ("xp", "xp_levels"):
         d["xp" if typ == "xp" else "xp_levels"] = r["amount"]
     elif typ == "command":
@@ -263,6 +274,10 @@ def build_chapter(spec, chapter_ids):
             d["dependencies"] = deps
         if q.get("optional"):
             d["optional"] = True
+        if q.get("min_deps"):
+            # "any N of these dependencies" (FTB min_required_dependencies)
+            assert q["min_deps"] <= len(deps), f"{ck}/{qk}: min_deps > dependencies"
+            d["min_required_dependencies"] = q["min_deps"]
         if q.get("repeatable"):
             d["can_repeat"] = True
             if q.get("repeat_cooldown"):

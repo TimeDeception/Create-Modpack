@@ -1,0 +1,49 @@
+# Chapter One · Submodule 12: Create + Slice & Dice
+
+[chapter]
+key = "sub_slice_and_dice"
+group = "chapter_one"
+title = "Submodule: Farm Automation"
+subtitle = "Create + Slice & Dice: fields that water, harvest and prepare themselves."
+icon = "sliceanddice:slicer"
+order = 21
+
+[[quests]]
+key = "harvest"
+title = "A Good Harvest"
+description = [
+  "Bring in a harvest by hand, one last time. Grow and gather wheat.",
+  "",
+  "Your reward is the Codex: Farm Automation.",
+]
+icon = "minecraft:wheat"
+depends = ["create_core:kinetics"]
+tags = ["codex/mod/sliceanddice"]
+tasks = [{ type = "item", item = "minecraft:wheat", count = 32 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/sliceanddice/farm_automation"], title = "Codex: Farm Automation" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "sprinkler"
+title = "Rain on Demand"
+description = ["Read the Farm Automation Codex. A sprinkler fed by a pipe waters (or fertilises) the crops around it."]
+icon = "sliceanddice:sprinkler"
+depends = ["harvest"]
+tags = ["codex/mod/sliceanddice"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/sliceanddice/farm_automation"], title = "Know: Farm Automation" },
+  { type = "item", item = "sliceanddice:sprinkler", count = 2 },
+]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "slicer"
+title = "The Slicer"
+description = ["A slicer holds a knife and does kitchen-board work for you. Put one on a belt line and food prepares itself."]
+icon = "sliceanddice:slicer"
+depends = ["sprinkler"]
+tags = ["codex/mod/sliceanddice"]
+tasks = [{ type = "item", item = "sliceanddice:slicer" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]

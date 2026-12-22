@@ -1,0 +1,53 @@
+# Chapter One · Submodule 5: Create + Sophisticated Backpacks
+# The backpack is Common; the upgrade base (and every upgrade) needs the Codex.
+
+[chapter]
+key = "sub_sophisticated_backpacks"
+group = "chapter_one"
+title = "Submodule: Pack for the Road"
+subtitle = "Create + Sophisticated Backpacks: a workshop you can wear."
+icon = "sophisticatedbackpacks:backpack"
+order = 16
+
+[[quests]]
+key = "backpack"
+title = "A Backpack"
+description = [
+  "A leather backpack carries a chest's worth of things, and can ride along on a contraption.",
+  "",
+  "Your reward is the Codex: Backpack Upgrades.",
+]
+icon = "sophisticatedbackpacks:backpack"
+depends = ["create_core:kinetics"]
+tags = ["codex/mod/sophisticatedbackpacks"]
+tasks = [{ type = "item", item = "sophisticatedbackpacks:backpack" }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/sophisticatedbackpacks/upgrades"], title = "Codex: Backpack Upgrades" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "upgrade_base"
+title = "Room for Upgrades"
+description = ["Read the Backpack Upgrades Codex, then make an upgrade base: the blank every backpack upgrade starts from."]
+icon = "sophisticatedbackpacks:upgrade_base"
+depends = ["backpack"]
+tags = ["codex/mod/sophisticatedbackpacks"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/sophisticatedbackpacks/upgrades"], title = "Know: Backpack Upgrades" },
+  { type = "item", item = "sophisticatedbackpacks:upgrade_base" },
+]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "field_kit"
+title = "Field Kit"
+description = ["A pickup upgrade fills your pack as you walk, and a feeding upgrade keeps you fed. Long trips just got easier."]
+icon = "sophisticatedbackpacks:pickup_upgrade"
+depends = ["upgrade_base"]
+tags = ["codex/mod/sophisticatedbackpacks"]
+tasks = [
+  { type = "item", item = "sophisticatedbackpacks:pickup_upgrade" },
+  { type = "item", item = "sophisticatedbackpacks:feeding_upgrade" },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]

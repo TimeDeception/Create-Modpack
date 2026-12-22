@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_sa"
+    }
+  ],
+  "mod": "create_sa",
+  "tier": "uncommon",
+  "title": "First Flight",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "create_sa:andesite_jetpack_chestplate",
+    "create_sa:copper_jetpack_chestplate",
+    "create_sa:brass_jetpack_chestplate",
+    "create_sa:andesite_exoskeleton_chestplate",
+    "create_sa:copper_exoskeleton_chestplate",
+    "create_sa:brass_exoskeleton_chestplate",
+    "create_sa:brass_drone_item",
+    "create_sa:drone_controller",
+    "create_sa:grapplin_whisk",
+    "create_sa:portable_drill",
+    "create_sa:flamethrower"
+  ],
+  "recipes": [
+    "create_sa:copper_exoskeleton_recipe",
+    "create_sa:portable_drill_recipe",
+    "create_sa:drone_controller_recipe"
+  ]
+}

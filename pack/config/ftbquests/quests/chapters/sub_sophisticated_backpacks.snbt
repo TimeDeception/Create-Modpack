@@ -1,0 +1,134 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_sophisticated_backpacks"
+	group: "57D1DA837E867B25"
+	id: "90FA67D28E00EB08"
+	images: [ ]
+	order_index: 16
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "C2E616EFC4ADC738"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:backpack"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["F01A98691241E3F8"]
+			tags: ["codex/mod/sophisticatedbackpacks"]
+			tasks: [
+				{
+					id: "F5382C60CAEF5001"
+					type: "item"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "282C2A3AAEF33A51"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/sophisticatedbackpacks/upgrades"]
+				}
+				{
+					id: "9AE14627FC7FBFF1"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "93BF7E9B4A3BA99F"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:upgrade_base"
+			}
+			shape: "hexagon"
+			dependencies: ["C2E616EFC4ADC738"]
+			tags: ["codex/mod/sophisticatedbackpacks"]
+			tasks: [
+				{
+					id: "9A62E5343BC15249"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/sophisticatedbackpacks/upgrades"]
+				}
+				{
+					id: "8721C63165505FC9"
+					type: "item"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "ED20D933114D4433"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "A0924206C46FB37E"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:pickup_upgrade"
+			}
+			dependencies: ["93BF7E9B4A3BA99F"]
+			tags: ["codex/mod/sophisticatedbackpacks"]
+			tasks: [
+				{
+					id: "701917C0AD71C9BD"
+					type: "item"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+					count: 1
+				}
+				{
+					id: "7ADFC0D7AA610229"
+					type: "item"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "9797CC54BC57287B"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "FD0DEE4D8A1ADCB6"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "sophisticatedbackpacks:backpack"
+	}
+}

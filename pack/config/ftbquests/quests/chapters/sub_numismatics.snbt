@@ -156,32 +156,6 @@
 				}
 			]
 		}
-		{
-			id: "9DC3DF6B4606D361"
-			x: 2.0d
-			y: -3.5d
-			icon: {
-				count: 1
-				id: "numismatics:crown"
-			}
-			shape: "octagon"
-			dependencies: ["1BF926EF038A20E1"]
-			tags: ["codex/mod/numismatics"]
-			tasks: [
-				{
-					id: "FF5E72B5F74189B0"
-					type: "custom"
-					tags: ["codex/mastery/numismatics/25"]
-				}
-			]
-			rewards: [
-				{
-					id: "5410A404D63B272C"
-					type: "custom"
-					tags: ["codex/skill_points/1"]
-				}
-			]
-		}
 	]
 	icon: {
 		count: 1

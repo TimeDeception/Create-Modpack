@@ -33,6 +33,13 @@ Original questions and defaults:
 
 Still open (defaults apply unless changed): B1, B3, B4, B5, C3, D1, D3, D4, D5, E1, E2.
 
+**Built on the defaults (2026-12-21):**
+- B3/B4: rank rewards are Apprentice 1 cog + 1 skill point, Journeyman 1 crown + 1, Expert 2 crowns + 2, Master 1 sun + 3.
+- D1: all 18 submodules as listed.
+- D4: exploring quests (walk 2,000 blocks, 10 biome types, village/shipwreck/trail ruins).
+- D5: chapter order.
+- E1: a Mastery chapter.
+
 ## B. Mastery and rewards
 
 | # | Question | Recommended default |

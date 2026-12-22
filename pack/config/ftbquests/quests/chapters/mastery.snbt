@@ -1,0 +1,2728 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mastery"
+	group: "57D1DA837E867B25"
+	id: "FA7027A4C037BA73"
+	images: [ ]
+	order_index: 40
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "82CC4A00FFC761AF"
+			x: 4.5d
+			y: -3.5d
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			size: 1.5d
+			dependencies: ["A401AD4EEE009604", "84791CB32B8FD06E", "8A67424A07DBD88F", "BC57D9EB649C2A98", "A0924206C46FB37E", "9F55DD39376D2878", "0E6D62D55269E151", "D9FC83A0582C7A1C", "4CD7AD91B776610A", "2DC84069B6579A2E", "16750ADF485F54E0", "A787B418D00582AA", "8A328649639DA33D", "38FC2A5215724A2C", "17DC8352595C824B", "01061A5AA919B64A", "D12C7AA86E9A0A08", "5768360C6CA3ACC8"]
+			min_required_dependencies: 8
+			tasks: [
+				{
+					id: "9BF9F211ADC6DE5F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "593EE5C0E650C96A"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "30C24478183B34AE"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "8A5107F2C1087D7A"
+			x: 9.0d
+			y: -3.5d
+			icon: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			shape: "diamond"
+			size: 1.25d
+			dependencies: ["82CC4A00FFC761AF", "8A22170056B7790A", "F4B162149F3B9A41"]
+			tasks: [
+				{
+					id: "004406EC992EADD2"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7F781ABD9042986B"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "23E7212EED19F62D"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+				{
+					id: "7F2CFDBEC7EF844F"
+					type: "custom"
+					tags: ["codex/random_book/rare"]
+				}
+			]
+		}
+		{
+			id: "767F89CE985FD220"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6330A26EABBC0B51"
+					type: "custom"
+					tags: ["codex/mastery/create/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "A60346A9B92F01A1"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "1CBF9C4450991002"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "68D8089861FB2D57"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			shape: "octagon"
+			dependencies: ["767F89CE985FD220"]
+			tasks: [
+				{
+					id: "1BC55237134BC4CA"
+					type: "custom"
+					tags: ["codex/mastery/create/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "EBC99F8F7E852D91"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "8DC88D4EE4B4EA4D"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "43D3847DA72EBF40"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			shape: "octagon"
+			dependencies: ["68D8089861FB2D57"]
+			tasks: [
+				{
+					id: "6BFB62B3D5E732AA"
+					type: "custom"
+					tags: ["codex/mastery/create/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "D1D96494E3BF79BD"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "D1A2012E6F41ECBB"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "CB90C441AFCE49FC"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			shape: "octagon"
+			dependencies: ["43D3847DA72EBF40"]
+			tasks: [
+				{
+					id: "C46F3F91B9865AC2"
+					type: "custom"
+					tags: ["codex/mastery/create/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "EBB91281EE7F6F91"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "0921ACC7CAD032E4"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "FCB04ACB6F3637DB"
+			x: 0.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "integrateddynamics:cable"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "47C6A800803F9CE3"
+					type: "custom"
+					tags: ["codex/mastery/integrateddynamics/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "D813B5C32BB79C20"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "48D5B82CE25B6337"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "516057D82881AC15"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "integrateddynamics:cable"
+			}
+			shape: "octagon"
+			dependencies: ["FCB04ACB6F3637DB"]
+			tasks: [
+				{
+					id: "CF3F8C73002C80C8"
+					type: "custom"
+					tags: ["codex/mastery/integrateddynamics/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "23035D0DE41C29BE"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "BDE4E12695DB9233"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "C31B6BD7D02D3178"
+			x: 4.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "integrateddynamics:cable"
+			}
+			shape: "octagon"
+			dependencies: ["516057D82881AC15"]
+			tasks: [
+				{
+					id: "91DC49CB949B6DF6"
+					type: "custom"
+					tags: ["codex/mastery/integrateddynamics/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "8D9B485F9E119171"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "3BFF0357BCB0D864"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "D83AF6FED9F1601D"
+			x: 6.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "integrateddynamics:cable"
+			}
+			shape: "octagon"
+			dependencies: ["C31B6BD7D02D3178"]
+			tasks: [
+				{
+					id: "D1A470EDD312C820"
+					type: "custom"
+					tags: ["codex/mastery/integrateddynamics/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "AB642D34623702B1"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "1DAFE82CA5B06034"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "954AFE3FC9EB456A"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createaddition:copper_spool"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "8FB9CF6402C99997"
+					type: "custom"
+					tags: ["codex/mastery/createaddition/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "5CA112DAADAECF75"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "1AFE6D0549239394"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "D41AA7BB58F036E0"
+			x: 2.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createaddition:copper_spool"
+			}
+			shape: "octagon"
+			dependencies: ["954AFE3FC9EB456A"]
+			tasks: [
+				{
+					id: "9F6C067CD9EF78CA"
+					type: "custom"
+					tags: ["codex/mastery/createaddition/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "6E11D2FCFFAEE543"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "DE818BFABCCAF7B6"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "C1CCB87256E7DD56"
+			x: 4.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createaddition:copper_spool"
+			}
+			shape: "octagon"
+			dependencies: ["D41AA7BB58F036E0"]
+			tasks: [
+				{
+					id: "78B6313EDC279F62"
+					type: "custom"
+					tags: ["codex/mastery/createaddition/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "2A7E7C2CC636FFDA"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "07F4631C284BAAC5"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "E668C7DB7B71C21D"
+			x: 6.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createaddition:copper_spool"
+			}
+			shape: "octagon"
+			dependencies: ["C1CCB87256E7DD56"]
+			tasks: [
+				{
+					id: "FC0340A570844067"
+					type: "custom"
+					tags: ["codex/mastery/createaddition/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "1BB5E57EDC936C32"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "89033DCBC2F7D459"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "0020E4E2A0C1C469"
+			x: 0.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_new_age:basic_motor"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "9C81FEA186C8FBC3"
+					type: "custom"
+					tags: ["codex/mastery/create_new_age/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "84375BAC400AAD4D"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "FBEB48A89E68B90E"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "2D35EF34C506CE5D"
+			x: 2.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_new_age:basic_motor"
+			}
+			shape: "octagon"
+			dependencies: ["0020E4E2A0C1C469"]
+			tasks: [
+				{
+					id: "9396F1F4482E80C4"
+					type: "custom"
+					tags: ["codex/mastery/create_new_age/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "81F5B29FF60A1AF0"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "1BF4D04437974F01"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "19ECF5DD398588D8"
+			x: 4.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_new_age:basic_motor"
+			}
+			shape: "octagon"
+			dependencies: ["2D35EF34C506CE5D"]
+			tasks: [
+				{
+					id: "0FF1255483976077"
+					type: "custom"
+					tags: ["codex/mastery/create_new_age/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "F16C9D2FB6B97B4E"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "EB151C18B267B1F2"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "985166D767F8F84A"
+			x: 6.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_new_age:basic_motor"
+			}
+			shape: "octagon"
+			dependencies: ["19ECF5DD398588D8"]
+			tasks: [
+				{
+					id: "519E2B87F0DF654C"
+					type: "custom"
+					tags: ["codex/mastery/create_new_age/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "FDA37327711FAC19"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "2B7518024B88C310"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "BB736A435649D060"
+			x: 0.0d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "sophisticatedstorage:barrel"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "F08742C0326B111D"
+					type: "custom"
+					tags: ["codex/mastery/sophisticatedstorage/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "7FEDFC4333237AC6"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "5194A0B7DAF9693C"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "6BFD17B2062928DC"
+			x: 2.0d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "sophisticatedstorage:barrel"
+			}
+			shape: "octagon"
+			dependencies: ["BB736A435649D060"]
+			tasks: [
+				{
+					id: "B636167D87DC4696"
+					type: "custom"
+					tags: ["codex/mastery/sophisticatedstorage/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "F29C01756D3C8B74"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "EAC082091A120B05"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "D6F1793F85EF2EDD"
+			x: 4.0d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "sophisticatedstorage:barrel"
+			}
+			shape: "octagon"
+			dependencies: ["6BFD17B2062928DC"]
+			tasks: [
+				{
+					id: "7096F15A071A49AA"
+					type: "custom"
+					tags: ["codex/mastery/sophisticatedstorage/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "1D0A46CC294E3E53"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "DE98B70118BF97AD"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "DAB373095A448BBC"
+			x: 6.0d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "sophisticatedstorage:barrel"
+			}
+			shape: "octagon"
+			dependencies: ["D6F1793F85EF2EDD"]
+			tasks: [
+				{
+					id: "F08907E9E37C4F5D"
+					type: "custom"
+					tags: ["codex/mastery/sophisticatedstorage/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "7F7253569A7EE5BC"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "98C10E6E6A4F7D44"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "457BC024F1403EF8"
+			x: 0.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:backpack"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "EE8156D94EEF467F"
+					type: "custom"
+					tags: ["codex/mastery/sophisticatedbackpacks/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "BCD1A50A98009223"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "5FE07277659493D6"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "470446EB14EE30B9"
+			x: 2.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:backpack"
+			}
+			shape: "octagon"
+			dependencies: ["457BC024F1403EF8"]
+			tasks: [
+				{
+					id: "B1BFBEE0DBC662FD"
+					type: "custom"
+					tags: ["codex/mastery/sophisticatedbackpacks/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "60610D46A02AFB1A"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "C49A74D629C53587"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "17DC96A230A98F23"
+			x: 4.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:backpack"
+			}
+			shape: "octagon"
+			dependencies: ["470446EB14EE30B9"]
+			tasks: [
+				{
+					id: "5AA3D1E36BA4697F"
+					type: "custom"
+					tags: ["codex/mastery/sophisticatedbackpacks/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "988D51266D43E4D8"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "AA7CF8034AB177CF"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "42D1264D1485B36A"
+			x: 6.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:backpack"
+			}
+			shape: "octagon"
+			dependencies: ["17DC96A230A98F23"]
+			tasks: [
+				{
+					id: "46A05F779F9C27E0"
+					type: "custom"
+					tags: ["codex/mastery/sophisticatedbackpacks/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "E3AE7985ABF05BA9"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "E826B9742BB02C1E"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "16A27A3B8FD4EB2E"
+			x: 0.0d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "numismatics:cog"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "F039FCB281FA2437"
+					type: "custom"
+					tags: ["codex/mastery/numismatics/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "59DFA709DF8A4D3A"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "9DC5A6D3592EA1D5"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "EF835CC4C5D673D9"
+			x: 2.0d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "numismatics:cog"
+			}
+			shape: "octagon"
+			dependencies: ["16A27A3B8FD4EB2E"]
+			tasks: [
+				{
+					id: "BE49D92741EA0E8C"
+					type: "custom"
+					tags: ["codex/mastery/numismatics/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "514482B9FA53E525"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "88DC031B4068829C"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "C98609551FCB5C72"
+			x: 4.0d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "numismatics:cog"
+			}
+			shape: "octagon"
+			dependencies: ["EF835CC4C5D673D9"]
+			tasks: [
+				{
+					id: "AC0D60A51E2354BC"
+					type: "custom"
+					tags: ["codex/mastery/numismatics/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "5BAE035F2AE2FC1E"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "A14CDB30459FC6EA"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "2726CD92B0C968E7"
+			x: 6.0d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "numismatics:cog"
+			}
+			shape: "octagon"
+			dependencies: ["C98609551FCB5C72"]
+			tasks: [
+				{
+					id: "A2F1569642848683"
+					type: "custom"
+					tags: ["codex/mastery/numismatics/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "AA40DDB8851E914A"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "E1883703BD254251"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "7C3280512AE4A81F"
+			x: 0.0d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "create_marketplace:registration_book"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "94948692AD60697D"
+					type: "custom"
+					tags: ["codex/mastery/create_marketplace/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "F8988A4E4BC77514"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "D140A15E982A4D37"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "DDF25977C9C4FFAA"
+			x: 2.0d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "create_marketplace:registration_book"
+			}
+			shape: "octagon"
+			dependencies: ["7C3280512AE4A81F"]
+			tasks: [
+				{
+					id: "29E358491DA2DE06"
+					type: "custom"
+					tags: ["codex/mastery/create_marketplace/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "DA0EEAF2F80B5D9D"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "1093DD9A39EBDC3C"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "BBD65687C9D04DCC"
+			x: 4.0d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "create_marketplace:registration_book"
+			}
+			shape: "octagon"
+			dependencies: ["DDF25977C9C4FFAA"]
+			tasks: [
+				{
+					id: "261293CFC5B36F1F"
+					type: "custom"
+					tags: ["codex/mastery/create_marketplace/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "2019CED35812979D"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "83D31962D7EE288D"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "F6A8F413ABF34A46"
+			x: 6.0d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "create_marketplace:registration_book"
+			}
+			shape: "octagon"
+			dependencies: ["BBD65687C9D04DCC"]
+			tasks: [
+				{
+					id: "8083D6DB5EA7B191"
+					type: "custom"
+					tags: ["codex/mastery/create_marketplace/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "546B3E9EE706C678"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "C8A11176D09EA002"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "60980C150BE33927"
+			x: 0.0d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "CA2056F7B09C1EE5"
+					type: "custom"
+					tags: ["codex/mastery/create_enchantment_industry/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "4B8C3BC6EF50550B"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "8916B95298FCC508"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "B6BBCB1F85A59B57"
+			x: 2.0d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			shape: "octagon"
+			dependencies: ["60980C150BE33927"]
+			tasks: [
+				{
+					id: "5D63BF863994E173"
+					type: "custom"
+					tags: ["codex/mastery/create_enchantment_industry/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "A7EA4FB0FD2B06FB"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "1D88E14FA5FAFA92"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "41885A592746D827"
+			x: 4.0d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			shape: "octagon"
+			dependencies: ["B6BBCB1F85A59B57"]
+			tasks: [
+				{
+					id: "2E6D64651F4E75E9"
+					type: "custom"
+					tags: ["codex/mastery/create_enchantment_industry/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "79F84283359C1952"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "487B326819EE2E9F"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "7F15C35933B7F40D"
+			x: 6.0d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			shape: "octagon"
+			dependencies: ["41885A592746D827"]
+			tasks: [
+				{
+					id: "E4435D91664A8BFE"
+					type: "custom"
+					tags: ["codex/mastery/create_enchantment_industry/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "136AED8E654391EA"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "2566081BE022363B"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "0D5FF8DA7558AF34"
+			x: 0.0d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "apotheosis:gem_dust"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1076E3262A805A44"
+					type: "custom"
+					tags: ["codex/mastery/apotheosis/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "AFCC8CA701AA5DF3"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "033160F9AF94ABE3"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "7F52832EF5182FFB"
+			x: 2.0d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "apotheosis:gem_dust"
+			}
+			shape: "octagon"
+			dependencies: ["0D5FF8DA7558AF34"]
+			tasks: [
+				{
+					id: "60A6CEA2318E2A7E"
+					type: "custom"
+					tags: ["codex/mastery/apotheosis/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "82BC074065813B20"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "270D77789D16B17E"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "7CF70950988566D9"
+			x: 4.0d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "apotheosis:gem_dust"
+			}
+			shape: "octagon"
+			dependencies: ["7F52832EF5182FFB"]
+			tasks: [
+				{
+					id: "538D32B956DCDF34"
+					type: "custom"
+					tags: ["codex/mastery/apotheosis/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "F61DCDF0B60771D2"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "6FD4ED8DB68F412B"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "F61128A5FC328A97"
+			x: 6.0d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "apotheosis:gem_dust"
+			}
+			shape: "octagon"
+			dependencies: ["7CF70950988566D9"]
+			tasks: [
+				{
+					id: "309E12E81328B2ED"
+					type: "custom"
+					tags: ["codex/mastery/apotheosis/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "1A8E568C9E0DB7BB"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "39A2E6FAAB63F189"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "B14E56B28A29D1F3"
+			x: 9.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "bonded:tool_bench"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1582E5EA6279BDE1"
+					type: "custom"
+					tags: ["codex/mastery/bonded/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "328384BF12A11A45"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "924CDC6E57B23013"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "38B4C4A7B05B4A82"
+			x: 11.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "bonded:tool_bench"
+			}
+			shape: "octagon"
+			dependencies: ["B14E56B28A29D1F3"]
+			tasks: [
+				{
+					id: "A901392B3A1CC872"
+					type: "custom"
+					tags: ["codex/mastery/bonded/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "D47B423E38C86F7C"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "90E499F0C76AE408"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "754A20D8A6840B1C"
+			x: 13.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "bonded:tool_bench"
+			}
+			shape: "octagon"
+			dependencies: ["38B4C4A7B05B4A82"]
+			tasks: [
+				{
+					id: "14FBE603AA01728E"
+					type: "custom"
+					tags: ["codex/mastery/bonded/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "0625255383C7AFC0"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "D0CFBB2D3A59F94D"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "B174DB0DB55ED7F8"
+			x: 15.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "bonded:tool_bench"
+			}
+			shape: "octagon"
+			dependencies: ["754A20D8A6840B1C"]
+			tasks: [
+				{
+					id: "B5ED4B4B5F3686AC"
+					type: "custom"
+					tags: ["codex/mastery/bonded/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "391D807568951F05"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "B30CBF8F09AAA471"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "D53BE71572A88E98"
+			x: 9.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "artifacts:power_glove"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "254273DA5A2EEC84"
+					type: "custom"
+					tags: ["codex/mastery/artifacts/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "BD96631C7FB2086F"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "5DE9873FA047AAF5"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "D2D9809E9FA0F93D"
+			x: 11.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "artifacts:power_glove"
+			}
+			shape: "octagon"
+			dependencies: ["D53BE71572A88E98"]
+			tasks: [
+				{
+					id: "B56168E4D0E4086A"
+					type: "custom"
+					tags: ["codex/mastery/artifacts/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "09B758E504334E65"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "C4ABA2D475229AEB"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "C90F6E692A602632"
+			x: 13.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "artifacts:power_glove"
+			}
+			shape: "octagon"
+			dependencies: ["D2D9809E9FA0F93D"]
+			tasks: [
+				{
+					id: "C864E23B11D86EAA"
+					type: "custom"
+					tags: ["codex/mastery/artifacts/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "21D2B4872D2F1691"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "7079A65D68D0C4C6"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "3C976BF2F4A0B6AB"
+			x: 15.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "artifacts:power_glove"
+			}
+			shape: "octagon"
+			dependencies: ["C90F6E692A602632"]
+			tasks: [
+				{
+					id: "CD5A0DE0A776289B"
+					type: "custom"
+					tags: ["codex/mastery/artifacts/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "A2F5AD0151BEF896"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "AB9BCD766F73AEAA"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "7B55884160F00D47"
+			x: 9.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "sliceanddice:slicer"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3EEEF6F6E9ED7FD6"
+					type: "custom"
+					tags: ["codex/mastery/sliceanddice/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "00DD800BABA2055D"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "6E45DB4CAEF1948A"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "5BBD19AF3DAF4738"
+			x: 11.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "sliceanddice:slicer"
+			}
+			shape: "octagon"
+			dependencies: ["7B55884160F00D47"]
+			tasks: [
+				{
+					id: "AFA28D570BFB077C"
+					type: "custom"
+					tags: ["codex/mastery/sliceanddice/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "E9D1AC0C644999AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "995C3DD722BE6F7B"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "9CC792707617F1E6"
+			x: 13.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "sliceanddice:slicer"
+			}
+			shape: "octagon"
+			dependencies: ["5BBD19AF3DAF4738"]
+			tasks: [
+				{
+					id: "05F69BAFE5D384F6"
+					type: "custom"
+					tags: ["codex/mastery/sliceanddice/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "42A8B3512710F128"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "910D99BBD5214305"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "0967FD77A67A6D97"
+			x: 15.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "sliceanddice:slicer"
+			}
+			shape: "octagon"
+			dependencies: ["9CC792707617F1E6"]
+			tasks: [
+				{
+					id: "5168F3586F3C92DB"
+					type: "custom"
+					tags: ["codex/mastery/sliceanddice/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "5A444471F7D0F31A"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "7B3AE6170DA9E970"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "DD613FC589F7F52F"
+			x: 9.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_confectionery:bar_of_black_chocolate"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2D702043EA92973D"
+					type: "custom"
+					tags: ["codex/mastery/create_confectionery/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "96DCA480575B65B8"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "3D6BB7A9312DE933"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "9B0C86C4B7820C95"
+			x: 11.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_confectionery:bar_of_black_chocolate"
+			}
+			shape: "octagon"
+			dependencies: ["DD613FC589F7F52F"]
+			tasks: [
+				{
+					id: "6678F15B1DD9CDE0"
+					type: "custom"
+					tags: ["codex/mastery/create_confectionery/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "A76B455941B3321F"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "A432935546F64AD7"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "F1957A01B0A7C948"
+			x: 13.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_confectionery:bar_of_black_chocolate"
+			}
+			shape: "octagon"
+			dependencies: ["9B0C86C4B7820C95"]
+			tasks: [
+				{
+					id: "9F99CA9F008801A0"
+					type: "custom"
+					tags: ["codex/mastery/create_confectionery/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "7C555548FD8AAC48"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "BD5F01D2D7C294F6"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "CEEC559E6E9CBBD1"
+			x: 15.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create_confectionery:bar_of_black_chocolate"
+			}
+			shape: "octagon"
+			dependencies: ["F1957A01B0A7C948"]
+			tasks: [
+				{
+					id: "A151A90908D618E5"
+					type: "custom"
+					tags: ["codex/mastery/create_confectionery/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "4D1C2DC17E233E19"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "7FBF3A4245C14C5E"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "389C75FB2D029213"
+			x: 9.0d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "create_sa:andesite_jetpack_chestplate"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "B5576AE3C7EC2A1E"
+					type: "custom"
+					tags: ["codex/mastery/create_sa/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "D8BA69396EEBE489"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "D0643792F98E44E5"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "29F3953DE81300E9"
+			x: 11.0d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "create_sa:andesite_jetpack_chestplate"
+			}
+			shape: "octagon"
+			dependencies: ["389C75FB2D029213"]
+			tasks: [
+				{
+					id: "5BB3BE882709B072"
+					type: "custom"
+					tags: ["codex/mastery/create_sa/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "147304A77ED277C2"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "FB39436FDEA86081"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "E18319CA75954BAA"
+			x: 13.0d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "create_sa:andesite_jetpack_chestplate"
+			}
+			shape: "octagon"
+			dependencies: ["29F3953DE81300E9"]
+			tasks: [
+				{
+					id: "32A614430C0D3643"
+					type: "custom"
+					tags: ["codex/mastery/create_sa/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "D0C58181712CFBD9"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "158C360962509681"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "A5B4FD2ACC8E5805"
+			x: 15.0d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "create_sa:andesite_jetpack_chestplate"
+			}
+			shape: "octagon"
+			dependencies: ["E18319CA75954BAA"]
+			tasks: [
+				{
+					id: "E094E99F52067F48"
+					type: "custom"
+					tags: ["codex/mastery/create_sa/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "719A21CF4F612C5B"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "55260FA135299353"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "DAE9BAE4D5F8847C"
+			x: 9.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "clockware:clockwork_heart_prototype"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "A038A1D57268A2CC"
+					type: "custom"
+					tags: ["codex/mastery/clockware/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "4B49F42715185DE3"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "2771AC1F31977D2C"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "3C0AB913CB8936B8"
+			x: 11.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "clockware:clockwork_heart_prototype"
+			}
+			shape: "octagon"
+			dependencies: ["DAE9BAE4D5F8847C"]
+			tasks: [
+				{
+					id: "9767B2C65B8010ED"
+					type: "custom"
+					tags: ["codex/mastery/clockware/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "97DC26A9FF1100DD"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "7585747679E2662D"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "BA9DFA1EB8CE5B12"
+			x: 13.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "clockware:clockwork_heart_prototype"
+			}
+			shape: "octagon"
+			dependencies: ["3C0AB913CB8936B8"]
+			tasks: [
+				{
+					id: "28A8861BC840CF6C"
+					type: "custom"
+					tags: ["codex/mastery/clockware/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "07F625251A8A604C"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "94E6DF84114A8D75"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "73BCA6F07D918F48"
+			x: 15.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "clockware:clockwork_heart_prototype"
+			}
+			shape: "octagon"
+			dependencies: ["BA9DFA1EB8CE5B12"]
+			tasks: [
+				{
+					id: "4DB75490C219AC38"
+					type: "custom"
+					tags: ["codex/mastery/clockware/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "B948EC7662845181"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "CC73EAB07E937360"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "1E1CA63A5D0754FF"
+			x: 9.0d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "create_dragons_plus:fluid_hatch"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "E4760A6118E3D5DA"
+					type: "custom"
+					tags: ["codex/mastery/create_dragons_plus/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "0A6BBE7EAFD03431"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "3A500CF70C39B02F"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "D1FFABC7A831F103"
+			x: 11.0d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "create_dragons_plus:fluid_hatch"
+			}
+			shape: "octagon"
+			dependencies: ["1E1CA63A5D0754FF"]
+			tasks: [
+				{
+					id: "3BC8B9E7C8352C2F"
+					type: "custom"
+					tags: ["codex/mastery/create_dragons_plus/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "C2B032B751731E66"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "698EE8489333A67B"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "8D6FF1410347A90B"
+			x: 13.0d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "create_dragons_plus:fluid_hatch"
+			}
+			shape: "octagon"
+			dependencies: ["D1FFABC7A831F103"]
+			tasks: [
+				{
+					id: "8D12995389700E68"
+					type: "custom"
+					tags: ["codex/mastery/create_dragons_plus/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "DEBC4E7B9DD448B3"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "40AD099BE09D73B1"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "E11B36C123AEF819"
+			x: 15.0d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "create_dragons_plus:fluid_hatch"
+			}
+			shape: "octagon"
+			dependencies: ["8D6FF1410347A90B"]
+			tasks: [
+				{
+					id: "E09C6AB7636D9279"
+					type: "custom"
+					tags: ["codex/mastery/create_dragons_plus/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "E5FB70E0C9A1F16B"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "30CEB9EE6CECE2C4"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "8DE6CCC289A8B640"
+			x: 9.0d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "create_connected:item_silo"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "37716CD2416CB9CC"
+					type: "custom"
+					tags: ["codex/mastery/create_connected/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "6B37A49A7759A777"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "B072CC7DFCD7DD44"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "60F02105A4947ECF"
+			x: 11.0d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "create_connected:item_silo"
+			}
+			shape: "octagon"
+			dependencies: ["8DE6CCC289A8B640"]
+			tasks: [
+				{
+					id: "4396994387E28A55"
+					type: "custom"
+					tags: ["codex/mastery/create_connected/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "947C13B6632E8A9F"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "709EE973A126C7F8"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "2DDD0CA47941AEC7"
+			x: 13.0d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "create_connected:item_silo"
+			}
+			shape: "octagon"
+			dependencies: ["60F02105A4947ECF"]
+			tasks: [
+				{
+					id: "EF2662F9D9B3B8C4"
+					type: "custom"
+					tags: ["codex/mastery/create_connected/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "F4AA7DEA39E61161"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "A75FBF6544CC7B70"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "19466851006D23A0"
+			x: 15.0d
+			y: 10.5d
+			icon: {
+				count: 1
+				id: "create_connected:item_silo"
+			}
+			shape: "octagon"
+			dependencies: ["2DDD0CA47941AEC7"]
+			tasks: [
+				{
+					id: "8B7C202E4E45B19F"
+					type: "custom"
+					tags: ["codex/mastery/create_connected/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "A9A873DCBBF31760"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "D7920AF5A91AB8B9"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "067B8446B282AFD7"
+			x: 9.0d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "aeronautics:propeller_bearing"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "68DF83B343CF5B4B"
+					type: "custom"
+					tags: ["codex/mastery/aeronautics/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "E49744CBD61A6BF2"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "1CE1752A56B4620F"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "4D4A47E63B327F5E"
+			x: 11.0d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "aeronautics:propeller_bearing"
+			}
+			shape: "octagon"
+			dependencies: ["067B8446B282AFD7"]
+			tasks: [
+				{
+					id: "088E216B79372694"
+					type: "custom"
+					tags: ["codex/mastery/aeronautics/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "491C2ECE1234BE85"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "CDA68614411F6338"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "3FDEAD9316F3C3DD"
+			x: 13.0d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "aeronautics:propeller_bearing"
+			}
+			shape: "octagon"
+			dependencies: ["4D4A47E63B327F5E"]
+			tasks: [
+				{
+					id: "0305E515A7FF0742"
+					type: "custom"
+					tags: ["codex/mastery/aeronautics/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "5F2D4861A7AD0763"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "6A9D21948269D28B"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "08B38867B21F7C69"
+			x: 15.0d
+			y: 12.0d
+			icon: {
+				count: 1
+				id: "aeronautics:propeller_bearing"
+			}
+			shape: "octagon"
+			dependencies: ["3FDEAD9316F3C3DD"]
+			tasks: [
+				{
+					id: "577E38A2DF9789EA"
+					type: "custom"
+					tags: ["codex/mastery/aeronautics/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "CBACC78E626AD7B8"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "94E858CE5227F942"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "0E59D6360FDC338A"
+			x: 9.0d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "offroad:wheel_mount"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0A3F2AE83BE87549"
+					type: "custom"
+					tags: ["codex/mastery/offroad/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "7B5D2161289B29D6"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "7B06BC460709887E"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "6C42F2C0BD8739B9"
+			x: 11.0d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "offroad:wheel_mount"
+			}
+			shape: "octagon"
+			dependencies: ["0E59D6360FDC338A"]
+			tasks: [
+				{
+					id: "E1B80027BB0BA454"
+					type: "custom"
+					tags: ["codex/mastery/offroad/50"]
+				}
+			]
+			rewards: [
+				{
+					id: "2C5B6100A093B8B7"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "75F49E886565A5B9"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "C9C053FFCBFA001C"
+			x: 13.0d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "offroad:wheel_mount"
+			}
+			shape: "octagon"
+			dependencies: ["6C42F2C0BD8739B9"]
+			tasks: [
+				{
+					id: "D63713890F2B0B69"
+					type: "custom"
+					tags: ["codex/mastery/offroad/75"]
+				}
+			]
+			rewards: [
+				{
+					id: "6B87F893B503AB6D"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "C060A2F925C75CE8"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "C707CAFC1118A474"
+			x: 15.0d
+			y: 13.5d
+			icon: {
+				count: 1
+				id: "offroad:wheel_mount"
+			}
+			shape: "octagon"
+			dependencies: ["C9C053FFCBFA001C"]
+			tasks: [
+				{
+					id: "4D028A3357613D41"
+					type: "custom"
+					tags: ["codex/mastery/offroad/100"]
+				}
+			]
+			rewards: [
+				{
+					id: "4D772F181D7E2526"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "8650D791FBBB67A7"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "minecraft:experience_bottle"
+	}
+}

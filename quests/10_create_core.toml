@@ -160,28 +160,3 @@ tasks = [
 rewards = [{ type = "xp", amount = 200 }]
 
 # --- Mastery ------------------------------------------------------------------------------------
-[[quests]]
-key = "apprentice"
-title = "Create: Apprentice"
-description = ["Reach 25% Create mastery: knowledge learned, Create quests done and Create items crafted all count. Check with /codex mastery."]
-icon = "create:andesite_casing"
-depends = ["kinetics"]
-tags = ["codex/mod/create"]
-tasks = [{ type = "custom", tags = ["codex/mastery/create/25"], title = "25% Create mastery" }]
-rewards = [
-  { type = "item", item = "numismatics:cog", count = 1 },
-  { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" },
-]
-
-[[quests]]
-key = "journeyman"
-title = "Create: Journeyman"
-description = ["Reach 50% Create mastery."]
-icon = "create:brass_casing"
-depends = ["apprentice"]
-tags = ["codex/mod/create"]
-tasks = [{ type = "custom", tags = ["codex/mastery/create/50"], title = "50% Create mastery" }]
-rewards = [
-  { type = "item", item = "numismatics:crown", count = 1 },
-  { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" },
-]

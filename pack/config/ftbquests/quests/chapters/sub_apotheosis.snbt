@@ -1,0 +1,165 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_apotheosis"
+	group: "57D1DA837E867B25"
+	id: "C839702077D81131"
+	images: [ ]
+	order_index: 18
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "CC529AFF36BDCC53"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "apotheosis:gem_dust"
+			}
+			size: 1.5d
+			dependencies: ["F534B57937A755CF"]
+			tags: ["codex/mod/apotheosis"]
+			tasks: [
+				{
+					id: "300C4266248B7EFD"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 10
+				}
+			]
+			rewards: [
+				{
+					id: "5C8F1C892B4F4B78"
+					type: "item"
+					item: {
+						count: 1
+						id: "patchouli:guide_book"
+						components: {
+							"patchouli:book": "apotheosis:apoth_chronicle"
+						}
+					}
+				}
+				{
+					id: "B9D5A6E666D73D47"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "6412BB2FE29C9FE6"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "apotheosis:salvaging_table"
+			}
+			shape: "hexagon"
+			dependencies: ["CC529AFF36BDCC53"]
+			tags: ["codex/mod/apotheosis"]
+			tasks: [
+				{
+					id: "91C40F1DB5CA1161"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/apotheosis/gear_forging"]
+				}
+				{
+					id: "49D0D1ADE52878A7"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:salvaging_table"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "800399D63BD9CBC1"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "A7A625025C710E22"
+			x: 4.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "apotheosis:simple_reforging_table"
+			}
+			dependencies: ["6412BB2FE29C9FE6"]
+			tags: ["codex/mod/apotheosis"]
+			tasks: [
+				{
+					id: "FED4DD02DA8DF25D"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:simple_reforging_table"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "C8B885DC5DE68D94"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "4CD7AD91B776610A"
+			x: 4.0d
+			y: 0.875d
+			icon: {
+				count: 1
+				id: "apotheosis:gem_cutting_table"
+			}
+			dependencies: ["6412BB2FE29C9FE6"]
+			tags: ["codex/mod/apotheosis"]
+			tasks: [
+				{
+					id: "4C7477E1C976E506"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem_cutting_table"
+					}
+					count: 1
+				}
+				{
+					id: "1E8D06765E5B92FB"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_socketing"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "C35DDE154F22D3E5"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "A5784B7A6B379870"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "apotheosis:reforging_table"
+	}
+}

@@ -62,13 +62,3 @@ depends = ["banking"]
 tags = ["codex/mod/numismatics"]
 tasks = [{ type = "item", item = "numismatics:vendor" }]
 rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 100 }]
-
-[[quests]]
-key = "apprentice"
-title = "Numismatics: Apprentice"
-description = ["Reach 25% Numismatics mastery."]
-icon = "numismatics:crown"
-depends = ["mint"]
-tags = ["codex/mod/numismatics"]
-tasks = [{ type = "custom", tags = ["codex/mastery/numismatics/25"], title = "25% Numismatics mastery" }]
-rewards = [{ type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]

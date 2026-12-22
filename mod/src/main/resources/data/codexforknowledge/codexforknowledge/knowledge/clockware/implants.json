@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "clockware"
+    }
+  ],
+  "mod": "clockware",
+  "tier": "uncommon",
+  "title": "Clockwork Implants",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "clockware:ripperdoc_table"
+  ],
+  "recipes": [
+    "clockware:ripperdoc_table"
+  ],
+  "recipe_patterns": [
+    "clockware:*_prototype",
+    "clockware:*_refined"
+  ]
+}

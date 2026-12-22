@@ -80,13 +80,3 @@ tasks = [
   { type = "item", item = "create_new_age:overcharged_iron", count = 4 },
 ]
 rewards = [{ type = "xp", amount = 150 }]
-
-[[quests]]
-key = "apprentice"
-title = "New Age: Apprentice"
-description = ["Reach 25% New Age mastery."]
-icon = "create_new_age:basic_motor_extension"
-depends = ["magnets"]
-tags = ["codex/mod/create_new_age"]
-tasks = [{ type = "custom", tags = ["codex/mastery/create_new_age/25"], title = "25% New Age mastery" }]
-rewards = [{ type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]

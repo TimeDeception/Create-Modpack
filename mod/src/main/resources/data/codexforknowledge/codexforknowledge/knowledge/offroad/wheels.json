@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "offroad"
+    }
+  ],
+  "mod": "offroad",
+  "tier": "uncommon",
+  "title": "Wheels and Drills",
+  "mastery": 2,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "offroad:wheel_mount",
+    "offroad:borehead_bearing",
+    "offroad:rockcutting_wheel"
+  ],
+  "recipes": [
+    "offroad:wheel_mount",
+    "offroad:borehead_bearing",
+    "offroad:rockcutting_wheel"
+  ]
+}

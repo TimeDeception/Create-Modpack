@@ -65,13 +65,3 @@ depends = ["grid"]
 tags = ["codex/mod/createaddition"]
 tasks = [{ type = "item", item = "createaddition:electric_motor" }]
 rewards = [{ type = "xp", amount = 150 }]
-
-[[quests]]
-key = "apprentice"
-title = "Crafts & Additions: Apprentice"
-description = ["Reach 25% Crafts & Additions mastery."]
-icon = "createaddition:copper_spool"
-depends = ["rolling"]
-tags = ["codex/mod/createaddition"]
-tasks = [{ type = "custom", tags = ["codex/mastery/createaddition/25"], title = "25% Crafts & Additions mastery" }]
-rewards = [{ type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]

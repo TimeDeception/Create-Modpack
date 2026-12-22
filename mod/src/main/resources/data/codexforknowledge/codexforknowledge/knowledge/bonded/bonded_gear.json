@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bonded"
+    }
+  ],
+  "mod": "bonded",
+  "tier": "uncommon",
+  "title": "Gear That Grows",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "taught_by": [
+    {
+      "item": "bonded:bonded_field_guide"
+    }
+  ],
+  "machines": [
+    "bonded:tool_bench",
+    "bonded:repair_bench"
+  ],
+  "recipes": [
+    "bonded:tool_bench",
+    "bonded:repair_bench",
+    "bonded:tempered_gold_ingot"
+  ]
+}

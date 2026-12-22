@@ -1,0 +1,156 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_enchantment_industry"
+	group: "57D1DA837E867B25"
+	id: "C5FB6B76270A0CE8"
+	images: [ ]
+	order_index: 17
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "708A3CCF3589F32B"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:blazes_enchanting_handbook"
+			}
+			size: 1.5d
+			dependencies: ["36CFA7522E72A033"]
+			tags: ["codex/mod/create_enchantment_industry"]
+			tasks: [
+				{
+					id: "F665D53270CD2C49"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:experience_nugget"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "BDBC759DE2FFD2FC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blazes_enchanting_handbook"
+					}
+				}
+				{
+					id: "B0D255D5074CF2F7"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "6CAE6C0F6A486D75"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			shape: "hexagon"
+			dependencies: ["708A3CCF3589F32B"]
+			tags: ["codex/mod/create_enchantment_industry"]
+			tasks: [
+				{
+					id: "D4C90745A4ED2DF2"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/create_enchantment_industry/enchanting_line"]
+				}
+				{
+					id: "5EA27208296E520C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:mechanical_grindstone"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "79350F23B9816E03"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "174615DD2FD55211"
+			x: 4.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:printer"
+			}
+			dependencies: ["6CAE6C0F6A486D75"]
+			tags: ["codex/mod/create_enchantment_industry"]
+			tasks: [
+				{
+					id: "005801072F45253B"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:printer"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "430DBE5131960949"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "D9FC83A0582C7A1C"
+			x: 4.0d
+			y: 0.875d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:blaze_enchanter"
+			}
+			dependencies: ["6CAE6C0F6A486D75"]
+			tags: ["codex/mod/create_enchantment_industry"]
+			tasks: [
+				{
+					id: "D5DE7FB7C256350B"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_enchanter"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "0413ABD3A6E536B6"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "420FE2276F34C6E6"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "create_enchantment_industry:blaze_enchanter"
+	}
+}

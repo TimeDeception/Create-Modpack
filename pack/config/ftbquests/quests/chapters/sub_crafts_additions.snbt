@@ -173,32 +173,6 @@
 				}
 			]
 		}
-		{
-			id: "E5C79D7929D5AA2C"
-			x: 2.0d
-			y: -2.625d
-			icon: {
-				count: 1
-				id: "createaddition:copper_spool"
-			}
-			shape: "octagon"
-			dependencies: ["6076B8D7377918F1"]
-			tags: ["codex/mod/createaddition"]
-			tasks: [
-				{
-					id: "DDFCB9930DC83780"
-					type: "custom"
-					tags: ["codex/mastery/createaddition/25"]
-				}
-			]
-			rewards: [
-				{
-					id: "2D841DA9A20B5E1C"
-					type: "custom"
-					tags: ["codex/skill_points/1"]
-				}
-			]
-		}
 	]
 	icon: {
 		count: 1

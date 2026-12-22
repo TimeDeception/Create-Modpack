@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "apotheosis"
+    }
+  ],
+  "mod": "apotheosis",
+  "tier": "uncommon",
+  "title": "Gear Forging",
+  "mastery": 4,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "taught_by": [
+    {
+      "item": "patchouli:guide_book",
+      "patchouli_book": "apotheosis:apoth_chronicle"
+    }
+  ],
+  "machines": [
+    "apotheosis:simple_reforging_table",
+    "apotheosis:reforging_table",
+    "apotheosis:salvaging_table",
+    "apotheosis:gem_cutting_table",
+    "apotheosis:augmenting_table"
+  ],
+  "recipes": [
+    "apotheosis:simple_reforging_table",
+    "apotheosis:reforging_table",
+    "apotheosis:salvaging_table",
+    "apotheosis:gem_cutting_table",
+    "apotheosis:augmenting_table",
+    "apotheosis:sigil_of_socketing",
+    "apotheosis:sigil_of_withdrawal"
+  ]
+}

@@ -1,0 +1,49 @@
+# Chapter One · Submodule 16: Create + Dragons Plus. Dye buckets and fan processing stay Common.
+
+[chapter]
+key = "sub_dragons_plus"
+group = "chapter_one"
+title = "Submodule: Fluids and Dyes"
+subtitle = "Create + Dragons Plus: dye by the bucket, fluids that go anywhere."
+icon = "create_dragons_plus:fluid_hatch"
+order = 25
+
+[[quests]]
+key = "dye"
+title = "Dye by the Bucket"
+description = [
+  "Mix dye into water and you get dye by the bucket, ready to colour whole belts of wool.",
+  "",
+  "Your reward is the Codex: Fluid Logistics.",
+]
+icon = "create_dragons_plus:blue_dye_bucket"
+depends = ["create_core:mixing"]
+tags = ["codex/mod/create_dragons_plus"]
+tasks = [{ type = "item", item = "create_dragons_plus:blue_dye_bucket" }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_dragons_plus/fluid_logistics"], title = "Codex: Fluid Logistics" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "hatch"
+title = "Fluid Hatch"
+description = ["Read the Fluid Logistics Codex. A fluid hatch lets you pour buckets straight into tanks and machines."]
+icon = "create_dragons_plus:fluid_hatch"
+depends = ["dye"]
+tags = ["codex/mod/create_dragons_plus"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/create_dragons_plus/fluid_logistics"], title = "Know: Fluid Logistics" },
+  { type = "item", item = "create_dragons_plus:fluid_hatch" },
+]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "fragile_tank"
+title = "Handle With Care"
+description = ["A fragile fluid tank keeps its contents when you break it: fluids you can carry."]
+icon = "create_dragons_plus:fragile_fluid_tank"
+depends = ["hatch"]
+tags = ["codex/mod/create_dragons_plus"]
+tasks = [{ type = "item", item = "create_dragons_plus:fragile_fluid_tank" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]

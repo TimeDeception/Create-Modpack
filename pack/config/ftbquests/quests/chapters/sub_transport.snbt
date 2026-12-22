@@ -1,0 +1,302 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_transport"
+	group: "57D1DA837E867B25"
+	id: "827EDA8542D9396A"
+	images: [ ]
+	order_index: 27
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "17E055BFBFC8CE3F"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:leather_boots"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["4E357EF3214BACE1"]
+			tags: ["codex/mod/offroad"]
+			tasks: [
+				{
+					id: "5FC7A8F17AC78763"
+					type: "stat"
+					stat: "minecraft:walk_one_cm"
+					value: 200000
+				}
+			]
+			rewards: [
+				{
+					id: "5B256A4F63E01267"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/offroad/wheels"]
+				}
+				{
+					id: "134F016763812DA5"
+					type: "item"
+					item: {
+						count: 8
+						id: "numismatics:spur"
+					}
+				}
+			]
+		}
+		{
+			id: "B8B269B3C0B468E8"
+			x: 2.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "offroad:wheel_mount"
+			}
+			shape: "hexagon"
+			dependencies: ["17E055BFBFC8CE3F"]
+			tags: ["codex/mod/offroad"]
+			tasks: [
+				{
+					id: "03F6BE1CB9BD5463"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/offroad/wheels"]
+				}
+				{
+					id: "DDA9C0F2FA51E1C4"
+					type: "item"
+					item: {
+						count: 1
+						id: "offroad:wheel_mount"
+					}
+					count: 4
+				}
+				{
+					id: "EE7A8EC2EB5F5915"
+					type: "item"
+					item: {
+						count: 1
+						id: "offroad:tire"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "0CA496552B22CE19"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "93E57CF67E6F96B8"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:map"
+			}
+			shape: "hexagon"
+			dependencies: ["B8B269B3C0B468E8"]
+			tags: ["codex/mod/offroad"]
+			tasks: [
+				{
+					id: "0A134D8700B7F21E"
+					type: "biome"
+					biome: "#minecraft:is_forest"
+				}
+				{
+					id: "D58A6EDF2D1DC684"
+					type: "biome"
+					biome: "#minecraft:is_taiga"
+				}
+				{
+					id: "588B9ACCD8B788AF"
+					type: "biome"
+					biome: "#minecraft:is_savanna"
+				}
+				{
+					id: "981F5D3C88752067"
+					type: "biome"
+					biome: "#minecraft:is_badlands"
+				}
+				{
+					id: "66194D626D365581"
+					type: "biome"
+					biome: "minecraft:desert"
+				}
+			]
+			rewards: [
+				{
+					id: "E872D4419096790A"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/aeronautics/flight"]
+				}
+				{
+					id: "F14F3EC4EA11BC26"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+			]
+		}
+		{
+			id: "11BB8D597C9E76CA"
+			x: 2.0d
+			y: 0.875d
+			icon: {
+				count: 1
+				id: "map_atlases:atlas"
+			}
+			dependencies: ["17E055BFBFC8CE3F"]
+			tags: ["codex/mod/offroad"]
+			tasks: [
+				{
+					id: "525FB5E1C32DA9AE"
+					type: "structure"
+					structure: "#minecraft:village"
+				}
+				{
+					id: "2FC12D2E08ED2297"
+					type: "structure"
+					structure: "minecraft:shipwreck"
+				}
+				{
+					id: "CD58C084CF63E804"
+					type: "structure"
+					structure: "minecraft:trail_ruins"
+				}
+			]
+			rewards: [
+				{
+					id: "9180529529533FE7"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "FA8F7E2C9047F9D8"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "245251C657FEA188"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "aeronautics:propeller_bearing"
+			}
+			shape: "hexagon"
+			dependencies: ["93E57CF67E6F96B8"]
+			tags: ["codex/mod/aeronautics"]
+			tasks: [
+				{
+					id: "C79B19E91E618BF4"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/aeronautics/flight"]
+				}
+				{
+					id: "4D0226F0E1BA8BF5"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:propeller_bearing"
+					}
+					count: 1
+				}
+				{
+					id: "1CB22151582212E0"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "0F6690990CC1DA3D"
+					type: "item"
+					item: {
+						count: 2
+						id: "aeronautics:andesite_propeller"
+					}
+				}
+				{
+					id: "82FB7429DDE8450B"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "5768360C6CA3ACC8"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:filled_map"
+			}
+			dependencies: ["245251C657FEA188"]
+			tags: ["codex/mod/aeronautics"]
+			tasks: [
+				{
+					id: "9956B4816F185C43"
+					type: "biome"
+					biome: "#minecraft:is_mountain"
+				}
+				{
+					id: "0D1D8F0AC36981D0"
+					type: "biome"
+					biome: "#minecraft:is_jungle"
+				}
+				{
+					id: "063A0DD4163C66B9"
+					type: "biome"
+					biome: "#minecraft:is_deep_ocean"
+				}
+				{
+					id: "A12D4655948039A8"
+					type: "biome"
+					biome: "#minecraft:is_beach"
+				}
+				{
+					id: "F78D2FBBD65243CF"
+					type: "biome"
+					biome: "#minecraft:is_river"
+				}
+			]
+			rewards: [
+				{
+					id: "AA1C90A9A00EA0E7"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "A41A58AE973D00FA"
+					type: "item"
+					item: {
+						count: 8
+						id: "aeronautics:white_envelope"
+					}
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "aeronautics:propeller_bearing"
+	}
+}

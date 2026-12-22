@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_connected"
+    }
+  ],
+  "mod": "create_connected",
+  "tier": "uncommon",
+  "title": "Create Builder",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "create_connected:item_silo",
+    "create_connected:inventory_bridge",
+    "create_connected:inventory_access_port",
+    "create_connected:kinetic_battery",
+    "create_connected:centrifugal_clutch",
+    "create_connected:freewheel_clutch",
+    "create_connected:brass_gearbox",
+    "create_connected:sequenced_pulse_generator"
+  ],
+  "recipes": [
+    "create_connected:crafting/kinetics/item_silo",
+    "create_connected:crafting/kinetics/inventory_bridge",
+    "create_connected:crafting/kinetics/inventory_access_port",
+    "create_connected:crafting/kinetics/kinetic_battery",
+    "create_connected:crafting/kinetics/centrifugal_clutch",
+    "create_connected:crafting/kinetics/freewheel_clutch",
+    "create_connected:crafting/kinetics/brass_gearbox",
+    "create_connected:crafting/kinetics/sequenced_pulse_generator"
+  ]
+}

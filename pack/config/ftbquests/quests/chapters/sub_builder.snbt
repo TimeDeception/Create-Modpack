@@ -1,0 +1,156 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_builder"
+	group: "57D1DA837E867B25"
+	id: "C6E74F124B0EF413"
+	images: [ ]
+	order_index: 26
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "11422A9A9F811B1B"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createdeco:andesite_catwalk"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["F01A98691241E3F8"]
+			tags: ["codex/mod/create_connected"]
+			tasks: [
+				{
+					id: "7D3F37C34FB1369C"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdeco:andesite_catwalk"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "5308F4ED3570E846"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/create_connected/builder"]
+				}
+				{
+					id: "3BEFC2CF8B59001C"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "5BD27832D83AE524"
+			x: 2.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "copycats:copycat_block"
+			}
+			shape: "square"
+			dependencies: ["11422A9A9F811B1B"]
+			optional: true
+			tags: ["codex/mod/create_connected"]
+			tasks: [
+				{
+					id: "447BD5403B19633B"
+					type: "item"
+					item: {
+						count: 1
+						id: "copycats:copycat_block"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "53856F528A9543F3"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "E9583D8A6ECDC78C"
+			x: 2.0d
+			y: 0.875d
+			icon: {
+				count: 1
+				id: "create_connected:item_silo"
+			}
+			shape: "hexagon"
+			dependencies: ["11422A9A9F811B1B"]
+			tags: ["codex/mod/create_connected"]
+			tasks: [
+				{
+					id: "30A638292348C2E8"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/create_connected/builder"]
+				}
+				{
+					id: "131A3D080642C9D5"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_connected:item_silo"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "0B573C2D78D53755"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "D12C7AA86E9A0A08"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create_connected:kinetic_battery"
+			}
+			dependencies: ["E9583D8A6ECDC78C"]
+			tags: ["codex/mod/create_connected"]
+			tasks: [
+				{
+					id: "8FA356B397260528"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_connected:kinetic_battery"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "11F37DECC340D0FD"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "A2B64915E1BA75B9"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "create_connected:item_silo"
+	}
+}

@@ -1,0 +1,136 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_bonded"
+	group: "57D1DA837E867B25"
+	id: "0520A9269E43E8B9"
+	images: [ ]
+	order_index: 19
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "A92B0591D9035B30"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "bonded:bonded_field_guide"
+			}
+			size: 1.5d
+			dependencies: ["569B74126A93E5BF"]
+			tags: ["codex/mod/bonded"]
+			tasks: [
+				{
+					id: "BC089BEF9A9B45BE"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_pickaxe"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "80FC7E5402C99FBA"
+					type: "item"
+					item: {
+						count: 1
+						id: "bonded:bonded_field_guide"
+					}
+				}
+				{
+					id: "13335F4E7E1542A1"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "E2A7FE9CBF81B96D"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "bonded:tool_bench"
+			}
+			shape: "hexagon"
+			dependencies: ["A92B0591D9035B30"]
+			tags: ["codex/mod/bonded"]
+			tasks: [
+				{
+					id: "8C7D6F600AD44A94"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/bonded/bonded_gear"]
+				}
+				{
+					id: "331C1328E46EA94F"
+					type: "item"
+					item: {
+						count: 1
+						id: "bonded:tool_bench"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "CB9883ED385D5E6C"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "2DC84069B6579A2E"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "bonded:tempered_gold_ingot"
+			}
+			dependencies: ["E2A7FE9CBF81B96D"]
+			tags: ["codex/mod/bonded"]
+			tasks: [
+				{
+					id: "D04387D26772FDF0"
+					type: "item"
+					item: {
+						count: 1
+						id: "bonded:tempered_gold_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "D464192B40227253"
+					type: "item"
+					item: {
+						count: 1
+						id: "bonded:repair_bench"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "BD5451448822CBED"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "917E8CA399E6D264"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "bonded:tool_bench"
+	}
+}

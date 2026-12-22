@@ -202,32 +202,6 @@
 				}
 			]
 		}
-		{
-			id: "92C73CE068A2F046"
-			x: 2.0d
-			y: -3.5d
-			icon: {
-				count: 1
-				id: "create_new_age:basic_motor_extension"
-			}
-			shape: "octagon"
-			dependencies: ["39FDC8BD3A67E38F"]
-			tags: ["codex/mod/create_new_age"]
-			tasks: [
-				{
-					id: "96458F7B6F5FECC4"
-					type: "custom"
-					tags: ["codex/mastery/create_new_age/25"]
-				}
-			]
-			rewards: [
-				{
-					id: "8E6156122BED6D99"
-					type: "custom"
-					tags: ["codex/skill_points/1"]
-				}
-			]
-		}
 	]
 	icon: {
 		count: 1
