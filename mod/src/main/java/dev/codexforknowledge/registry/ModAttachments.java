@@ -49,6 +49,16 @@ public final class ModAttachments {
                     .sync(ModAttachments::toOwnerClient, dev.codexforknowledge.skills.ClassData.STREAM_CODEC)
                     .build());
 
+    /** Foods this player has tasted (Gourmet, Milestone 7b). Synced to the owner for food tooltips. */
+    public static final Supplier<AttachmentType<java.util.Set<net.minecraft.resources.ResourceLocation>>> EATEN_FOODS = ATTACHMENTS.register("eaten_foods",
+            () -> AttachmentType.<java.util.Set<net.minecraft.resources.ResourceLocation>>builder(() -> java.util.Set.of())
+                    .serialize(net.minecraft.resources.ResourceLocation.CODEC.listOf().xmap(java.util.Set::copyOf, java.util.List::copyOf))
+                    .copyOnDeath()
+                    .sync(ModAttachments::toOwnerClient, net.minecraft.resources.ResourceLocation.STREAM_CODEC
+                            .apply(net.minecraft.network.codec.ByteBufCodecs.list())
+                            .map(java.util.Set::copyOf, java.util.List::copyOf))
+                    .build());
+
     /** Biomes this player has been to (Exploration XP for each new one). Server-only, kept through death. */
     public static final Supplier<AttachmentType<java.util.Set<net.minecraft.resources.ResourceLocation>>> VISITED_BIOMES = ATTACHMENTS.register("visited_biomes",
             () -> AttachmentType.<java.util.Set<net.minecraft.resources.ResourceLocation>>builder(() -> java.util.Set.of())

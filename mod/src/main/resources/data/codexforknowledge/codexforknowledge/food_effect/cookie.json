@@ -1,0 +1,15 @@
+{
+  "tag": "c:foods/cookie",
+  "effects": [
+    {
+      "effect": "minecraft:speed",
+      "duration": 400,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:haste",
+      "duration": 400,
+      "amplifier": 0
+    }
+  ]
+}

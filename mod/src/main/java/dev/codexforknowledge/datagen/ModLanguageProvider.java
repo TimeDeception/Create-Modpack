@@ -152,6 +152,13 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".configuration.classChangeCount", "Class change price: count");
         add(M + ".configuration.secondaryClassAlwaysOpen", "Secondary class slot always open");
 
+        // Food (Milestone 7b)
+        add(M + ".food.effect", "When eaten: %s (%s)");
+        add(M + ".food.new", "New food! Tasting it counts toward Gourmet");
+        add(M + ".gourmet.first_taste", "First taste: %s (%s foods tasted)");
+        add(M + ".gourmet.milestone", "Gourmet: %s different foods! +1 heart, for good.");
+        add("commands." + M + ".skills.gourmet", "%s has tasted %s foods: %s Gourmet heart(s); next at %s");
+
         add(CodexForKnowledge.MODID + ".emi.locked", "Locked");
         add(CodexForKnowledge.MODID + ".emi.locked.hint", "Learn it from a Codex");
     }

@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "codexforknowledge:gametest_only"
+    }
+  ],
+  "items": [
+    "minecraft:baked_potato"
+  ],
+  "priority": 100,
+  "effects": [
+    {
+      "effect": "minecraft:luck",
+      "duration": 200,
+      "amplifier": 0
+    }
+  ],
+  "first_taste": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "amount": 1.0
+    }
+  ]
+}

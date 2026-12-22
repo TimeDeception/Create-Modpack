@@ -1,0 +1,17 @@
+{
+  "tag": "c:foods/golden",
+  "priority": 5,
+  "effects": [
+    {
+      "effect": "minecraft:regeneration",
+      "duration": 200,
+      "amplifier": 1
+    }
+  ],
+  "first_taste": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2.0
+    }
+  ]
+}

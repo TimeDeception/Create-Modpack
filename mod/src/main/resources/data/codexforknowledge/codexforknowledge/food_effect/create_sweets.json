@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "items": [
+    "create:honeyed_apple",
+    "create:sweet_roll",
+    "create:chocolate_glazed_berries",
+    "create:bar_of_chocolate"
+  ],
+  "effects": [
+    {
+      "effect": "minecraft:haste",
+      "duration": 900,
+      "amplifier": 0
+    },
+    {
+      "effect": "minecraft:speed",
+      "duration": 900,
+      "amplifier": 0
+    }
+  ]
+}

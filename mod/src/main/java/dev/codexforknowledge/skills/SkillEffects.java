@@ -43,14 +43,16 @@ public final class SkillEffects {
             }
         }));
         Classes.applyStats(player);
+        dev.codexforknowledge.food.Gourmet.apply(player);
         if (player.getHealth() > player.getMaxHealth()) player.setHealth(player.getMaxHealth());
     }
 
     @SubscribeEvent
     static void onServerStarted(net.neoforged.neoforge.event.server.ServerStartedEvent event) {
         var access = event.getServer().registryAccess();
-        CodexForKnowledge.LOGGER.info("Loaded {} skill nodes and {} classes",
-                Skills.nodes(access).map(r -> r.size()).orElse(0), Skills.classes(access).map(r -> r.size()).orElse(0));
+        CodexForKnowledge.LOGGER.info("Loaded {} skill nodes, {} classes and {} food effects",
+                Skills.nodes(access).map(r -> r.size()).orElse(0), Skills.classes(access).map(r -> r.size()).orElse(0),
+                access.registry(dev.codexforknowledge.registry.ModRegistries.FOOD_EFFECT).map(r -> r.size()).orElse(0));
     }
 
     @SubscribeEvent

@@ -98,7 +98,7 @@ Still open: how an item's tier is assigned. Options: explicit per-mod lists, der
 | Villagers | **Commissions and coin trades.** Villagers post orders on a Commission Board that pay coins, XP and reputation, and villager trades use Numismatics coins instead of emeralds. |
 | Still open | Company level perks; prices and the XP purchase cap (tuning, Milestone 11). |
 
-**D6. Food effects (open).**
+**D6. Food effects: decided 2026-12-22 (the recommended option, built in Milestone 7b).**
 - **Recommended:** the Codex mod handles food effects in data files.
   - Temporary effects per food.
   - A permanent "Gourmet" bonus when a player first eats each new food, giving small attribute gains with diminishing returns.
@@ -401,6 +401,15 @@ Chapter One teaches classes up to Uncommon. Higher Class Codices come in later c
 2. Permanent "Gourmet" bonuses for each new food a player eats.
 3. Eating gives activity XP to a cooking/survival skill.
 - *Done when:* eating a new food grants its temporary effect and a one-time permanent bonus that survives relog and death.
+
+**Milestone 7b result (2026-12-22):**
+- Code in `food/`:
+  - `FoodEffect` data registry (`food_effect/*.json`, synced): items or a tag, priority, effects, `first_taste` modifiers.
+  - `Gourmet`: buffs on every bite, plus first-taste rewards (+10 Farming & Cooking XP, a permanent bonus, progress toward the milestones).
+- Milestones at 5/10/20/35/50/75/100 different foods give +1 heart each.
+- 13 food effects: tags for candy, cookie, cooked meat, fish, soup, bread, berry, fruit, vegetable, pie and golden (+1 permanent heart per golden food); Create sweets; Confectionery hot chocolate.
+- Food tooltips show the buff and "New food!". Command: `/codex gourmet [player]`.
+- 40 game tests pass.
 
 ### Milestone 12: 1.0 release (the "fully working pack" finish line)
 1. **Content (Chapter One, see CHAPTERS.md):**
