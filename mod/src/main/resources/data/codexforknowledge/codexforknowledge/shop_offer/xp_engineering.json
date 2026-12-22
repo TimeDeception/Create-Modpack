@@ -1,0 +1,8 @@
+{
+  "price": 64,
+  "order": 13,
+  "skill_xp": {
+    "skill": "engineering",
+    "amount": 100
+  }
+}

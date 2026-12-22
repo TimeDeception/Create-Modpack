@@ -41,6 +41,14 @@ public final class Config {
             .comment("Skill XP multiplier per Apotheosis world tier: Haven, Frontier, Ascent, Summit, Pinnacle.")
             .defineList("worldTierXpMultipliers", java.util.List.of(1.0, 1.25, 1.5, 1.75, 2.0), () -> 1.0, o -> o instanceof Double d && d >= 0 && d <= 100);
 
+    public static final ModConfigSpec.IntValue COMMISSIONS_PER_DAY = BUILDER
+            .comment("How many commissions the Commission Board offers each day (the same for every player).")
+            .defineInRange("commissionsPerDay", 3, 1, 20);
+
+    public static final ModConfigSpec.IntValue SHOP_XP_PER_DAY = BUILDER
+            .comment("Most skill XP a player can buy per day, so training never replaces fighting and crafting.")
+            .defineInRange("shopSkillXpPerDay", 500, 0, 1_000_000);
+
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private Config() {}

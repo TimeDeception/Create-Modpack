@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "codexforknowledge:gametest_only"
+    }
+  ],
+  "price": 1,
+  "skill_xp": {
+    "skill": "mining",
+    "amount": 300
+  }
+}

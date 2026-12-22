@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "codexforknowledge:block/commission_board"
+    },
+    "facing=east": {
+      "model": "codexforknowledge:block/commission_board",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "codexforknowledge:block/commission_board",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "codexforknowledge:block/commission_board",
+      "y": 270
+    }
+  }
+}

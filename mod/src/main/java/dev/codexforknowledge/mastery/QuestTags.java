@@ -20,6 +20,9 @@ import net.minecraft.resources.ResourceLocation;
  * task   : codex/skill_level/combat/15                     -> completes at Combat level 15 (progress = level)
  * task   : codex/class_tier/uncommon/codexforknowledge/blacksmith -> completes when that class reaches the tier
  * reward : codex/class_unlock/codexforknowledge/blacksmith -> unlocks the class (choose it on the skills screen, K)
+ * task   : codex/commissions/10                    -> completes after 10 delivered commissions in total (Milestone 11)
+ * task   : codex/company                           -> completes while the player is in a company
+ * task   : codex/company_level/3                   -> completes when the player's company reaches level 3
  * </pre>
  */
 public final class QuestTags {
@@ -79,6 +82,28 @@ public final class QuestTags {
 
     public static Optional<ResourceLocation> bookReward(String tag) {
         return entry(tag, "codex/book/");
+    }
+
+    public static Optional<Integer> commissionsTask(String tag) {
+        return number(tag, "codex/commissions/");
+    }
+
+    public static boolean companyTask(String tag) {
+        return "codex/company".equals(tag);
+    }
+
+    public static Optional<Integer> companyLevelTask(String tag) {
+        return number(tag, "codex/company_level/");
+    }
+
+    private static Optional<Integer> number(String tag, String prefix) {
+        String rest = after(tag, prefix);
+        try {
+            int n = rest == null ? 0 : Integer.parseInt(rest);
+            return n >= 1 && n <= 100_000 ? Optional.of(n) : Optional.empty();
+        } catch (NumberFormatException e) {
+            return Optional.empty();
+        }
     }
 
     public static Optional<ResourceLocation> classHintTask(String tag) {

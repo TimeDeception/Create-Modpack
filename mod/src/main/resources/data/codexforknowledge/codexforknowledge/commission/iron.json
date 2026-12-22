@@ -1,0 +1,12 @@
+{
+  "title": "Iron for the smithy",
+  "item": "minecraft:iron_ingot",
+  "count": 16,
+  "pay": 64,
+  "xp": {
+    "skill": "smithing",
+    "amount": 40
+  },
+  "reputation": 5,
+  "weight": 10
+}

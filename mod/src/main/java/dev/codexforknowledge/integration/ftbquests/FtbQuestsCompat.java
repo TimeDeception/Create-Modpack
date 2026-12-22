@@ -55,6 +55,37 @@ public final class FtbQuestsCompat {
                 });
                 return;
             }
+            var commissions = QuestTags.commissionsTask(tag);
+            if (commissions.isPresent()) {
+                int n = commissions.get();
+                task.setMaxProgress(n);
+                task.setCheckTimer(20);
+                task.setCheck((data, player) -> {
+                    int now = Math.min(n, player.getData(dev.codexforknowledge.registry.ModAttachments.COMMERCE).total());
+                    if (now > data.getProgress()) data.setProgress(now);
+                });
+                return;
+            }
+            if (QuestTags.companyTask(tag)) {
+                task.setMaxProgress(1);
+                task.setCheckTimer(20);
+                task.setCheck((data, player) -> {
+                    if (data.getProgress() < 1 && dev.codexforknowledge.economy.Companies.get(player.server).of(player.getUUID()).isPresent()) data.setProgress(1);
+                });
+                return;
+            }
+            var companyLevel = QuestTags.companyLevelTask(tag);
+            if (companyLevel.isPresent()) {
+                int n = companyLevel.get();
+                task.setMaxProgress(n);
+                task.setCheckTimer(20);
+                task.setCheck((data, player) -> {
+                    int now = dev.codexforknowledge.economy.Companies.get(player.server).of(player.getUUID())
+                            .map(dev.codexforknowledge.economy.Companies.Company::level).orElse(0);
+                    if (Math.min(n, now) > data.getProgress()) data.setProgress(Math.min(n, now));
+                });
+                return;
+            }
             var hint = QuestTags.classHintTask(tag);
             if (hint.isPresent()) {
                 String id = hint.get().toString();
