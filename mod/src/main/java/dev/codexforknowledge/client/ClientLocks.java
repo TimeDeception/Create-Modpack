@@ -46,10 +46,22 @@ public final class ClientLocks {
         return w == null || p == null ? Optional.empty() : LockRules.recipe(recipeId, w, p);
     }
 
+    // Item locks are asked for every visible item, every frame (lock badges, EMI). Cached until knowledge, the lock
+    // data or the config changes, and refreshed every 2 seconds for chapter stages.
+    private static final java.util.Map<Item, Optional<LockRules.Lock>> ITEM_CACHE = new java.util.concurrent.ConcurrentHashMap<>();
+    private static volatile Object itemCacheKey;
+
     public static Optional<LockRules.Lock> item(Item item) {
         var w = world();
         var p = player();
-        return w == null || p == null ? Optional.empty() : LockRules.item(item, w, p);
+        if (w == null || p == null) return Optional.empty();
+        var mc = Minecraft.getInstance();
+        Object key = java.util.List.of(System.identityHashCode(w), p.known(), p.currentChapter(), p.enabled(), mc.level == null ? 0L : mc.level.getGameTime() / 40);
+        if (!key.equals(itemCacheKey)) {
+            ITEM_CACHE.clear();
+            itemCacheKey = key;
+        }
+        return ITEM_CACHE.computeIfAbsent(item, i -> LockRules.item(i, w, p));
     }
 
     /** One line for debugging: is the lock data built, and are locks on. */

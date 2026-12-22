@@ -57,6 +57,13 @@ def id_as_long(hex_id):
     return L(v - (1 << 64) if v >= (1 << 63) else v)
 
 
+def ftb_text(v):
+    """FTB reads '&' as a formatting code: a literal '&' must be written '\\&' (applied to every generated text)."""
+    if isinstance(v, list):
+        return [ftb_text(x) for x in v]
+    return re.sub(r"(?<!\\)&", r"\\&", v) if isinstance(v, str) else v
+
+
 def snbt_key(k):
     """Bare keys may use [A-Za-z0-9._+-]; anything else (e.g. a component id like patchouli:book) is quoted."""
     return k if re.fullmatch(r"[A-Za-z0-9._+-]+", k) else json.dumps(k)
@@ -414,7 +421,7 @@ def main():
     existing = parse_lang(open(lang_path).read()) if os.path.exists(lang_path) else {}
     ours = set(generated_lang)
     lines = [f"\t{k}: {v}" for k, v in sorted(existing.items()) if k not in ours]
-    lines += [f"\t{k}: {snbt(v, 1)}" for k, v in sorted(generated_lang.items())]
+    lines += [f"\t{k}: {snbt(ftb_text(v), 1)}" for k, v in sorted(generated_lang.items())]
     open(lang_path, "w").write("{\n" + "\n".join(lines) + "\n}\n")
     print(f"wrote {len(built)} chapter files, {len(all_tables)} reward tables and {len(ours)} lang entries into {qdir}")
 
