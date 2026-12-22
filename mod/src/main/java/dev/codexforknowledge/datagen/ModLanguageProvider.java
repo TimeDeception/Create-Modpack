@@ -146,8 +146,8 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".ability.cheat_death.used", "You cheated death! Ready again in %s minutes.");
         add("commands." + M + ".class.header", "Classes of %s: primary %s, secondary %s");
         add("commands." + M + ".class.line", "  %s: %s (perks ×%s)");
-        add("commands." + M + ".class.unlock", "Unlocked %s for %s player(s)");
-        add("commands." + M + ".class.tier", "Set %s to %s for %s player(s)");
+        add("commands." + M + ".class.unlock", "Unlocked %s for %s player(s) (admin: skips the hint and quest)");
+        add("commands." + M + ".class.tier", "Set %s to %s for %s player(s) (admin: skips the Class Codex and skill levels)");
         add(M + ".configuration.classChangeItem", "Class change price: item");
         add(M + ".configuration.classChangeCount", "Class change price: count");
         add(M + ".configuration.secondaryClassAlwaysOpen", "Secondary class slot always open");

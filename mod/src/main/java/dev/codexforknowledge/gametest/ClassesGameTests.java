@@ -68,6 +68,30 @@ public final class ClassesGameTests {
         helper.succeed();
     }
 
+    /** Every real class: its Uncommon Codex alone, or one skill at 15, is not enough; both skills at 15 are. */
+    @GameTest(template = "empty")
+    public static void everyClassNeedsBothSkillLevels(GameTestHelper helper) {
+        var registry = Skills.classes(helper.getLevel().registryAccess()).orElseThrow();
+        int checked = 0;
+        for (var e : registry.entrySet()) {
+            ResourceLocation id = e.getKey().location();
+            if (id.equals(TEST)) continue;
+            var skills = e.getValue().skills();
+            var p = TestPlayers.create(helper);
+            Classes.unlock(p, id);
+            Classes.choose(p, id, false);
+            Knowledge.learn(p, PlayerClass.codexFor(id, Tier.UNCOMMON));
+            helper.assertTrue(Classes.of(p).tier(id) == Tier.COMMON, id + ": Uncommon with no skill levels");
+            Skills.addXp(p, skills.get(0), Levels.totalFor(15));
+            helper.assertTrue(Classes.of(p).tier(id) == Tier.COMMON, id + ": Uncommon with only " + skills.get(0));
+            Skills.addXp(p, skills.get(1), Levels.totalFor(15));
+            helper.assertTrue(Classes.of(p).tier(id) == Tier.UNCOMMON, id + ": not Uncommon with both skills at 15");
+            checked++;
+        }
+        helper.assertTrue(checked == 6, "expected 6 classes, checked " + checked);
+        helper.succeed();
+    }
+
     @GameTest(template = "empty")
     public static void changingClassCostsAndRefunds(GameTestHelper helper) {
         String item = Config.CLASS_CHANGE_ITEM.get();

@@ -22,8 +22,8 @@ import net.neoforged.neoforge.event.RegisterCommandsEvent;
 /**
  * /codex class [player]                          your classes (others: ops)
  * /codex class choose <class> [secondary]        take a class (same rules as the screen)
- * /codex class unlock <players> <class>          ops: unlock (normally the class quest's reward)
- * /codex class tier <players> <class> <tier>     ops: set a class's tier (testing)
+ * /codex class unlock <players> <class>          ops: unlock, skipping hint and quest (normally the quest's reward)
+ * /codex class tier <players> <class> <tier>     ops: set a tier, skipping Codex and skill levels (testing)
  */
 @EventBusSubscriber(modid = CodexForKnowledge.MODID)
 public final class ClassCommands {
