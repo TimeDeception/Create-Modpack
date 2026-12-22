@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "codexforknowledge:gametest_only"
+    }
+  ],
+  "title": "Test Class",
+  "skills": [
+    "mining",
+    "farming"
+  ],
+  "stats": [
+    {
+      "attribute": "minecraft:generic.luck",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ],
+  "ability": "cheat_death",
+  "blueprints": {
+    "uncommon": [
+      "codexforknowledge:scribing/basics"
+    ]
+  }
+}

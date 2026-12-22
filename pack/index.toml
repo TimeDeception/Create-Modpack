@@ -537,6 +537,10 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "3710c2acb09e5e46b1bf8801df51792d7f6aea009c1bbeccb5d79b32073f2abf"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/choose_a_path.snbt"
+hash = "a1497730a36a4e30dde3977442643a85e1f588209341499e996ae65b87fdd9b7"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/create_core.snbt"
 hash = "e4f72512088f44e32732132ea085a1e2bea3799991128de1ad9054e3c590c69c"
 
@@ -630,7 +634,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2a40140313b9d67415501ae3a32ca6c1ff52a8754dfd8870a6bf3070bc6c7936"
+hash = "f98e046592863a85dd4e73dd9e2820a8d5ed0d9c6936997285b01345902c51f4"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/experiment_common.snbt"
@@ -638,7 +642,7 @@ hash = "89a17b6cb6ffe031138f6912fea5902ffc3a33dfd7897ef04befb43448bdf07c"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/experiment_uncommon.snbt"
-hash = "a102ddd55c0d98b5f7927792783ad4e9542f20a239f3580d10602478f74b815c"
+hash = "7d8d598c870ca5bae9666d1dc076a2e32015048ad231d85a10f7c8e117d0b376"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1329,7 +1333,7 @@ metafile = true
 
 [[files]]
 file = "mods/codexforknowledge-1.0.0-beta.1.jar"
-hash = "efc63b2fffe104917e3503fed48d51269c7e612a01539811313cd78a3b1f2198"
+hash = "35150ebfe245351f2151152cacba30e30b567fcccee3e253c96e5ceb5ca4571c"
 
 [[files]]
 file = "mods/collective.pw.toml"

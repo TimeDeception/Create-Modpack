@@ -25,9 +25,11 @@ public final class SkillEffects {
 
     public static void apply(ServerPlayer player) {
         PlayerSkills s = Skills.of(player);
+        ClassData classes = Classes.of(player);
         Skills.nodes(player.registryAccess()).ifPresent(registry -> registry.entrySet().forEach(e -> {
             ResourceLocation id = e.getKey().location();
-            int rank = Math.min(s.rank(id), e.getValue().maxRank());
+            int rank = Classes.canUse(classes, e.getValue()) ? Math.min(s.rank(id), e.getValue().maxRank()) : 0;
+            double scale = Classes.nodeScale(classes, e.getValue());
             var modifiers = e.getValue().modifiers();
             for (int i = 0; i < modifiers.size(); i++) {
                 var m = modifiers.get(i);
@@ -37,9 +39,10 @@ public final class SkillEffects {
                 if (instance == null) continue;
                 ResourceLocation modId = modifierId(id, i);
                 instance.removeModifier(modId);
-                if (rank > 0) instance.addTransientModifier(new AttributeModifier(modId, m.amount() * rank, m.operation()));
+                if (rank > 0) instance.addTransientModifier(new AttributeModifier(modId, m.amount() * rank * scale, m.operation()));
             }
         }));
+        Classes.applyStats(player);
         if (player.getHealth() > player.getMaxHealth()) player.setHealth(player.getMaxHealth());
     }
 

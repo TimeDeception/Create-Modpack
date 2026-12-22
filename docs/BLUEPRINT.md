@@ -352,6 +352,50 @@ Each step ends with something you can run. `runClient` means the dev client (`./
 4. Shops for skill XP and supplies. Purchases charge the player's or company's account.
 - *Done when:* a two-player company fills a villager commission, and both members see the payout and reputation.
 
+### Milestone 7c: Classes (decided 2026-12-21)
+
+**Unlocking.** The class hint appears when both class skills reach level 10. That opens the class's quest in a "Choose a Path" chapter, and finishing it unlocks the class. The player then picks it on the skill screen.
+
+**Changing class** costs coins (default 1 crown). Skill-node points are refunded. Each class keeps its own tier, so switching back loses nothing.
+
+**Multiclass.** Reaching Master (80%) in any mod opens a secondary class slot. The secondary class gives half the perks.
+
+**Perks** are scaled by the class tier's multiplier:
+- +25% XP on the class's two skills.
+- Class-skill nodes cost 1 point less per rank (minimum 1).
+- Exclusive class nodes.
+- Class stats.
+
+**Class tiers.** Classes have their own tiers (Common → Uncommon → Rare → Epic → Mythic; Sudo in Chapter Five).
+- To tier up, a player needs that tier's **Class Codex** (a knowledge entry `class/<class>/<tier>`) and both class skills at **15 / 25 / 35 / 45**.
+- **Multiplier:** Common 1×, Uncommon 1.25×, Rare 1.5×, Epic 2×, Mythic 3×.
+- **Blueprints:** reaching a tier teaches that tier's class knowledge entries.
+
+**Abilities.** Each class has one signature ability from Uncommon, which gets stronger at each tier. This is an exception to "abilities come from gear".
+- Blacksmith, **Field Repair**: mends held gear over time.
+- Engineer, **Efficient Builder**: a chance to keep Create-family blocks when placing them.
+- Explorer, **Pathfinder**: extra speed while sprinting.
+- Artisan, **Bountiful Harvest**: a chance for extra crop drops.
+- Prospector, **Rich Veins**: a chance for extra ore drops.
+- Revenant, **Cheat Death**: survives a fatal hit, then a cooldown.
+
+Chapter One teaches classes up to Uncommon. Higher Class Codices come in later chapters (and as What's-that-Recipe and loot rolls).
+
+**Result (2026-12-21):**
+- Code in `skills/`:
+  - `ClassData` attachment.
+  - `Classes`: unlock, choose with price and refund, secondary slot, tier-ups, blueprints, perk scaling.
+  - `ClassAbilities`: all 6 abilities.
+  - Class nodes: `class` and `class_tier` on `SkillNode`.
+- Content:
+  - 24 Class Codices, `knowledge/class/<class>/<tier>` (mastery 0; random-Codex rewards skip them).
+  - 12 class nodes and 6 classes, each with stats, an ability and blueprints.
+  - Quests: `quests/15_choose_a_path.toml` (19 quests). What's That Recipe can roll Uncommon Class Codices.
+- FTB tags: `codex/class_hint/…`, `codex/skill_level/<skill>/<n>`, `codex/class_tier/<tier>/…` tasks, and the `codex/class_unlock/…` reward.
+- Classes screen (K → Classes) and `/codex class [player] | choose | unlock | tier`.
+- Config: `classChangeItem`/`classChangeCount` (default 1 numismatics:crown) and `secondaryClassAlwaysOpen`.
+- 37 game tests pass.
+
 ### Milestone 7b: Food effects (after D6)
 1. Food effects defined in data files: temporary effects per food.
 2. Permanent "Gourmet" bonuses for each new food a player eats.

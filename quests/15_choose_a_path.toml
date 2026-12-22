@@ -1,0 +1,223 @@
+# Chapter One · Choose a Path: classes (Milestone 7c).
+# Hint (both class skills at level 10) -> class quest unlocks the class -> level 15 in both earns the Uncommon Class Codex
+# -> the class reaches Uncommon (its ability awakens). Rare and higher Class Codices come in later chapters.
+
+[chapter]
+key = "choose_a_path"
+group = "chapter_one"
+title = "Choose a Path"
+subtitle = "Classes: what your play style suggests, and what it can become."
+icon = "minecraft:writable_book"
+order = 2
+
+[[quests]]
+key = "intro"
+title = "Choose a Path"
+description = [
+  "Everyone starts classless, with all Common knowledge. As your skills grow (press K), they hint at a class that suits you.",
+  "",
+  "When both of a class's skills reach level 10, its quest here completes and unlocks the class. Choose it on the skills screen: K, then Classes.",
+  "",
+  "A class gives +25% XP on its skills, cheaper nodes in them, its own nodes and stats, and from Uncommon a signature ability. Higher class tiers multiply all of it.",
+]
+icon = "minecraft:writable_book"
+tasks = [{ type = "checkmark" }]
+rewards = [{ type = "xp", amount = 25 }]
+
+[[quests]]
+key = "blacksmith"
+title = "The Blacksmith's Path"
+description = ["Level Combat and Smithing to 10 to be hinted toward the Blacksmith. This quest unlocks the class."]
+icon = "minecraft:anvil"
+depends = ["intro"]
+tasks = [{ type = "custom", tags = ["codex/class_hint/codexforknowledge/blacksmith"], title = "Hinted: Blacksmith" }]
+rewards = [
+  { type = "custom", tags = ["codex/class_unlock/codexforknowledge/blacksmith"], title = "Unlock the Blacksmith class" },
+  { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" },
+]
+
+[[quests]]
+key = "blacksmith_codex"
+title = "Blacksmith Codex"
+description = ["Reach level 15 in Combat and Smithing. Your reward is the Uncommon Blacksmith Codex."]
+icon = "codexforknowledge:codex"
+depends = ["blacksmith"]
+tasks = [
+  { type = "custom", tags = ["codex/skill_level/combat/15"], title = "Combat level 15" },
+  { type = "custom", tags = ["codex/skill_level/smithing/15"], title = "Smithing level 15" },
+]
+rewards = [{ type = "custom", tags = ["codex/book/codexforknowledge/class/blacksmith/uncommon"], title = "Blacksmith Codex: Uncommon" }]
+
+[[quests]]
+key = "blacksmith_uncommon"
+title = "Uncommon Blacksmith"
+description = ["Choose the Blacksmith, read its Codex, and your class becomes Uncommon: perks ×1.25 and a new ability.", "", "Field Repair mends your gear as you work."]
+icon = "minecraft:anvil"
+depends = ["blacksmith_codex"]
+tasks = [{ type = "custom", tags = ["codex/class_tier/uncommon/codexforknowledge/blacksmith"], title = "Blacksmith: Uncommon" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "engineer"
+title = "The Engineer's Path"
+description = ["Level Engineering and Scholarship to 10 to be hinted toward the Engineer. This quest unlocks the class."]
+icon = "create:wrench"
+depends = ["intro"]
+tasks = [{ type = "custom", tags = ["codex/class_hint/codexforknowledge/engineer"], title = "Hinted: Engineer" }]
+rewards = [
+  { type = "custom", tags = ["codex/class_unlock/codexforknowledge/engineer"], title = "Unlock the Engineer class" },
+  { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" },
+]
+
+[[quests]]
+key = "engineer_codex"
+title = "Engineer Codex"
+description = ["Reach level 15 in Engineering and Scholarship. Your reward is the Uncommon Engineer Codex."]
+icon = "codexforknowledge:codex"
+depends = ["engineer"]
+tasks = [
+  { type = "custom", tags = ["codex/skill_level/engineering/15"], title = "Engineering level 15" },
+  { type = "custom", tags = ["codex/skill_level/scholarship/15"], title = "Scholarship level 15" },
+]
+rewards = [{ type = "custom", tags = ["codex/book/codexforknowledge/class/engineer/uncommon"], title = "Engineer Codex: Uncommon" }]
+
+[[quests]]
+key = "engineer_uncommon"
+title = "Uncommon Engineer"
+description = ["Choose the Engineer, read its Codex, and your class becomes Uncommon: perks ×1.25 and a new ability.", "", "Efficient Builder: sometimes a placed Create block costs nothing."]
+icon = "create:wrench"
+depends = ["engineer_codex"]
+tasks = [{ type = "custom", tags = ["codex/class_tier/uncommon/codexforknowledge/engineer"], title = "Engineer: Uncommon" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "explorer"
+title = "The Explorer's Path"
+description = ["Level Exploration and Combat to 10 to be hinted toward the Explorer. This quest unlocks the class."]
+icon = "minecraft:compass"
+depends = ["intro"]
+tasks = [{ type = "custom", tags = ["codex/class_hint/codexforknowledge/explorer"], title = "Hinted: Explorer" }]
+rewards = [
+  { type = "custom", tags = ["codex/class_unlock/codexforknowledge/explorer"], title = "Unlock the Explorer class" },
+  { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" },
+]
+
+[[quests]]
+key = "explorer_codex"
+title = "Explorer Codex"
+description = ["Reach level 15 in Exploration and Combat. Your reward is the Uncommon Explorer Codex."]
+icon = "codexforknowledge:codex"
+depends = ["explorer"]
+tasks = [
+  { type = "custom", tags = ["codex/skill_level/exploration/15"], title = "Exploration level 15" },
+  { type = "custom", tags = ["codex/skill_level/combat/15"], title = "Combat level 15" },
+]
+rewards = [{ type = "custom", tags = ["codex/book/codexforknowledge/class/explorer/uncommon"], title = "Explorer Codex: Uncommon" }]
+
+[[quests]]
+key = "explorer_uncommon"
+title = "Uncommon Explorer"
+description = ["Choose the Explorer, read its Codex, and your class becomes Uncommon: perks ×1.25 and a new ability.", "", "Pathfinder: extra speed while sprinting."]
+icon = "minecraft:compass"
+depends = ["explorer_codex"]
+tasks = [{ type = "custom", tags = ["codex/class_tier/uncommon/codexforknowledge/explorer"], title = "Explorer: Uncommon" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "artisan"
+title = "The Artisan's Path"
+description = ["Level Smithing and Farming & Cooking to 10 to be hinted toward the Artisan. This quest unlocks the class."]
+icon = "minecraft:cake"
+depends = ["intro"]
+tasks = [{ type = "custom", tags = ["codex/class_hint/codexforknowledge/artisan"], title = "Hinted: Artisan" }]
+rewards = [
+  { type = "custom", tags = ["codex/class_unlock/codexforknowledge/artisan"], title = "Unlock the Artisan class" },
+  { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" },
+]
+
+[[quests]]
+key = "artisan_codex"
+title = "Artisan Codex"
+description = ["Reach level 15 in Smithing and Farming & Cooking. Your reward is the Uncommon Artisan Codex."]
+icon = "codexforknowledge:codex"
+depends = ["artisan"]
+tasks = [
+  { type = "custom", tags = ["codex/skill_level/smithing/15"], title = "Smithing level 15" },
+  { type = "custom", tags = ["codex/skill_level/farming/15"], title = "Farming & Cooking level 15" },
+]
+rewards = [{ type = "custom", tags = ["codex/book/codexforknowledge/class/artisan/uncommon"], title = "Artisan Codex: Uncommon" }]
+
+[[quests]]
+key = "artisan_uncommon"
+title = "Uncommon Artisan"
+description = ["Choose the Artisan, read its Codex, and your class becomes Uncommon: perks ×1.25 and a new ability.", "", "Bountiful Harvest: extra crops at harvest."]
+icon = "minecraft:cake"
+depends = ["artisan_codex"]
+tasks = [{ type = "custom", tags = ["codex/class_tier/uncommon/codexforknowledge/artisan"], title = "Artisan: Uncommon" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "prospector"
+title = "The Prospector's Path"
+description = ["Level Mining and Engineering to 10 to be hinted toward the Prospector. This quest unlocks the class."]
+icon = "minecraft:iron_pickaxe"
+depends = ["intro"]
+tasks = [{ type = "custom", tags = ["codex/class_hint/codexforknowledge/prospector"], title = "Hinted: Prospector" }]
+rewards = [
+  { type = "custom", tags = ["codex/class_unlock/codexforknowledge/prospector"], title = "Unlock the Prospector class" },
+  { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" },
+]
+
+[[quests]]
+key = "prospector_codex"
+title = "Prospector Codex"
+description = ["Reach level 15 in Mining and Engineering. Your reward is the Uncommon Prospector Codex."]
+icon = "codexforknowledge:codex"
+depends = ["prospector"]
+tasks = [
+  { type = "custom", tags = ["codex/skill_level/mining/15"], title = "Mining level 15" },
+  { type = "custom", tags = ["codex/skill_level/engineering/15"], title = "Engineering level 15" },
+]
+rewards = [{ type = "custom", tags = ["codex/book/codexforknowledge/class/prospector/uncommon"], title = "Prospector Codex: Uncommon" }]
+
+[[quests]]
+key = "prospector_uncommon"
+title = "Uncommon Prospector"
+description = ["Choose the Prospector, read its Codex, and your class becomes Uncommon: perks ×1.25 and a new ability.", "", "Rich Veins: extra drops from ore."]
+icon = "minecraft:iron_pickaxe"
+depends = ["prospector_codex"]
+tasks = [{ type = "custom", tags = ["codex/class_tier/uncommon/codexforknowledge/prospector"], title = "Prospector: Uncommon" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "revenant"
+title = "The Revenant's Path"
+description = ["Level Death Affinity and Combat to 10 to be hinted toward the Revenant. This quest unlocks the class."]
+icon = "minecraft:wither_skeleton_skull"
+depends = ["intro"]
+tasks = [{ type = "custom", tags = ["codex/class_hint/codexforknowledge/revenant"], title = "Hinted: Revenant" }]
+rewards = [
+  { type = "custom", tags = ["codex/class_unlock/codexforknowledge/revenant"], title = "Unlock the Revenant class" },
+  { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" },
+]
+
+[[quests]]
+key = "revenant_codex"
+title = "Revenant Codex"
+description = ["Reach level 15 in Death Affinity and Combat. Your reward is the Uncommon Revenant Codex."]
+icon = "codexforknowledge:codex"
+depends = ["revenant"]
+tasks = [
+  { type = "custom", tags = ["codex/skill_level/death/15"], title = "Death Affinity level 15" },
+  { type = "custom", tags = ["codex/skill_level/combat/15"], title = "Combat level 15" },
+]
+rewards = [{ type = "custom", tags = ["codex/book/codexforknowledge/class/revenant/uncommon"], title = "Revenant Codex: Uncommon" }]
+
+[[quests]]
+key = "revenant_uncommon"
+title = "Uncommon Revenant"
+description = ["Choose the Revenant, read its Codex, and your class becomes Uncommon: perks ×1.25 and a new ability.", "", "Cheat Death: survive a fatal blow, then wait for it to recharge."]
+icon = "minecraft:wither_skeleton_skull"
+depends = ["revenant_codex"]
+tasks = [{ type = "custom", tags = ["codex/class_tier/uncommon/codexforknowledge/revenant"], title = "Revenant: Uncommon" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]

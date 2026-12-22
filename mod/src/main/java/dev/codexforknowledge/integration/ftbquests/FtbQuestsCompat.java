@@ -55,6 +55,38 @@ public final class FtbQuestsCompat {
                 });
                 return;
             }
+            var hint = QuestTags.classHintTask(tag);
+            if (hint.isPresent()) {
+                String id = hint.get().toString();
+                task.setMaxProgress(1);
+                task.setCheckTimer(20);
+                task.setCheck((data, player) -> {
+                    if (data.getProgress() < 1 && dev.codexforknowledge.skills.Skills.of(player).hinted().contains(id)) data.setProgress(1);
+                });
+                return;
+            }
+            var level = QuestTags.skillLevelTask(tag);
+            if (level.isPresent()) {
+                var l = level.get();
+                task.setMaxProgress(l.level());
+                task.setCheckTimer(20);
+                task.setCheck((data, player) -> {
+                    int now = Math.min(l.level(), dev.codexforknowledge.skills.Skills.of(player).level(l.skill()));
+                    if (now > data.getProgress()) data.setProgress(now);
+                });
+                return;
+            }
+            var classTier = QuestTags.classTierTask(tag);
+            if (classTier.isPresent()) {
+                var ct = classTier.get();
+                task.setMaxProgress(1);
+                task.setCheckTimer(20);
+                task.setCheck((data, player) -> {
+                    var d = dev.codexforknowledge.skills.Classes.of(player);
+                    if (data.getProgress() < 1 && d.unlocked(ct.classId()) && d.tier(ct.classId()).ordinal() >= ct.tier().ordinal()) data.setProgress(1);
+                });
+                return;
+            }
             var knows = QuestTags.knowsTask(tag);
             if (knows.isPresent()) {
                 var id = knows.get();
@@ -73,6 +105,7 @@ public final class FtbQuestsCompat {
             if (QuestTags.starterKitReward(tag)) dev.codexforknowledge.starter.StarterKits.give(player);
             QuestTags.randomBookReward(tag).ifPresent(tier -> dev.codexforknowledge.rewards.CodexRewards.randomBook(player, tier));
             QuestTags.skillPointsReward(tag).ifPresent(n -> dev.codexforknowledge.rewards.CodexRewards.addSkillPoints(player, n));
+            QuestTags.classUnlockReward(tag).ifPresent(id -> dev.codexforknowledge.skills.Classes.unlock(player, id));
             QuestTags.teachReward(tag).ifPresent(id ->
                     TeachFeedback.send(player, Component.translatable("codexforknowledge.quest.reward"), Knowledge.teach(player, List.of(id)), false));
             QuestTags.bookReward(tag).ifPresent(id -> {

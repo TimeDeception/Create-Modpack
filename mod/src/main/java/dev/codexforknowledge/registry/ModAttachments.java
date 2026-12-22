@@ -41,6 +41,14 @@ public final class ModAttachments {
                     .sync(ModAttachments::toOwnerClient, dev.codexforknowledge.skills.PlayerSkills.STREAM_CODEC)
                     .build());
 
+    /** Unlocked classes with their tiers, and the chosen primary/secondary class (Milestone 7c). Synced to the owner. */
+    public static final Supplier<AttachmentType<dev.codexforknowledge.skills.ClassData>> CLASSES = ATTACHMENTS.register("classes",
+            () -> AttachmentType.builder(() -> dev.codexforknowledge.skills.ClassData.EMPTY)
+                    .serialize(dev.codexforknowledge.skills.ClassData.CODEC)
+                    .copyOnDeath()
+                    .sync(ModAttachments::toOwnerClient, dev.codexforknowledge.skills.ClassData.STREAM_CODEC)
+                    .build());
+
     /** Biomes this player has been to (Exploration XP for each new one). Server-only, kept through death. */
     public static final Supplier<AttachmentType<java.util.Set<net.minecraft.resources.ResourceLocation>>> VISITED_BIOMES = ATTACHMENTS.register("visited_biomes",
             () -> AttachmentType.<java.util.Set<net.minecraft.resources.ResourceLocation>>builder(() -> java.util.Set.of())

@@ -21,13 +21,16 @@ import net.minecraft.world.entity.ai.attributes.AttributeModifier;
  *   "level_step": 3,
  *   "requires": ["codexforknowledge:combat/heavy_hands"],   // nodes needed first (rank 1+)
  *   "order": 0,                        // position in the screen's list
- *   "modifiers": [{ "attribute": "apothic_attributes:crit_chance", "amount": 0.02, "operation": "add_value" }]
+ *   "modifiers": [{ "attribute": "apothic_attributes:crit_chance", "amount": 0.02, "operation": "add_value" }],
+ *   "class": "codexforknowledge:blacksmith",   // optional: an exclusive class node (needs that class, primary or
+ *   "class_tier": "uncommon"                   //   secondary, at this class tier; effects scale with the class)
  * }
  * </pre>
  * Each modifier is applied {@code amount * rank}. Skills are passive: nodes only grant stats (abilities come from gear).
  */
 public record SkillNode(Skill skill, Optional<Component> title, int cost, int maxRank, int level, int levelStep,
-                        List<ResourceLocation> requires, int order, List<NodeModifier> modifiers) {
+                        List<ResourceLocation> requires, int order, List<NodeModifier> modifiers,
+                        Optional<ResourceLocation> classId, dev.codexforknowledge.knowledge.Tier classTier) {
 
     public record NodeModifier(ResourceLocation attribute, double amount, AttributeModifier.Operation operation) {
         public static final Codec<NodeModifier> CODEC = RecordCodecBuilder.create(i -> i.group(
@@ -46,7 +49,9 @@ public record SkillNode(Skill skill, Optional<Component> title, int cost, int ma
             Codec.intRange(0, Levels.MAX_LEVEL).optionalFieldOf("level_step", 0).forGetter(SkillNode::levelStep),
             ResourceLocation.CODEC.listOf().optionalFieldOf("requires", List.of()).forGetter(SkillNode::requires),
             Codec.INT.optionalFieldOf("order", 0).forGetter(SkillNode::order),
-            NodeModifier.CODEC.listOf().optionalFieldOf("modifiers", List.of()).forGetter(SkillNode::modifiers)
+            NodeModifier.CODEC.listOf().optionalFieldOf("modifiers", List.of()).forGetter(SkillNode::modifiers),
+            ResourceLocation.CODEC.optionalFieldOf("class").forGetter(SkillNode::classId),
+            dev.codexforknowledge.knowledge.Tier.CODEC.optionalFieldOf("class_tier", dev.codexforknowledge.knowledge.Tier.COMMON).forGetter(SkillNode::classTier)
     ).apply(i, SkillNode::new));
 
     /** Skill level needed to buy {@code rank} (1-based). */

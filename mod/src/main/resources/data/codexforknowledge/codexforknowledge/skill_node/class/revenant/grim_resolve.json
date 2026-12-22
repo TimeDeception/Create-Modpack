@@ -1,0 +1,18 @@
+{
+  "skill": "death",
+  "title": "Grim Resolve",
+  "cost": 2,
+  "max_rank": 3,
+  "level": 5,
+  "level_step": 5,
+  "order": 10,
+  "class": "codexforknowledge:revenant",
+  "class_tier": "common",
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2.0,
+      "operation": "add_value"
+    }
+  ]
+}

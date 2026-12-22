@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "apothic_attributes"
+    }
+  ],
+  "skill": "combat",
+  "title": "Weapon Master",
+  "cost": 2,
+  "max_rank": 3,
+  "level": 5,
+  "level_step": 5,
+  "order": 10,
+  "class": "codexforknowledge:blacksmith",
+  "class_tier": "common",
+  "modifiers": [
+    {
+      "attribute": "apothic_attributes:crit_damage",
+      "amount": 0.05,
+      "operation": "add_value"
+    }
+  ]
+}

@@ -79,6 +79,42 @@
 			}
 			weight: 4.0f
 		}
+		{
+			id: "6B8D771448EF745C"
+			type: "custom"
+			tags: ["codex/book/codexforknowledge/class/blacksmith/uncommon"]
+			weight: 2.0f
+		}
+		{
+			id: "0DDE3683C706356A"
+			type: "custom"
+			tags: ["codex/book/codexforknowledge/class/engineer/uncommon"]
+			weight: 2.0f
+		}
+		{
+			id: "48805AAC555D7A6E"
+			type: "custom"
+			tags: ["codex/book/codexforknowledge/class/explorer/uncommon"]
+			weight: 2.0f
+		}
+		{
+			id: "04C4DCE08C6D6AA8"
+			type: "custom"
+			tags: ["codex/book/codexforknowledge/class/artisan/uncommon"]
+			weight: 2.0f
+		}
+		{
+			id: "687C88B180F2FDA4"
+			type: "custom"
+			tags: ["codex/book/codexforknowledge/class/prospector/uncommon"]
+			weight: 2.0f
+		}
+		{
+			id: "4CE7AEC8268D3EA6"
+			type: "custom"
+			tags: ["codex/book/codexforknowledge/class/revenant/uncommon"]
+			weight: 2.0f
+		}
 	]
 	use_title: false
 }

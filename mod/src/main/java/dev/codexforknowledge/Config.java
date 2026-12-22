@@ -26,6 +26,17 @@ public final class Config {
                      "(or all of them, if the mod has fewer). Big mods like Create make hundreds of items.")
             .defineInRange("masteryCraftingTarget", 32, 1, 10000);
 
+    public static final ModConfigSpec.ConfigValue<String> CLASS_CHANGE_ITEM = BUILDER
+            .comment("Price of changing a class slot (the first pick is free). Free if this item isn't in the pack.")
+            .define("classChangeItem", "numismatics:crown");
+
+    public static final ModConfigSpec.IntValue CLASS_CHANGE_COUNT = BUILDER
+            .defineInRange("classChangeCount", 1, 0, 64);
+
+    public static final ModConfigSpec.BooleanValue SECONDARY_CLASS_ALWAYS_OPEN = BUILDER
+            .comment("Open the secondary class slot for everyone (normally: Master, 80%, in any mod).")
+            .define("secondaryClassAlwaysOpen", false);
+
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private Config() {}

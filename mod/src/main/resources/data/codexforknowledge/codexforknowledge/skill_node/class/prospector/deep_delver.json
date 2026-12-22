@@ -1,0 +1,18 @@
+{
+  "skill": "mining",
+  "title": "Deep Delver",
+  "cost": 2,
+  "max_rank": 3,
+  "level": 5,
+  "level_step": 5,
+  "order": 10,
+  "class": "codexforknowledge:prospector",
+  "class_tier": "common",
+  "modifiers": [
+    {
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ]
+}

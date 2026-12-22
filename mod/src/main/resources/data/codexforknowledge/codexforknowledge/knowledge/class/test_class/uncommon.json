@@ -1,0 +1,11 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "codexforknowledge:gametest_only"
+    }
+  ],
+  "mod": "codexforknowledge",
+  "tier": "uncommon",
+  "title": "Test Class Codex",
+  "mastery": 0
+}

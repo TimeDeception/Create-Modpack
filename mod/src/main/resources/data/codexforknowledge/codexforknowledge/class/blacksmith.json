@@ -4,5 +4,24 @@
     "combat",
     "smithing"
   ],
-  "description": "Forges the gear others fight with, and knows how to use it."
+  "description": "Forges the gear others fight with, and knows how to use it.",
+  "stats": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "amount": 1.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.armor",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ],
+  "ability": "field_repair",
+  "blueprints": {
+    "uncommon": [
+      "codexforknowledge:apotheosis/gear_forging",
+      "codexforknowledge:bonded/bonded_gear"
+    ]
+  }
 }

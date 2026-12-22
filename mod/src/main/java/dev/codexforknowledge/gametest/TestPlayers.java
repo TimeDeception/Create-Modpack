@@ -20,6 +20,11 @@ public final class TestPlayers {
     private TestPlayers() {}
 
     public static ServerPlayer create(GameTestHelper helper) {
+        return create(helper, true);
+    }
+
+    /** {@code creative = false} for rules that creative players skip (e.g. paying for a class change). */
+    public static ServerPlayer create(GameTestHelper helper, boolean creative) {
         var level = helper.getLevel();
         var server = level.getServer();
         UUID uuid = UUID.randomUUID();
@@ -34,7 +39,7 @@ public final class TestPlayers {
 
             @Override
             public boolean isCreative() {
-                return true;
+                return creative;
             }
         };
         var connection = new Connection(PacketFlow.SERVERBOUND);

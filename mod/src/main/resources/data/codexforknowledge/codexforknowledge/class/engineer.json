@@ -4,5 +4,27 @@
     "engineering",
     "scholarship"
   ],
-  "description": "Builds the machines that run a solarpunk town."
+  "description": "Builds the machines that run a solarpunk town.",
+  "stats": [
+    {
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.5,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.05,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "ability": "efficient_builder",
+  "blueprints": {
+    "uncommon": [
+      "codexforknowledge:createaddition/electricity",
+      "codexforknowledge:create_new_age/clean_power"
+    ],
+    "rare": [
+      "codexforknowledge:create_new_age/advanced_power"
+    ]
+  }
 }

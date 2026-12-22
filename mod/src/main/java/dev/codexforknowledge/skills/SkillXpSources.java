@@ -58,6 +58,7 @@ public final class SkillXpSources {
     public static void init() {
         Knowledge.addListener((player, id, learned) -> {
             if (!learned) return;
+            Classes.tryTierUp(player); // a Class Codex may complete a tier-up
             KnowledgeEntries.get(player.registryAccess(), id).ifPresent(entry -> Skills.addXp(player, Skill.SCHOLARSHIP,
                     switch (entry.tier()) {
                         case COMMON -> 5;

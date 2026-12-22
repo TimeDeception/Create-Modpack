@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "codexforknowledge:gametest_only"
+    }
+  ],
+  "skill": "mining",
+  "title": "Test Class Node",
+  "cost": 2,
+  "max_rank": 1,
+  "level": 0,
+  "class": "codexforknowledge:test_class",
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "amount": 2.0,
+      "operation": "add_value"
+    }
+  ]
+}
