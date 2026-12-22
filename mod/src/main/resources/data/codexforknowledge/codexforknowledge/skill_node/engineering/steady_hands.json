@@ -1,0 +1,16 @@
+{
+  "skill": "engineering",
+  "title": "Steady Hands",
+  "cost": 1,
+  "max_rank": 3,
+  "level": 5,
+  "level_step": 5,
+  "order": 1,
+  "modifiers": [
+    {
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.04,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

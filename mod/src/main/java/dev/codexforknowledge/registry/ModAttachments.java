@@ -33,6 +33,21 @@ public final class ModAttachments {
                     .sync(ModAttachments::toOwnerClient, net.minecraft.network.codec.ByteBufCodecs.VAR_INT)
                     .build());
 
+    /** Skill XP, active skills, purchased nodes, shown class hints (Milestone 7). Synced to the owner for the screen. */
+    public static final Supplier<AttachmentType<dev.codexforknowledge.skills.PlayerSkills>> SKILLS = ATTACHMENTS.register("skills",
+            () -> AttachmentType.builder(() -> dev.codexforknowledge.skills.PlayerSkills.EMPTY)
+                    .serialize(dev.codexforknowledge.skills.PlayerSkills.CODEC)
+                    .copyOnDeath()
+                    .sync(ModAttachments::toOwnerClient, dev.codexforknowledge.skills.PlayerSkills.STREAM_CODEC)
+                    .build());
+
+    /** Biomes this player has been to (Exploration XP for each new one). Server-only, kept through death. */
+    public static final Supplier<AttachmentType<java.util.Set<net.minecraft.resources.ResourceLocation>>> VISITED_BIOMES = ATTACHMENTS.register("visited_biomes",
+            () -> AttachmentType.<java.util.Set<net.minecraft.resources.ResourceLocation>>builder(() -> java.util.Set.of())
+                    .serialize(net.minecraft.resources.ResourceLocation.CODEC.listOf().xmap(java.util.Set::copyOf, java.util.List::copyOf))
+                    .copyOnDeath()
+                    .build());
+
     /** Whether this player already received the starter kits. Server-only, kept through death. */
     public static final Supplier<AttachmentType<Boolean>> STARTER_KIT_GIVEN = ATTACHMENTS.register("starter_kit_given",
             () -> AttachmentType.builder(() -> false).serialize(com.mojang.serialization.Codec.BOOL).copyOnDeath().build());

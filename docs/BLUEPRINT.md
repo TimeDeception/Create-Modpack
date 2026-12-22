@@ -301,10 +301,34 @@ Each step ends with something you can run. `runClient` means the dev client (`./
 - The crafting share needs a set number of distinct items, not all of them: the server config `masteryCraftingTarget` (default 32).
 
 ### Milestone 7: Skills
+**Decisions (2026-12-21):**
+- **Skills:** 7 activity skills (Combat, Mining, Smithing, Engineering, Farming & Cooking, Exploration, Scholarship), plus Death affinity (kills and deaths).
+- **Active skills:** 2, earning +50% XP; changing them is free.
+- **Scope:** classes are split into the next milestone. Milestone 7 builds skills, skill points, the skill screen, Death affinity and class hints.
+- **Class roster** (hinted now, built next):
+  - Blacksmith: Combat + Smithing
+  - Engineer: Engineering + Scholarship
+  - Explorer: Exploration + Combat
+  - Artisan: Smithing + Farming & Cooking
+  - Prospector: Mining + Engineering
+  - Revenant: Death + Combat
+- **Skill points come from skill levels** (and quest rewards). This replaces the older "player levels spent at a Codex Desk" idea.
+
 1. `PlayerSkills`, a skill-tree reload listener, `SkillEffects`, and re-application on login, respawn and dimension change.
 2. Use-XP sources: kills, blocks mined, Create machines placed, Codex read.
 3. A minimal skills screen (client) with a keybind; spending sends a request payload the server validates.
 - *Done when:* buying a crit-chance skill shows up in the Apothic Attributes stat screen and survives relog.
+- *Result so far (2026-12-21):*
+  - Code in `skills/`:
+    - `PlayerSkills` attachment (synced to its owner, kept through death).
+    - `Levels`: L to L+1 costs 50 + 25·L XP, capped at level 50. Each level gives 1 skill point.
+    - `SkillXpSources` for every activity.
+    - `SkillNode` and `PlayerClass` data registries.
+    - `SkillEffects`: fixed-id transient modifiers, re-applied on login, respawn, dimension change and reload.
+  - Content: 23 nodes (8 of them need Apothic Attributes) and 6 classes. Class hints appear at level 10 in both of a class's skills.
+  - Skill screen on **K**: levels, XP bars, active stars, buyable nodes with tooltips.
+  - Commands: `/codex skills [player] | buy | active | xp | reset`.
+  - 32 game tests pass.
 
 ### Milestone 8: World tier link
 1. Apotheosis adapter: XP multiplier and Codex loot tier condition.

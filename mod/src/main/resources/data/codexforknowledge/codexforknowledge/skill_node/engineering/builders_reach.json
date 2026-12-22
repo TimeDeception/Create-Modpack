@@ -1,0 +1,16 @@
+{
+  "skill": "engineering",
+  "title": "Builder's Reach",
+  "cost": 1,
+  "max_rank": 3,
+  "level": 2,
+  "level_step": 4,
+  "order": 0,
+  "modifiers": [
+    {
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ]
+}

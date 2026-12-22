@@ -1,0 +1,19 @@
+{
+  "skill": "smithing",
+  "title": "Tempered",
+  "cost": 1,
+  "max_rank": 3,
+  "level": 8,
+  "level_step": 5,
+  "order": 1,
+  "requires": [
+    "codexforknowledge:smithing/tough_skin"
+  ],
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ]
+}

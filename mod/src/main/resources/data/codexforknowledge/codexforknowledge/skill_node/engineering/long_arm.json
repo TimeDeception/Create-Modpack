@@ -1,0 +1,19 @@
+{
+  "skill": "engineering",
+  "title": "Long Arm",
+  "cost": 2,
+  "max_rank": 2,
+  "level": 10,
+  "level_step": 8,
+  "order": 2,
+  "requires": [
+    "codexforknowledge:engineering/builders_reach"
+  ],
+  "modifiers": [
+    {
+      "attribute": "minecraft:player.entity_interaction_range",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ]
+}

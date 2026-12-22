@@ -1,0 +1,16 @@
+{
+  "skill": "farming",
+  "title": "Hearty",
+  "cost": 1,
+  "max_rank": 3,
+  "level": 3,
+  "level_step": 5,
+  "order": 0,
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2.0,
+      "operation": "add_value"
+    }
+  ]
+}

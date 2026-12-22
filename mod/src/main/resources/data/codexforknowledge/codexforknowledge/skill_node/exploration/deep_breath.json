@@ -1,0 +1,19 @@
+{
+  "skill": "exploration",
+  "title": "Deep Breath",
+  "cost": 2,
+  "max_rank": 2,
+  "level": 8,
+  "level_step": 8,
+  "order": 2,
+  "requires": [
+    "codexforknowledge:exploration/fleet_foot"
+  ],
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.oxygen_bonus",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ]
+}

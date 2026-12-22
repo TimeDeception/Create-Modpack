@@ -1,0 +1,16 @@
+{
+  "skill": "farming",
+  "title": "Green Thumb",
+  "cost": 1,
+  "max_rank": 3,
+  "level": 6,
+  "level_step": 5,
+  "order": 1,
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ]
+}

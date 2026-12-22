@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "apothic_attributes"
+    }
+  ],
+  "skill": "death",
+  "title": "Last Stand",
+  "cost": 1,
+  "max_rank": 3,
+  "level": 5,
+  "level_step": 5,
+  "order": 1,
+  "modifiers": [
+    {
+      "attribute": "apothic_attributes:dodge_chance",
+      "amount": 0.02,
+      "operation": "add_value"
+    }
+  ]
+}
