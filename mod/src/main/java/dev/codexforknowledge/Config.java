@@ -37,6 +37,10 @@ public final class Config {
             .comment("Open the secondary class slot for everyone (normally: Master, 80%, in any mod).")
             .define("secondaryClassAlwaysOpen", false);
 
+    public static final ModConfigSpec.ConfigValue<java.util.List<? extends Double>> WORLD_TIER_XP = BUILDER
+            .comment("Skill XP multiplier per Apotheosis world tier: Haven, Frontier, Ascent, Summit, Pinnacle.")
+            .defineList("worldTierXpMultipliers", java.util.List.of(1.0, 1.25, 1.5, 1.75, 2.0), () -> 1.0, o -> o instanceof Double d && d >= 0 && d <= 100);
+
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private Config() {}

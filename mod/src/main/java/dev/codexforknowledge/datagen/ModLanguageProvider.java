@@ -88,6 +88,7 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".skills.buy.missing_prerequisite", "Needs another node first");
         add(M + ".skills.buy.not_enough_points", "Not enough skill points");
         add("commands." + M + ".skills.header", "Skills of %s (%s unspent points):");
+        add("commands." + M + ".skills.world_tier", "  World tier: %s (skill XP ×%s, Codex loot up to %s)");
         add("commands." + M + ".skills.line", "  %s: level %s (%s/%s XP)%s");
         add("commands." + M + ".skills.active_mark", " ★ active");
         add("commands." + M + ".skills.nodes", "  Nodes: %s");
