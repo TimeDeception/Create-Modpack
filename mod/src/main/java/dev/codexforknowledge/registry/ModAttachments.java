@@ -25,6 +25,14 @@ public final class ModAttachments {
                     .sync(ModAttachments::toOwnerClient, PlayerKnowledge.STREAM_CODEC)
                     .build());
 
+    /** Unspent skill points (quest rewards, "What's that Recipe?" rolls). Spent in the skill tree (Milestone 7). */
+    public static final Supplier<AttachmentType<Integer>> SKILL_POINTS = ATTACHMENTS.register("skill_points",
+            () -> AttachmentType.builder(() -> 0)
+                    .serialize(com.mojang.serialization.Codec.INT)
+                    .copyOnDeath()
+                    .sync(ModAttachments::toOwnerClient, net.minecraft.network.codec.ByteBufCodecs.VAR_INT)
+                    .build());
+
     /** Whether this player already received the starter kits. Server-only, kept through death. */
     public static final Supplier<AttachmentType<Boolean>> STARTER_KIT_GIVEN = ATTACHMENTS.register("starter_kit_given",
             () -> AttachmentType.builder(() -> false).serialize(com.mojang.serialization.Codec.BOOL).copyOnDeath().build());

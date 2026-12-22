@@ -13,6 +13,8 @@ import net.minecraft.resources.ResourceLocation;
  * reward : codex/teach/codexforknowledge/scribing/basics  -> teaches the entry
  * reward : codex/book/codexforknowledge/scribing/basics   -> gives a Codex book containing it
  * reward : codex/starter_kit                               -> gives the starter kits (once per player)
+ * reward : codex/random_book/uncommon                      -> a Codex for a random entry of that tier the player lacks
+ * reward : codex/skill_points/2                            -> adds skill points
  * </pre>
  */
 public final class QuestTags {
@@ -36,6 +38,23 @@ public final class QuestTags {
         try {
             int pct = Integer.parseInt(rest.substring(slash + 1));
             return MOD.matcher(mod).matches() && pct >= 1 && pct <= 100 ? Optional.of(new MasteryTask(mod, pct)) : Optional.empty();
+        } catch (NumberFormatException e) {
+            return Optional.empty();
+        }
+    }
+
+    public static Optional<dev.codexforknowledge.knowledge.Tier> randomBookReward(String tag) {
+        String rest = after(tag, "codex/random_book/");
+        if (rest == null) return Optional.empty();
+        for (var t : dev.codexforknowledge.knowledge.Tier.values()) if (t.getSerializedName().equals(rest)) return Optional.of(t);
+        return Optional.empty();
+    }
+
+    public static Optional<Integer> skillPointsReward(String tag) {
+        String rest = after(tag, "codex/skill_points/");
+        try {
+            int n = rest == null ? 0 : Integer.parseInt(rest);
+            return n >= 1 && n <= 100 ? Optional.of(n) : Optional.empty();
         } catch (NumberFormatException e) {
             return Optional.empty();
         }

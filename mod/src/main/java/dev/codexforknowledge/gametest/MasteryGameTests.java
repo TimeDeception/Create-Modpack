@@ -31,6 +31,10 @@ public final class MasteryGameTests {
         helper.assertTrue(QuestTags.bookReward("codex/book/codexforknowledge/scribing/basics").isPresent(), "book reward");
         helper.assertTrue(QuestTags.teachReward("codex/teach/oops").isEmpty(), "malformed teach accepted");
         helper.assertTrue(QuestTags.starterKitReward("codex/starter_kit"), "starter kit tag");
+        helper.assertTrue(QuestTags.randomBookReward("codex/random_book/uncommon").orElse(null) == dev.codexforknowledge.knowledge.Tier.UNCOMMON, "random book tag");
+        helper.assertTrue(QuestTags.randomBookReward("codex/random_book/legendary").isEmpty(), "unknown tier accepted");
+        helper.assertTrue(QuestTags.skillPointsReward("codex/skill_points/2").orElse(0) == 2, "skill points tag");
+        helper.assertTrue(QuestTags.skillPointsReward("codex/skill_points/0").isEmpty(), "0 points accepted");
         helper.succeed();
     }
 
@@ -58,6 +62,21 @@ public final class MasteryGameTests {
         var after = Mastery.of(player, "minecraft");
         helper.assertTrue(after.crafting().getAsDouble() > before.crafting().getAsDouble(), "crafting share did not grow: " + after);
         helper.assertTrue(Mastery.of(player, "no_such_mod").hasAnySource() == false, "unknown mod has a source");
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void randomBookPicksUnknownEntryElseSkillPoint(GameTestHelper helper) {
+        var player = TestPlayers.create(helper);
+        var picked = dev.codexforknowledge.rewards.CodexRewards.randomBook(player, dev.codexforknowledge.knowledge.Tier.RARE);
+        // Rare: scribing/advanced (requires basics) is the only one -> picked even though not yet readable.
+        helper.assertTrue(picked.map(id -> id.equals(CodexForKnowledge.id("scribing/advanced"))).orElse(false), "rare roll picked " + picked);
+        helper.assertTrue(player.getInventory().countItem(dev.codexforknowledge.registry.ModItems.CODEX.get()) == 1, "no Codex given");
+        Knowledge.learn(player, CodexForKnowledge.id("scribing/basics"));
+        Knowledge.learn(player, CodexForKnowledge.id("scribing/advanced"));
+        int before = player.getData(dev.codexforknowledge.registry.ModAttachments.SKILL_POINTS);
+        helper.assertTrue(dev.codexforknowledge.rewards.CodexRewards.randomBook(player, dev.codexforknowledge.knowledge.Tier.RARE).isEmpty(), "nothing left to roll");
+        helper.assertTrue(player.getData(dev.codexforknowledge.registry.ModAttachments.SKILL_POINTS) == before + 1, "fallback skill point not given");
         helper.succeed();
     }
 

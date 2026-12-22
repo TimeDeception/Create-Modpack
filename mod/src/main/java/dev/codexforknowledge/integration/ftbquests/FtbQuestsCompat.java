@@ -71,6 +71,8 @@ public final class FtbQuestsCompat {
     private static void reward(ServerPlayer player, java.util.Collection<String> tags) {
         for (String tag : tags) {
             if (QuestTags.starterKitReward(tag)) dev.codexforknowledge.starter.StarterKits.give(player);
+            QuestTags.randomBookReward(tag).ifPresent(tier -> dev.codexforknowledge.rewards.CodexRewards.randomBook(player, tier));
+            QuestTags.skillPointsReward(tag).ifPresent(n -> dev.codexforknowledge.rewards.CodexRewards.addSkillPoints(player, n));
             QuestTags.teachReward(tag).ifPresent(id ->
                     TeachFeedback.send(player, Component.translatable("codexforknowledge.quest.reward"), Knowledge.teach(player, List.of(id)), false));
             QuestTags.bookReward(tag).ifPresent(id -> {

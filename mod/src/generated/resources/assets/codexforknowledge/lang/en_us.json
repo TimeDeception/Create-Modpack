@@ -24,6 +24,8 @@
   "codexforknowledge.rank.journeyman": "Journeyman",
   "codexforknowledge.rank.master": "Master",
   "codexforknowledge.rank.novice": "Novice",
+  "codexforknowledge.reward.book": "You received a Codex: %s",
+  "codexforknowledge.reward.skill_points": "+%s skill point(s) (%s unspent)",
   "codexforknowledge.starter.given": "Welcome! Your starter kit is in your inventory. Read the Field Notes first.",
   "codexforknowledge.teach.blank": "%s has nothing to teach",
   "codexforknowledge.teach.blocked": "You can't make sense of %s yet. First learn: %s",

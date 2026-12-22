@@ -17,7 +17,7 @@ SPECS = os.path.join(REPO, "quests")
 DEFAULT_INSTANCE = os.environ.get("PRISM_INSTANCE", os.path.expanduser("~/.local/share/PrismLauncher/instances/1.21.1"))
 KEY = re.compile(r"^[a-z0-9_]+$")
 TASK_TYPES = {"checkmark", "item", "advancement", "biome", "structure", "custom", "kill", "dimension"}
-REWARD_TYPES = {"item", "xp", "xp_levels", "custom", "command"}
+REWARD_TYPES = {"item", "xp", "xp_levels", "custom", "command", "random"}
 
 
 def oid(*parts):
@@ -31,12 +31,30 @@ class D(float):
     """A value FTB stores as a double (written with a 'd' suffix)."""
 
 
+class F(float):
+    """A value FTB stores as a float ('f' suffix): reward weights, empty_weight."""
+
+
+class L(int):
+    """A value FTB stores as a long ('L' suffix): random reward table_id."""
+
+
+def id_as_long(hex_id):
+    """FTB stores object references like table_id as the signed 64-bit value of the hex id."""
+    v = int(hex_id, 16)
+    return L(v - (1 << 64) if v >= (1 << 63) else v)
+
+
 def snbt(v, indent=0):
     pad, inner = "\t" * indent, "\t" * (indent + 1)
     if isinstance(v, bool):
         return "true" if v else "false"
     if isinstance(v, D):
         return f"{float(v)}d"
+    if isinstance(v, F):
+        return f"{float(v)}f"
+    if isinstance(v, L):
+        return f"{int(v)}L"
     if isinstance(v, int):
         return str(v)
     if isinstance(v, float):
@@ -78,6 +96,8 @@ def build_task(ch, q, i, t, lang):
     if typ == "item":
         d["item"] = item(t["item"], 1)
         d["count"] = t.get("count", 1)
+        if t.get("consume"):
+            d["consume_items"] = True
     elif typ == "advancement":
         d["advancement"] = t["advancement"]
         d["criterion"] = t.get("criterion", "")
@@ -97,12 +117,16 @@ def build_task(ch, q, i, t, lang):
     return d
 
 
-def build_reward(ch, q, i, r, lang):
+def build_reward(ch, q, i, r, lang, tables=None):
     typ = r.get("type")
     if typ not in REWARD_TYPES:
         raise ValueError(f"{ch}/{q}: unknown reward type {typ!r}")
     rid = oid(ch, q, "reward", str(i))
     d = {"id": rid, "type": typ}
+    if typ == "random":
+        if tables is None or r["table"] not in tables:
+            raise ValueError(f"{ch}/{q}: unknown reward table {r.get('table')!r}")
+        d["table_id"] = id_as_long(tables[r["table"]])
     if typ == "item":
         d["item"] = item(r["item"], r.get("count", 1))
     elif typ in ("xp", "xp_levels"):
@@ -116,14 +140,35 @@ def build_reward(ch, q, i, r, lang):
     return d
 
 
+def build_tables(spec, ck, lang):
+    """[[reward_tables]] -> (key -> id, list of FTB reward-table dicts)."""
+    ids, out = {}, []
+    for t in spec.get("reward_tables", []):
+        tk = t["key"]
+        assert KEY.match(tk), f"{ck}: bad reward table key {tk!r}"
+        tid = oid(ck, "table", tk)
+        ids[tk] = tid
+        rewards = []
+        for i, r in enumerate(t["rewards"]):
+            rd = build_reward(ck, "table/" + tk, i, r, lang)
+            rd["weight"] = F(r.get("weight", 1))
+            rewards.append(rd)
+        out.append((tk, {"empty_weight": F(t.get("empty_weight", 0)), "hide_tooltip": False, "id": tid,
+                         "loot_size": t.get("loot_size", 1), "rewards": rewards, "use_title": False}))
+        lang[f"reward_table.{tid}.title"] = t["title"]
+    return ids, out
+
+
 def build_chapter(spec, chapter_ids):
     c = spec["chapter"]
     ck = c["key"]
     assert KEY.match(ck), f"bad chapter key {ck!r}"
-    cid = oid(ck)
+    # "id" adopts a chapter that already exists (made in the editor) instead of deriving a new one.
+    cid = c.get("id") or oid(ck)
     lang = {f"chapter.{cid}.title": c["title"]}
     if c.get("subtitle"):
         lang[f"chapter.{cid}.chapter_subtitle"] = [c["subtitle"]]
+    table_ids, tables = build_tables(spec, ck, lang)
     quests, keys = [], {q["key"] for q in spec.get("quests", [])}
     for q in spec.get("quests", []):
         qk = q["key"]
@@ -147,10 +192,14 @@ def build_chapter(spec, chapter_ids):
             d["dependencies"] = deps
         if q.get("optional"):
             d["optional"] = True
+        if q.get("repeatable"):
+            d["can_repeat"] = True
+            if q.get("repeat_cooldown"):
+                d["repeat_cooldown"] = q["repeat_cooldown"]
         if q.get("tags"):
             d["tags"] = list(q["tags"])
         d["tasks"] = [build_task(ck, qk, i, t, lang) for i, t in enumerate(q.get("tasks", [{"type": "checkmark"}]))]
-        d["rewards"] = [build_reward(ck, qk, i, r, lang) for i, r in enumerate(q.get("rewards", []))]
+        d["rewards"] = [build_reward(ck, qk, i, r, lang, table_ids) for i, r in enumerate(q.get("rewards", []))]
         lang[f"quest.{qid}.title"] = q["title"]
         if q.get("subtitle"):
             lang[f"quest.{qid}.quest_subtitle"] = q["subtitle"]
@@ -172,7 +221,7 @@ def build_chapter(spec, chapter_ids):
     if c.get("icon"):
         chapter["icon"] = item(c["icon"])
     chapter_ids.add(cid)
-    return ck, chapter, lang
+    return ck, chapter, lang, tables
 
 
 def main():
@@ -180,20 +229,24 @@ def main():
     ap.add_argument("--instance", default=DEFAULT_INSTANCE)
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
-    built, generated_lang, chapter_ids = [], {}, set()
+    built, generated_lang, chapter_ids, all_tables = [], {}, set(), []
     for f in sorted(os.listdir(SPECS)):
         if f.endswith(".toml"):
             spec = tomllib.load(open(os.path.join(SPECS, f), "rb"))
-            ck, chapter, lang = build_chapter(spec, chapter_ids)
+            ck, chapter, lang, tables = build_chapter(spec, chapter_ids)
             built.append((ck, chapter))
+            all_tables += tables
             generated_lang.update(lang)
-    print(f"{len(built)} chapters, {sum(len(c['quests']) for _, c in built)} quests valid")
+    print(f"{len(built)} chapters, {sum(len(c['quests']) for _, c in built)} quests, {len(all_tables)} reward tables valid")
     if a.check:
         return
     qdir = os.path.join(a.instance, "minecraft", "config", "ftbquests", "quests")
     os.makedirs(os.path.join(qdir, "chapters"), exist_ok=True)
     for ck, chapter in built:
         open(os.path.join(qdir, "chapters", ck + ".snbt"), "w").write(snbt(chapter) + "\n")
+    os.makedirs(os.path.join(qdir, "reward_tables"), exist_ok=True)
+    for tk, table in all_tables:
+        open(os.path.join(qdir, "reward_tables", tk + ".snbt"), "w").write(snbt(table) + "\n")
     # Lang: keep every existing key that isn't ours, then add ours.
     lang_path = os.path.join(qdir, "lang", "en_us.snbt")
     os.makedirs(os.path.dirname(lang_path), exist_ok=True)
@@ -202,7 +255,7 @@ def main():
     lines = [f"\t{k}: {v}" for k, v in sorted(existing.items()) if k not in ours]
     lines += [f"\t{k}: {snbt(v, 1)}" for k, v in sorted(generated_lang.items())]
     open(lang_path, "w").write("{\n" + "\n".join(lines) + "\n}\n")
-    print(f"wrote {len(built)} chapter files and {len(ours)} lang entries into {qdir}")
+    print(f"wrote {len(built)} chapter files, {len(all_tables)} reward tables and {len(ours)} lang entries into {qdir}")
 
 
 if __name__ == "__main__":
