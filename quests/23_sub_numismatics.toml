@@ -1,0 +1,83 @@
+# Chapter One · Submodule 6: Create + Numismatics, the mint
+# Coins are pressed with Create (CoinCraft recipes). The Banking Guide teaches the business blocks.
+
+[chapter]
+key = "sub_numismatics"
+title = "Submodule: The Mint"
+subtitle = "Create + Numismatics: press your own coins, open an account."
+icon = "numismatics:cog"
+order = 13
+
+[[quests]]
+key = "mint"
+title = "Pressing Coins"
+description = [
+  "Your mechanical press can mint money:",
+  "- a zinc ingot pressed becomes a Bevel",
+  "- 4 copper sheets make a Spur",
+  "- 4 brass sheets make a Cog",
+  "",
+  "Your reward is the Banking Guide. Opening it teaches Banking.",
+]
+icon = "numismatics:bevel"
+x = 0
+y = 0
+depends = ["create_core:press"]
+tags = ["codex/mod/numismatics"]
+tasks = [
+  { type = "item", item = "numismatics:spur", count = 4 },
+  { type = "item", item = "numismatics:bevel", count = 2 },
+]
+rewards = [{ type = "item", item = "numismatics:banking_guide" }, { type = "xp", amount = 75 }]
+
+[[quests]]
+key = "banking"
+title = "Banking"
+description = ["Open the Banking Guide to learn about vendors, depositors and bank terminals."]
+icon = "numismatics:banking_guide"
+x = 1.5
+y = 0
+depends = ["mint"]
+tags = ["codex/mod/numismatics"]
+tasks = [{ type = "custom", tags = ["codex/knows/codexforknowledge/numismatics/banking"], title = "Know: Banking" }]
+rewards = [{ type = "xp", amount = 50 }]
+
+[[quests]]
+key = "account"
+title = "An Account of Your Own"
+description = ["A bank terminal holds your money safely. A card pays from your account at any vendor or depositor."]
+icon = "numismatics:bank_terminal"
+x = 3
+y = -1
+depends = ["banking"]
+tags = ["codex/mod/numismatics"]
+tasks = [{ type = "item", item = "numismatics:bank_terminal" }]
+rewards = [{ type = "item", item = "numismatics:spur", count = 8 }, { type = "xp", amount = 100 }]
+
+[[quests]]
+key = "vendor"
+title = "Open for Trade"
+description = [
+  "A vendor sells or buys a stack for a price you set. Put it by a road and fill it from your factory.",
+  "",
+  "This leads to the Shops submodule.",
+]
+icon = "numismatics:vendor"
+x = 3
+y = 1
+depends = ["banking"]
+tags = ["codex/mod/numismatics"]
+tasks = [{ type = "item", item = "numismatics:vendor" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 100 }]
+
+[[quests]]
+key = "apprentice"
+title = "Numismatics: Apprentice"
+description = ["Reach 25% Numismatics mastery."]
+icon = "numismatics:crown"
+x = 1.5
+y = -2
+depends = ["mint"]
+tags = ["codex/mod/numismatics"]
+tasks = [{ type = "custom", tags = ["codex/mastery/numismatics/25"], title = "25% Numismatics mastery" }]
+rewards = [{ type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]

@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "numismatics"
+    }
+  ],
+  "mod": "numismatics",
+  "tier": "uncommon",
+  "title": "Banking",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "taught_by": [
+    {
+      "item": "numismatics:banking_guide"
+    }
+  ],
+  "machines": [
+    "numismatics:vendor",
+    "numismatics:andesite_depositor",
+    "numismatics:brass_depositor",
+    "numismatics:bank_terminal",
+    "numismatics:blaze_banker",
+    "numismatics:salepoint"
+  ],
+  "recipes": [
+    "numismatics:crafting/vendor",
+    "numismatics:crafting/andesite_depositor",
+    "numismatics:crafting/brass_depositor",
+    "numismatics:crafting/bank_terminal",
+    "numismatics:crafting/salepoint"
+  ]
+}

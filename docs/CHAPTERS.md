@@ -35,7 +35,10 @@ Libraries and quality-of-life or client mods (EMI, Jade, graves, minimap) are ne
 | Bonus: What's that Recipe?? (7 quests, 2 reward tables) | done: `quests/90_whats_that_recipe.toml` |
 | **Submodule 1: Storage Network** (Create + Integrated Dynamics, 5 quests) | done: entries `integrateddynamics/menril` (taught by the ID guide) and `storage_network`; menril materials open even though ID is chapter-locked |
 | **Submodule 2: First Electricity** (Create + Crafts & Additions, 5 quests) | done: entry `createaddition/electricity` (alternator, motor, accumulator, connectors, spools); opens after Crafting at Scale |
-| Submodules 3–18 | next |
+| **Submodule 3: Clean Power** (Create + New Age, 6 quests) | done: `create_new_age/clean_power` (Uncommon: basic motors, generator coil, brushes, solar heating, Stirling engine, basic energiser) and `advanced_power` (Rare, locked until a later chapter: advanced/reinforced machines, reactor) |
+| **Submodule 6: The Mint** (Create + Numismatics, 5 quests) | done: coins are pressed with Create (CoinCraft); the Banking Guide teaches `numismatics/banking` (vendor, depositors, bank terminal, blaze banker, salepoint) |
+| **Submodule 7: Open a Shop** (Create + Marketplace, 2 quests) | done: `create_marketplace/shops` (Registration Book) |
+| Submodules 4, 5, 8–18 | next |
 
 Create Core entries:
 - **Kinetics Basics** (Common): the gateway that submodule Codices require. Taught by the first Create quest.

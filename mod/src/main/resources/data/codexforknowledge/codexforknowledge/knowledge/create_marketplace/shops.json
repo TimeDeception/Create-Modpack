@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_marketplace"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "numismatics"
+    }
+  ],
+  "mod": "create_marketplace",
+  "tier": "uncommon",
+  "title": "Shops and the Market Board",
+  "mastery": 2,
+  "requires": [
+    "codexforknowledge:numismatics/banking"
+  ],
+  "machines": [
+    "create_marketplace:registration_book"
+  ],
+  "recipes": [
+    "create_marketplace:registration_book"
+  ]
+}

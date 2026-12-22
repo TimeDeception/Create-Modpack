@@ -1,0 +1,103 @@
+# Chapter One · Submodule 3: Create + New Age, clean power
+# Uncommon: basic motors, generators, solar heating, Stirling engine, basic energiser.
+# Rare (later chapter): advanced/reinforced machines and the reactor stay locked.
+
+[chapter]
+key = "sub_new_age"
+title = "Submodule: Clean Power"
+subtitle = "Create + New Age: magnets, sunlight and slow-burning engines."
+icon = "create_new_age:basic_solar_heating_plate"
+order = 12
+
+[[quests]]
+key = "magnets"
+title = "Magnetism"
+description = [
+  "Redstone magnets are the heart of every generator. Make a few.",
+  "",
+  "Your reward is the Codex: Clean Power.",
+]
+icon = "create_new_age:redstone_magnet"
+x = 0
+y = 0
+depends = ["create_core:kinetics"]
+tags = ["codex/mod/create_new_age"]
+tasks = [{ type = "item", item = "create_new_age:redstone_magnet", count = 4 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_new_age/clean_power"], title = "Codex: Clean Power" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "generator"
+title = "Spinning Magnets"
+description = ["Read the Clean Power Codex. Magnets spun past a generator coil, touched by carbon brushes, make energy."]
+icon = "create_new_age:generator_coil"
+x = 1.5
+y = 0
+depends = ["magnets"]
+tags = ["codex/mod/create_new_age"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/create_new_age/clean_power"], title = "Know: Clean Power" },
+  { type = "item", item = "create_new_age:generator_coil" },
+  { type = "item", item = "create_new_age:carbon_brushes" },
+]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "solar"
+title = "Sunlight to Motion"
+description = [
+  "Solar heating plates warm in the sun. A Stirling engine turns that heat into rotation.",
+  "",
+  "Quiet, clean, all day long.",
+]
+icon = "create_new_age:stirling_engine"
+x = 3
+y = -1
+depends = ["generator"]
+tags = ["codex/mod/create_new_age"]
+tasks = [
+  { type = "item", item = "create_new_age:basic_solar_heating_plate", count = 4 },
+  { type = "item", item = "create_new_age:stirling_engine" },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]
+
+[[quests]]
+key = "motor"
+title = "Power Back to Rotation"
+description = ["A basic motor runs machines from stored energy: no water wheel needed."]
+icon = "create_new_age:basic_motor"
+x = 3
+y = 1
+depends = ["generator"]
+tags = ["codex/mod/create_new_age"]
+tasks = [{ type = "item", item = "create_new_age:basic_motor" }]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "energiser"
+title = "Charge It"
+description = ["A basic energiser overcharges metals. Overcharged iron is the start of better wiring."]
+icon = "create_new_age:basic_energiser"
+x = 4.5
+y = 1
+depends = ["motor"]
+tags = ["codex/mod/create_new_age"]
+tasks = [
+  { type = "item", item = "create_new_age:basic_energiser" },
+  { type = "item", item = "create_new_age:overcharged_iron", count = 4 },
+]
+rewards = [{ type = "xp", amount = 150 }]
+
+[[quests]]
+key = "apprentice"
+title = "New Age: Apprentice"
+description = ["Reach 25% New Age mastery."]
+icon = "create_new_age:basic_motor_extension"
+x = 1.5
+y = -2
+depends = ["magnets"]
+tags = ["codex/mod/create_new_age"]
+tasks = [{ type = "custom", tags = ["codex/mastery/create_new_age/25"], title = "25% New Age mastery" }]
+rewards = [{ type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
