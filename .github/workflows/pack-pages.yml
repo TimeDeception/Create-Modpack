@@ -1,10 +1,10 @@
 # Publishes pack/ to GitHub Pages. Players and the Docker server read:
 #   https://<user>.github.io/<repo>/pack.toml
 name: Publish pack
+# Manual only for now (2026-12-22): publishing the pack is your call. Run it from the Actions tab
+# ("Publish pack" -> Run workflow) once GitHub Pages is enabled. To publish on every push again, restore:
+#   push: { branches: [main], paths: ["pack/**", ".github/workflows/pack-pages.yml"] }
 on:
-  push:
-    branches: [main]
-    paths: ["pack/**", ".github/workflows/pack-pages.yml"]
   workflow_dispatch:
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }

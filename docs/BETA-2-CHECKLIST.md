@@ -1,6 +1,23 @@
-# 1.0.0-beta.2: what to check
+# 1.0.0-beta.2: overnight build, and what to check
 
-Milestones 8–12 were built overnight (2026-12-22). For each milestone below:
+Built overnight on 2026-12-22: **Milestones 8, 9, 11, 10 and 12**. Chapter One is now feature-complete for the beta. This is the single note to work through; we'll refine it together into 1.0.0.
+
+## Where things are
+
+- **Git:** `main` is tagged **`v1.0.0-beta.2`** and pushed to `origin` with the milestone branches. Each milestone also has its own branch and merge commit.
+- **Your instance:** it has the beta.2 mod jar, the regenerated quests (24 chapters, 199 quests) and the configs. Restart Prism before playing.
+- **Packages:** in `dist/`, `CodexForKnowledge-1.0.0-beta.2-client.mrpack` and `CodexForKnowledge-1.0.0-beta.2-server.zip`. They're not in git.
+- **Tests:** 47 game tests pass. The full pack was verified on a local server and in Docker.
+- **GitHub Pages:** the "Publish pack" workflow is now **manual only**, as you asked. Your earlier push of `main` may have triggered it once, so check *Settings → Pages* if you don't want it live yet.
+
+## Fastest way through (about 1 hour)
+
+1. Restart Prism and make a **new survival world** (cheats on, for the commands below).
+2. Work through each milestone's **You** list below, in order: 8, 9, 11, then 10.
+3. Then the **two-player session** (Milestone 10, step 2) and the **playthrough** (Milestone 12).
+4. Write down anything that feels off: numbers, texts, layouts. Those are what the refinement pass is for.
+
+Each milestone below has three parts:
 - **Built:** what changed.
 - **Verified by me:** what I tested here (automated tests and a full-pack server).
 - **You:** what needs your eyes or a player test.
@@ -92,3 +109,37 @@ Commands assume you're an operator in a test world.
 1. **Import the client:** in Prism, *Add Instance → Import* `dist/CodexForKnowledge-1.0.0-beta.2-client.mrpack`. Give it 3 GB, launch, and create a world.
 2. **Two-player test:** start the Docker server for real. Copy `server/.env.example` to `.env`, set `EULA=TRUE` yourself, and set `PACKWIZ_URL` to your GitHub Pages URL once Pages is on (see the end of this note). Run `docker compose up -d`, then join with two clients and run the Milestone 11 company test.
 3. **KubeJS bindings** from the blueprint (`Codex.learn` and the like) are **not** built. Everything is reachable through commands and quest tags. Tell me if you want scripts to call the mod directly.
+
+
+## Milestone 12: 1.0.0-beta.2 release
+
+**Built:**
+- Tag `v1.0.0-beta.2`, pushed with all branches.
+- This note.
+- The release packages (Milestone 10).
+
+**Balance (first pass, by numbers; your play test decides):**
+- **Money:** a day of 3 commissions pays about 100–250 spurs (2–4 cogs). An Uncommon Codex costs 1 crown (512 spurs), so roughly one every 3–4 days from commissions alone. Loot and quests also give Codices, so the shop is a top-up, not the main route.
+- **Skill XP:** bought XP is capped at 500 a day, about one level at level 10 and under a third of a level at level 30. Fighting and crafting stay the main route, as designed.
+- **Codex loot:** 12% of chests and 1% of hostile kills, capped by world tier, so Rare starts at Frontier.
+- **Class tiers:** Uncommon needs both class skills at 15. That's about 4,000 XP per skill, a few play sessions per class.
+
+**You: the 1.0 playthrough** (the 1.0 "done when"; doesn't need to be in one sitting):
+1. **Spawn to Create:** a new world, then Getting Started into Create Core. Check that locks, Codices and EMI padlocks feel right.
+2. **Submodules:** do at least 3 submodules. Note which feel too long or too short.
+3. **Skills and class:** pick a class at the hint, then reach Uncommon.
+4. **Economy:** deliver commissions on several days and buy one Codex.
+5. **World tier:** raise to Frontier and check that loot and XP feel better but fair.
+6. **Two-player session:** on the Docker server, form a company and play together.
+
+## Not built (decide in the refinement pass)
+
+- **KubeJS bindings** (`Codex.learn(...)` for scripts). Commands and quest tags cover everything today.
+- **World-tier quest hints** (tier-specific advice in quests). The world tier currently affects XP and loot only.
+- **Villager commissions:** commissions come from the Commission Board block. Villagers don't hand out orders themselves.
+- **Rare+ Class Codices and Chapter Two content:** these come with the next chapter. In Chapter One, Rare+ Class Codices come only from loot or What's That Recipe.
+
+## Fixed along the way
+
+- **Fresh installs were broken.** CurseForge mods had an empty URL in their packwiz files, so packwiz-installer failed before downloading anything (players and the Docker server). Fixed in the sync tool, and verified with a real fresh install.
+- **Docker on this NixOS machine:** the firewall blocks containers from reaching the host. Only the local test needed a workaround; a real server reads from GitHub Pages.
