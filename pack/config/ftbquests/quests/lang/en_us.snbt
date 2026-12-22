@@ -341,34 +341,34 @@
 	task.F78D2FBBD65243CF.title: "A river"
 	task.FC0340A570844067.title: "80% Crafts & Additions mastery"
 	task.FF5E72B5F74189B0.title: "25% Numismatics mastery"
-	chapter.027EDA8542D9396A.chapter_subtitle: ["Create + Aeronautics & Offroad: wheels, wings, and the world past the hill."]
-	chapter.027EDA8542D9396A.title: "Aeronautics & Offroad: Vehicles & Exploring"
+	chapter.027EDA8542D9396A.chapter_subtitle: ["Create + Aeronautics \\& Offroad: wheels, wings, and the world past the hill."]
+	chapter.027EDA8542D9396A.title: "Aeronautics \\& Offroad: Vehicles \\& Exploring"
 	chapter.032F202816A43B89.chapter_subtitle: ["Rotation, pressure, heat and brass."]
 	chapter.032F202816A43B89.title: "Create Core"
 	chapter.0336BEBE817916D8.chapter_subtitle: ["Create + Marketplace: put your shop on the server's market board."]
-	chapter.0336BEBE817916D8.title: "Marketplace: Shops & Market Board"
+	chapter.0336BEBE817916D8.title: "Marketplace: Shops \\& Market Board"
 	chapter.0520A9269E43E8B9.chapter_subtitle: ["Create + Bonded: tools that level up the more you use them."]
 	chapter.0520A9269E43E8B9.title: "Bonded: Tools That Level Up"
 	chapter.10646931E0C445F4.chapter_subtitle: ["Create + Stuff 'N Additions: jetpacks, drills and a drone of your own."]
-	chapter.10646931E0C445F4.title: "Stuff 'N Additions: Jetpacks, Drills & Drones"
+	chapter.10646931E0C445F4.title: "Stuff 'N Additions: Jetpacks, Drills \\& Drones"
 	chapter.10FA67D28E00EB08.chapter_subtitle: ["Create + Sophisticated Backpacks: a workshop you can wear."]
 	chapter.10FA67D28E00EB08.title: "Sophisticated Backpacks: Backpack Upgrades"
 	chapter.2F614EDA46C11EF0.chapter_subtitle: ["Create + Dragons Plus: dye by the bucket, fluids that go anywhere."]
-	chapter.2F614EDA46C11EF0.title: "Dragons Plus: Fluid Tanks & Bulk Dye"
+	chapter.2F614EDA46C11EF0.title: "Dragons Plus: Fluid Tanks \\& Bulk Dye"
 	chapter.31A5B80DC5839C38.chapter_subtitle: ["Create + Confectionery: chocolate rivers and sweets with a kick."]
-	chapter.31A5B80DC5839C38.title: "Confectionery: Chocolate & Candy Lines"
+	chapter.31A5B80DC5839C38.title: "Confectionery: Chocolate \\& Candy Lines"
 	chapter.45FB6B76270A0CE8.chapter_subtitle: ["Create + Enchantment Industry: liquid experience, printed books, blazes that enchant."]
-	chapter.45FB6B76270A0CE8.title: "Enchantment Industry: Liquid XP & Auto-Enchanting"
+	chapter.45FB6B76270A0CE8.title: "Enchantment Industry: Liquid XP \\& Auto-Enchanting"
 	chapter.46E74F124B0EF413.chapter_subtitle: ["Create + Deco, Encased, Connected, Copycats: factories worth looking at."]
-	chapter.46E74F124B0EF413.title: "Create Builder: Deco, Copycats & Connected Machines"
+	chapter.46E74F124B0EF413.title: "Create Builder: Deco, Copycats \\& Connected Machines"
 	chapter.4742D446E80FA73A.chapter_subtitle: ["Bonus: hand in materials for a chance at something new."]
 	chapter.4742D446E80FA73A.title: "What's that Recipe??"
 	chapter.4839702077D81131.chapter_subtitle: ["Create + Apotheosis: affixes, gems and gear worth the world tier."]
-	chapter.4839702077D81131.title: "Apotheosis: Affixes, Gems & Reforging"
+	chapter.4839702077D81131.title: "Apotheosis: Affixes, Gems \\& Reforging"
 	chapter.4D1AED2AB4322D87.chapter_subtitle: ["Create + Artifacts: find curious relics, then learn to make your own."]
-	chapter.4D1AED2AB4322D87.title: "Artifacts: Finding & Crafting Artifacts"
+	chapter.4D1AED2AB4322D87.title: "Artifacts: Finding \\& Crafting Artifacts"
 	chapter.58044738D06D802B.chapter_subtitle: ["Create + Sophisticated Storage: chests that sort, compact and feed your lines."]
-	chapter.58044738D06D802B.title: "Sophisticated Storage: Upgrades & Controller"
+	chapter.58044738D06D802B.title: "Sophisticated Storage: Upgrades \\& Controller"
 	chapter.66FB478112426BDE.chapter_subtitle: ["Gear up, look around, build something that helps."]
 	chapter.66FB478112426BDE.title: "Getting Started"
 	chapter.676F773E93C4CFD0.chapter_subtitle: ["Create + Clockware: brass and springs, fitted to you."]
@@ -376,13 +376,13 @@
 	chapter.6A08A5CCAE05B91E.chapter_subtitle: ["Create + Integrated Dynamics: one terminal for every chest."]
 	chapter.6A08A5CCAE05B91E.title: "Integrated Dynamics: Early Storage Network"
 	chapter.6C559293CE445DAD.chapter_subtitle: ["Create + Numismatics: press your own coins, open an account."]
-	chapter.6C559293CE445DAD.title: "Numismatics: Minting & Banking"
+	chapter.6C559293CE445DAD.title: "Numismatics: Minting \\& Banking"
 	chapter.6F7F9A29A6717B8C.chapter_subtitle: ["Create + New Age: magnets, sunlight and slow-burning engines."]
-	chapter.6F7F9A29A6717B8C.title: "New Age: Generators & Solar Heat"
-	chapter.700848D021F47135.chapter_subtitle: ["Create + Crafts & Additions: rotation into power, and back again."]
-	chapter.700848D021F47135.title: "Crafts & Additions: First Electricity"
-	chapter.7A57FFC0A12B3E4B.chapter_subtitle: ["Create + Slice & Dice: fields that water, harvest and prepare themselves."]
-	chapter.7A57FFC0A12B3E4B.title: "Slice & Dice: Automated Farming"
+	chapter.6F7F9A29A6717B8C.title: "New Age: Generators \\& Solar Heat"
+	chapter.700848D021F47135.chapter_subtitle: ["Create + Crafts \\& Additions: rotation into power, and back again."]
+	chapter.700848D021F47135.title: "Crafts \\& Additions: First Electricity"
+	chapter.7A57FFC0A12B3E4B.chapter_subtitle: ["Create + Slice \\& Dice: fields that water, harvest and prepare themselves."]
+	chapter.7A57FFC0A12B3E4B.title: "Slice \\& Dice: Automated Farming"
 	chapter.7A7027A4C037BA73.chapter_subtitle: ["How far you've come in each mod. 80% is Master (complete); the last 20% is challenges."]
 	chapter.7A7027A4C037BA73.title: "Mastery"
 	chapter_group.57D1DA837E867B25.title: "Chapter One: Foundations"
@@ -404,8 +404,8 @@
 	quest.067B8446B282AFD7.title: "Aeronautics: Apprentice"
 	quest.08B38867B21F7C69.quest_desc: ["Reach 80% Aeronautics mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.08B38867B21F7C69.title: "Aeronautics: Master"
-	quest.0967FD77A67A6D97.quest_desc: ["Reach 80% Slice & Dice mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
-	quest.0967FD77A67A6D97.title: "Slice & Dice: Master"
+	quest.0967FD77A67A6D97.quest_desc: ["Reach 80% Slice \\& Dice mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.0967FD77A67A6D97.title: "Slice \\& Dice: Master"
 	quest.0A22170056B7790A.quest_desc: ["Read the Trains Codex, then build a train station. The world just got smaller."]
 	quest.0A22170056B7790A.title: "All Aboard"
 	quest.0A328649639DA33D.quest_desc: ["Candy canes, pressed hard enough, make surprisingly good tools. Sell the rest at your vendor."]
@@ -445,8 +445,8 @@
 	quest.13E57CF67E6F96B8.title: "Road Trip"
 	quest.14911AACF3E9B44C.quest_desc: ["Hand in 2 Precision Mechanisms for an uncommon roll."]
 	quest.14911AACF3E9B44C.title: "Precision Experiment"
-	quest.154AFE3FC9EB456A.quest_desc: ["Reach 20% Crafts & Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
-	quest.154AFE3FC9EB456A.title: "Crafts & Additions: Apprentice"
+	quest.154AFE3FC9EB456A.quest_desc: ["Reach 20% Crafts \\& Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.154AFE3FC9EB456A.title: "Crafts \\& Additions: Apprentice"
 	quest.16501FB173E79B62.quest_desc: ["Solar heating plates warm in the sun. A Stirling engine turns that heat into rotation.", "", "Quiet, clean, all day long."]
 	quest.16501FB173E79B62.title: "Sunlight to Motion"
 	quest.16750ADF485F54E0.quest_desc: ["Read the Artifice Codex. Now artifacts can be crafted. Start with running shoes: speed for every errand."]
@@ -477,8 +477,8 @@
 	quest.1B0C86C4B7820C95.title: "Confectionery: Journeyman"
 	quest.1BF926EF038A20E1.quest_desc: ["Your mechanical press can mint money:", "- a zinc ingot pressed becomes a Bevel", "- 4 copper sheets make a Spur", "- 4 brass sheets make a Cog", "", "Your reward is the Banking Guide. Opening it teaches Banking."]
 	quest.1BF926EF038A20E1.title: "Pressing Coins"
-	quest.1CC792707617F1E6.quest_desc: ["Reach 60% Slice & Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
-	quest.1CC792707617F1E6.title: "Slice & Dice: Expert"
+	quest.1CC792707617F1E6.quest_desc: ["Reach 60% Slice \\& Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.1CC792707617F1E6.title: "Slice \\& Dice: Expert"
 	quest.1E1CA63A5D0754FF.quest_desc: ["Reach 20% Dragons Plus mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.1E1CA63A5D0754FF.title: "Dragons Plus: Apprentice"
 	quest.1E9B733599E04137.quest_desc: ["Carry power with spools of wire between connectors, and store it in a modular accumulator for the night."]
@@ -570,8 +570,8 @@
 	quest.40786F07ED080BBC.title: "Better Barrels"
 	quest.41885A592746D827.quest_desc: ["Reach 60% Enchantment Industry mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.41885A592746D827.title: "Enchantment Industry: Expert"
-	quest.41CCB87256E7DD56.quest_desc: ["Reach 60% Crafts & Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
-	quest.41CCB87256E7DD56.title: "Crafts & Additions: Expert"
+	quest.41CCB87256E7DD56.quest_desc: ["Reach 60% Crafts \\& Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.41CCB87256E7DD56.title: "Crafts \\& Additions: Expert"
 	quest.42D1264D1485B36A.quest_desc: ["Reach 80% Sophisticated Backpacks mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.42D1264D1485B36A.title: "Sophisticated Backpacks: Master"
 	quest.42E616EFC4ADC738.quest_desc: ["A leather backpack carries a chest's worth of things, and can ride along on a contraption.", "", "Your reward is the Codex: Backpack Upgrades."]
@@ -622,8 +622,8 @@
 	quest.52FB957B2F5FF1BD.title: "Fuel Up"
 	quest.535717E25380D16C.quest_desc: ["Mix iron nuggets and andesite into Andesite Alloy: the first step into Create.", "", "This opens the Create Core chapter."]
 	quest.535717E25380D16C.title: "The First Turn"
-	quest.541AA7BB58F036E0.quest_desc: ["Reach 40% Crafts & Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
-	quest.541AA7BB58F036E0.title: "Crafts & Additions: Journeyman"
+	quest.541AA7BB58F036E0.quest_desc: ["Reach 40% Crafts \\& Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.541AA7BB58F036E0.title: "Crafts \\& Additions: Journeyman"
 	quest.54A89F24A2BCCE8D.quest_desc: ["Read the Candy Shop Codex. Soothing hot chocolate warms more than your hands: treats here come with effects."]
 	quest.54A89F24A2BCCE8D.title: "Something Soothing"
 	quest.553BE71572A88E98.quest_desc: ["Reach 20% Artifacts mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -646,8 +646,8 @@
 	quest.5AE9BAE4D5F8847C.title: "Clockware: Apprentice"
 	quest.5AEE33F9D9F6ABD8.quest_desc: ["Open the Banking Guide to learn about vendors, depositors and bank terminals."]
 	quest.5AEE33F9D9F6ABD8.title: "Banking"
-	quest.5BBD19AF3DAF4738.quest_desc: ["Reach 40% Slice & Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
-	quest.5BBD19AF3DAF4738.title: "Slice & Dice: Journeyman"
+	quest.5BBD19AF3DAF4738.quest_desc: ["Reach 40% Slice \\& Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.5BBD19AF3DAF4738.title: "Slice \\& Dice: Journeyman"
 	quest.5BD27832D83AE524.quest_desc: ["Copycat blocks take the look of any block you give them. Hide machinery in plain sight."]
 	quest.5BD27832D83AE524.title: "Copycats"
 	quest.5C1A4240BF6C1554.quest_desc: ["Read the Storage Upgrades Codex. A compacting upgrade turns nuggets into ingots and ingots into blocks as they arrive."]
@@ -676,8 +676,8 @@
 	quest.62BC5222EF1052CE.title: "Brass Working"
 	quest.6412BB2FE29C9FE6.quest_desc: ["Open the Chronicle, then build a salvaging table: unwanted affix gear becomes materials for the gear you keep."]
 	quest.6412BB2FE29C9FE6.title: "Nothing Wasted"
-	quest.6668C7DB7B71C21D.quest_desc: ["Reach 80% Crafts & Additions mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
-	quest.6668C7DB7B71C21D.title: "Crafts & Additions: Master"
+	quest.6668C7DB7B71C21D.quest_desc: ["Reach 80% Crafts \\& Additions mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.6668C7DB7B71C21D.title: "Crafts \\& Additions: Master"
 	quest.671BF18F0AB9584D.quest_desc: ["A mixer over a basin combines ingredients. Andesite alloy by the stack, and soon brass."]
 	quest.671BF18F0AB9584D.title: "Mix It Up"
 	quest.68D8089861FB2D57.quest_desc: ["Reach 40% Create mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -729,8 +729,8 @@
 	quest.7831060C10D754C5.title: "Getting an Upgrade"
 	quest.7B0EA0EDD105786D.quest_desc: ["Open the guide book to learn Menril Processing: the squeezer, the drying basin and the wrench."]
 	quest.7B0EA0EDD105786D.title: "On the Dynamics of Integration"
-	quest.7B55884160F00D47.quest_desc: ["Reach 20% Slice & Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
-	quest.7B55884160F00D47.title: "Slice & Dice: Apprentice"
+	quest.7B55884160F00D47.quest_desc: ["Reach 20% Slice \\& Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+	quest.7B55884160F00D47.title: "Slice \\& Dice: Apprentice"
 	quest.7C3280512AE4A81F.quest_desc: ["Reach 20% Marketplace mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.7C3280512AE4A81F.title: "Marketplace: Apprentice"
 	quest.7CB04ACB6F3637DB.quest_desc: ["Reach 20% Integrated Dynamics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -854,7 +854,7 @@
 	task.0083D6DB5EA7B191.title: "80% Marketplace mastery"
 	task.0305E515A7FF0742.title: "60% Aeronautics mastery"
 	task.03F6BE1CB9BD5463.title: "Know: Wheels and Drills"
-	task.05F69BAFE5D384F6.title: "60% Slice & Dice mastery"
+	task.05F69BAFE5D384F6.title: "60% Slice \\& Dice mastery"
 	task.063A0DD4163C66B9.title: "The deep ocean"
 	task.077C3FE1D74C5C9F.title: "Know: Clean Power"
 	task.088E216B79372694.title: "40% Aeronautics mastery"
@@ -867,7 +867,7 @@
 	task.0D1D8F0AC36981D0.title: "A jungle"
 	task.0DB6230B178F1A11.title: "Know: Farm Automation"
 	task.0F0560926F6DB3CC.title: "Know: Trains"
-	task.0FB9CF6402C99997.title: "20% Crafts & Additions mastery"
+	task.0FB9CF6402C99997.title: "20% Crafts \\& Additions mastery"
 	task.0FF1255483976077.title: "60% New Age mastery"
 	task.1076E3262A805A44.title: "20% Apotheosis mastery"
 	task.11C40F1DB5CA1161.title: "Know: Gear Forging"
@@ -884,7 +884,7 @@
 	task.1BC55237134BC4CA.title: "40% Create mastery"
 	task.1C81FEA186C8FBC3.title: "20% New Age mastery"
 	task.1E1FDC7FFE703795.title: "A mountain"
-	task.1F6C067CD9EF78CA.title: "40% Crafts & Additions mastery"
+	task.1F6C067CD9EF78CA.title: "40% Crafts \\& Additions mastery"
 	task.1F99CA9F008801A0.title: "60% Confectionery mastery"
 	task.2038A1D57268A2CC.title: "20% Clockware mastery"
 	task.212D4655948039A8.title: "A beach"
@@ -901,7 +901,7 @@
 	task.2C0D60A51E2354BC.title: "60% Numismatics mastery"
 	task.2D702043EA92973D.title: "20% Confectionery mastery"
 	task.2E6D64651F4E75E9.title: "60% Enchantment Industry mastery"
-	task.2FA28D570BFB077C.title: "40% Slice & Dice mastery"
+	task.2FA28D570BFB077C.title: "40% Slice \\& Dice mastery"
 	task.2FC12D2E08ED2297.title: "A shipwreck"
 	task.309E12E81328B2ED.title: "80% Apotheosis mastery"
 	task.30A638292348C2E8.title: "Know: Create Builder"
@@ -915,7 +915,7 @@
 	task.3824506D7670CD21.title: "Find any artifact"
 	task.3BC8B9E7C8352C2F.title: "40% Dragons Plus mastery"
 	task.3E49D92741EA0E8C.title: "40% Numismatics mastery"
-	task.3EEEF6F6E9ED7FD6.title: "20% Slice & Dice mastery"
+	task.3EEEF6F6E9ED7FD6.title: "20% Slice \\& Dice mastery"
 	task.4396994387E28A55.title: "40% Create Builder mastery"
 	task.441C1FE950B363B5.title: "Know: Storage Upgrades"
 	task.446F3F91B9865AC2.title: "80% Create mastery"
@@ -935,7 +935,7 @@
 	task.4F3154EDC027D6AF.title: "Got it"
 	task.4F3F8C73002C80C8.title: "40% Integrated Dynamics mastery"
 	task.51219C9938DEF2BE.title: "The sea"
-	task.5168F3586F3C92DB.title: "80% Slice & Dice mastery"
+	task.5168F3586F3C92DB.title: "80% Slice \\& Dice mastery"
 	task.519E2B87F0DF654C.title: "80% New Age mastery"
 	task.51A470EDD312C820.title: "80% Integrated Dynamics mastery"
 	task.525FB5E1C32DA9AE.title: "A village"
@@ -972,6 +972,6 @@
 	task.7096F15A071A49AA.title: "60% Sophisticated Storage mastery"
 	task.777A5B2F8B190997.title: "Know: Fluid Logistics"
 	task.778D2FBBD65243CF.title: "A river"
-	task.78B6313EDC279F62.title: "60% Crafts & Additions mastery"
-	task.7C0340A570844067.title: "80% Crafts & Additions mastery"
+	task.78B6313EDC279F62.title: "60% Crafts \\& Additions mastery"
+	task.7C0340A570844067.title: "80% Crafts \\& Additions mastery"
 }

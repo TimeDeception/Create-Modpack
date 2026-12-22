@@ -630,7 +630,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "39a58bdf950fdd727d342621fea59a1e35182de5ef1c85108c938370598ce78a"
+hash = "6420b749c4bf8657e20ee09c06d426ded5a9e5c729503d1844f1b09b817cf83e"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/experiment_common.snbt"
@@ -1329,7 +1329,7 @@ metafile = true
 
 [[files]]
 file = "mods/codexforknowledge-1.0.0-beta.1.jar"
-hash = "743bde8495b62a3bca042fe194d22549b7082d9bcbb53807d22be5a59247a6dd"
+hash = "efc63b2fffe104917e3503fed48d51269c7e612a01539811313cd78a3b1f2198"
 
 [[files]]
 file = "mods/collective.pw.toml"
