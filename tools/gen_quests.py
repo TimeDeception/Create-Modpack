@@ -420,7 +420,19 @@ def main():
     os.makedirs(os.path.dirname(lang_path), exist_ok=True)
     existing = parse_lang(open(lang_path).read()) if os.path.exists(lang_path) else {}
     ours = set(generated_lang)
-    lines = [f"\t{k}: {v}" for k, v in sorted(existing.items()) if k not in ours]
+    # Keep other keys only while their object still exists somewhere in the quest files (editor-made content);
+    # keys of objects that are gone (e.g. ids FTB used to re-roll) are dropped.
+    live = set()
+    for root, _, files in os.walk(qdir):
+        for f in files:
+            if f.endswith(".snbt") and not root.endswith("lang"):
+                live |= set(re.findall(r"\b[0-9A-F]{16}\b", open(os.path.join(root, f)).read()))
+
+    def alive(key):
+        m = re.match(r"[a-z_]+\.([0-9A-F]{16})\.", key)
+        return m is None or m.group(1) in live
+
+    lines = [f"\t{k}: {v}" for k, v in sorted(existing.items()) if k not in ours and alive(k)]
     lines += [f"\t{k}: {snbt(ftb_text(v), 1)}" for k, v in sorted(generated_lang.items())]
     open(lang_path, "w").write("{\n" + "\n".join(lines) + "\n}\n")
     print(f"wrote {len(built)} chapter files, {len(all_tables)} reward tables and {len(ours)} lang entries into {qdir}")

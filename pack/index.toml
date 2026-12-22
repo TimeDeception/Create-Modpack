@@ -630,7 +630,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6420b749c4bf8657e20ee09c06d426ded5a9e5c729503d1844f1b09b817cf83e"
+hash = "2a40140313b9d67415501ae3a32ca6c1ff52a8754dfd8870a6bf3070bc6c7936"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/experiment_common.snbt"
