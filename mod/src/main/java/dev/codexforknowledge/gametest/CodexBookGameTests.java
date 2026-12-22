@@ -86,7 +86,7 @@ public final class CodexBookGameTests {
     public static void recipePatternsExpand(GameTestHelper helper) {
         var id = CodexForKnowledge.id("test/planks");
         var entry = new KnowledgeEntry("minecraft", Tier.UNCOMMON, Optional.empty(), List.of(ResourceLocation.withDefaultNamespace("stick")),
-                List.of("minecraft:*_planks"), List.of(), List.of(), List.of(), 1);
+                List.of("minecraft:*_planks"), List.of(), List.of(), List.of(), List.of(), 1);
         var index = KnowledgeIndex.build(Map.of(id, entry), helper.getLevel().getServer().getRecipeManager().getRecipes());
         helper.assertTrue(index.entriesFor(ResourceLocation.withDefaultNamespace("oak_planks")).contains(id), "pattern missed oak_planks");
         helper.assertTrue(index.entriesFor(ResourceLocation.withDefaultNamespace("stick")).contains(id), "explicit recipe missed");

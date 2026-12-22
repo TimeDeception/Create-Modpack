@@ -541,6 +541,14 @@ file = "config/ftbquests/quests/chapters/getting_started.snbt"
 hash = "cf43b1f23a4f033d213cd8b366c9db821bbd427a63af2393905a7270a832ec65"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/sub_crafts_additions.snbt"
+hash = "063026de5394e718a517b2a091fa00e9239b355bc20625b67d3989b622a0b278"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/sub_integrated_dynamics.snbt"
+hash = "2a28d1e2c1b82a44bc4bd14aff6c227e28066d0e46e393c7c29506734dc38aa3"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/whats_that_recipe.snbt"
 hash = "9d1e4490a2c0c44874ae620afbb7331867ec5d42fbf002571bf8a18ff1d6dcea"
 
@@ -550,7 +558,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "66fed57f535e1b8eed227ed72941cb994015e0997d4efa28b9296501bfd44791"
+hash = "bfd4356bdf4da89dfab59b339d21020773e4252919cf49230afcecfe18623368"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/experiment_common.snbt"
@@ -1249,7 +1257,7 @@ metafile = true
 
 [[files]]
 file = "mods/codexforknowledge-1.0.0-beta.1.jar"
-hash = "58589da04e95dbb16e7f32644d39e0a4fd61671522a69a78fdb3a768718d9b08"
+hash = "0f935cd3622317b70b1756be665d082063de114e3edf6ec31139acf052731348"
 
 [[files]]
 file = "mods/collective.pw.toml"

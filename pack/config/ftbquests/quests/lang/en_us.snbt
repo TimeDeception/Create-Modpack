@@ -6,10 +6,18 @@
 	chapter.4742D446E80FA73A.title: "What's that Recipe??"
 	chapter.66FB478112426BDE.chapter_subtitle: ["Gear up, look around, build something that helps."]
 	chapter.66FB478112426BDE.title: "Getting Started"
+	chapter.EA08A5CCAE05B91E.chapter_subtitle: ["Create + Integrated Dynamics: one terminal for every chest."]
+	chapter.EA08A5CCAE05B91E.title: "Submodule: Storage Network"
+	chapter.F00848D021F47135.chapter_subtitle: ["Create + Crafts & Additions: rotation into power, and back again."]
+	chapter.F00848D021F47135.title: "Submodule: First Electricity"
 	quest.10FA476CABB0A5FA.quest_desc: ["Hand in 16 Brass Ingots for an uncommon roll."]
 	quest.10FA476CABB0A5FA.title: "Brass Experiment"
 	quest.17EE14CAB7F6DC37.quest_desc: ["Mechanical crafters chain together to build recipes too big for a crafting table."]
 	quest.17EE14CAB7F6DC37.title: "Crafting at Scale"
+	quest.1E9B733599E04137.quest_desc: ["Carry power with spools of wire between connectors, and store it in a modular accumulator for the night."]
+	quest.1E9B733599E04137.title: "A Small Grid"
+	quest.1F5EFF32ADDD2806.quest_desc: ["Reach 25% Integrated Dynamics mastery. Check with /codex mastery."]
+	quest.1F5EFF32ADDD2806.title: "Integrated Dynamics: Apprentice"
 	quest.231B12699AE3AB4F.quest_desc: ["A deployer uses items like a player would. It's the heart of sequenced assembly."]
 	quest.231B12699AE3AB4F.title: "Hands of Brass"
 	quest.36CFA7522E72A033.quest_desc: ["Some mixes need heat. Catch a blaze in an empty blaze burner and put it under your basin."]
@@ -26,6 +34,8 @@
 	quest.535717E25380D16C.title: "The First Turn"
 	quest.569B74126A93E5BF.quest_desc: ["An iron pickaxe opens the ores you'll need for brass and beyond."]
 	quest.569B74126A93E5BF.title: "Isn't It Iron Pick"
+	quest.6076B8D7377918F1.quest_desc: ["A rolling mill turns ingots into rods and plates into wire: the raw stuff of electricity.", "", "Your reward is the Codex: First Electricity."]
+	quest.6076B8D7377918F1.title: "Rods and Wires"
 	quest.671BF18F0AB9584D.quest_desc: ["A mixer over a basin combines ingredients. Andesite alloy by the stack, and soon brass."]
 	quest.671BF18F0AB9584D.title: "Mix It Up"
 	quest.6CEA02F8B2C266DE.quest_desc: ["Hand in spare materials and the workshop tries something new with them.", "", "Each experiment rolls one reward: a skill point, a piece of gear with an ability, a Codex you haven't read, or a useful item. Rarer materials roll better. Every experiment can be repeated."]
@@ -35,6 +45,8 @@
 	quest.7831060C10D754C5.title: "Getting an Upgrade"
 	quest.84518488975B4E96.quest_desc: ["Hand in 32 Iron Ingots for a common roll."]
 	quest.84518488975B4E96.title: "Iron Experiment"
+	quest.84791CB32B8FD06E.quest_desc: ["An electric motor turns stored power back into rotation: machines that run while the water wheel rests."]
+	quest.84791CB32B8FD06E.title: "And Back Again"
 	quest.8621B1A564253D57.quest_desc: ["Every machine starts with a pickaxe. Mine some stone."]
 	quest.8621B1A564253D57.title: "Stone Age"
 	quest.8A22170056B7790A.quest_desc: ["Read the Trains Codex, then build a train station. The world just got smaller."]
@@ -47,8 +59,12 @@
 	quest.94911AACF3E9B44C.title: "Precision Experiment"
 	quest.9AB0C9568B47071E.quest_desc: ["Find a village. Villagers will trade in coins and post commissions later on.", "", "Mark it with a banner and right-click the banner with your Atlas to save a waypoint."]
 	quest.9AB0C9568B47071E.title: "Neighbours"
+	quest.A19B27309D18BA2B.quest_desc: ["Squeeze menril logs into resin, then dry the resin in a drying basin to grow crystalized menril.", "", "Your reward is the Codex: Storage Network."]
+	quest.A19B27309D18BA2B.title: "Squeeze and Dry"
 	quest.A2F807A942DE3F42.quest_desc: ["Reach 25% Create mastery: knowledge learned, Create quests done and Create items crafted all count. Check with /codex mastery."]
 	quest.A2F807A942DE3F42.title: "Create: Apprentice"
+	quest.A401AD4EEE009604.quest_desc: ["Read the Storage Network Codex. Then cable your chests together, put an item interface on each one, and add a storage terminal.", "", "One screen shows every item. Belts and funnels can feed it from your Create lines."]
+	quest.A401AD4EEE009604.title: "Every Chest at Once"
 	quest.A54E7A0ED4C89C35.quest_desc: ["Clean power first. A water wheel in a flowing stream turns all day long."]
 	quest.A54E7A0ED4C89C35.title: "Power from Nature"
 	quest.A803A90ADE65F968.quest_desc: ["Build a furnace and smelt iron. Iron is the start of everything Create will make."]
@@ -56,26 +72,38 @@
 	quest.B8753535DC263540.quest_desc: ["Claim a starter kit if you want one: the Field Notes, an Atlas and 16 empty maps.", "", "The Field Notes explain how the Atlas, Codex knowledge and locked recipes work. Skip it if you know your way around."]
 	quest.B8753535DC263540.quest_subtitle: "Optional"
 	quest.B8753535DC263540.title: "A Fresh Start"
+	quest.C86D44779DB85F42.quest_desc: ["Menril trees have blue leaves and logs that bleed resin. Gather some logs.", "", "Integrated Dynamics belongs to Chapter Two, but its early storage opens now. Your reward is its guide book, and opening it teaches Menril Processing."]
+	quest.C86D44779DB85F42.title: "Blue-Leaved Trees"
 	quest.C9EE8AED0EBF6B12.quest_desc: ["Hand in 16 Andesite Alloy for a common roll."]
 	quest.C9EE8AED0EBF6B12.title: "Andesite Experiment"
 	quest.D7D1C74EDD2FBC1D.quest_desc: ["Stop and build something that helps: a shelter with a bed.", "", "Sleeping sets your spawn point. If you fall, your things wait in a grave where you died."]
 	quest.D7D1C74EDD2FBC1D.title: "A Place to Rest"
 	quest.E2BC5222EF1052CE.quest_desc: ["Read the Brass Working Codex.", "", "In return you get two more Codices: Mechanical Crafting and Deployers."]
 	quest.E2BC5222EF1052CE.title: "Brass Working"
+	quest.E5C79D7929D5AA2C.quest_desc: ["Reach 25% Crafts & Additions mastery."]
+	quest.E5C79D7929D5AA2C.title: "Crafts & Additions: Apprentice"
 	quest.F01A98691241E3F8.quest_desc: ["Everything in Create turns. Shafts carry rotation and cogwheels pass it on.", "", "Make one of each and you'll learn Kinetics Basics, the knowledge every Create add-on builds on."]
 	quest.F01A98691241E3F8.title: "Kinetics Basics"
 	quest.F4B162149F3B9A41.quest_desc: ["Build a precision mechanism on a sequenced assembly line.", "", "Your reward is the Codex: Trains."]
 	quest.F4B162149F3B9A41.title: "Precision"
 	quest.F534B57937A755CF.quest_desc: ["Wear a piece of iron armor. Mobs grow stronger as the world tier rises, so you'll need to grow too.", "", "With armor on, it's safer to go exploring."]
 	quest.F534B57937A755CF.title: "Suit Up"
+	quest.F6CE47830377F77B.quest_desc: ["Read the First Electricity Codex, then build an alternator on a mechanical crafter. Rotation in, energy out."]
+	quest.F6CE47830377F77B.title: "Spin to Spark"
+	quest.FB0EA0EDD105786D.quest_desc: ["Open the guide book to learn Menril Processing: the squeezer, the drying basin and the wrench."]
+	quest.FB0EA0EDD105786D.title: "On the Dynamics of Integration"
 	reward.0366C734C07F64A9.title: "Codex: Brass Working"
 	reward.05248FF8E4F4ED25.title: "2 skill points"
 	reward.073B4698DE49E453.title: "Learn: Kinetics Basics"
 	reward.094D837FC9415E15.title: "1 skill point"
+	reward.27EBC86925E84ACC.title: "1 skill point"
+	reward.2D841DA9A20B5E1C.title: "1 skill point"
+	reward.3347474375AB1B6C.title: "Codex: First Electricity"
 	reward.3EFD783488CD3C23.title: "A Codex you don't know yet"
 	reward.4A3F316422441F8C.title: "Codex: Deployers"
 	reward.630D7380DD3DC73B.title: "A Codex you don't know yet"
 	reward.7A9160165B4F433A.title: "2 skill points"
+	reward.7F06BFF528B1D2B5.title: "Codex: Storage Network"
 	reward.8046D986F2B7CCCC.title: "Codex: Trains"
 	reward.8602F21DA69D4A63.title: "Field Notes, Atlas and 16 empty maps"
 	reward.9CA2984791AB5BEA.title: "1 skill point"
@@ -83,13 +111,18 @@
 	reward_table.351536DF130188D4.title: "Common experiment"
 	reward_table.3AF26BAF01E32FA0.title: "Uncommon experiment"
 	task.0F0560926F6DB3CC.title: "Know: Trains"
+	task.254AFB8BA7E1B6E9.title: "Know: Menril Processing"
 	task.3D69B24F85268838.title: "25% Create mastery"
+	task.407EA6E48FB23A1D.title: "25% Integrated Dynamics mastery"
 	task.4CFB9B8C5E5A66C5.title: "Know: Brass Working"
 	task.51219C9938DEF2BE.title: "The sea"
 	task.61572DE92AF78BFF.title: "Any village"
 	task.96519C15B01D3DFF.title: "A forest"
 	task.9E1FDC7FFE703795.title: "A mountain"
 	task.B4F1FAC2895E3CBB.title: "50% Create mastery"
+	task.C6967D4D05B8A99A.title: "Know: Storage Network"
 	task.CF3154EDC027D6AF.title: "Got it"
+	task.DDFCB9930DC83780.title: "25% Crafts & Additions mastery"
 	task.E25814CCF273F8F4.title: "Claim it (or don't)"
+	task.E734151A3B52A0E1.title: "Know: First Electricity"
 }

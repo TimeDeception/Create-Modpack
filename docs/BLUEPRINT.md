@@ -148,7 +148,7 @@ Each integration loads only when its mod is present (`ModList.get().isLoaded("em
   "recipes": ["create:crafting/kinetics/shaft", "create:crafting/kinetics/cogwheel"],
   "recipe_patterns": ["create:pressing/*"],
   "machines": ["create:mechanical_press"],
-  "guides": ["create:ponder/basics"],
+  "materials": ["integrateddynamics:menril_log"],
   "requires": ["codexforknowledge:create/andesite_alloy"],
   "mastery": 5
 }

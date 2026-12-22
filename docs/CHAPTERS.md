@@ -33,7 +33,9 @@ Libraries and quality-of-life or client mods (EMI, Jade, graves, minimap) are ne
 | Getting Started (10 quests) | done: `quests/00_getting_started.toml` |
 | **Create Core** (13 quests, 5 knowledge entries) | done: `quests/10_create_core.toml`, `knowledge/create/*.json` |
 | Bonus: What's that Recipe?? (7 quests, 2 reward tables) | done: `quests/90_whats_that_recipe.toml` |
-| Submodules 1–18 | next |
+| **Submodule 1: Storage Network** (Create + Integrated Dynamics, 5 quests) | done: entries `integrateddynamics/menril` (taught by the ID guide) and `storage_network`; menril materials open even though ID is chapter-locked |
+| **Submodule 2: First Electricity** (Create + Crafts & Additions, 5 quests) | done: entry `createaddition/electricity` (alternator, motor, accumulator, connectors, spools); opens after Crafting at Scale |
+| Submodules 3–18 | next |
 
 Create Core entries:
 - **Kinetics Basics** (Common): the gateway that submodule Codices require. Taught by the first Create quest.

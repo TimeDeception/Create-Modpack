@@ -8,6 +8,7 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
 import java.util.function.IntPredicate;
+import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -49,9 +50,9 @@ public final class LockRules {
             Set<Item> exemptItems) {
 
         public static World build(Map<ResourceLocation, KnowledgeEntry> entries, Collection<Chapter> chapters,
-                                  Collection<RecipeHolder<?>> recipes) {
+                                  Collection<RecipeHolder<?>> recipes, HolderLookup.Provider registries) {
             KnowledgeIndex index = KnowledgeIndex.build(entries, recipes);
-            Set<ResourceLocation> taught = new HashSet<>();
+            Set<ResourceLocation> taught = new HashSet<>(materialRecipes(entries, recipes, registries));
             for (RecipeHolder<?> r : recipes) {
                 if (!index.entriesFor(r.id()).isEmpty()) taught.add(r.id());
             }
@@ -62,12 +63,34 @@ public final class LockRules {
     /** Per-player, per-query state. {@code hasChapterStage} is true when the player may use chapter N's mods anyway. */
     public record Player(Set<ResourceLocation> known, int currentChapter, IntPredicate hasChapterStage, boolean enabled) {}
 
-    /** Items exempt from chapter-wide locks: every entry's machines (own entry lock) and guide items (taught_by). */
+    /**
+     * Items exempt from chapter-wide locks: every entry's machines (own entry lock), materials (always open) and guide
+     * items (taught_by).
+     */
     public static Set<Item> exemptItems(Map<ResourceLocation, KnowledgeEntry> entries) {
         Set<Item> out = new HashSet<>();
         for (KnowledgeEntry entry : entries.values()) {
             entry.machines().forEach(id -> BuiltInRegistries.ITEM.getOptional(id).ifPresent(out::add));
+            entry.materials().forEach(id -> BuiltInRegistries.ITEM.getOptional(id).ifPresent(out::add));
             entry.taughtBy().forEach(t -> BuiltInRegistries.ITEM.getOptional(t.item()).ifPresent(out::add));
+        }
+        return out;
+    }
+
+    /** Recipes that make an entry's materials: exempt from chapter locks (materials are Common). */
+    public static Set<ResourceLocation> materialRecipes(Map<ResourceLocation, KnowledgeEntry> entries,
+                                                        Collection<RecipeHolder<?>> recipes, HolderLookup.Provider registries) {
+        Set<Item> materials = new HashSet<>();
+        entries.values().forEach(e -> e.materials().forEach(id -> BuiltInRegistries.ITEM.getOptional(id).ifPresent(materials::add)));
+        Set<ResourceLocation> out = new HashSet<>();
+        if (materials.isEmpty()) return out;
+        for (RecipeHolder<?> r : recipes) {
+            try {
+                var result = r.value().getResultItem(registries);
+                if (!result.isEmpty() && materials.contains(result.getItem())) out.add(r.id());
+            } catch (RuntimeException specialRecipe) {
+                // recipes that can't name a result without inputs never make a listed material
+            }
         }
         return out;
     }

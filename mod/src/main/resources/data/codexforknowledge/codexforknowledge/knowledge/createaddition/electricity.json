@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createaddition"
+    }
+  ],
+  "mod": "createaddition",
+  "tier": "uncommon",
+  "title": "First Electricity",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "createaddition:alternator",
+    "createaddition:electric_motor",
+    "createaddition:modular_accumulator",
+    "createaddition:connector",
+    "createaddition:large_connector",
+    "createaddition:small_light_connector",
+    "createaddition:copper_spool",
+    "createaddition:gold_spool"
+  ],
+  "recipes": [
+    "createaddition:crafting/modular_accumulator",
+    "createaddition:crafting/connector",
+    "createaddition:crafting/large_connector",
+    "createaddition:crafting/copper_spool",
+    "createaddition:crafting/gold_spool"
+  ]
+}

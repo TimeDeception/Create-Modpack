@@ -119,8 +119,8 @@ public final class AStagesCompat {
                 .collect(Collectors.toMap(RecipeHolder::id, r -> r, (a, b) -> a));
         KnowledgeIndex index = KnowledgeIndex.build(entries, recipes);
 
-        // Recipes that some entry teaches: exempt from chapter-wide locks (items: see exemptItems).
-        Set<ResourceLocation> taughtRecipes = new HashSet<>();
+        // Recipes that some entry teaches, or that make an entry's materials: exempt from chapter-wide locks.
+        Set<ResourceLocation> taughtRecipes = new HashSet<>(LockRules.materialRecipes(entries, recipes, access));
         Map<ResourceLocation, List<ResourceLocation>> recipesByEntry = new HashMap<>();
         for (var r : recipes) {
             for (ResourceLocation entryId : index.entriesFor(r.id())) {

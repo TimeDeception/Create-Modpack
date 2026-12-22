@@ -1,0 +1,211 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_integrated_dynamics"
+	group: ""
+	id: "EA08A5CCAE05B91E"
+	images: [ ]
+	order_index: 10
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "C86D44779DB85F42"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "integrateddynamics:menril_log"
+			}
+			dependencies: ["F01A98691241E3F8"]
+			tags: ["codex/mod/integrateddynamics"]
+			tasks: [
+				{
+					id: "FEDA26B7B60D6109"
+					type: "item"
+					item: {
+						count: 1
+						id: "integrateddynamics:menril_log"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "8CE1D22B04FF9DA4"
+					type: "item"
+					item: {
+						count: 1
+						id: "integrateddynamics:on_the_dynamics_of_integration"
+					}
+				}
+			]
+		}
+		{
+			id: "FB0EA0EDD105786D"
+			x: 1.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "integrateddynamics:on_the_dynamics_of_integration"
+			}
+			dependencies: ["C86D44779DB85F42"]
+			tags: ["codex/mod/integrateddynamics"]
+			tasks: [
+				{
+					id: "254AFB8BA7E1B6E9"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/integrateddynamics/menril"]
+				}
+			]
+			rewards: [
+				{
+					id: "6BF2AFC51953D6AE"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "A19B27309D18BA2B"
+			x: 3.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "integrateddynamics:crystalized_menril_chunk"
+			}
+			dependencies: ["FB0EA0EDD105786D"]
+			tags: ["codex/mod/integrateddynamics"]
+			tasks: [
+				{
+					id: "D15899DB67896CF3"
+					type: "item"
+					item: {
+						count: 1
+						id: "integrateddynamics:squeezer"
+					}
+					count: 1
+				}
+				{
+					id: "362FD0D8E7026D14"
+					type: "item"
+					item: {
+						count: 1
+						id: "integrateddynamics:drying_basin"
+					}
+					count: 1
+				}
+				{
+					id: "A0231459B57ABF51"
+					type: "item"
+					item: {
+						count: 1
+						id: "integrateddynamics:crystalized_menril_chunk"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "7F06BFF528B1D2B5"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/integrateddynamics/storage_network"]
+				}
+				{
+					id: "72A651FD4E0BD2B9"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "A401AD4EEE009604"
+			x: 4.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "integratedterminals:part_terminal_storage"
+			}
+			dependencies: ["A19B27309D18BA2B"]
+			tags: ["codex/mod/integrateddynamics"]
+			tasks: [
+				{
+					id: "C6967D4D05B8A99A"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/integrateddynamics/storage_network"]
+				}
+				{
+					id: "CE29B8A3670E4E5B"
+					type: "item"
+					item: {
+						count: 1
+						id: "integrateddynamics:cable"
+					}
+					count: 8
+				}
+				{
+					id: "324E94801B9EB8FD"
+					type: "item"
+					item: {
+						count: 1
+						id: "integratedtunnels:part_interface_item"
+					}
+					count: 2
+				}
+				{
+					id: "3D9DF9425678B090"
+					type: "item"
+					item: {
+						count: 1
+						id: "integratedterminals:part_terminal_storage"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "7EE160A8AE2AA992"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "F9A505F905680666"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "1F5EFF32ADDD2806"
+			x: 3.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "integrateddynamics:cable"
+			}
+			dependencies: ["FB0EA0EDD105786D"]
+			tags: ["codex/mod/integrateddynamics"]
+			tasks: [
+				{
+					id: "407EA6E48FB23A1D"
+					type: "custom"
+					tags: ["codex/mastery/integrateddynamics/25"]
+				}
+			]
+			rewards: [
+				{
+					id: "27EBC86925E84ACC"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "integratedterminals:part_terminal_storage"
+	}
+}

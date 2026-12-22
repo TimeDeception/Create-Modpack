@@ -31,11 +31,11 @@ public final class LockAndStarterGameTests {
 
     private static LockRules.World world(GameTestHelper helper, Tier tier) {
         var entry = new KnowledgeEntry("minecraft", tier, Optional.empty(), List.of(TABLE), List.of(),
-                List.of(ResourceLocation.withDefaultNamespace("loom")), List.of(),
+                List.of(ResourceLocation.withDefaultNamespace("loom")), List.of(ResourceLocation.withDefaultNamespace("paper")), List.of(),
                 List.of(new TaughtBy(ResourceLocation.withDefaultNamespace("book"), Optional.empty())), 1);
         var chapter2 = new Chapter(2, Optional.empty(), List.of("minecraft"));
         return LockRules.World.build(Map.of(ENTRY, entry), List.of(chapter2),
-                helper.getLevel().getServer().getRecipeManager().getRecipes());
+                helper.getLevel().getServer().getRecipeManager().getRecipes(), helper.getLevel().registryAccess());
     }
 
     private static LockRules.Player player(Set<ResourceLocation> known, boolean chapterStage) {
@@ -72,6 +72,9 @@ public final class LockAndStarterGameTests {
         helper.assertTrue(LockRules.recipe(TABLE, w, noStage).isEmpty(), "taught recipe chapter-locked");
         helper.assertTrue(LockRules.item(Items.LOOM, w, noStage).isEmpty(), "taught machine chapter-locked");
         helper.assertTrue(LockRules.item(Items.BOOK, w, noStage).isEmpty(), "guide item chapter-locked");
+        // Materials (paper) and the recipes that make them stay open, and are never entry-locked.
+        helper.assertTrue(LockRules.item(Items.PAPER, w, player(Set.of(), false)).isEmpty(), "material locked");
+        helper.assertTrue(LockRules.recipe(ResourceLocation.withDefaultNamespace("paper"), w, noStage).isEmpty(), "material recipe chapter-locked");
         // The chapter stage lifts the chapter lock.
         helper.assertTrue(LockRules.recipe(STICK, w, player(Set.of(ENTRY), true)).isEmpty(), "chapter stage did not unlock");
         helper.succeed();

@@ -21,6 +21,8 @@ import net.minecraft.resources.ResourceLocation;
  *   "recipes": ["create:crafting/kinetics/shaft"],
  *   "recipe_patterns": ["create:pressing/*"],  // '*' matches any characters in the path
  *   "machines": ["create:mechanical_press"],  // item ids; locked to place/use until learned (M4, AStages)
+ *   "materials": ["integrateddynamics:menril_log"], // Common: usable by everyone even if the mod is chapter-locked,
+ *                                             //   and so are the crafting recipes that make them
  *   "requires": ["codexforknowledge:create/andesite_alloy"],
  *   "taught_by": [{"item": "patchouli:guide_book", "patchouli_book": "apotheosis:apoth_chronicle"}],
  *   "mastery": 5,
@@ -35,6 +37,7 @@ public record KnowledgeEntry(
         List<ResourceLocation> recipes,
         List<String> recipePatterns,
         List<ResourceLocation> machines,
+        List<ResourceLocation> materials,
         List<ResourceLocation> requires,
         List<TaughtBy> taughtBy,
         int mastery) {
@@ -46,6 +49,7 @@ public record KnowledgeEntry(
             ResourceLocation.CODEC.listOf().optionalFieldOf("recipes", List.of()).forGetter(KnowledgeEntry::recipes),
             Codec.STRING.listOf().optionalFieldOf("recipe_patterns", List.of()).forGetter(KnowledgeEntry::recipePatterns),
             ResourceLocation.CODEC.listOf().optionalFieldOf("machines", List.of()).forGetter(KnowledgeEntry::machines),
+            ResourceLocation.CODEC.listOf().optionalFieldOf("materials", List.of()).forGetter(KnowledgeEntry::materials),
             ResourceLocation.CODEC.listOf().optionalFieldOf("requires", List.of()).forGetter(KnowledgeEntry::requires),
             TaughtBy.CODEC.listOf().optionalFieldOf("taught_by", List.of()).forGetter(KnowledgeEntry::taughtBy),
             Codec.INT.optionalFieldOf("mastery", 1).forGetter(KnowledgeEntry::mastery)

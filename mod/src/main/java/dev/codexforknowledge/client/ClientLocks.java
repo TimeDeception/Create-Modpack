@@ -59,7 +59,7 @@ public final class ClientLocks {
         if (mc.level == null || mc.getConnection() == null) return null;
         var access = mc.level.registryAccess();
         var chapters = access.registry(ModRegistries.CHAPTER).map(r -> r.stream().toList()).orElse(List.of());
-        w = LockRules.World.build(KnowledgeEntries.all(access), chapters, mc.getConnection().getRecipeManager().getRecipes());
+        w = LockRules.World.build(KnowledgeEntries.all(access), chapters, mc.getConnection().getRecipeManager().getRecipes(), access);
         world = w;
         return w;
     }

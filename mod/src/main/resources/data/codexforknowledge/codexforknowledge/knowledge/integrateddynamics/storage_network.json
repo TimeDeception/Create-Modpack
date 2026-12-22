@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "integrateddynamics"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "integratedterminals"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "integratedtunnels"
+    }
+  ],
+  "mod": "integrateddynamics",
+  "tier": "uncommon",
+  "title": "Storage Network",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:integrateddynamics/menril"
+  ],
+  "machines": [
+    "integrateddynamics:cable",
+    "integratedterminals:part_terminal_storage",
+    "integratedtunnels:part_interface_item"
+  ],
+  "recipes": [
+    "integrateddynamics:crafting/cable",
+    "integrateddynamics:crafting/cable_rotated",
+    "integratedterminals:crafting/part_terminal_storage",
+    "integratedtunnels:crafting/part_interface_item"
+  ],
+  "materials": [
+    "integrateddynamics:variable_transformer_input",
+    "integrateddynamics:variable_transformer_output",
+    "integrateddynamics:part_display_panel",
+    "integratedterminals:menril_glass"
+  ]
+}
