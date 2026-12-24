@@ -36,6 +36,12 @@ CLIENT_DIRS = ["resourcepacks", "shaderpacks"]
 CLIENT_SKIP_IN_CONFIG = set()  # e.g. {"essential"} to keep personal state out
 
 
+def safe_url(u):
+    """Percent-encode spaces and the like (Modrinth file names can contain them); strict
+    installers such as the Docker server's reject raw spaces. Already-encoded URLs are unchanged."""
+    return urllib.parse.quote(u, safe=":/?#[]@!$&'()*+,;=%~")
+
+
 def api(path, body=None):
     req = urllib.request.Request("https://api.modrinth.com/v2" + path,
                                  data=json.dumps(body).encode() if body else None,
@@ -123,7 +129,7 @@ def main():
         if m:  # Modrinth-hosted: referenced by URL, not bundled
             files.append({"path": f"mods/{f}", "hashes": {"sha1": sha1, "sha512": sha512},
                           "env": {"client": "required", "server": "unsupported" if side == "client" else "required"},
-                          "downloads": [m["url"]], "fileSize": size})
+                          "downloads": [safe_url(m["url"])], "fileSize": size})
         else:  # not on Modrinth (e.g. CurseForge-only): bundled in overrides
             dst = os.path.join(stage, "overrides", "mods", f)
             os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -154,7 +160,7 @@ def main():
             if f in meta and meta[f][1] == sha512:
                 files.append({"path": f"{d}/{f}", "hashes": {"sha1": sha1, "sha512": sha512},
                               "env": {"client": "required", "server": "unsupported"},
-                              "downloads": [meta[f][0]], "fileSize": size})
+                              "downloads": [safe_url(meta[f][0])], "fileSize": size})
             else:
                 dst = os.path.join(stage, "overrides", d, f)
                 os.makedirs(os.path.dirname(dst), exist_ok=True)

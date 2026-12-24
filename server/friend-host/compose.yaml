@@ -1,0 +1,37 @@
+# Codex for Knowledge: playtest server, built from the same .mrpack the players import.
+#   1. Put the .mrpack in ./modpack/
+#   2. cp env.example .env   (then edit it: EULA, MODPACK, MEMORY, OPS)
+#   3. docker compose up -d && docker compose logs -f
+# Mods marked client-only in the .mrpack are skipped automatically.
+services:
+  minecraft:
+    image: itzg/minecraft-server:java21
+    container_name: codex-for-knowledge
+    restart: unless-stopped
+    tty: true
+    stdin_open: true
+    ports:
+      - "${SERVER_PORT:-25565}:25565"
+    environment:
+      EULA: "${EULA:?Read https://aka.ms/MinecraftEULA then set EULA=TRUE in .env}"
+      TYPE: MODRINTH
+      MODRINTH_MODPACK: "/modpack/${MODPACK:?Set MODPACK in .env to the .mrpack file name}"
+      # The image skips mods on its own "known client-only" list; these two must stay on the
+      # server to match the players' mod list (the .mrpack already marks real client-only mods).
+      MODRINTH_FORCE_INCLUDE_FILES: "createprism,seasonhud"
+      MEMORY: "${MEMORY:-4G}"
+      USE_AIKAR_FLAGS: "true"
+      MOTD: "Codex for Knowledge playtest"
+      DIFFICULTY: normal
+      VIEW_DISTANCE: "8"
+      SIMULATION_DISTANCE: "6"
+      ALLOW_FLIGHT: "TRUE"          # jetpacks / aircraft would otherwise get players kicked
+      SPAWN_PROTECTION: "0"
+      SYNC_CHUNK_WRITES: "false"
+      OPS: "${OPS:-}"
+      ENABLE_WHITELIST: "${ENABLE_WHITELIST:-true}"
+      WHITELIST: "${WHITELIST:-}"
+      TZ: "${TZ:-UTC}"
+    volumes:
+      - ./data:/data                # world, configs, logs
+      - ./modpack:/modpack:ro
