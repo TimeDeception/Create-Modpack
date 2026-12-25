@@ -8,7 +8,7 @@ import argparse, fnmatch, glob, io, json, os, re, sys, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENTRIES = os.path.join(ROOT, "mod/src/main/resources/data/codexforknowledge/codexforknowledge/knowledge")
-DEFAULT = os.path.expanduser("~/.local/share/PrismLauncher/instances/1.21.1")
+DEFAULT = os.path.expanduser("~/.local/share/PrismLauncher/instances/Create- JustTheBeginning")
 
 
 def jars(z, depth=0):

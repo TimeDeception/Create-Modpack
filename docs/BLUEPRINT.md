@@ -497,6 +497,16 @@ The first survival play produced a new direction. **The goal: every player craft
    - `/codex affinities xp @s water 6000` reaches level 25: a nearby water wheel should give about 10% more SU (check with Engineer's Goggles).
 6. **Tough As Nails:** temperature and thirst feel fair.
 
+Your result (2026-12-25): checks 1–6 pass, with two requests, fixed in **1.0.0-beta.5**:
+- **Search for keybinds and settings:** Controlling (search in Controls, plus conflict filter), Reese's Sodium Options (searchable video settings), IrisSearch (shader settings) and Config Search (search every mod's config from the Mods screen). All client-only.
+- **Temperature you can read:** the Tough As Nails gauge now has its name above it (Icy, Cold, Neutral, Warm, Hot, with an arrow while it changes). The Guide's "Seasons and Temperature" page explains the gauge, thirst, the Thermometer and canteens.
+
+Checks for beta.5:
+1. Options → Controls → Key Binds: type in the search box (for example "quest").
+2. Options → Video Settings: the Sodium screen has a search bar.
+3. Mods (title screen or pause menu): Config Search's magnifier finds a setting across mods.
+4. In survival: the temperature name shows above the gauge, and changes near fire or in snow.
+
 **Milestone 15: shared passive tree (Path of Exile style)**
 - One big web. Each class starts in its own region, and abilities are keystone nodes.
 - Nodes are data files with a position and links. Adding, splitting or removing a node keeps the tree working and refunds points that no longer connect.

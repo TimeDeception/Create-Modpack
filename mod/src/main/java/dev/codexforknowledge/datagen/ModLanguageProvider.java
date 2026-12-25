@@ -57,6 +57,11 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".affinity.nature.desc", "Crops, breeding, cooking and farm machines. More health.");
         add(M + ".affinity.fire", "Fire");
         add(M + ".affinity.fire.desc", "Heat, the Nether, burning foes, blaze burners. Burn shorter, hit with fire. Aura: blaze burners last longer.");
+        add(M + ".temperature.icy", "Icy");
+        add(M + ".temperature.cold", "Cold");
+        add(M + ".temperature.neutral", "Neutral");
+        add(M + ".temperature.warm", "Warm");
+        add(M + ".temperature.hot", "Hot");
         add(M + ".affinity.water", "Water");
         add(M + ".affinity.water.desc", "Swimming, rain, cold places, water wheels. Breathe and swim better, hit with cold. Aura: water wheels give more SU.");
         add(M + ".affinity.air", "Air");

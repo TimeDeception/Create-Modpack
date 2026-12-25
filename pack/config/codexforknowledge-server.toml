@@ -6,8 +6,8 @@ lockRecipes = true
 # Default: 1
 # Range: 1 ~ 5
 currentChapter = 1
-#Give each player the starter kits (data/*/codexforknowledge/starter_kit/*.json) on their first join.
-#Off by default: the first quest offers the kit as an optional reward (reward tag codex/starter_kit).
+#Give each player the starter kits (data/*/codexforknowledge/starter_kit/*.json) on their first join:
+#by default the Codex Guide and the Quest Book. If off, the first quest gives them (reward tag codex/starter_kit).
 giveStarterKit = true
 #Mastery: how many distinct items of a mod a player must craft for the full crafting share
 #(or all of them, if the mod has fewer). Big mods like Create make hundreds of items.

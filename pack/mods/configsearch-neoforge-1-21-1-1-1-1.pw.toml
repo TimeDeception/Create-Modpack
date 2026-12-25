@@ -1,0 +1,12 @@
+name = "ConfigSearch-neoforge-1.21.1-1.1.1"
+filename = "ConfigSearch-neoforge-1.21.1-1.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/wsGFU1GE/versions/r9DURDVz/ConfigSearch-neoforge-1.21.1-1.1.1.jar"
+hash-format = "sha512"
+hash = "134ca53d3b127554bca53cb3bf9b6afaaaa91a46a84bd85b1820e0a82d493777aa4140a7eb2b60d9fcf2ed748f85b669605e691a98fd5ee291f26ee2b00317da"
+
+[update.modrinth]
+mod-id = "wsGFU1GE"
+version = "r9DURDVz"
