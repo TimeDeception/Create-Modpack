@@ -458,6 +458,28 @@ The first survival play produced a new direction. **The goal: every player craft
   - **Tech affinities**, grown by using that tech: Kinetic (Create), Electric (New Age, Crafts & Additions), Arcane (enchanting), Logic (Integrated Dynamics), Nature (farming).
   - **Elemental affinities** using Apothic's elemental damage: fire, cold, lightning…
   - **Death** stays.
+- **Decided 2026-12-25:**
+  - **The Guide is a Patchouli book.**
+  - **Quest book:** FTB Quests' item, with the quest key defaulting to **J**.
+  - **Book tiers:** from Codex progress (learning Uncommon knowledge raises the Guide to Uncommon…).
+  - **Sockets:** 1 at Common, +1 per tier.
+- **Gems** (crafted, one per socket):
+  - **Insight:** locked recipes show their ingredients.
+  - **Scholar:** +10% Scholarship XP.
+  - **Pathfinder:** points to the pinned quest's target on Xaero's map.
+  - **Fortune:** better Codex loot odds.
+  - **Awareness:** a heartbeat sound and screen pulse near hostiles. Higher tiers add a brief glow through walls and Xaero's mob radar.
+  - **Ponder:** ponder any machine: its Codex entry, inputs and outputs, power and connections. Higher tiers add recipe chains.
+  - **Crafting:**
+    - Pocket crafting, and crafting straight from book recipes.
+    - Ingredient saving and bonus XP.
+    - At higher tiers, it pulls from the backpack and linked storage, and unlocks ways to automate crafting with CC: Tweaked and Integrated Dynamics.
+  - **Title gems:** hold crafted titles (Milestone 19).
+- **Common classes:** open automatically once both of a class's skills reach level 5.
+- **Affinities:**
+  - **Tech:** stats, better insight into how a machine or recipe works (tooltips and Ponder), and early access to some Create items.
+  - **Elemental:** resistance to seasons and temperature (**Tough As Nails** added). At high levels, an aura helps nearby machines: blaze burners burn longer, and water wheels make a little more stress units (SU).
+  - **Death:** unchanged.
 
 **Milestone 15: shared passive tree (Path of Exile style)**
 - One big web. Each class starts in its own region, and abilities are keystone nodes.
