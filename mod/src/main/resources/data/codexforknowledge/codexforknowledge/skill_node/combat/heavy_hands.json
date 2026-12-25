@@ -12,5 +12,12 @@
       "amount": 0.5,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    83,
+    -12
+  ],
+  "links": [
+    "codexforknowledge:combat/sharp_eye"
   ]
 }

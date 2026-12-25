@@ -6,14 +6,18 @@
   "level": 10,
   "level_step": 8,
   "order": 2,
-  "requires": [
-    "codexforknowledge:engineering/builders_reach"
-  ],
   "modifiers": [
     {
       "attribute": "minecraft:player.entity_interaction_range",
       "amount": 0.5,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    -83,
+    -12
+  ],
+  "links": [
+    "codexforknowledge:engineering/builders_reach"
   ]
 }

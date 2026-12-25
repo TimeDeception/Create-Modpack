@@ -9,7 +9,7 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.player.Player;
 import net.neoforged.neoforge.common.util.FakePlayer;
 
-/** Affinity XP, levels and their one-time rewards (insight at 10, free Codex at 20, aura at 25). */
+/** Affinity XP, levels and their one-time rewards (a tree point every 5 levels, insight at 10, free Codex at 20, aura at 25). */
 public final class Affinities {
     private Affinities() {}
 
@@ -41,9 +41,20 @@ public final class Affinities {
         return gained;
     }
 
+    /** Every this many levels of any affinity give one passive-tree point (Milestone 15). */
+    public static final int POINT_EVERY = 5;
+
     /** One-time rewards for crossing a level. Safe to call any time (login re-checks). */
     public static void checkRewards(ServerPlayer player, Affinity a) {
         int level = level(player, a);
+        for (int at = POINT_EVERY; at <= level; at += POINT_EVERY) {
+            String k = a.getSerializedName() + "/point/" + at;
+            if (of(player).rewarded().contains(k)) continue;
+            player.setData(ModAttachments.AFFINITIES, of(player).withReward(k));
+            Skills.addPoints(player, 1);
+            player.sendSystemMessage(Component.translatable("codexforknowledge.affinity.point", a.displayName(), at)
+                    .withStyle(ChatFormatting.GREEN));
+        }
         if (a.kind() == Affinity.Kind.TECH) {
             reward(player, a, Affinity.INSIGHT_LEVEL, level, "insight");
             if (level >= Affinity.FREE_CODEX_LEVEL && !of(player).rewarded().contains(key(a, Affinity.FREE_CODEX_LEVEL))) {

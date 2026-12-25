@@ -20,5 +20,13 @@
       "amount": 0.05,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    148,
+    -62
+  ],
+  "links": [
+    "codexforknowledge:combat/bloodthirst",
+    "codexforknowledge:smithing/crushing_blows"
   ]
 }

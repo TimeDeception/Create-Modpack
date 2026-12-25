@@ -41,6 +41,7 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".affinities.milestones.tech", "Level 10: insight into this tech's machines · Level 20: its first Codex, free");
         add(M + ".affinities.milestones.element", "Level 10: weather resistance · Level 25: an aura that helps its Create machines");
         add(M + ".affinity.level_up", "%s affinity: level %s");
+        add(M + ".affinity.point", "%s affinity reached level %s: +1 passive tree point");
         add(M + ".affinity.free_codex", "Your %s affinity taught you %s.");
         add(M + ".affinity.reward.insight", "%s insight: that tech's machines now explain themselves in tooltips.");
         add(M + ".affinity.reward.resist", "%s affinity: you now shrug off the weather it knows.");
@@ -171,6 +172,15 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".skills.buy.max_rank", "Fully ranked");
         add(M + ".skills.buy.level_too_low", "Skill level too low");
         add(M + ".skills.buy.missing_prerequisite", "Needs another node first");
+        add(M + ".skills.buy.not_connected", "Not connected: own a linked node first");
+        add(M + ".tree.title", "Passive Tree");
+        add(M + ".tree.button", "Passive Tree");
+        add(M + ".tree.help", "Drag to move, scroll to zoom, click a node to buy a rank");
+        add(M + ".tree.refund", "The passive tree changed: %s points refunded for nodes that no longer connect");
+        add(M + ".tree.region", "%s region");
+        add(M + ".tree.class_locked", "Needs the %s class (%s)");
+        add(M + ".tree.owned", "Owned: %s nodes, %s points spent");
+        add(M + ".tree.centre", "Centre");
         add(M + ".skills.buy.not_enough_points", "Not enough skill points");
         add("commands." + M + ".skills.header", "Skills of %s (%s unspent points):");
         add("commands." + M + ".skills.world_tier", "  World tier: %s (skill XP ×%s, Codex loot up to %s)");

@@ -12,5 +12,11 @@
       "amount": 2.0,
       "operation": "add_value"
     }
-  ]
+  ],
+  "pos": [
+    0,
+    -44
+  ],
+  "start": true,
+  "kind": "notable"
 }

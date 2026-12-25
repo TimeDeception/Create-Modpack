@@ -6,14 +6,18 @@
   "level": 10,
   "level_step": 8,
   "order": 2,
-  "requires": [
-    "codexforknowledge:mining/quick_pick"
-  ],
   "modifiers": [
     {
       "attribute": "minecraft:player.block_interaction_range",
       "amount": 0.5,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    -51,
+    -67
+  ],
+  "links": [
+    "codexforknowledge:mining/quick_pick"
   ]
 }

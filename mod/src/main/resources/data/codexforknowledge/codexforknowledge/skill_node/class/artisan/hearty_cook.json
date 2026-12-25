@@ -14,5 +14,12 @@
       "amount": 2.0,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    76,
+    -183
+  ],
+  "links": [
+    "codexforknowledge:class/artisan/master_crafter"
   ]
 }

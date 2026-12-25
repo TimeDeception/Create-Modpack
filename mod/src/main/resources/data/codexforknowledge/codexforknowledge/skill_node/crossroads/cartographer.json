@@ -1,0 +1,24 @@
+{
+  "skill": "exploration",
+  "title": "Cartographer",
+  "cost": 1,
+  "max_rank": 1,
+  "level": 0,
+  "order": 20,
+  "pos": [
+    -32,
+    78
+  ],
+  "links": [
+    "codexforknowledge:exploration/fleet_foot",
+    "codexforknowledge:scholarship/studious"
+  ],
+  "description": "A crossroads between Exploration and Scholarship.",
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.25,
+      "operation": "add_value"
+    }
+  ]
+}

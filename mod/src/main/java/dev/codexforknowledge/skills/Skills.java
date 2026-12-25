@@ -19,7 +19,6 @@ import net.neoforged.neoforge.common.util.FakePlayer;
 public final class Skills {
     /** Active skills get this much extra XP (+50%, decided 2026-12-21). */
     public static final double ACTIVE_BONUS = 0.5;
-    /** Both of a class's skills at this level -> the class is hinted. */
     /** Both of a class's skills at this level earn the class at Common (decided 2026-12-25: classes are earned by activity). */
     public static final int EARN_LEVEL = 5;
 
@@ -33,7 +32,7 @@ public final class Skills {
         return player.getData(ModAttachments.SKILL_POINTS);
     }
 
-    static void addPoints(ServerPlayer player, int n) {
+    public static void addPoints(ServerPlayer player, int n) {
         player.setData(ModAttachments.SKILL_POINTS, Math.max(0, points(player) + n));
     }
 
@@ -91,7 +90,7 @@ public final class Skills {
         setActive(player, active);
     }
 
-    public enum BuyResult { OK, UNKNOWN, CLASS_REQUIRED, MAX_RANK, LEVEL_TOO_LOW, MISSING_PREREQUISITE, NOT_ENOUGH_POINTS }
+    public enum BuyResult { OK, UNKNOWN, CLASS_REQUIRED, MAX_RANK, LEVEL_TOO_LOW, MISSING_PREREQUISITE, NOT_CONNECTED, NOT_ENOUGH_POINTS }
 
     /** Why a node can't be bought right now (OK if it can). Shared by the server and the screen. */
     public static BuyResult check(Player player, PlayerSkills s, ClassData classes, int points, ResourceLocation id, SkillNode node) {
@@ -101,6 +100,8 @@ public final class Skills {
         if (next > node.maxRank()) return BuyResult.MAX_RANK;
         if (s.level(node.skill()) < node.levelFor(next)) return BuyResult.LEVEL_TOO_LOW;
         for (ResourceLocation req : node.requires()) if (s.rank(req) < 1) return BuyResult.MISSING_PREREQUISITE;
+        var registry = nodes(player.registryAccess()).orElse(null);
+        if (registry != null && !PassiveTree.connected(s, registry, id, node)) return BuyResult.NOT_CONNECTED;
         if (points < Classes.effectiveCost(player, classes, node)) return BuyResult.NOT_ENOUGH_POINTS;
         return BuyResult.OK;
     }

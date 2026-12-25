@@ -12,14 +12,18 @@
   "level": 12,
   "level_step": 6,
   "order": 2,
-  "requires": [
-    "codexforknowledge:combat/sharp_eye"
-  ],
   "modifiers": [
     {
       "attribute": "apothic_attributes:life_steal",
       "amount": 0.02,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    83,
+    12
+  ],
+  "links": [
+    "codexforknowledge:combat/sharp_eye"
   ]
 }

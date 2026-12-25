@@ -20,5 +20,12 @@
       "amount": 0.02,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    183,
+    76
+  ],
+  "links": [
+    "codexforknowledge:class/revenant/grim_resolve"
   ]
 }

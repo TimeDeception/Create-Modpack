@@ -18,5 +18,12 @@
       "amount": 0.02,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    67,
+    51
+  ],
+  "links": [
+    "codexforknowledge:death/thick_skull"
   ]
 }

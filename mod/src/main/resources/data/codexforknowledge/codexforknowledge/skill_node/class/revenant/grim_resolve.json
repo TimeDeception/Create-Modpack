@@ -14,5 +14,13 @@
       "amount": 2.0,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    148,
+    62
+  ],
+  "links": [
+    "codexforknowledge:death/undying",
+    "codexforknowledge:combat/bloodthirst"
   ]
 }

@@ -6,14 +6,18 @@
   "level": 10,
   "level_step": 10,
   "order": 2,
-  "requires": [
-    "codexforknowledge:death/thick_skull"
-  ],
   "modifiers": [
     {
       "attribute": "minecraft:generic.max_health",
       "amount": 2.0,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    51,
+    67
+  ],
+  "links": [
+    "codexforknowledge:death/thick_skull"
   ]
 }
