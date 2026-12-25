@@ -19,6 +19,11 @@ public final class ModDataComponents {
             "contents", b -> b.persistent(ResourceLocation.CODEC.listOf())
                     .networkSynchronized(ResourceLocation.STREAM_CODEC.apply(ByteBufCodecs.list())));
 
+    /** Gem ids socketed in a Codex Guide, in socket order. */
+    public static final Supplier<DataComponentType<List<String>>> SOCKETS = COMPONENTS.registerComponentType(
+            "sockets", b -> b.persistent(com.mojang.serialization.Codec.STRING.listOf())
+                    .networkSynchronized(ByteBufCodecs.STRING_UTF8.apply(ByteBufCodecs.list())));
+
     private ModDataComponents() {}
 
     public static void register(IEventBus modBus) {

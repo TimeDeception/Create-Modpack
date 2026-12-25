@@ -122,7 +122,7 @@ public class ClassesScreen extends Screen {
         });
         if (!d.unlocked(id)) {
             t.append("\n").append(Component.translatable(s.hinted().contains(id.toString())
-                    ? "codexforknowledge.classes.how_quest" : "codexforknowledge.classes.how_hint", Skills.HINT_LEVEL).withStyle(ChatFormatting.YELLOW));
+                    ? "codexforknowledge.classes.how_quest" : "codexforknowledge.classes.how_hint", Skills.EARN_LEVEL).withStyle(ChatFormatting.YELLOW));
         }
         return t;
     }

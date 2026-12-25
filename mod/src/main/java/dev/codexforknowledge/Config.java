@@ -17,9 +17,9 @@ public final class Config {
             .defineInRange("currentChapter", 1, 1, 5);
 
     public static final ModConfigSpec.BooleanValue GIVE_STARTER_KIT = BUILDER
-            .comment("Give each player the starter kits (data/*/codexforknowledge/starter_kit/*.json) on their first join.",
-                     "Off by default: the first quest offers the kit as an optional reward (reward tag codex/starter_kit).")
-            .define("giveStarterKit", false);
+            .comment("Give each player the starter kits (data/*/codexforknowledge/starter_kit/*.json) on their first join:",
+                     "by default the Codex Guide and the Quest Book. If off, the first quest gives them (reward tag codex/starter_kit).")
+            .define("giveStarterKit", true);
 
     public static final ModConfigSpec.IntValue CRAFTING_TARGET = BUILDER
             .comment("Mastery: how many distinct items of a mod a player must craft for the full crafting share",

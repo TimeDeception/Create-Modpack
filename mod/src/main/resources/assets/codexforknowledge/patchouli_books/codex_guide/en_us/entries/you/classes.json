@@ -1,0 +1,18 @@
+{
+  "name": "Classes",
+  "icon": "minecraft:golden_helmet",
+  "category": "codexforknowledge:you",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "What you spend your time on decides who you become. Each class follows two skills; when both reach level 5, you earn that class at $(l)Common$().$(br2)Choose a primary class in the skills screen. Reach Master in any mod to open a secondary slot.",
+      "title": "Earning a class"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Higher class tiers need a $(l)Class Codex$() and higher skill levels. Each tier multiplies your class bonuses, teaches class blueprints and, from Uncommon, grants an ability.",
+      "title": "Class tiers"
+    }
+  ],
+  "sortnum": 1
+}

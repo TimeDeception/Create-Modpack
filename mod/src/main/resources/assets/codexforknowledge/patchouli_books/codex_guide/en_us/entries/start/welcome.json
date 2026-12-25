@@ -1,0 +1,18 @@
+{
+  "name": "Welcome",
+  "icon": "codexforknowledge:codex_guide",
+  "category": "codexforknowledge:start",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "You start with two books: this $(l)Codex Guide$() and the $(l)Quest Book$().$(br2)The guide explains how things work. The quest book tells you what to do next, and rewards you for it.",
+      "title": "Welcome"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(k:key.ftbquests.quests): quests (or right-click the Quest Book)$(li)$(k:key.codexforknowledge.skills): skills and classes$(li)M: world map$(li)Y: minimap settings (cave view, lighting, mob radar)$(li)B: add a waypoint, U: list them",
+      "title": "Keys"
+    }
+  ],
+  "sortnum": 0
+}

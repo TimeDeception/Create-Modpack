@@ -1,0 +1,19 @@
+{
+  "name": "Brass",
+  "icon": "create:brass_ingot",
+  "category": "codexforknowledge:brass_age",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Your guide has reached Uncommon, and gained a second socket.$(br2)$(l)Brass$() is mixed from copper and zinc in a heated basin: you'll need a blaze burner. Learn $(l)Brass Working$() to use it.",
+      "title": "Into the Brass Age"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Brass opens mechanical crafters, deployers, smart chutes and trains, and with them the bigger recipes of most add-ons.",
+      "title": "What it opens"
+    }
+  ],
+  "sortnum": 0,
+  "advancement": "codexforknowledge:guide/uncommon"
+}

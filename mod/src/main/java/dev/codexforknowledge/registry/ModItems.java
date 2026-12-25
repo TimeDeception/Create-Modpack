@@ -16,6 +16,25 @@ public final class ModItems {
     public static final DeferredItem<CodexItem> CODEX = ITEMS.registerItem("codex", CodexItem::new,
             new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON));
 
+    /** The Codex Guide: the pack's Patchouli guide, given on first join (starter kit a_guide). */
+    public static final DeferredItem<dev.codexforknowledge.item.CodexGuideItem> CODEX_GUIDE = ITEMS.registerItem("codex_guide",
+            dev.codexforknowledge.item.CodexGuideItem::new, new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON));
+
+    /** The base for every socket gem. */
+    public static final DeferredItem<Item> ROUGH_GEM = ITEMS.registerSimpleItem("rough_gem", new Item.Properties());
+
+    /** Socket gems for the Codex Guide, one item per {@link dev.codexforknowledge.item.Gem}. */
+    public static final java.util.Map<dev.codexforknowledge.item.Gem, DeferredItem<dev.codexforknowledge.item.GemItem>> GEMS = gems();
+
+    private static java.util.Map<dev.codexforknowledge.item.Gem, DeferredItem<dev.codexforknowledge.item.GemItem>> gems() {
+        var map = new java.util.EnumMap<dev.codexforknowledge.item.Gem, DeferredItem<dev.codexforknowledge.item.GemItem>>(dev.codexforknowledge.item.Gem.class);
+        for (var gem : dev.codexforknowledge.item.Gem.values()) {
+            map.put(gem, ITEMS.registerItem(gem.itemName(), props -> new dev.codexforknowledge.item.GemItem(gem, props),
+                    new Item.Properties().stacksTo(16).rarity(Rarity.UNCOMMON)));
+        }
+        return java.util.Collections.unmodifiableMap(map);
+    }
+
     private ModItems() {}
 
     public static final DeferredItem<net.minecraft.world.item.BlockItem> COMMISSION_BOARD =

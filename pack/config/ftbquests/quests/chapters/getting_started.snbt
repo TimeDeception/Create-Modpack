@@ -15,7 +15,7 @@
 			y: -0.875d
 			icon: {
 				count: 1
-				id: "minecraft:written_book"
+				id: "codexforknowledge:codex_guide"
 			}
 			shape: "square"
 			size: 1.5d

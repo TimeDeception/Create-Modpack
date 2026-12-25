@@ -37,7 +37,7 @@ repositories {
     exclusiveContent { forRepository { maven { url = "https://maven.latvian.dev/releases" } }
         filter { includeGroup "dev.latvian.mods" } }
     exclusiveContent { forRepository { maven { url = "https://maven.blamejared.com" } }
-        filter { includeGroup "mezz.jei" } }
+        filter { includeGroup "mezz.jei"; includeGroup "vazkii.patchouli" } }
     exclusiveContent { forRepository { maven { url = "https://maven.architectury.dev" } }
         filter { includeGroup "dev.architectury" } }
     // Modrinth Maven: mods without their own Maven (AStages). Downloaded at build time, never bundled or committed.
@@ -148,6 +148,9 @@ dependencies {
     localRuntime "maven.modrinth:astages:${astages_version}"
     // KubeJS: expose codex/mastery/skill bindings to pack scripts.
     compileOnly "dev.latvian.mods:kubejs-neoforge:${kubejs_version}"
+    // Patchouli: the Codex Guide book opens through its API (soft dependency, guarded by isLoaded).
+    compileOnly "vazkii.patchouli:Patchouli:${patchouli_version}:api"
+    localRuntime "vazkii.patchouli:Patchouli:${patchouli_version}"
 
     // Runtime in the dev client (./gradlew runClient) so integrations can be tested.
     localRuntime "dev.emi:emi-neoforge:${emi_version}"

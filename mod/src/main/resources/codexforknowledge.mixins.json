@@ -3,6 +3,13 @@
   "minVersion": "0.8",
   "package": "dev.codexforknowledge.mixin",
   "compatibilityLevel": "JAVA_21",
-  "client": ["AStagesEmiRecipesMixin"],
-  "injectors": { "defaultRequire": 0 }
+  "client": [
+    "AStagesEmiRecipesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "mixins": [
+    "CreateGeneratorAuraMixin"
+  ]
 }

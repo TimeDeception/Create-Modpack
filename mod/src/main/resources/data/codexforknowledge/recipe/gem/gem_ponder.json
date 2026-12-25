@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "codexforknowledge:rough_gem"
+    },
+    {
+      "item": "create:goggles"
+    }
+  ],
+  "result": {
+    "id": "codexforknowledge:gem_ponder",
+    "count": 1
+  }
+}

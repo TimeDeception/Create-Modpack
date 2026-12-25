@@ -34,6 +34,14 @@ public final class ModAttachments {
                     .build());
 
     /** Skill XP, active skills, purchased nodes, shown class hints (Milestone 7). Synced to the owner for the screen. */
+    /** Affinity XP and one-time affinity rewards (Milestone 14d). */
+    public static final Supplier<AttachmentType<dev.codexforknowledge.skills.PlayerAffinities>> AFFINITIES = ATTACHMENTS.register("affinities",
+            () -> AttachmentType.builder(() -> dev.codexforknowledge.skills.PlayerAffinities.EMPTY)
+                    .serialize(dev.codexforknowledge.skills.PlayerAffinities.CODEC)
+                    .copyOnDeath()
+                    .sync(ModAttachments::toOwnerClient, dev.codexforknowledge.skills.PlayerAffinities.STREAM_CODEC)
+                    .build());
+
     public static final Supplier<AttachmentType<dev.codexforknowledge.skills.PlayerSkills>> SKILLS = ATTACHMENTS.register("skills",
             () -> AttachmentType.builder(() -> dev.codexforknowledge.skills.PlayerSkills.EMPTY)
                     .serialize(dev.codexforknowledge.skills.PlayerSkills.CODEC)

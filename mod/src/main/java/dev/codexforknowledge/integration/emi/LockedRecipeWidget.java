@@ -49,6 +49,15 @@ final class LockedRecipeWidget extends Widget {
         int w = bounds.width(), h = bounds.height();
         g.pose().pushPose();
         g.pose().translate(0, 0, 300); // above item icons
+        if (dev.codexforknowledge.client.GemClientEffects.has(dev.codexforknowledge.item.Gem.INSIGHT)) {
+            // Insight gem: a slim banner; the ingredients stay visible (still not craftable).
+            g.fill(0, 0, w, 10, PANEL);
+            g.renderOutline(0, 0, w, 10, BORDER);
+            var f = Minecraft.getInstance().font;
+            g.drawString(f, Component.translatable("codexforknowledge.emi.locked").append(" · ").append(reason(current.get())), 2, 1, TITLE, false);
+            g.pose().popPose();
+            return;
+        }
         g.fill(0, 0, w, h, PANEL);
         g.renderOutline(0, 0, w, h, BORDER);
         var font = Minecraft.getInstance().font;

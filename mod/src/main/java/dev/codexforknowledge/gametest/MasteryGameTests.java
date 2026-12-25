@@ -41,15 +41,17 @@ public final class MasteryGameTests {
     @GameTest(template = "empty")
     public static void knowledgeDrivesMastery(GameTestHelper helper) {
         var player = TestPlayers.create(helper);
-        // codexforknowledge entries: scribing/basics (1 point) + scribing/advanced (2 points); nothing craftable, no quests.
+        // codexforknowledge entries: scribing/basics (1 point) + scribing/advanced (2 points); no quests. The mod now has
+        // craftable items (gems), so the knowledge share is checked directly rather than through the total.
         helper.assertTrue(Mastery.of(player, "codexforknowledge").percent() == 0, "fresh mastery not 0");
         Knowledge.learn(player, CodexForKnowledge.id("scribing/basics"));
-        int afterBasics = Mastery.of(player, "codexforknowledge").percent();
-        helper.assertTrue(afterBasics == 26, "basics should give 1/3 of 80 = 26%, got " + afterBasics);
+        var basics = Mastery.of(player, "codexforknowledge");
+        helper.assertTrue(Math.abs(basics.knowledge().orElse(-1) - 1.0 / 3) < 1e-6, "basics should be 1/3 of knowledge, got " + basics);
         Knowledge.learn(player, CodexForKnowledge.id("scribing/advanced"));
         var full = Mastery.of(player, "codexforknowledge");
-        // All regular content = 80% = Master (complete); the last 20% needs codex/challenge quests.
-        helper.assertTrue(full.percent() == 80 && full.rank() == Rank.MASTER, "all entries should be 80% Master, got " + full);
+        helper.assertTrue(Math.abs(full.knowledge().orElse(-1) - 1.0) < 1e-6, "all entries should be full knowledge, got " + full);
+        // With nothing crafted, knowledge alone is 0.5/0.7 of the regular 80%.
+        helper.assertTrue(full.percent() == (int) Math.floor(80 * Mastery.W_KNOWLEDGE / (Mastery.W_KNOWLEDGE + Mastery.W_CRAFTING)), "percent " + full);
         helper.assertTrue(full.challenges().isEmpty(), "challenges without FTB Quests");
         helper.succeed();
     }

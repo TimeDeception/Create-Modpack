@@ -89,14 +89,16 @@ public final class LockAndStarterGameTests {
         // The run directory keeps config files between runs; pin the value this test is about.
         dev.codexforknowledge.Config.GIVE_STARTER_KIT.set(false);
         var player = TestPlayers.create(helper);
-        // giveStarterKit off (the default): no automatic kit on join, the first quest offers it.
+        var guide = dev.codexforknowledge.registry.ModItems.CODEX_GUIDE.get();
+        // giveStarterKit off: no automatic kit on join, the first quest gives it.
         helper.assertFalse(player.getData(ModAttachments.STARTER_KIT_GIVEN), "kit given on join although giveStarterKit is off");
-        helper.assertTrue(player.getInventory().countItem(Items.WRITTEN_BOOK) == 0, "Field Notes given on join");
+        helper.assertTrue(player.getInventory().countItem(guide) == 0, "Codex Guide given on join");
         // Quest reward path.
         helper.assertTrue(StarterKits.give(player) >= 1, "quest reward gave nothing");
-        helper.assertTrue(player.getInventory().countItem(Items.WRITTEN_BOOK) == 1, "expected the Field Notes once");
+        helper.assertTrue(player.getInventory().countItem(guide) == 1, "expected the Codex Guide once");
         helper.assertTrue(StarterKits.give(player) == 0, "kit given twice");
-        helper.assertTrue(player.getInventory().countItem(Items.WRITTEN_BOOK) == 1, "duplicate Field Notes");
+        helper.assertTrue(player.getInventory().countItem(guide) == 1, "duplicate Codex Guide");
+        dev.codexforknowledge.Config.GIVE_STARTER_KIT.set(true);
         helper.succeed();
     }
 }

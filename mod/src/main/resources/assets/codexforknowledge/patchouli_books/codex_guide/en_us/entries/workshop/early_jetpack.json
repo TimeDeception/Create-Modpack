@@ -1,0 +1,24 @@
+{
+  "name": "An Early Jetpack",
+  "icon": "create_sa:andesite_jetpack_chestplate",
+  "category": "codexforknowledge:workshop",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "You don't need brass to fly. Mix a $(l)heat engine$() in a basin: two andesite alloy, a cogwheel, a copper sheet and zinc. Then craft the jetpack.$(br2)You'll need the $(l)First Flight$() Codex: the Fuel Up quest gives it.",
+      "title": "Before brass"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_sa:heat_engine",
+      "text": "Mixed in a basin, no heat needed."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:early/andesite_jetpack",
+      "text": "Fill it at a fueling tank, then jump."
+    }
+  ],
+  "sortnum": 0,
+  "flag": "mod:create_sa"
+}

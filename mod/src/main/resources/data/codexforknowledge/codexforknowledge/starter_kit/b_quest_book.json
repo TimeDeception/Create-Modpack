@@ -1,0 +1,4 @@
+{
+  "neoforge:conditions": [{ "type": "neoforge:mod_loaded", "modid": "ftbquests" }],
+  "items": [{ "id": "ftbquests:book", "count": 1 }]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Gems",
+  "icon": "codexforknowledge:gem_insight",
+  "category": "codexforknowledge:start",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Gems",
+      "text": "Gems sit in your guide's sockets and work while the guide is anywhere in your inventory.$(br2)Hold a gem in your $(l)off hand$(), sneak + right-click the guide, and press $(l)Socket gem$(). Remove gives the gem back."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:gem/rough_gem",
+      "text": "Every gem starts as a rough gem."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The gems",
+      "text": "$(li)$(l)Insight$(): locked recipes show their ingredients$(li)$(l)Scholar$(): +10% Scholarship XP$(li)$(l)Pathfinder$(): finds your pinned quest's place$(li)$(l)Fortune$(): more Codex drops$(li)$(l)Awareness$(): a heartbeat near danger$(li)$(l)Ponder$(): tooltips explain machines$(li)$(l)Crafting$(): pocket crafting"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:gem/gem_insight"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:gem/gem_scholar"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:gem/gem_pathfinder"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:gem/gem_fortune"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:gem/gem_awareness"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:gem/gem_ponder"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:gem/gem_crafting"
+    }
+  ]
+}

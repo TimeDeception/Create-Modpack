@@ -76,4 +76,19 @@ public final class KnowledgeGameTests {
         }
         helper.succeed();
     }
+
+    @GameTest(template = "empty")
+    public static void guideTierFollowsKnowledge(GameTestHelper helper) {
+        var player = TestPlayers.create(helper);
+        var uncommon = CodexForKnowledge.id("test/locks"); // gametest-only Uncommon entry
+        helper.assertTrue(dev.codexforknowledge.item.GuideTiers.tier(player) == dev.codexforknowledge.knowledge.Tier.COMMON, "fresh guide not Common");
+        helper.assertTrue(dev.codexforknowledge.item.GuideTiers.sockets(dev.codexforknowledge.knowledge.Tier.COMMON) == 1, "Common sockets");
+        Knowledge.learn(player, uncommon);
+        helper.assertTrue(dev.codexforknowledge.item.GuideTiers.tier(player) == dev.codexforknowledge.knowledge.Tier.UNCOMMON, "guide did not reach Uncommon");
+        helper.assertTrue(dev.codexforknowledge.item.GuideTiers.sockets(dev.codexforknowledge.knowledge.Tier.UNCOMMON) == 2, "Uncommon sockets");
+        var adv = player.server.getAdvancements().get(dev.codexforknowledge.item.GuideTiers.advancement(dev.codexforknowledge.knowledge.Tier.UNCOMMON));
+        helper.assertTrue(adv != null, "guide/uncommon advancement missing");
+        helper.assertTrue(player.getAdvancements().getOrStartProgress(adv).isDone(), "guide/uncommon not granted on learning");
+        helper.succeed();
+    }
 }

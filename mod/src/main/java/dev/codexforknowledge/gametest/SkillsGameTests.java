@@ -96,12 +96,14 @@ public final class SkillsGameTests {
     }
 
     @GameTest(template = "empty")
-    public static void classHintAtLevelTen(GameTestHelper helper) {
+    public static void classEarnedAtLevelFive(GameTestHelper helper) {
         var p = TestPlayers.create(helper);
-        Skills.addXp(p, Skill.COMBAT, Levels.totalFor(Skills.HINT_LEVEL));
-        helper.assertTrue(!Skills.of(p).hinted().contains("codexforknowledge:blacksmith"), "hinted with one skill");
-        Skills.addXp(p, Skill.SMITHING, Levels.totalFor(Skills.HINT_LEVEL));
-        helper.assertTrue(Skills.of(p).hinted().contains("codexforknowledge:blacksmith"), "blacksmith not hinted: " + Skills.of(p).hinted());
+        var blacksmith = CodexForKnowledge.id("blacksmith");
+        Skills.addXp(p, Skill.COMBAT, Levels.totalFor(Skills.EARN_LEVEL));
+        helper.assertTrue(!dev.codexforknowledge.skills.Classes.of(p).unlocked(blacksmith), "earned with one skill");
+        Skills.addXp(p, Skill.SMITHING, Levels.totalFor(Skills.EARN_LEVEL));
+        helper.assertTrue(Skills.of(p).hinted().contains("codexforknowledge:blacksmith"), "blacksmith not recorded: " + Skills.of(p).hinted());
+        helper.assertTrue(dev.codexforknowledge.skills.Classes.of(p).unlocked(blacksmith), "blacksmith not earned at level 5");
         helper.succeed();
     }
 

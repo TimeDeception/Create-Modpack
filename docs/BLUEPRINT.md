@@ -481,6 +481,22 @@ The first survival play produced a new direction. **The goal: every player craft
   - **Elemental:** resistance to seasons and temperature (**Tough As Nails** added). At high levels, an aura helps nearby machines: blaze burners burn longer, and water wheels make a little more stress units (SU).
   - **Death:** unchanged.
 
+**Milestone 14: built 2026-12-25 (1.0.0-beta.4).** All 54 game tests pass, and the full-pack server boots with the aura mixin applied to Create's water wheel and windmill. Your checks:
+1. **New world:** you get the Codex Guide and the Quest Book. J opens quests.
+2. **The Guide:** right-click it.
+   - Check the 7 chapters and the workshop recipes.
+   - Learn an Uncommon Codex: the guide shows Uncommon, "The Brass Age" opens, and it has 2 sockets.
+3. **Gems:**
+   - Craft a rough gem (amethyst + copper) and a few gems.
+   - Sneak + right-click the guide to open the sockets screen, then socket one from your off hand.
+   - Try Awareness (heartbeat near mobs), Insight (EMI ingredients), Crafting (Pocket craft), Pathfinder (pin a quest, then Find target), and Ponder (tooltips).
+4. **Classes:** both of a class's skills at 5 earn it (`/codex skills xp @s combat 400` etc.).
+5. **Affinities:**
+   - Skills screen → Affinities.
+   - Build with Create (Kinetic), dive and swim (Water), and dig deep (Earth).
+   - `/codex affinities xp @s water 6000` reaches level 25: a nearby water wheel should give about 10% more SU (check with Engineer's Goggles).
+6. **Tough As Nails:** temperature and thirst feel fair.
+
 **Milestone 15: shared passive tree (Path of Exile style)**
 - One big web. Each class starts in its own region, and abilities are keystone nodes.
 - Nodes are data files with a position and links. Adding, splitting or removing a node keeps the tree working and refunds points that no longer connect.

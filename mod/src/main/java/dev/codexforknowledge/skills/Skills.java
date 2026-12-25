@@ -20,7 +20,8 @@ public final class Skills {
     /** Active skills get this much extra XP (+50%, decided 2026-12-21). */
     public static final double ACTIVE_BONUS = 0.5;
     /** Both of a class's skills at this level -> the class is hinted. */
-    public static final int HINT_LEVEL = 10;
+    /** Both of a class's skills at this level earn the class at Common (decided 2026-12-25: classes are earned by activity). */
+    public static final int EARN_LEVEL = 5;
 
     private Skills() {}
 
@@ -52,6 +53,9 @@ public final class Skills {
         if (base <= 0 || player instanceof FakePlayer) return 0;
         PlayerSkills s = of(player);
         double mult = 1 + (s.isActive(skill) ? ACTIVE_BONUS : 0) + Classes.xpBonus(player, skill);
+        if (skill == Skill.SCHOLARSHIP && dev.codexforknowledge.item.Sockets.has(player, dev.codexforknowledge.item.Gem.SCHOLAR)) {
+            mult += dev.codexforknowledge.item.GemEffects.SCHOLAR_BONUS; // Scholar gem (14b)
+        }
         mult *= dev.codexforknowledge.tiers.WorldTiers.xpMultiplier(player); // Milestone 8: harder worlds teach faster
         long gained = Math.max(1, Math.round(base * mult));
         int before = s.level(skill);
@@ -129,20 +133,25 @@ public final class Skills {
         return refund;
     }
 
-    /** Shows each class whose two skills both reached {@link #HINT_LEVEL}, once per class. */
+    /** Earns (unlocks at Common) each class whose skills all reached {@link #EARN_LEVEL}, once per class, with a message. */
     public static void checkHints(ServerPlayer player) {
         classes(player.registryAccess()).ifPresent(registry -> registry.entrySet().forEach(e -> {
             String id = e.getKey().location().toString();
             PlayerClass c = e.getValue();
             PlayerSkills s = of(player);
-            if (s.hinted().contains(id) || c.skills().isEmpty()) return;
-            if (c.skills().stream().allMatch(skill -> s.level(skill) >= HINT_LEVEL)) {
+            if (c.skills().isEmpty() || !c.skills().stream().allMatch(skill -> s.level(skill) >= EARN_LEVEL)) return;
+            if (s.hinted().contains(id)) {
+                Classes.unlock(player, e.getKey().location()); // hinted under the old rule (quest unlock): earn it now
+                return;
+            }
+            {
                 player.setData(ModAttachments.SKILLS, s.withHint(id));
                 Component skills = c.skills().size() >= 2
                         ? Component.translatable("codexforknowledge.skills.and", c.skills().get(0).displayName(), c.skills().get(1).displayName())
                         : c.skills().get(0).displayName();
                 player.sendSystemMessage(Component.translatable("codexforknowledge.skills.hint", skills,
                         c.title().copy().withStyle(ChatFormatting.GOLD)).withStyle(ChatFormatting.ITALIC));
+                Classes.unlock(player, e.getKey().location());
                 c.description().ifPresent(d -> player.sendSystemMessage(d.copy().withStyle(ChatFormatting.GRAY)));
             }
         }));

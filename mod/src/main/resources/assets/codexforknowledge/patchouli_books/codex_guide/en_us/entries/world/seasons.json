@@ -1,0 +1,19 @@
+{
+  "name": "Seasons and Temperature",
+  "icon": "minecraft:snowball",
+  "category": "codexforknowledge:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Seasons change the world: crops grow in their season, and winters bite.$(br2)Your $(l)body temperature$() matters: dress for the weather, stay warm in winter and cool in the desert, and drink clean water.",
+      "title": "Weather"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Elemental $(l)affinities$() help: Fire keeps you warm in the cold, Water keeps you cool in the heat, and Earth makes you immune to freezing.",
+      "title": "Later"
+    }
+  ],
+  "sortnum": 2,
+  "flag": "mod:toughasnails"
+}

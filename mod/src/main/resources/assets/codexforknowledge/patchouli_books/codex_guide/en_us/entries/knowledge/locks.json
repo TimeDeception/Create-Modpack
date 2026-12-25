@@ -1,0 +1,13 @@
+{
+  "name": "Locked Things",
+  "icon": "minecraft:iron_bars",
+  "category": "codexforknowledge:knowledge",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "In EMI, a locked item shows a $(l)padlock$(). Hover it to see which Codex teaches it.$(br2)Machines you haven't learned can't be crafted or used. Mods from later chapters stay locked until that chapter opens.",
+      "title": "Locks"
+    }
+  ],
+  "sortnum": 1
+}

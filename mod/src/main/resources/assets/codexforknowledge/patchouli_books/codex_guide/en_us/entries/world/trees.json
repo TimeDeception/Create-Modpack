@@ -1,0 +1,24 @@
+{
+  "name": "Felling Trees",
+  "icon": "create:mechanical_saw",
+  "category": "codexforknowledge:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Chopping log by log is slow. A $(l)mechanical saw$() cuts any log in front of it: power it with a hand crank, or mount saws on a bearing or cart to clear whole trees.",
+      "title": "Let Create do it"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create:crafting/kinetics/hand_crank",
+      "recipe2": "create:crafting/kinetics/mechanical_saw"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Prefer an axe? The $(l)Timber$() node in the Farming skill tree fells whole natural trees: 32 logs at rank 1, up to 128. Sneak to chop just one.",
+      "title": "Timber"
+    }
+  ],
+  "sortnum": 3,
+  "flag": "mod:create"
+}

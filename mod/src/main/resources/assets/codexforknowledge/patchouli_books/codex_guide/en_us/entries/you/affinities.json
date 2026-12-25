@@ -1,0 +1,23 @@
+{
+  "name": "Affinities",
+  "icon": "minecraft:blaze_powder",
+  "category": "codexforknowledge:you",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Affinities grow from what you do, like skills. Open them from the skills screen ($(k:key.codexforknowledge.skills), then Affinities).$(br2)Every level adds a small stat.",
+      "title": "Affinities"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Tech$(): Kinetic (Create), Electric, Arcane, Logic and Nature grow when you build and craft with that tech.$(br2)Level 10: its machines explain themselves in tooltips.$(br)Level 20: its first Codex, free.",
+      "title": "Tech"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Elements$(): Fire, Water, Air and Earth grow from the world: heat, water and cold, heights and flight, the deep.$(br2)Level 10: weather resistance.$(br)Level 25: an $(l)aura$() that helps nearby Create machines: blaze burners, water wheels, windmills and millstones.",
+      "title": "Elements"
+    }
+  ]
+}

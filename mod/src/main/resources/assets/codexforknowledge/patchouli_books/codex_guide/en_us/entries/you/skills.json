@@ -1,0 +1,13 @@
+{
+  "name": "Skills",
+  "icon": "minecraft:iron_pickaxe",
+  "category": "codexforknowledge:you",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Seven skills grow by doing: Combat, Mining, Smithing, Engineering, Farming, Exploration and Scholarship. Each level gives a skill point.$(br2)Press $(k:key.codexforknowledge.skills) to spend points on nodes. Pick two $(l)active$() skills: they earn 50% more XP.",
+      "title": "Skills"
+    }
+  ],
+  "sortnum": 0
+}
