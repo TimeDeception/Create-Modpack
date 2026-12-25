@@ -1,0 +1,7 @@
+{
+  "neoforge:conditions": [{ "type": "codexforknowledge:gametest_only" }],
+  "mod": "codex_chip_test",
+  "tier": "common",
+  "title": "Test: a guide book for the Chip",
+  "taught_by": [{ "item": "codexforknowledge:rough_gem" }]
+}

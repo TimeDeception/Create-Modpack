@@ -17,9 +17,9 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 import net.neoforged.neoforge.network.handling.IPayloadContext;
 
-/** Guide sockets screen -> server: socket the off-hand gem, take one out, open pocket crafting, or pathfind. */
+/** Guide sockets and Chip screens -> server: socket the off-hand gem, take one out, open pocket crafting, pathfind, or read a book stored in the Chip. */
 public record GuideActionPayload(Action action, int arg) implements CustomPacketPayload {
-    public enum Action { SOCKET, UNSOCKET, POCKET_CRAFT, PATHFIND }
+    public enum Action { SOCKET, UNSOCKET, POCKET_CRAFT, PATHFIND, READ_CHIP_BOOK }
 
     public static final Type<GuideActionPayload> TYPE = new Type<>(CodexForKnowledge.id("guide_action"));
     public static final StreamCodec<ByteBuf, GuideActionPayload> STREAM_CODEC = StreamCodec.composite(
@@ -43,6 +43,7 @@ public record GuideActionPayload(Action action, int arg) implements CustomPacket
                 }
                 case UNSOCKET -> Sockets.unsocket(player, payload.arg());
                 case POCKET_CRAFT -> GemEffects.openPocketCrafting(player);
+                case READ_CHIP_BOOK -> dev.codexforknowledge.item.Chip.find(player).ifPresent(chip -> dev.codexforknowledge.item.Chip.read(player, chip, payload.arg()));
                 case PATHFIND -> {
                     if (!ModList.get().isLoaded("ftbquests")) return;
                     dev.codexforknowledge.integration.ftbquests.Pathfinder.locate(player);
@@ -55,7 +56,7 @@ public record GuideActionPayload(Action action, int arg) implements CustomPacket
     static final class Registration {
         @SubscribeEvent
         static void register(RegisterPayloadHandlersEvent event) {
-            event.registrar("1").optional().playToServer(TYPE, STREAM_CODEC, GuideActionPayload::handle);
+            event.registrar("2").optional().playToServer(TYPE, STREAM_CODEC, GuideActionPayload::handle);
         }
     }
 }

@@ -29,20 +29,39 @@ public final class Sockets {
         guide.set(ModDataComponents.SOCKETS.get(), gems.stream().map(Gem::id).toList());
     }
 
+    /**
+     * The stack holding the player's gems: a Chip that has absorbed the Codex Guide (Milestone 16), else the first
+     * Codex Guide found.
+     */
     public static Optional<ItemStack> guide(Player player) {
         var inv = player.getInventory();
+        ItemStack guide = null;
         for (int i = 0; i < inv.getContainerSize(); i++) {
             ItemStack s = inv.getItem(i);
-            if (s.is(ModItems.CODEX_GUIDE.get())) return Optional.of(s);
+            if (s.is(ModItems.CHIP.get()) && Chip.hasGuide(s)) return Optional.of(s);
+            if (guide == null && s.is(ModItems.CODEX_GUIDE.get())) guide = s;
         }
-        return Optional.empty();
+        return Optional.ofNullable(guide);
+    }
+
+    /** Sockets the player has: guide tier + 1, plus Chip modules. */
+    public static int capacity(Player player) {
+        int base = GuideTiers.sockets(GuideTiers.tier(player));
+        return base + guide(player).map(g -> Chip.extraSockets(g, player.level().registryAccess())).orElse(0);
+    }
+
+    /** The tier gems work at: the guide tier, one higher with a Brass module (at most Mythic). */
+    public static Tier gemTier(Player player) {
+        Tier tier = GuideTiers.tier(player);
+        if (Chip.hasModule(player, ChipModule.BRASS) && tier.ordinal() < Tier.MYTHIC.ordinal()) tier = Tier.values()[tier.ordinal() + 1];
+        return tier;
     }
 
     /** Active gems: those in the first guide found, up to the player's socket count. */
     public static List<Gem> active(Player player) {
         return guide(player).map(g -> {
             List<Gem> gems = gems(g);
-            int n = GuideTiers.sockets(GuideTiers.tier(player));
+            int n = capacity(player);
             return gems.size() > n ? gems.subList(0, n) : gems;
         }).orElse(List.of());
     }
@@ -53,7 +72,7 @@ public final class Sockets {
 
     /** Has the gem and a guide of at least this tier. */
     public static boolean has(Player player, Gem gem, Tier minTier) {
-        return has(player, gem) && GuideTiers.tier(player).ordinal() >= minTier.ordinal();
+        return has(player, gem) && gemTier(player).ordinal() >= minTier.ordinal();
     }
 
     public enum SocketResult { OK, NO_GUIDE, NOT_A_GEM, FULL, DUPLICATE }
@@ -66,7 +85,7 @@ public final class Sockets {
         if (!(held.getItem() instanceof GemItem gemItem)) return SocketResult.NOT_A_GEM;
         List<Gem> gems = new ArrayList<>(gems(guide.get()));
         if (gems.contains(gemItem.gem())) return SocketResult.DUPLICATE;
-        if (gems.size() >= GuideTiers.sockets(GuideTiers.tier(player))) return SocketResult.FULL;
+        if (gems.size() >= capacity(player)) return SocketResult.FULL;
         gems.add(gemItem.gem());
         set(guide.get(), gems);
         held.shrink(1);

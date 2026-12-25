@@ -535,6 +535,22 @@ Your checks:
   - Class-tier modules.
   - Codex and mastery progress, which upgrades the stored guide books.
 
+**Milestone 16: built 2026-12-25 (1.0.0-beta.7).** 60/60 game tests pass.
+- **The Chip:** craft a blank one (brass sheets, electron tubes, redstone, precision mechanism), then right-click each guide book onto it in your inventory (or the Chip onto the book). It keeps them, and they stay readable from it.
+- **Books it needs:** the Codex Guide, the Quest Book, and every mod guide that teaches Common or Uncommon knowledge (`taught_by` in a knowledge entry, vanilla items excluded). Today: Apotheosis, Bonded, Create Enchantment Industry, Integrated Dynamics and Numismatics. A pack adds a book by adding a `taught_by`. Every guide has a recipe; the Codex Guide's is new (book + copper ingot).
+- **Absorbing a book** teaches its knowledge, as reading it does. The Codex Guide brings its gems: the Chip becomes the socket holder (sneak + right-click).
+- **Complete:** when it holds every book, a "Chapter One Complete" title, and the hidden advancement `codexforknowledge:chapter_one/chip`, which the new **The Chip** quest (after Foundations Laid) checks.
+- **Modules** (right-click onto the Chip; they wake when it's complete): **Andesite** +1 socket; **Brass** +1 socket and gems work one guide tier higher; **Class** +50% class XP bonus. Oritech modules come with Chapter Two.
+- **Kept on death:** the Chip leaves the inventory before drops and graves, and comes back on respawn.
+- **Guide:** The Brass Age → The Chip.
+
+Your checks:
+1. Craft the Chip (or `/give @s codexforknowledge:chip`). Right-click it: the list of books, all Missing.
+2. In your inventory, right-click the Codex Guide onto the Chip: it's absorbed and its gems show on the Chip's tooltip. Sneak + right-click the Chip opens the sockets.
+3. Add the Quest Book and a mod guide; press Read on each in the Chip screen: each opens as normal.
+4. Fill it (quest rewards or the guide recipes): the title shows and The Chip quest completes. Install an Andesite module: one more socket.
+5. Die with the Chip: it comes back on respawn, not in the grave.
+
 **Milestone 17: communications network and remote control**
 - Quests encourage players to build a network so players and machines can talk, and machines can be used remotely (CC: Tweaked modems and pocket computers, Create Radiologistics, CC Redstone Link).
 - Later, the Chip links remotely to Create, Integrated Dynamics, drawers and Sophisticated Storage, and controls a company's machines.

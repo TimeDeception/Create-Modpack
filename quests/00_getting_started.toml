@@ -20,6 +20,8 @@ description = [
   "The guide explains how things work: Codices, locked recipes, skills, classes and coins. It grows as you learn rarer knowledge.",
   "",
   "Press J any time to open your quests. If you didn't get the books, claim them here.",
+  "",
+  "Keep every guide book you're given, these two included: at the end of Chapter One they all go into the Chip.",
 ]
 icon = "codexforknowledge:codex_guide"
 optional = true

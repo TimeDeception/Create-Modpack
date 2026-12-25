@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [{ "type": "neoforge:mod_loaded", "modid": "create" }],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["BEB", "RPR", "BEB"],
+  "key": {
+    "B": { "item": "create:brass_sheet" },
+    "E": { "item": "create:electron_tube" },
+    "R": { "item": "minecraft:redstone" },
+    "P": { "item": "create:precision_mechanism" }
+  },
+  "result": { "id": "codexforknowledge:chip", "count": 1 }
+}

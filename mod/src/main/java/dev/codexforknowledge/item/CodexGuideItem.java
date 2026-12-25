@@ -49,7 +49,7 @@ public class CodexGuideItem extends Item {
             Tier tier = GuideTiers.tier(player);
             tooltip.add(Component.translatable("codexforknowledge.guide.tier", tier.displayName()).withStyle(ChatFormatting.GRAY));
             var gems = Sockets.gems(stack);
-            tooltip.add(Component.translatable("codexforknowledge.guide.sockets", gems.size(), GuideTiers.sockets(tier)).withStyle(ChatFormatting.GRAY));
+            tooltip.add(Component.translatable("codexforknowledge.guide.sockets", gems.size(), Sockets.capacity(player)).withStyle(ChatFormatting.GRAY));
             for (Gem gem : gems) tooltip.add(Component.literal(" ◆ ").withStyle(gem.color()).append(gem.displayName()));
         }
         tooltip.add(Component.translatable("codexforknowledge.guide.tooltip").withStyle(ChatFormatting.DARK_GRAY));

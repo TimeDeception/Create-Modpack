@@ -542,7 +542,7 @@ hash = "956641782f3e06e8b49cbee078e6b0a57e7623d22fb432318a463b6b914428bb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mastery.snbt"
-hash = "1c6b85dc934a953a8781f9f4090d3ed5e331c62d3c3931a0ec2781e2821644cd"
+hash = "8333b1fe47e7cd825c1c2922da5b80bf28706e3e91850c850c0523030ebe2b6f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sub_apotheosis.snbt"
@@ -630,7 +630,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8e6440c0fcb03804269ba6d430f551758e6ea867c9311e65b76c82d845d331ca"
+hash = "634f07c3a6589034301719e1393d63dccdd3d248d422ca89e81204121a46392a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/experiment_common.snbt"
@@ -1416,8 +1416,8 @@ hash = "3b5df3897be1d098cbc602020dc69d85442596fc62983c8862d46c1da1a8039d"
 metafile = true
 
 [[files]]
-file = "mods/codexforknowledge-1.0.0-beta.6.jar"
-hash = "4472581295421d6fce4ac921edfbaa653acf4204828fc2bbb2d273675ed2bd83"
+file = "mods/codexforknowledge-1.0.0-beta.7.jar"
+hash = "3a41985ba0b55848e2cd04344656cc279fa633c74a1c7e465966899f6af3c8f0"
 
 [[files]]
 file = "mods/collective.pw.toml"
