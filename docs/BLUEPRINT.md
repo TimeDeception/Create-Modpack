@@ -434,6 +434,58 @@ The pace so far: Milestones 0–3 took about one day of working sessions, includ
 
 **Scope decision (2026-12-21): 1.0 = Chapter One.** Create plus 20 key mods, with quests and rewards up to Uncommon. Later chapter updates add Codices and recipes for advanced machines, energy and exploration (Rare, then Epic, then Mythic). See [CHAPTERS.md](CHAPTERS.md). This puts the realistic 1.0 estimate at the **lower end, about 1.5–2 months**.
 
+## 8c. Survival feedback roadmap (decided 2026-12-24 and 25)
+
+The first survival play produced a new direction. **The goal: every player crafts a unique build.** They specialize in a tech, an element, stats, abilities, affinities, skills and chip upgrades, and **what they spend their time on steers that build**. Order decided: foundations first.
+
+**Milestone 13: survival round 1 (done, 1.0.0-beta.3, 2026-12-25)**
+- Spawners can be moved and picked up by contraptions.
+- Tree felling, staged: a "Timber!" quest (hand crank + saw), then the Timber farming node.
+- Jetpacks and Clockware implants are reachable before brass.
+- Silent Gear (Common / Uncommon / Rare).
+- Xaero's Minimap and World Map replace Map Atlases.
+- **Gadgets & Gizmos is blocked:** it needs powergrid 0.6.2, which needs TFMG 1.3. TFMG 1.3 is unreleased: the source is at 1.4.0-dev, Modrinth stops at 1.2.0, CurseForge doesn't list it, and its licence forbids AI use, so we don't build it. Revisit when TFMG 1.3 ships. Until then, Milestone 17 uses CC: Tweaked.
+
+**Milestone 14: spawn books, activity-earned classes, affinities**
+- **Two books at spawn:**
+  - **The Codex Guide:** our own book, with detailed recipe pages and pictures, and the quest-book key.
+  - **A physical quest book.**
+  - Both upgrade by **tiers** (Common → … unlock chapters and pages) and **sockets** (gems for perks, Apotheosis style).
+- **Classes earned by activity:**
+  - Every class has class XP fed by its activities. Common opens automatically past a low bar, and the player picks a primary from the classes they've earned.
+  - Higher tiers keep the Class Codex + skill-level rule (7c).
+- **Affinities:**
+  - **Tech affinities**, grown by using that tech: Kinetic (Create), Electric (New Age, Crafts & Additions), Arcane (enchanting), Logic (Integrated Dynamics), Nature (farming).
+  - **Elemental affinities** using Apothic's elemental damage: fire, cold, lightning…
+  - **Death** stays.
+
+**Milestone 15: shared passive tree (Path of Exile style)**
+- One big web. Each class starts in its own region, and abilities are keystone nodes.
+- Nodes are data files with a position and links. Adding, splitting or removing a node keeps the tree working and refunds points that no longer connect.
+- Replaces the per-skill node lists. The 7 skills and affinities feed points.
+
+**Milestone 16: the Chip (end of Chapter One)**
+- Crafted from **every Chapter One guide book**, so players must collect and keep them all. It absorbs the books and keeps their bonuses.
+- **Upgrades:**
+  - Crafted modules: Create andesite and brass-age modules; advanced ones from Oritech.
+  - Class-tier modules.
+  - Codex and mastery progress, which upgrades the stored guide books.
+
+**Milestone 17: communications network and remote control**
+- Quests encourage players to build a network so players and machines can talk, and machines can be used remotely (CC: Tweaked modems and pocket computers, Create Radiologistics, CC Redstone Link).
+- Later, the Chip links remotely to Create, Integrated Dynamics, drawers and Sophisticated Storage, and controls a company's machines.
+
+**Milestone 18: cybernetics and implants**
+- Cybernetics fit the armor slots (mix and match like vanilla pieces, set synergy by use case) and are upgraded with Oritech.
+- Clockware implants synergize with them.
+- Netherite implants.
+- Smithing trims and templates work on both.
+
+**Milestone 19: relic classes and rituals**
+- Luck, Lootr and Artifacts feed **relic classes** (e.g. Relic Hunter, Luckbringer).
+- Finding and mastering relics grants **titles**: stats and buffs that also benefit the holder's class.
+- Later, relics are ritual ingredients for Mythic and the Sudo/root tier.
+
 ---
 
 ## 9. Risks
