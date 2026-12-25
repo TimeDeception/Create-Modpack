@@ -18,5 +18,12 @@
       "amount": 1.0,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    88,
+    -88
+  ],
+  "links": [
+    "codexforknowledge:smithing/tempered"
   ]
 }

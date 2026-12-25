@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "codexforknowledge:gametest_only"
+    }
+  ],
+  "skill": "combat",
+  "cost": 1,
+  "max_rank": 1,
+  "level": 0,
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ],
+  "title": "Test Leaf",
+  "pos": [
+    1040,
+    1000
+  ],
+  "links": [
+    "codexforknowledge:test/tree_root"
+  ]
+}

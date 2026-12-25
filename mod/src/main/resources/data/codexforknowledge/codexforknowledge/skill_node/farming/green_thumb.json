@@ -12,5 +12,12 @@
       "amount": 0.5,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    -12,
+    -83
+  ],
+  "links": [
+    "codexforknowledge:farming/hearty"
   ]
 }

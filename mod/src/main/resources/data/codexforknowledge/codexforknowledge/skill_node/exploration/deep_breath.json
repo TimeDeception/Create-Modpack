@@ -6,14 +6,18 @@
   "level": 8,
   "level_step": 8,
   "order": 2,
-  "requires": [
-    "codexforknowledge:exploration/fleet_foot"
-  ],
   "modifiers": [
     {
       "attribute": "minecraft:generic.oxygen_bonus",
       "amount": 1.0,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    -12,
+    83
+  ],
+  "links": [
+    "codexforknowledge:exploration/fleet_foot"
   ]
 }

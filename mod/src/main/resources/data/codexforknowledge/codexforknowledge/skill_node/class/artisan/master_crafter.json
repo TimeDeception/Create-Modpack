@@ -14,5 +14,13 @@
       "amount": 0.5,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    62,
+    -148
+  ],
+  "links": [
+    "codexforknowledge:smithing/crushing_blows",
+    "codexforknowledge:farming/timber"
   ]
 }

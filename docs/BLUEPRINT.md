@@ -512,6 +512,22 @@ Checks for beta.5:
 - Nodes are data files with a position and links. Adding, splitting or removing a node keeps the tree working and refunds points that no longer connect.
 - Replaces the per-skill node lists. The 7 skills and affinities feed points.
 
+**Milestone 15: built 2026-12-25 (1.0.0-beta.6).** 57/57 game tests pass; the full pack boots with all 44 nodes.
+- **Layout:** the centre, with 8 skill regions around it (Farming at the top, then clockwise Smithing, Combat, Death, Exploration, Scholarship, Engineering, Mining). Each region starts with a notable node linked to the centre.
+- **Crossroads:** 8 new small nodes, each linking the start nodes of two neighbouring regions (`skill_node/crossroads/`).
+- **Classes:** each class has a notable node (Common) and a keystone (Uncommon) between its two skills' regions, linked to the outermost node of both. Class nodes are visible to everyone; you need the class to buy them.
+- **Rule:** buy a node if it's a start node or linked to a node you own, plus its skill level and any `requires`.
+- **Data:** `"pos": [x, y]`, `"links": [...]` (both ways), `"start": true`, `"kind": small|notable|keystone`. Links to missing nodes are ignored, so nodes can be added, split, moved or removed. On login and `/reload`, owned nodes that no longer exist or no longer connect are refunded (1 point per rank for removed nodes). Nodes without `pos` keep the old `requires` rule and are drawn past their region.
+- **Points:** skill levels (1 each), plus 1 for every 5 levels of each affinity.
+- **Screen:** Skills (K) → Passive Tree. Drag to pan, scroll to zoom, click to buy.
+
+Your checks:
+1. K → Passive Tree: the web shows, regions are labelled, and owned nodes are gold-edged.
+2. Buy a start node, then a linked one; a node that isn't linked says "Not connected".
+3. Class nodes of a class you don't have show a purple edge and say which class.
+4. `/codex affinities xp @s water 2000` (about level 10): +2 points, once.
+5. A world from before beta.6: any node bought without its new neighbour is refunded with a chat message.
+
 **Milestone 16: the Chip (end of Chapter One)**
 - Crafted from **every Chapter One guide book**, so players must collect and keep them all. It absorbs the books and keeps their bonuses.
 - **Upgrades:**

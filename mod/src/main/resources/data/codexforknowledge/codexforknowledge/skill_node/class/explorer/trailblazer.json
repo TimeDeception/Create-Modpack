@@ -14,5 +14,13 @@
       "amount": 0.03,
       "operation": "add_multiplied_base"
     }
+  ],
+  "pos": [
+    149,
+    149
+  ],
+  "links": [
+    "codexforknowledge:exploration/deep_breath",
+    "codexforknowledge:combat/bloodthirst"
   ]
 }

@@ -6,5 +6,12 @@
   "max_rank": 3,
   "level": 8,
   "level_step": 8,
-  "order": 3
+  "order": 3,
+  "pos": [
+    0,
+    -124
+  ],
+  "links": [
+    "codexforknowledge:farming/well_fed"
+  ]
 }

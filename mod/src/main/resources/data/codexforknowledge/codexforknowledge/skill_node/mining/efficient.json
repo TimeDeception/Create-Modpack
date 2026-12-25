@@ -12,5 +12,12 @@
       "amount": 1.0,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    -67,
+    -51
+  ],
+  "links": [
+    "codexforknowledge:mining/quick_pick"
   ]
 }

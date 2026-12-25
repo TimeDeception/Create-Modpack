@@ -18,5 +18,11 @@
       "amount": 0.05,
       "operation": "add_value"
     }
-  ]
+  ],
+  "pos": [
+    -31,
+    31
+  ],
+  "start": true,
+  "kind": "notable"
 }

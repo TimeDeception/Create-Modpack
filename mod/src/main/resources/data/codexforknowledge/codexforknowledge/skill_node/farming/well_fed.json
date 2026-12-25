@@ -12,14 +12,18 @@
   "level": 10,
   "level_step": 6,
   "order": 2,
-  "requires": [
-    "codexforknowledge:farming/hearty"
-  ],
   "modifiers": [
     {
       "attribute": "apothic_attributes:healing_received",
       "amount": 0.05,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    12,
+    -83
+  ],
+  "links": [
+    "codexforknowledge:farming/hearty"
   ]
 }

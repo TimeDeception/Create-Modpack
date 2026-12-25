@@ -1,0 +1,24 @@
+{
+  "skill": "smithing",
+  "title": "Forge-Tested",
+  "cost": 1,
+  "max_rank": 1,
+  "level": 0,
+  "order": 20,
+  "pos": [
+    78,
+    -32
+  ],
+  "links": [
+    "codexforknowledge:smithing/tough_skin",
+    "codexforknowledge:combat/sharp_eye"
+  ],
+  "description": "A crossroads between Smithing and Combat.",
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ]
+}

@@ -14,5 +14,13 @@
       "amount": 0.06,
       "operation": "add_multiplied_base"
     }
+  ],
+  "pos": [
+    -148,
+    62
+  ],
+  "links": [
+    "codexforknowledge:engineering/long_arm",
+    "codexforknowledge:scholarship/keen_mind"
   ]
 }

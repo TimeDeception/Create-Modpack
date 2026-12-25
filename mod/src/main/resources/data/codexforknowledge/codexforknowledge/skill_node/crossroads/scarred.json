@@ -1,0 +1,24 @@
+{
+  "skill": "combat",
+  "title": "Scarred",
+  "cost": 1,
+  "max_rank": 1,
+  "level": 0,
+  "order": 20,
+  "pos": [
+    78,
+    32
+  ],
+  "links": [
+    "codexforknowledge:combat/sharp_eye",
+    "codexforknowledge:death/thick_skull"
+  ],
+  "description": "A crossroads between Combat and Death.",
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.05,
+      "operation": "add_value"
+    }
+  ]
+}

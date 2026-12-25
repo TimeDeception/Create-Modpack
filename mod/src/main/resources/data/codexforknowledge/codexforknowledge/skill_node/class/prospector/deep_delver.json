@@ -14,5 +14,13 @@
       "amount": 1.0,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    -148,
+    -62
+  ],
+  "links": [
+    "codexforknowledge:mining/long_reach",
+    "codexforknowledge:engineering/long_arm"
   ]
 }

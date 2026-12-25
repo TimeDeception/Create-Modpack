@@ -1,0 +1,24 @@
+{
+  "skill": "scholarship",
+  "title": "Draftsman",
+  "cost": 1,
+  "max_rank": 1,
+  "level": 0,
+  "order": 20,
+  "pos": [
+    -78,
+    32
+  ],
+  "links": [
+    "codexforknowledge:scholarship/studious",
+    "codexforknowledge:engineering/builders_reach"
+  ],
+  "description": "A crossroads between Scholarship and Engineering.",
+  "modifiers": [
+    {
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.25,
+      "operation": "add_value"
+    }
+  ]
+}

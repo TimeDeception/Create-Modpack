@@ -28,7 +28,7 @@ import net.neoforged.neoforge.network.PacketDistributor;
 
 /**
  * The skills screen (K). Left: every skill with level, XP bar and an active star (+50% XP, two at most). Right: the
- * selected skill's nodes; hover for cost, requirements and effects, click to buy a rank. Everything shown comes from
+ * button to the shared passive tree ({@link PassiveTreeScreen}) and the selected skill's region at a glance. Everything shown comes from
  * synced data; every action is re-checked on the server.
  */
 public class SkillsScreen extends Screen {
@@ -45,15 +45,15 @@ public class SkillsScreen extends Screen {
         super(Component.translatable("codexforknowledge.skills.title"));
     }
 
-    private PlayerSkills skills() {
+    private static PlayerSkills skills() {
         return Minecraft.getInstance().player.getData(ModAttachments.SKILLS);
     }
 
-    private dev.codexforknowledge.skills.ClassData classes() {
+    private static dev.codexforknowledge.skills.ClassData classes() {
         return Minecraft.getInstance().player.getData(ModAttachments.CLASSES);
     }
 
-    private int points() {
+    private static int points() {
         return Minecraft.getInstance().player.getData(ModAttachments.SKILL_POINTS);
     }
 
@@ -99,25 +99,13 @@ public class SkillsScreen extends Screen {
                     .build());
             y += ROW;
         }
-        int ny = y0 + 24;
-        int nx = x0 + LEFT_W + 8;
-        for (var e : nodesOf(selected)) {
-            ResourceLocation id = e.getKey();
-            SkillNode node = e.getValue();
-            int rank = s.rank(id);
-            var check = Skills.check(Minecraft.getInstance().player, s, classes(), points(), id, node);
-            MutableComponent label = node.displayName(id).copy().append(Component.literal("  " + rank + "/" + node.maxRank())
-                    .withStyle(rank >= node.maxRank() ? ChatFormatting.GOLD : ChatFormatting.GRAY));
-            Button b = Button.builder(label, btn -> PacketDistributor.sendToServer(new SkillActionPayload(SkillActionPayload.Action.BUY, id.toString())))
-                    .bounds(nx, ny, W - LEFT_W - 16, 18).tooltip(Tooltip.create(tooltip(id, node, rank, check))).build();
-            b.active = check == Skills.BuyResult.OK;
-            addRenderableWidget(b);
-            ny += 21;
-            if (ny > y0 + H - 40) break;
-        }
+        // Milestone 15: the nodes live on the shared passive tree.
+        addRenderableWidget(Button.builder(Component.translatable("codexforknowledge.tree.button").withStyle(ChatFormatting.GOLD),
+                b -> minecraft.setScreen(new PassiveTreeScreen(this))).bounds(x0 + LEFT_W + 8, y0 + 24, W - LEFT_W - 16, 20).build());
     }
 
-    private Component tooltip(ResourceLocation id, SkillNode node, int rank, Skills.BuyResult check) {
+    /** A node's tooltip: rank and cost, class scaling, effects per rank, level needed and why it can't be bought. */
+    public static Component tooltip(ResourceLocation id, SkillNode node, int rank, Skills.BuyResult check) {
         PlayerSkills s = skills();
         MutableComponent t = node.displayName(id).copy().withStyle(ChatFormatting.BOLD);
         t.append(Component.literal("\n")).append(Component.translatable("codexforknowledge.skills.node.rank_cost", rank, node.maxRank(),
@@ -173,8 +161,17 @@ public class SkillsScreen extends Screen {
             g.fill(barX, barY, barX + fill, barY + 3, 0xFF000000 | (rgb == null ? 0xFFFFFF : rgb));
             y += ROW;
         }
-        if (nodesOf(selected).isEmpty()) {
-            g.drawString(font, Component.translatable("codexforknowledge.skills.no_nodes"), x0 + LEFT_W + 8, y0 + 28, 0x808080);
+        int ty = y0 + 52;
+        g.drawString(font, Component.translatable("codexforknowledge.tree.region", selected.displayName()), x0 + LEFT_W + 8, ty, 0xFFFFFF);
+        ty += 12;
+        var nodes = nodesOf(selected);
+        if (nodes.isEmpty()) g.drawString(font, Component.translatable("codexforknowledge.skills.no_nodes"), x0 + LEFT_W + 8, ty, 0x808080);
+        for (var e : nodes) {
+            if (ty > y0 + H - 48) break;
+            int rank = s.rank(e.getKey());
+            g.drawString(font, Component.empty().append(e.getValue().displayName(e.getKey())).append(" " + rank + "/" + e.getValue().maxRank()),
+                    x0 + LEFT_W + 12, ty, rank > 0 ? 0xE0B84A : 0x707880);
+            ty += 10;
         }
         // Class hints the player has earned so far.
         var level = Minecraft.getInstance().level;

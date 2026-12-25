@@ -14,5 +14,12 @@
       "amount": 1.0,
       "operation": "add_value"
     }
+  ],
+  "pos": [
+    183,
+    -76
+  ],
+  "links": [
+    "codexforknowledge:class/blacksmith/weapon_master"
   ]
 }

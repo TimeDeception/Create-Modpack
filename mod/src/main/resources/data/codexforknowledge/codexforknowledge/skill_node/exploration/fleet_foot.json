@@ -12,5 +12,11 @@
       "amount": 0.03,
       "operation": "add_multiplied_base"
     }
-  ]
+  ],
+  "pos": [
+    0,
+    44
+  ],
+  "start": true,
+  "kind": "notable"
 }

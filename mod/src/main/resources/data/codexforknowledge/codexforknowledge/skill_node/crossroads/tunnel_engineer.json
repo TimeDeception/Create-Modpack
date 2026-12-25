@@ -1,0 +1,24 @@
+{
+  "skill": "engineering",
+  "title": "Tunnel Engineer",
+  "cost": 1,
+  "max_rank": 1,
+  "level": 0,
+  "order": 20,
+  "pos": [
+    -78,
+    -32
+  ],
+  "links": [
+    "codexforknowledge:engineering/builders_reach",
+    "codexforknowledge:mining/quick_pick"
+  ],
+  "description": "A crossroads between Engineering and Mining.",
+  "modifiers": [
+    {
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.025,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

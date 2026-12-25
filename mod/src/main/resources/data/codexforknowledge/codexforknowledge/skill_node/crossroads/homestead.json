@@ -1,0 +1,24 @@
+{
+  "skill": "farming",
+  "title": "Homestead",
+  "cost": 1,
+  "max_rank": 1,
+  "level": 0,
+  "order": 20,
+  "pos": [
+    32,
+    -78
+  ],
+  "links": [
+    "codexforknowledge:farming/hearty",
+    "codexforknowledge:smithing/tough_skin"
+  ],
+  "description": "A crossroads between Farming and Smithing.",
+  "modifiers": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ]
+}
