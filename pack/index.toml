@@ -214,7 +214,7 @@ hash = "1c632f62c30f4e1223669267196d2ff1a2c03e400bf565ff4fe81e20c7cd2bdf"
 
 [[files]]
 file = "config/create-server.toml"
-hash = "f1a3edd31cdcf2b602b7d51d1fe8ba5e88d6403580ba382ba4cbfab1ecb3a365"
+hash = "8cfe94e37b371a472855cc303a382a1b4683ec98e233a95242e5f2ec31f69b65"
 
 [[files]]
 file = "config/create-stuff-additions.toml"

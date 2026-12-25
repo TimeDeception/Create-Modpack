@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [{ "type": "neoforge:mod_loaded", "modid": "create_sa" }],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["CBC", "FHF", "ZAZ"],
+  "key": {
+    "C": { "item": "create:cogwheel" },
+    "B": { "item": "create:belt_connector" },
+    "F": { "item": "create:encased_fan" },
+    "H": { "item": "create_sa:heat_engine" },
+    "Z": { "tag": "c:ingots/zinc" },
+    "A": { "item": "create:andesite_alloy" }
+  },
+  "result": { "id": "create_sa:andesite_jetpack_chestplate", "count": 1 }
+}

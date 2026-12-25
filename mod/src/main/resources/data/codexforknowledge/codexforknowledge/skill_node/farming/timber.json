@@ -1,0 +1,10 @@
+{
+  "skill": "farming",
+  "title": "Timber",
+  "description": "Chopping a log with an axe fells the whole tree: up to 32 logs at rank 1, 64 at rank 2, 128 at rank 3. Sneak to chop one log.",
+  "cost": 2,
+  "max_rank": 3,
+  "level": 8,
+  "level_step": 8,
+  "order": 3
+}
