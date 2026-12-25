@@ -170,7 +170,7 @@ hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
 
 [[files]]
 file = "config/codexforknowledge-server.toml"
-hash = "3c8ed5966f41b55b727a4bcdc148101c53d7154ba337a98c8088a6c948435a3a"
+hash = "61a228cc78b7a5b1d8f4a149cb26af939af2d8127e8ffb15335dc4ad28754b26"
 
 [[files]]
 file = "config/colorwheel-client.toml"
@@ -538,7 +538,7 @@ hash = "7a7573b4077a12b44cde2ec2ae6f76729735ca9756de180a451d7a0fabea9921"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "c5302f9d2847bb9561d07c4b40a18cd6f0cd89ab197c08d8e90a2ed16e55bfe2"
+hash = "956641782f3e06e8b49cbee078e6b0a57e7623d22fb432318a463b6b914428bb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mastery.snbt"
@@ -630,7 +630,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "386f1ead329010d6464d9d1bbef1821a5cd50de22c2574d5a96234db7f16edf0"
+hash = "8e6440c0fcb03804269ba6d430f551758e6ea867c9311e65b76c82d845d331ca"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/experiment_common.snbt"
@@ -1329,7 +1329,7 @@ metafile = true
 
 [[files]]
 file = "mods/codexforknowledge-1.0.0-beta.3.jar"
-hash = "256b2cadb9db5e4826ccfbbab4bd627dd16f52f266c3d3b56381109b53d64e24"
+hash = "7474139c2a15dfa1110a713b05e7e8746245399648daf970d05a2486e14dc9a1"
 
 [[files]]
 file = "mods/collective.pw.toml"
@@ -2184,6 +2184,11 @@ metafile = true
 [[files]]
 file = "mods/tfmg-1.2.2.jar"
 hash = "31829296de219302dd5678e310b22767a455cf582fcc40e48c0b7c6c2b426bdd"
+
+[[files]]
+file = "mods/toughasnails-neoforge-1-21-1-10-1-0-13.pw.toml"
+hash = "80bbb8a23573ec52cae24830d91c4e073eabdb91929828458c2553ea09c82b40"
+metafile = true
 
 [[files]]
 file = "mods/uei.pw.toml"

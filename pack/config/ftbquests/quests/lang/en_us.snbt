@@ -70,7 +70,7 @@
 	quest.04AF96A04401F68F.title: "Silent Gear: Apprentice"
 	quest.0621B1A564253D57.quest_desc: ["Every machine starts with a pickaxe. Mine some stone."]
 	quest.0621B1A564253D57.title: "Stone Age"
-	quest.06277362080428C1.quest_desc: ["Everyone starts classless, with all Common knowledge. As your skills grow (press K), they hint at a class that suits you.", "", "When both of a class's skills reach level 10, its quest here completes and unlocks the class. Choose it on the skills screen: K, then Classes.", "", "A class gives +25% XP on its skills, cheaper nodes in them, its own nodes and stats, and from Uncommon a signature ability. Higher class tiers multiply all of it."]
+	quest.06277362080428C1.quest_desc: ["Everyone starts classless. What you spend your time on decides who you become: every class follows two skills (press K).", "", "When both of a class's skills reach level 5, you earn that class at Common and its quest here completes. Choose your primary on the skills screen: K, then Classes.", "", "A class gives +25% XP on its skills, cheaper nodes in them, its own nodes and stats, and from Uncommon a signature ability. Higher class tiers multiply all of it."]
 	quest.06277362080428C1.title: "Choose a Path"
 	quest.067B8446B282AFD7.quest_desc: ["Reach 20% Aeronautics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.067B8446B282AFD7.title: "Aeronautics: Apprentice"
@@ -207,7 +207,7 @@
 	quest.2DDD0CA47941AEC7.title: "Create Builder: Expert"
 	quest.30FBAE950BF7C7B1.quest_desc: ["Line up a few vendors and stock them. Several vendors together make a shop.", "", "Your reward is the Codex: Shops and the Market Board."]
 	quest.30FBAE950BF7C7B1.title: "A Shopfront"
-	quest.3118A4D526F171F4.quest_desc: ["Level Smithing and Farming \\& Cooking to 10 to be hinted toward the Artisan. This quest unlocks the class."]
+	quest.3118A4D526F171F4.quest_desc: ["Reach level 5 in Smithing and Farming \\& Cooking to earn the Artisan class."]
 	quest.3118A4D526F171F4.title: "The Artisan's Path"
 	quest.314E56B28A29D1F3.quest_desc: ["Reach 20% Bonded mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.314E56B28A29D1F3.title: "Bonded: Apprentice"
@@ -223,12 +223,12 @@
 	quest.36CFA7522E72A033.title: "Fire in the Basin"
 	quest.36D01A27C48A54DE.quest_desc: ["Implants are clockwork: cogs, sheets and a whisk's springy wire. No brass needed to start.", "", "Your reward is the Codex: Clockwork Implants."]
 	quest.36D01A27C48A54DE.title: "Springs and Sheets"
-	quest.38753535DC263540.quest_desc: ["Claim a starter kit if you want one: the Field Notes.", "", "The Field Notes explain your map, Codex knowledge and locked recipes. Skip them if you know your way around."]
-	quest.38753535DC263540.quest_subtitle: "Optional"
-	quest.38753535DC263540.title: "A Fresh Start"
+	quest.38753535DC263540.quest_desc: ["You arrived with two books: the Codex Guide and this Quest Book.", "", "The guide explains how things work: Codices, locked recipes, skills, classes and coins. It grows as you learn rarer knowledge.", "", "Press J any time to open your quests. If you didn't get the books, claim them here."]
+	quest.38753535DC263540.quest_subtitle: "Start here"
+	quest.38753535DC263540.title: "Two Books"
 	quest.389C75FB2D029213.quest_desc: ["Reach 20% Stuff 'N Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.389C75FB2D029213.title: "Stuff 'N Additions: Apprentice"
-	quest.38A0E48A9D563EFB.quest_desc: ["Level Mining and Engineering to 10 to be hinted toward the Prospector. This quest unlocks the class."]
+	quest.38A0E48A9D563EFB.quest_desc: ["Reach level 5 in Mining and Engineering to earn the Prospector class."]
 	quest.38A0E48A9D563EFB.title: "The Prospector's Path"
 	quest.38B269B3C0B468E8.quest_desc: ["Read the Wheels and Drills Codex. Wheel mounts and tires turn any contraption into a vehicle."]
 	quest.38B269B3C0B468E8.title: "Four Wheels"
@@ -300,7 +300,7 @@
 	quest.49EE8AED0EBF6B12.title: "Andesite Experiment"
 	quest.4B90C441AFCE49FC.quest_desc: ["Reach 80% Create mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.4B90C441AFCE49FC.title: "Create: Master"
-	quest.4BD7D7DEC9B872D6.quest_desc: ["Level Engineering and Scholarship to 10 to be hinted toward the Engineer. This quest unlocks the class."]
+	quest.4BD7D7DEC9B872D6.quest_desc: ["Reach level 5 in Engineering and Scholarship to earn the Engineer class."]
 	quest.4BD7D7DEC9B872D6.title: "The Engineer's Path"
 	quest.4C529AFF36BDCC53.quest_desc: ["Monsters grow with the world tier, and their gear does too. Bring back something with an affix: a coloured name means it rolled extra power.", "", "Your reward is the Apotheosis Chronicle. Opening it teaches Gear Forging."]
 	quest.4C529AFF36BDCC53.title: "Stronger Out There"
@@ -312,7 +312,7 @@
 	quest.4E357EF3214BACE1.title: "New Horizons"
 	quest.4EEC559E6E9CBBD1.quest_desc: ["Reach 80% Confectionery mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.4EEC559E6E9CBBD1.title: "Confectionery: Master"
-	quest.4F5B827D5F3456EB.quest_desc: ["Level Exploration and Combat to 10 to be hinted toward the Explorer. This quest unlocks the class."]
+	quest.4F5B827D5F3456EB.quest_desc: ["Reach level 5 in Exploration and Combat to earn the Explorer class."]
 	quest.4F5B827D5F3456EB.title: "The Explorer's Path"
 	quest.500005FE3C240279.quest_desc: ["Deliver ten commissions. The town starts to count on you."]
 	quest.500005FE3C240279.title: "Regular Supplier"
@@ -324,7 +324,7 @@
 	quest.51FFABC7A831F103.title: "Dragons Plus: Journeyman"
 	quest.52524E617D331BE4.quest_desc: ["A mechanical press flattens ingots into sheets, and later packs items into blocks."]
 	quest.52524E617D331BE4.title: "Under Pressure"
-	quest.5266CA5D95DE985C.quest_desc: ["Level Combat and Smithing to 10 to be hinted toward the Blacksmith. This quest unlocks the class."]
+	quest.5266CA5D95DE985C.quest_desc: ["Reach level 5 in Combat and Smithing to earn the Blacksmith class."]
 	quest.5266CA5D95DE985C.title: "The Blacksmith's Path"
 	quest.52D9809E9FA0F93D.quest_desc: ["Reach 40% Artifacts mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.52D9809E9FA0F93D.title: "Artifacts: Journeyman"
@@ -425,7 +425,7 @@
 	quest.6F835CC4C5D673D9.title: "Numismatics: Journeyman"
 	quest.701A98691241E3F8.quest_desc: ["Everything in Create turns. Shafts carry rotation and cogwheels pass it on.", "", "Make one of each and you'll learn Kinetics Basics, the knowledge every Create add-on builds on."]
 	quest.701A98691241E3F8.title: "Kinetics Basics"
-	quest.703F16DEFC6DEC35.quest_desc: ["Level Death Affinity and Combat to 10 to be hinted toward the Revenant. This quest unlocks the class."]
+	quest.703F16DEFC6DEC35.quest_desc: ["Reach level 5 in Death Affinity and Combat to earn the Revenant class."]
 	quest.703F16DEFC6DEC35.title: "The Revenant's Path"
 	quest.708A3CCF3589F32B.quest_desc: ["Experience can be bottled, piped and stored like any fluid. It starts with experience nuggets.", "", "Your reward is Blaze's Enchanting Handbook. Opening it teaches the Enchanting Line."]
 	quest.708A3CCF3589F32B.title: "Liquid Experience"
@@ -482,7 +482,7 @@
 	reward.03D31962D7EE288D.title: "2 skill points"
 	reward.0478567650EE783C.title: "1 skill point"
 	reward.04C4DCE08C6D6AA8.title: "Artisan Codex: Uncommon"
-	reward.0602F21DA69D4A63.title: "Field Notes"
+	reward.0602F21DA69D4A63.title: "Codex Guide and Quest Book"
 	reward.0650D791FBBB67A7.title: "3 skill points"
 	reward.06BB44AAB21204ED.title: "Codex: Farm Automation"
 	reward.073B4698DE49E453.title: "Learn: Kinetics Basics"
@@ -509,7 +509,7 @@
 	reward.18C10E6E6A4F7D44.title: "3 skill points"
 	reward.195C3DD722BE6F7B.title: "1 skill point"
 	reward.19D25C7343393D41.title: "3 skill points"
-	reward.1A6712BDFED7EBF5.title: "Unlock the Blacksmith class"
+	reward.1A6712BDFED7EBF5.title: "The Blacksmith class"
 	reward.1AFE6D0549239394.title: "1 skill point"
 	reward.1BF4D04437974F01.title: "1 skill point"
 	reward.1CBF9C4450991002.title: "1 skill point"
@@ -587,7 +587,7 @@
 	reward.5E98B70118BF97AD.title: "2 skill points"
 	reward.5FE07277659493D6.title: "1 skill point"
 	reward.61883703BD254251.title: "3 skill points"
-	reward.6229A059958F4100.title: "Unlock the Revenant class"
+	reward.6229A059958F4100.title: "The Revenant class"
 	reward.630D7380DD3DC73B.title: "A Codex you don't know yet"
 	reward.669DC63B16C41F97.title: "2 skill points"
 	reward.6826B9742BB02C1E.title: "3 skill points"
@@ -597,10 +597,10 @@
 	reward.698EE8489333A67B.title: "1 skill point"
 	reward.6A9D21948269D28B.title: "2 skill points"
 	reward.6AC082091A120B05.title: "1 skill point"
-	reward.6AFBB7CCC58C02D4.title: "Unlock the Prospector class"
+	reward.6AFBB7CCC58C02D4.title: "The Prospector class"
 	reward.6B151C18B267B1F2.title: "2 skill points"
 	reward.6B8D771448EF745C.title: "Blacksmith Codex: Uncommon"
-	reward.6BB924E3E1E7528D.title: "Unlock the Explorer class"
+	reward.6BB924E3E1E7528D.title: "The Explorer class"
 	reward.6E45DB4CAEF1948A.title: "1 skill point"
 	reward.6FAA62B828EF9EB6.title: "2 skill points"
 	reward.6FD4ED8DB68F412B.title: "2 skill points"
@@ -608,8 +608,8 @@
 	reward.709EE973A126C7F8.title: "1 skill point"
 	reward.7585747679E2662D.title: "1 skill point"
 	reward.75F49E886565A5B9.title: "1 skill point"
-	reward.76B38A12ED4344FC.title: "Unlock the Artisan class"
-	reward.7934A5F18BA9F0AF.title: "Unlock the Engineer class"
+	reward.76B38A12ED4344FC.title: "The Artisan class"
+	reward.7934A5F18BA9F0AF.title: "The Engineer class"
 	reward.793E6D8415709B2A.title: "Blacksmith Codex: Uncommon"
 	reward.7A9160165B4F433A.title: "2 skill points"
 	reward.7B06BC460709887E.title: "1 skill point"
@@ -632,8 +632,8 @@
 	task.077C3FE1D74C5C9F.title: "Know: Clean Power"
 	task.088E216B79372694.title: "40% Aeronautics mastery"
 	task.08C0AD455B2F96BE.title: "Engineer: Uncommon"
-	task.093EC79985772F30.title: "Hinted: Blacksmith"
-	task.0983448EC20371B3.title: "Hinted: Prospector"
+	task.093EC79985772F30.title: "Earned: Blacksmith"
+	task.0983448EC20371B3.title: "Earned: Prospector"
 	task.0A134D8700B7F21E.title: "A forest"
 	task.0A3F2AE83BE87549.title: "20% Offroad mastery"
 	task.0B7C202E4E45B19F.title: "80% Create Builder mastery"
@@ -701,7 +701,7 @@
 	task.3824506D7670CD21.title: "Find any artifact"
 	task.383CF10692C567AF.title: "Engineering level 15"
 	task.3BC8B9E7C8352C2F.title: "40% Dragons Plus mastery"
-	task.3D25DF17B9133F22.title: "Hinted: Artisan"
+	task.3D25DF17B9133F22.title: "Earned: Artisan"
 	task.3E49D92741EA0E8C.title: "40% Numismatics mastery"
 	task.3EEEF6F6E9ED7FD6.title: "20% Slice \\& Dice mastery"
 	task.4396994387E28A55.title: "40% Create Builder mastery"
@@ -751,17 +751,17 @@
 	task.6122C1085A2D327E.title: "Smithing level 15"
 	task.61572DE92AF78BFF.title: "Any village"
 	task.61B80027BB0BA454.title: "40% Offroad mastery"
-	task.625814CCF273F8F4.title: "Claim it (or don't)"
+	task.625814CCF273F8F4.title: "Got them"
 	task.6330A26EABBC0B51.title: "20% Create mastery"
 	task.64435D91664A8BFE.title: "80% Enchantment Industry mastery"
 	task.64760A6118E3D5DA.title: "20% Dragons Plus mastery"
 	task.66194D626D365581.title: "A desert"
-	task.66259ACDA88D135D.title: "Hinted: Revenant"
+	task.66259ACDA88D135D.title: "Earned: Revenant"
 	task.6678F15B1DD9CDE0.title: "40% Confectionery mastery"
 	task.6734151A3B52A0E1.title: "Know: First Electricity"
 	task.68DF83B343CF5B4B.title: "20% Aeronautics mastery"
 	task.6BFB62B3D5E732AA.title: "60% Create mastery"
-	task.6E49F51E33652512.title: "Hinted: Engineer"
+	task.6E49F51E33652512.title: "Earned: Engineer"
 	task.6E8156D94EEF467F.title: "20% Sophisticated Backpacks mastery"
 	task.6F2662F9D9B3B8C4.title: "60% Create Builder mastery"
 	task.7039FCB281FA2437.title: "20% Numismatics mastery"
@@ -769,7 +769,7 @@
 	task.708907E9E37C4F5D.title: "80% Sophisticated Storage mastery"
 	task.7096F15A071A49AA.title: "60% Sophisticated Storage mastery"
 	task.7141D6CB7EF4FD2D.title: "Farming \\& Cooking level 15"
-	task.719F96873E0D08CE.title: "Hinted: Explorer"
+	task.719F96873E0D08CE.title: "Earned: Explorer"
 	task.7573CD496A96048D.title: "Explorer: Uncommon"
 	task.777A5B2F8B190997.title: "Know: Fluid Logistics"
 	task.778D2FBBD65243CF.title: "A river"
