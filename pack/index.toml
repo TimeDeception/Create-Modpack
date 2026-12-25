@@ -1328,8 +1328,8 @@ hash = "3b5df3897be1d098cbc602020dc69d85442596fc62983c8862d46c1da1a8039d"
 metafile = true
 
 [[files]]
-file = "mods/codexforknowledge-1.0.0-beta.3.jar"
-hash = "7474139c2a15dfa1110a713b05e7e8746245399648daf970d05a2486e14dc9a1"
+file = "mods/codexforknowledge-1.0.0-beta.4.jar"
+hash = "39c7ad6c95a5513d85706700533bd190f574255be313267908b7350f1bc88156"
 
 [[files]]
 file = "mods/collective.pw.toml"
