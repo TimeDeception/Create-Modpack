@@ -1,5 +1,5 @@
 # Chapter One · Mastery (E1): every mod's rank in one place, with rank rewards (B3/B4),
-# and the Chapter One goal (D2: Create Core + any 8 of the 18 submodules).
+# and the Chapter One goal (D2: Create Core + any 8 of the 19 submodules).
 # Laid out by hand: two panels of ten mods, ranks left to right.
 
 [chapter]
@@ -13,12 +13,12 @@ order = 40
 [[quests]]
 key = "eight_paths"
 title = "Eight Paths"
-subtitle = "Finish any 8 of the 18 submodules"
+subtitle = "Finish any 8 of the 19 submodules"
 description = ["Every submodule ends with a final quest. Finish the last quest of any eight: mix and match to suit your style."]
 icon = "minecraft:compass"
 x = 4.5
 y = -3.5
-depends = ["sub_integrated_dynamics:early_storage", "sub_crafts_additions:motor", "sub_new_age:energiser", "sub_sophisticated_storage:controller", "sub_sophisticated_backpacks:field_kit", "sub_numismatics:vendor", "sub_marketplace:register", "sub_enchantment_industry:blaze_enchanter", "sub_apotheosis:gems", "sub_bonded:tempered", "sub_artifacts:craft", "sub_slice_and_dice:slicer", "sub_confectionery:candy_cane", "sub_stuff_additions:drone", "sub_clockware:refined", "sub_dragons_plus:fragile_tank", "sub_builder:kinetic_battery", "sub_transport:high_places"]
+depends = ["sub_integrated_dynamics:early_storage", "sub_crafts_additions:motor", "sub_new_age:energiser", "sub_sophisticated_storage:controller", "sub_sophisticated_backpacks:field_kit", "sub_numismatics:vendor", "sub_marketplace:register", "sub_enchantment_industry:blaze_enchanter", "sub_apotheosis:gems", "sub_bonded:tempered", "sub_artifacts:craft", "sub_slice_and_dice:slicer", "sub_confectionery:candy_cane", "sub_stuff_additions:drone", "sub_clockware:refined", "sub_dragons_plus:fragile_tank", "sub_builder:kinetic_battery", "sub_transport:high_places", "sub_silent_gear:salvage"]
 min_deps = 8
 tasks = [{ type = "checkmark" }]
 rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
@@ -902,4 +902,47 @@ x = 15.0
 y = 13.5
 depends = ["offroad_expert"]
 tasks = [{ type = "custom", tags = ["codex/mastery/offroad/80"], title = "80% Offroad mastery" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]
+
+[[quests]]
+key = "silentgear_apprentice"
+title = "Silent Gear: Apprentice"
+description = ["Reach 20% Silent Gear mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "silentgear:pickaxe"
+x = 0.0
+y = 15.0
+tasks = [{ type = "custom", tags = ["codex/mastery/silentgear/20"], title = "20% Silent Gear mastery" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "silentgear_journeyman"
+title = "Silent Gear: Journeyman"
+description = ["Reach 40% Silent Gear mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "silentgear:pickaxe"
+x = 2.0
+y = 15.0
+depends = ["silentgear_apprentice"]
+tasks = [{ type = "custom", tags = ["codex/mastery/silentgear/40"], title = "40% Silent Gear mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 1 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "silentgear_expert"
+title = "Silent Gear: Expert"
+description = ["Reach 60% Silent Gear mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "silentgear:pickaxe"
+x = 4.0
+y = 15.0
+depends = ["silentgear_journeyman"]
+tasks = [{ type = "custom", tags = ["codex/mastery/silentgear/60"], title = "60% Silent Gear mastery" }]
+rewards = [{ type = "item", item = "numismatics:crown", count = 2 }, { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }]
+
+[[quests]]
+key = "silentgear_master"
+title = "Silent Gear: Master"
+description = ["Reach 80% Silent Gear mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
+icon = "silentgear:pickaxe"
+x = 6.0
+y = 15.0
+depends = ["silentgear_expert"]
+tasks = [{ type = "custom", tags = ["codex/mastery/silentgear/80"], title = "80% Silent Gear mastery" }]
 rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]

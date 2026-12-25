@@ -7,8 +7,8 @@ import net.minecraft.world.item.ItemStack;
 
 /**
  * Items every player receives once, on their first join: data/<ns>/codexforknowledge/starter_kit/<id>.json.
- * Supports neoforge:conditions (e.g. only give an Atlas when Map Atlases is installed). Kits are given in id order.
- * <pre>{"items": [{"id": "map_atlases:atlas"}, {"id": "minecraft:map", "count": 16}]}</pre>
+ * Supports neoforge:conditions (e.g. only give an item when its mod is installed). Kits are given in id order.
+ * <pre>{"items": [{"id": "minecraft:compass"}, {"id": "minecraft:bread", "count": 8}]}</pre>
  */
 public record StarterKit(List<ItemStack> items) {
     public static final Codec<StarterKit> CODEC = RecordCodecBuilder.create(i -> i.group(

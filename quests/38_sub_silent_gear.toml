@@ -1,0 +1,91 @@
+# Chapter One · Submodule: Silent Gear. Custom tools and armor are Common (blueprints and parts);
+# the alloy forge, salvager and grader need the Codex; starlight smithing is Rare (a later chapter).
+
+[chapter]
+key = "sub_silent_gear"
+group = "chapter_one"
+title = "Silent Gear: Tools & Armor Your Way"
+subtitle = "Build tools and armor from parts, pick the materials, repair them with kits."
+icon = "silentgear:pickaxe"
+order = 5
+
+[[quests]]
+key = "blueprints"
+title = "Draw It First"
+description = [
+  "Silent Gear tools are built from parts, and parts are cut using blueprints.",
+  "",
+  "Make blueprint paper, then a pickaxe blueprint. The guide book (a book and a template board) explains every part and material.",
+]
+icon = "silentgear:pickaxe_blueprint"
+depends = ["getting_started:upgrade"]
+tags = ["codex/mod/silentgear"]
+tasks = [
+  { type = "item", item = "silentgear:blueprint_paper" },
+  { type = "item", item = "silentgear:pickaxe_blueprint" },
+]
+rewards = [{ type = "item", item = "silentgear:guide_book" }, { type = "xp", amount = 50 }]
+
+[[quests]]
+key = "pickaxe"
+title = "Your Own Pickaxe"
+description = [
+  "Cut a pickaxe head from any metal, add a rod, and put them together in a crafting grid.",
+  "",
+  "Each material brings its own traits: try a few and see what you like.",
+]
+icon = "silentgear:pickaxe"
+depends = ["blueprints"]
+tags = ["codex/mod/silentgear"]
+tasks = [{ type = "item", item = "silentgear:pickaxe" }]
+rewards = [{ type = "xp", amount = 75 }]
+
+[[quests]]
+key = "armor"
+title = "Armor That Fits"
+description = ["Armor works the same way: a blueprint, plates of your chosen material, and a crafting grid."]
+icon = "silentgear:chestplate"
+depends = ["pickaxe"]
+tags = ["codex/mod/silentgear"]
+tasks = [{ type = "item", item = "silentgear:chestplate" }]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "repair"
+title = "Mend, Don't Replace"
+description = [
+  "A repair kit holds material and fixes gear in a crafting grid. Better kits waste less.",
+  "",
+  "Your reward is the Codex: Alloys and Salvage.",
+]
+icon = "silentgear:crude_repair_kit"
+depends = ["pickaxe", "create_core:kinetics"]
+tags = ["codex/mod/silentgear"]
+tasks = [{ type = "item", item = "silentgear:crude_repair_kit" }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/silentgear/alloys_and_salvage"], title = "Codex: Alloys and Salvage" },
+  { type = "xp", amount = 100 },
+]
+
+[[quests]]
+key = "alloys"
+title = "New Metals"
+description = ["Read the Alloys and Salvage Codex, then build an alloy forge: it makes Silent Gear's own alloys, with better traits."]
+icon = "silentgear:alloy_forge"
+depends = ["repair"]
+tags = ["codex/mod/silentgear"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/silentgear/alloys_and_salvage"], title = "Know: Alloys and Salvage" },
+  { type = "item", item = "silentgear:alloy_forge" },
+]
+rewards = [{ type = "xp", amount = 150 }]
+
+[[quests]]
+key = "salvage"
+title = "Waste Not"
+description = ["A salvager takes old gear apart and gives most of the materials back."]
+icon = "silentgear:salvager"
+depends = ["alloys"]
+tags = ["codex/mod/silentgear"]
+tasks = [{ type = "item", item = "silentgear:salvager" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 200 }]

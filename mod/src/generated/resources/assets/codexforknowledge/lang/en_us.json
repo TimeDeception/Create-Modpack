@@ -184,7 +184,6 @@
   "commands.codexforknowledge.skills.reset": "Reset skill nodes of %s player(s): %s points refunded",
   "commands.codexforknowledge.skills.world_tier": "  World tier: %s (skill XP ×%s, Codex loot up to %s)",
   "commands.codexforknowledge.skills.xp": "Added %s %s XP to %s player(s)",
-  "curios.identifier.atlas": "Atlas",
   "item.codexforknowledge.codex": "Codex",
   "itemGroup.codexforknowledge": "Codex for Knowledge",
   "key.categories.codexforknowledge": "Codex for Knowledge",

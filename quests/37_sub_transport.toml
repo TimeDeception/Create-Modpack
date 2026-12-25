@@ -61,8 +61,8 @@ rewards = [
 [[quests]]
 key = "landmarks"
 title = "Landmarks"
-description = ["Find a village, a shipwreck and some trail ruins. Mark them in your atlas."]
-icon = "map_atlases:atlas"
+description = ["Find a village, a shipwreck and some trail ruins. Mark each with a waypoint (B)."]
+icon = "minecraft:filled_map"
 depends = ["wander"]
 tags = ["codex/mod/offroad"]
 tasks = [
