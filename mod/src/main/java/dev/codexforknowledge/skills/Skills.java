@@ -51,7 +51,11 @@ public final class Skills {
     public static long addXp(ServerPlayer player, Skill skill, double base) {
         if (base <= 0 || player instanceof FakePlayer) return 0;
         PlayerSkills s = of(player);
-        double mult = 1 + (s.isActive(skill) ? ACTIVE_BONUS : 0) + Classes.xpBonus(player, skill);
+        double classBonus = Classes.xpBonus(player, skill);
+        if (classBonus > 0 && dev.codexforknowledge.item.Chip.hasModule(player, dev.codexforknowledge.item.ChipModule.CLASS)) {
+            classBonus *= dev.codexforknowledge.item.ChipModule.CLASS_BOOST; // Chip Class module (Milestone 16)
+        }
+        double mult = 1 + (s.isActive(skill) ? ACTIVE_BONUS : 0) + classBonus;
         if (skill == Skill.SCHOLARSHIP && dev.codexforknowledge.item.Sockets.has(player, dev.codexforknowledge.item.Gem.SCHOLAR)) {
             mult += dev.codexforknowledge.item.GemEffects.SCHOLAR_BONUS; // Scholar gem (14b)
         }

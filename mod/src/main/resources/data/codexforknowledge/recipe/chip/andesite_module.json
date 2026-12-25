@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [{ "type": "neoforge:mod_loaded", "modid": "create" }],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["AIA", "ICI", "AIA"],
+  "key": {
+    "A": { "item": "create:andesite_alloy" },
+    "I": { "item": "create:iron_sheet" },
+    "C": { "item": "create:cogwheel" }
+  },
+  "result": { "id": "codexforknowledge:andesite_module", "count": 1 }
+}

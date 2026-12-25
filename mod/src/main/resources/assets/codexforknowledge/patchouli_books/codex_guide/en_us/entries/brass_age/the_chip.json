@@ -1,0 +1,44 @@
+{
+  "name": "The Chip",
+  "icon": "codexforknowledge:chip",
+  "category": "codexforknowledge:brass_age",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "The end of Chapter One",
+      "text": "Every guide book you've collected goes into one item: $(l)the Chip$(). Keep your books, including this guide and the Quest Book, because the Chip needs $(o)all$() of them.$(br2)Once it holds every Chapter One guide, Chapter One is complete."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:chip/chip",
+      "text": "Craft a blank Chip, then $(l)right-click each book onto it$() in your inventory."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Lost a book?",
+      "text": "Every guide has a recipe. This one is a book and a copper ingot; the others are in EMI.$(br2)Right-click the Chip to see which books are still missing."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "What it keeps",
+      "text": "The books stay readable: right-click the Chip and press $(l)Read$().$(br2)This guide's gems move into the Chip, and sneak + right-click opens its sockets.$(br2)The Chip is $(l)kept when you die$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Modules",
+      "text": "Right-click modules onto the Chip. They wake up once it's complete.$(li)$(l)Andesite$(): +1 gem socket$(li)$(l)Brass$(): +1 socket, and gems work one guide tier higher$(li)$(l)Class$(): your classes' XP bonus is 50% larger"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:chip/andesite_module",
+      "recipe2": "codexforknowledge:chip/brass_module"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:chip/class_module",
+      "text": "Later chapters add modules from Oritech, and let the Chip reach your machines remotely."
+    }
+  ],
+  "sortnum": 10,
+  "advancement": "codexforknowledge:guide/uncommon"
+}

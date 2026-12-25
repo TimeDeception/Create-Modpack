@@ -24,6 +24,16 @@ public final class ModDataComponents {
             "sockets", b -> b.persistent(com.mojang.serialization.Codec.STRING.listOf())
                     .networkSynchronized(ByteBufCodecs.STRING_UTF8.apply(ByteBufCodecs.list())));
 
+    /** The guide books absorbed by the Chip (Milestone 16). */
+    public static final Supplier<DataComponentType<net.minecraft.world.item.component.ItemContainerContents>> CHIP_BOOKS = COMPONENTS.registerComponentType(
+            "chip_books", b -> b.persistent(net.minecraft.world.item.component.ItemContainerContents.CODEC)
+                    .networkSynchronized(net.minecraft.world.item.component.ItemContainerContents.STREAM_CODEC).cacheEncoding());
+
+    /** Module ids installed in the Chip ({@link dev.codexforknowledge.item.ChipModule}). */
+    public static final Supplier<DataComponentType<List<String>>> CHIP_MODULES = COMPONENTS.registerComponentType(
+            "chip_modules", b -> b.persistent(com.mojang.serialization.Codec.STRING.listOf())
+                    .networkSynchronized(ByteBufCodecs.STRING_UTF8.apply(ByteBufCodecs.list())));
+
     private ModDataComponents() {}
 
     public static void register(IEventBus modBus) {

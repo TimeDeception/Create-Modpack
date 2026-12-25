@@ -81,6 +81,41 @@
 			]
 		}
 		{
+			id: "2342E5E8FD1025EC"
+			x: 11.0d
+			y: -3.5d
+			icon: {
+				count: 1
+				id: "codexforknowledge:chip"
+			}
+			shape: "diamond"
+			size: 1.25d
+			dependencies: ["0A5107F2C1087D7A"]
+			tasks: [
+				{
+					id: "62409E3620DD46C7"
+					type: "advancement"
+					advancement: "codexforknowledge:chapter_one/chip"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5E52162514726E72"
+					type: "item"
+					item: {
+						count: 1
+						id: "codexforknowledge:andesite_module"
+					}
+				}
+				{
+					id: "1C087C7B35B07847"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
 			id: "767F89CE985FD220"
 			x: 0.0d
 			y: 0.0d

@@ -173,6 +173,9 @@
 	quest.219B27309D18BA2B.title: "Squeeze and Dry"
 	quest.231B12699AE3AB4F.quest_desc: ["A deployer uses items like a player would. It's the heart of sequenced assembly."]
 	quest.231B12699AE3AB4F.title: "Hands of Brass"
+	quest.2342E5E8FD1025EC.quest_desc: ["Craft a blank Chip, then right-click every Chapter One guide book onto it in your inventory: the Codex Guide, the Quest Book and each mod guide you were given.", "", "Right-click the Chip to see which books are still missing, and to read the ones inside. The guide's gems move into it, and it's kept when you die.", "", "When it holds them all, Chapter One is complete and its modules wake up. The Codex Guide's \"The Chip\" page has the recipes."]
+	quest.2342E5E8FD1025EC.quest_subtitle: "Every guide book in one"
+	quest.2342E5E8FD1025EC.title: "The Chip"
 	quest.2401AD4EEE009604.quest_desc: ["Read the Storage Network Codex. Then cable your chests together, put an item interface on each one, and add a storage terminal.", "", "One screen shows every item. Belts and funnels can feed it from your Create lines."]
 	quest.2401AD4EEE009604.title: "Every Chest at Once"
 	quest.245251C657FEA188.quest_desc: ["Read the Flight Codex. A propeller bearing with sails, plus an envelope full of hot air, and your contraption flies."]
@@ -223,7 +226,7 @@
 	quest.36CFA7522E72A033.title: "Fire in the Basin"
 	quest.36D01A27C48A54DE.quest_desc: ["Implants are clockwork: cogs, sheets and a whisk's springy wire. No brass needed to start.", "", "Your reward is the Codex: Clockwork Implants."]
 	quest.36D01A27C48A54DE.title: "Springs and Sheets"
-	quest.38753535DC263540.quest_desc: ["You arrived with two books: the Codex Guide and this Quest Book.", "", "The guide explains how things work: Codices, locked recipes, skills, classes and coins. It grows as you learn rarer knowledge.", "", "Press J any time to open your quests. If you didn't get the books, claim them here."]
+	quest.38753535DC263540.quest_desc: ["You arrived with two books: the Codex Guide and this Quest Book.", "", "The guide explains how things work: Codices, locked recipes, skills, classes and coins. It grows as you learn rarer knowledge.", "", "Press J any time to open your quests. If you didn't get the books, claim them here.", "", "Keep every guide book you're given, these two included: at the end of Chapter One they all go into the Chip."]
 	quest.38753535DC263540.quest_subtitle: "Start here"
 	quest.38753535DC263540.title: "Two Books"
 	quest.389C75FB2D029213.quest_desc: ["Reach 20% Stuff 'N Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -512,6 +515,7 @@
 	reward.1A6712BDFED7EBF5.title: "The Blacksmith class"
 	reward.1AFE6D0549239394.title: "1 skill point"
 	reward.1BF4D04437974F01.title: "1 skill point"
+	reward.1C087C7B35B07847.title: "2 skill points"
 	reward.1CBF9C4450991002.title: "1 skill point"
 	reward.1CE1752A56B4620F.title: "1 skill point"
 	reward.1D88E14FA5FAFA92.title: "1 skill point"
@@ -751,6 +755,7 @@
 	task.6122C1085A2D327E.title: "Smithing level 15"
 	task.61572DE92AF78BFF.title: "Any village"
 	task.61B80027BB0BA454.title: "40% Offroad mastery"
+	task.62409E3620DD46C7.title: "Complete the Chip"
 	task.625814CCF273F8F4.title: "Got them"
 	task.6330A26EABBC0B51.title: "20% Create mastery"
 	task.64435D91664A8BFE.title: "80% Enchantment Industry mastery"

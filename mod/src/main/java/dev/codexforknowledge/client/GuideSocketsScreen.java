@@ -41,6 +41,11 @@ public class GuideSocketsScreen extends Screen {
         return p == null ? Tier.COMMON : GuideTiers.tier(p);
     }
 
+    private static int sockets() {
+        var p = Minecraft.getInstance().player;
+        return p == null ? 1 : Sockets.capacity(p);
+    }
+
     private static void send(GuideActionPayload.Action action, int arg) {
         PacketDistributor.sendToServer(new GuideActionPayload(action, arg));
     }
@@ -49,7 +54,7 @@ public class GuideSocketsScreen extends Screen {
     protected void init() {
         var player = Minecraft.getInstance().player;
         List<Gem> gems = gems();
-        int sockets = GuideTiers.sockets(tier());
+        int sockets = sockets();
         snapshot = List.of(gems, sockets, player.getOffhandItem().getItem());
         h = 56 + Math.max(sockets, gems.size()) * ROW + 28;
         x0 = (width - W) / 2;
@@ -86,14 +91,14 @@ public class GuideSocketsScreen extends Screen {
     public void tick() {
         var player = Minecraft.getInstance().player;
         if (player == null) return;
-        if (!List.of(gems(), GuideTiers.sockets(tier()), player.getOffhandItem().getItem()).equals(snapshot)) rebuildWidgets();
+        if (!List.of(gems(), sockets(), player.getOffhandItem().getItem()).equals(snapshot)) rebuildWidgets();
     }
 
     @Override
     public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         super.render(g, mouseX, mouseY, partialTick); // background panel, then buttons
         Tier tier = tier();
-        int sockets = GuideTiers.sockets(tier);
+        int sockets = sockets();
         List<Gem> gems = gems();
         g.drawString(font, title.copy().withStyle(ChatFormatting.GOLD), x0 + 8, y0 + 8, 0xFFFFFF);
         g.drawString(font, Component.translatable("codexforknowledge.guide.sockets.summary", tier.displayName(), gems.size(), sockets), x0 + 8, y0 + 22, 0xB0B0B0);

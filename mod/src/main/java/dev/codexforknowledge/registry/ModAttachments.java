@@ -100,6 +100,11 @@ public final class ModAttachments {
                 && to.connection.hasChannel(SyncAttachmentsPayload.TYPE);
     }
 
+    /** Chips taken out of the inventory at death, given back on respawn (Milestone 16, {@link dev.codexforknowledge.item.ChipKeeper}). */
+    public static final Supplier<AttachmentType<java.util.List<net.minecraft.world.item.ItemStack>>> KEPT_CHIPS = ATTACHMENTS.register("kept_chips",
+            () -> AttachmentType.<java.util.List<net.minecraft.world.item.ItemStack>>builder(() -> java.util.List.of())
+                    .serialize(net.minecraft.world.item.ItemStack.CODEC.listOf()).copyOnDeath().build());
+
     public static void register(IEventBus modBus) {
         ATTACHMENTS.register(modBus);
     }

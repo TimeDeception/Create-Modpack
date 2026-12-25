@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [{ "type": "neoforge:mod_loaded", "modid": "create" }],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" B ", "EPE", " B "],
+  "key": {
+    "B": { "item": "create:brass_sheet" },
+    "E": { "item": "create:electron_tube" },
+    "P": { "item": "create:precision_mechanism" }
+  },
+  "result": { "id": "codexforknowledge:brass_module", "count": 1 }
+}

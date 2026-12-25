@@ -45,6 +45,28 @@ rewards = [
 ]
 
 [[quests]]
+key = "the_chip"
+title = "The Chip"
+subtitle = "Every guide book in one"
+description = [
+  "Craft a blank Chip, then right-click every Chapter One guide book onto it in your inventory: the Codex Guide, the Quest Book and each mod guide you were given.",
+  "",
+  "Right-click the Chip to see which books are still missing, and to read the ones inside. The guide's gems move into it, and it's kept when you die.",
+  "",
+  "When it holds them all, Chapter One is complete and its modules wake up. The Codex Guide's \"The Chip\" page has the recipes.",
+]
+icon = "codexforknowledge:chip"
+x = 11
+y = -3.5
+goal = true
+depends = ["foundations"]
+tasks = [{ type = "advancement", advancement = "codexforknowledge:chapter_one/chip", title = "Complete the Chip" }]
+rewards = [
+  { type = "item", item = "codexforknowledge:andesite_module", count = 1 },
+  { type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" },
+]
+
+[[quests]]
 key = "create_apprentice"
 title = "Create: Apprentice"
 description = ["Reach 20% Create mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
