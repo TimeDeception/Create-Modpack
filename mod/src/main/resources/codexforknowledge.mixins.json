@@ -4,7 +4,8 @@
   "package": "dev.codexforknowledge.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "AStagesEmiRecipesMixin"
+    "AStagesEmiRecipesMixin",
+    "XaeroInfoDisplaysMixin"
   ],
   "injectors": {
     "defaultRequire": 0

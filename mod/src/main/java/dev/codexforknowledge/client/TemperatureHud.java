@@ -13,8 +13,9 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.RenderGuiEvent;
 
 /**
- * Names the Tough As Nails temperature above its gauge ("Neutral", or "Cold → Icy" while it is changing), because the
- * gauge alone is hard to read. Tough As Nails is optional: its API is looked up by name and the label hides without it.
+ * Names the Tough As Nails temperature ("Neutral", or "Cold → Icy" while it is changing), because the gauge alone is
+ * hard to read. With Xaero's Minimap it is a line under the map ({@link XaeroTemperatureLine}); without, a label above
+ * the gauge. Tough As Nails is optional: its API is looked up by name and the label hides without it.
  */
 @EventBusSubscriber(modid = CodexForKnowledge.MODID, value = Dist.CLIENT)
 public final class TemperatureHud {
@@ -74,6 +75,7 @@ public final class TemperatureHud {
     static void onRenderGui(RenderGuiEvent.Post event) {
         var mc = Minecraft.getInstance();
         Player player = mc.player;
+        if (XaeroTemperatureLine.registered()) return; // shown under the minimap instead
         if (player == null || mc.options.hideGui || mc.gameMode == null || !mc.gameMode.canHurtPlayer()) return;
         String[] t = read(player);
         if (t == null) return;

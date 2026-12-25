@@ -57,6 +57,8 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".affinity.nature.desc", "Crops, breeding, cooking and farm machines. More health.");
         add(M + ".affinity.fire", "Fire");
         add(M + ".affinity.fire.desc", "Heat, the Nether, burning foes, blaze burners. Burn shorter, hit with fire. Aura: blaze burners last longer.");
+        add(M + ".temperature.label", "Temp:");
+        add(M + ".temperature.info_display", "Temperature (Codex)");
         add(M + ".temperature.icy", "Icy");
         add(M + ".temperature.cold", "Cold");
         add(M + ".temperature.neutral", "Neutral");

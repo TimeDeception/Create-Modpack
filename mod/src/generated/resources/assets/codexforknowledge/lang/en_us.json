@@ -224,6 +224,8 @@
   "codexforknowledge.temperature.cold": "Cold",
   "codexforknowledge.temperature.hot": "Hot",
   "codexforknowledge.temperature.icy": "Icy",
+  "codexforknowledge.temperature.info_display": "Temperature (Codex)",
+  "codexforknowledge.temperature.label": "Temp:",
   "codexforknowledge.temperature.neutral": "Neutral",
   "codexforknowledge.temperature.warm": "Warm",
   "codexforknowledge.tier.common": "Common",

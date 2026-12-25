@@ -1166,7 +1166,7 @@ hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
-hash = "f1ff62b22cfc97486d00e8bd3367a3207f0a8da235e7b365c5aa2a54e3f8dc25"
+hash = "5b9cf8aee222fdd776147cf13655d07e3e994673ac4c5212878c8706a6ab42ae"
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
@@ -1417,7 +1417,7 @@ metafile = true
 
 [[files]]
 file = "mods/codexforknowledge-1.0.0-beta.5.jar"
-hash = "9e28e6728b49c463f45558a1b96bcfc2ff8f4647996663571aea7a31537040dd"
+hash = "1e2fe5e348c00bfeacecdd6aa571170e53286c3a7bbdd6edf3825143a4e0ec5e"
 
 [[files]]
 file = "mods/collective.pw.toml"
