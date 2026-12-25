@@ -79,7 +79,7 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".skills.suggested", "Suggested classes: %s");
         add(M + ".skills.level_up", "%s reached level %s! +%s skill point(s). Press K to spend them.");
         add(M + ".skills.and", "%s and %s");
-        add(M + ".skills.hint", "Your %s suggest the %s.");
+        add(M + ".skills.hint", "Your %s have earned you the %s.");
         add(M + ".skills.node.rank_cost", "Rank %s/%s · %s point(s) per rank");
         add(M + ".skills.node.per_rank", " per rank");
         add(M + ".skills.node.level", "Needs %s level %s");
@@ -119,11 +119,11 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".classes.next", "Next tier: %s");
         add(M + ".classes.next_codex", "  Class Codex: %s");
         add(M + ".classes.next_level", "  %s level %s (now %s)");
-        add(M + ".classes.how_hint", "Reach level %s in both skills to get a hint.");
-        add(M + ".classes.how_quest", "Hinted! Finish its quest in \"Choose a Path\" to unlock it.");
+        add(M + ".classes.how_hint", "Reach level %s in both skills to earn this class.");
+        add(M + ".classes.how_quest", "Earned. Choose it on the Classes screen.");
         add(M + ".classes.hinted", "Hinted: finish its quest");
         add(M + ".classes.locked", "Locked");
-        add(M + ".class.unlocked", "Class unlocked: %s. Choose it on the skills screen (K → Classes).");
+        add(M + ".class.unlocked", "Class earned: %s (Common). Choose it on the skills screen (K → Classes).");
         add(M + ".class.chosen", "You are now a %s.");
         add(M + ".class.chosen_secondary", "Secondary class: %s.");
         add(M + ".class.tier_up", "%s reached %s! Class perks are now ×%s.");
