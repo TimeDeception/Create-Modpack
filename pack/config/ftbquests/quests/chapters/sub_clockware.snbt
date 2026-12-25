@@ -5,7 +5,7 @@
 	group: "57D1DA837E867B25"
 	id: "676F773E93C4CFD0"
 	images: [ ]
-	order_index: 24
+	order_index: 4
 	progression_mode: "default"
 	quest_links: [ ]
 	quests: [
@@ -15,11 +15,11 @@
 			y: 0.0d
 			icon: {
 				count: 1
-				id: "create:precision_mechanism"
+				id: "create:whisk"
 			}
 			shape: "hexagon"
 			size: 1.5d
-			dependencies: ["74B162149F3B9A41"]
+			dependencies: ["52524E617D331BE4"]
 			tags: ["codex/mod/clockware"]
 			tasks: [
 				{
@@ -27,9 +27,18 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "create:precision_mechanism"
+						id: "create:whisk"
 					}
-					count: 4
+					count: 1
+				}
+				{
+					id: "72DBCE83A2C98B2A"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:golden_sheet"
+					}
+					count: 1
 				}
 			]
 			rewards: [

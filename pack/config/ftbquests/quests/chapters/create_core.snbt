@@ -57,7 +57,7 @@
 		{
 			id: "254E7A0ED4C89C35"
 			x: 2.0d
-			y: -0.875d
+			y: -1.75d
 			icon: {
 				count: 1
 				id: "create:water_wheel"
@@ -84,9 +84,47 @@
 			]
 		}
 		{
+			id: "39C7F866DC703ACB"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:mechanical_saw"
+			}
+			dependencies: ["701A98691241E3F8"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "1D659EABC242525E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:hand_crank"
+					}
+					count: 1
+				}
+				{
+					id: "6CBCADF11283A0EE"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_saw"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "69AFC910F2FAA032"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
 			id: "52524E617D331BE4"
 			x: 2.0d
-			y: 0.875d
+			y: 1.75d
 			icon: {
 				count: 1
 				id: "create:mechanical_press"

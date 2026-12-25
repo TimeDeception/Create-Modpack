@@ -190,8 +190,8 @@
 					id: "3291453E7D72E872"
 					type: "item"
 					item: {
-						count: 8
-						id: "minecraft:map"
+						count: 1
+						id: "minecraft:spyglass"
 					}
 				}
 				{
@@ -223,7 +223,7 @@
 					type: "item"
 					item: {
 						count: 8
-						id: "minecraft:map"
+						id: "minecraft:bread"
 					}
 				}
 				{
