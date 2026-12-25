@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Each tier also adds a $(l)socket$(): Common has one, Uncommon two, and so on. Sockets hold crafted gems that add perks: insight into locked recipes, a heartbeat sense for danger, pocket crafting and more.$(br2)Gems arrive in a later update.",
+      "text": "Each tier also adds a $(l)socket$(): Common has one, Uncommon two, and so on. Sockets hold crafted $(l)gems$() that add perks.$(br2)Sneak + right-click this guide to see your sockets. See $(l:codexforknowledge:start/gems)Gems$().",
       "title": "Sockets"
     }
   ],

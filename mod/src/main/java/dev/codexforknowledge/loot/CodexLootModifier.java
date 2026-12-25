@@ -49,8 +49,13 @@ public class CodexLootModifier extends LootModifier {
                     && ctx.getParamOrNull(LootContextParams.LAST_DAMAGE_PLAYER) instanceof Player;
             default -> false;
         };
-        if (!applies || ctx.getRandom().nextFloat() >= chance) return loot;
+        if (!applies) return loot;
         Player player = WorldTierCondition.player(ctx);
+        float odds = chance;
+        if (player != null && dev.codexforknowledge.item.Sockets.has(player, dev.codexforknowledge.item.Gem.FORTUNE)) {
+            odds = Math.min(1f, odds * dev.codexforknowledge.item.GemEffects.FORTUNE_MULTIPLIER); // Fortune gem (14b)
+        }
+        if (ctx.getRandom().nextFloat() >= odds) return loot;
         int tier = player == null ? 0 : WorldTiers.level(player);
         CodexLoot.pick(ctx.getLevel().registryAccess(), player, tier, ctx.getRandom())
                 .ifPresent(id -> loot.add(CodexItem.withContents(ModItems.CODEX.get(), List.of(id))));

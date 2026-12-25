@@ -15,6 +15,14 @@ public class ModLanguageProvider extends LanguageProvider {
     protected void addTranslations() {
         add(ModItems.CODEX.get(), "Codex");
         add(ModItems.CODEX_GUIDE.get(), "Codex Guide");
+        add(ModItems.ROUGH_GEM.get(), "Rough Gem");
+        add(ModItems.GEMS.get(dev.codexforknowledge.item.Gem.INSIGHT).get(), "Insight Gem");
+        add(ModItems.GEMS.get(dev.codexforknowledge.item.Gem.SCHOLAR).get(), "Scholar Gem");
+        add(ModItems.GEMS.get(dev.codexforknowledge.item.Gem.PATHFINDER).get(), "Pathfinder Gem");
+        add(ModItems.GEMS.get(dev.codexforknowledge.item.Gem.FORTUNE).get(), "Fortune Gem");
+        add(ModItems.GEMS.get(dev.codexforknowledge.item.Gem.AWARENESS).get(), "Awareness Gem");
+        add(ModItems.GEMS.get(dev.codexforknowledge.item.Gem.PONDER).get(), "Ponder Gem");
+        add(ModItems.GEMS.get(dev.codexforknowledge.item.Gem.CRAFTING).get(), "Crafting Gem");
         add("itemGroup." + CodexForKnowledge.MODID, "Codex for Knowledge");
 
         add("commands." + CodexForKnowledge.MODID + ".ping", "Codex for Knowledge %s is ready");
@@ -26,6 +34,44 @@ public class ModLanguageProvider extends LanguageProvider {
         add(CodexForKnowledge.MODID + ".configuration.lockRecipes", "Lock recipes until learned");
 
         String M = CodexForKnowledge.MODID;
+        add(M + ".gem.insight", "Insight");
+        add(M + ".gem.insight.desc", "Locked recipes show their ingredients.");
+        add(M + ".gem.scholar", "Scholar");
+        add(M + ".gem.scholar.desc", "+10%% Scholarship XP.");
+        add(M + ".gem.pathfinder", "Pathfinder");
+        add(M + ".gem.pathfinder.desc", "Finds where your pinned quest wants you to go.");
+        add(M + ".gem.fortune", "Fortune");
+        add(M + ".gem.fortune.desc", "Codices drop 25%% more often.");
+        add(M + ".gem.awareness", "Awareness");
+        add(M + ".gem.awareness.desc", "A heartbeat warns of nearby hostiles. Rare guide: they glow.");
+        add(M + ".gem.ponder", "Ponder");
+        add(M + ".gem.ponder.desc", "Tooltips explain machines and their recipes.");
+        add(M + ".gem.crafting", "Crafting");
+        add(M + ".gem.crafting.desc", "Pocket crafting. Uncommon guide: 10%% chance to keep an ingredient.");
+        add(M + ".gem.crafting.title", "Pocket Crafting");
+        add(M + ".gem.how", "Hold in your off hand, sneak + right-click your Codex Guide, then Socket.");
+        add(M + ".gem.socket.ok", "Gem socketed.");
+        add(M + ".gem.socket.no_guide", "You need a Codex Guide in your inventory.");
+        add(M + ".gem.socket.not_a_gem", "Hold a gem in your off hand.");
+        add(M + ".gem.socket.full", "Every socket is full. Your guide gains sockets as it reaches rarer tiers.");
+        add(M + ".gem.socket.duplicate", "That gem is already socketed.");
+        add(M + ".gem.pathfinder.cooldown", "Pathfinder is resting: %ss.");
+        add(M + ".gem.pathfinder.no_pin", "Pin a quest first (in the quest book), then ask the Pathfinder.");
+        add(M + ".gem.pathfinder.nothing", "Your pinned quests have no place or biome to find.");
+        add(M + ".gem.pathfinder.found", "Pathfinder: %s for \"%s\" is near %s, %s (%s blocks).");
+        add(M + ".gem.pathfinder.copy", "[Copy waypoint]");
+        add(M + ".gem.ponder.entry", "Ponder: part of %s (%s)");
+        add(M + ".gem.ponder.recipes", "Ponder: made by %s recipes, used in %s");
+        add(M + ".guide.sockets", "Sockets: %s/%s");
+        add(M + ".guide.sockets.title", "Codex Guide: Sockets");
+        add(M + ".guide.sockets.summary", "%s guide · %s of %s sockets used");
+        add(M + ".guide.sockets.remove", "Remove");
+        add(M + ".guide.sockets.socket", "Socket gem");
+        add(M + ".guide.sockets.socket_tip", "Sockets the gem in your off hand.");
+        add(M + ".guide.sockets.craft", "Pocket craft");
+        add(M + ".guide.sockets.pathfind", "Find target");
+        add(M + ".guide.sockets.empty", "Empty socket");
+        add(M + ".guide.sockets.asleep", "Asleep (no socket)");
         for (var tier : dev.codexforknowledge.knowledge.Tier.values()) {
             String n = tier.getSerializedName();
             add(M + ".tier." + n, Character.toUpperCase(n.charAt(0)) + n.substring(1));

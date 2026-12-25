@@ -15,5 +15,7 @@ public class ModItemModelProvider extends ItemModelProvider {
     protected void registerModels() {
         basicItem(ModItems.CODEX.get()); // textures/item/codex.png
         basicItem(ModItems.CODEX_GUIDE.get()); // textures/item/codex_guide.png
+        basicItem(ModItems.ROUGH_GEM.get());
+        ModItems.GEMS.values().forEach(g -> basicItem(g.get())); // textures/item/gem_<name>.png
     }
 }

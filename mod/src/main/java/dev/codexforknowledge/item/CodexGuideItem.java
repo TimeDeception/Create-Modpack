@@ -30,6 +30,10 @@ public class CodexGuideItem extends Item {
     @Override
     public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
         ItemStack stack = player.getItemInHand(hand);
+        if (player.isShiftKeyDown()) { // sneak: the sockets screen (client only)
+            if (level.isClientSide()) ClientAccess.openSockets();
+            return InteractionResultHolder.sidedSuccess(stack, level.isClientSide());
+        }
         if (player instanceof ServerPlayer sp) {
             GuideTiers.sync(sp);
             if (PatchouliCompat.loaded()) PatchouliCompat.open(sp, BOOK);
@@ -44,6 +48,9 @@ public class CodexGuideItem extends Item {
         if (player != null) {
             Tier tier = GuideTiers.tier(player);
             tooltip.add(Component.translatable("codexforknowledge.guide.tier", tier.displayName()).withStyle(ChatFormatting.GRAY));
+            var gems = Sockets.gems(stack);
+            tooltip.add(Component.translatable("codexforknowledge.guide.sockets", gems.size(), GuideTiers.sockets(tier)).withStyle(ChatFormatting.GRAY));
+            for (Gem gem : gems) tooltip.add(Component.literal(" ◆ ").withStyle(gem.color()).append(gem.displayName()));
         }
         tooltip.add(Component.translatable("codexforknowledge.guide.tooltip").withStyle(ChatFormatting.DARK_GRAY));
     }
@@ -52,6 +59,10 @@ public class CodexGuideItem extends Item {
     private static final class ClientAccess {
         static Player player() {
             return net.minecraft.client.Minecraft.getInstance().player;
+        }
+
+        static void openSockets() {
+            net.minecraft.client.Minecraft.getInstance().setScreen(new dev.codexforknowledge.client.GuideSocketsScreen());
         }
     }
 }
