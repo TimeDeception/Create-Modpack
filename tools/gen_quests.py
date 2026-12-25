@@ -14,7 +14,7 @@ import argparse, hashlib, json, os, re, sys, tomllib
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SPECS = os.path.join(REPO, "quests")
-DEFAULT_INSTANCE = os.environ.get("PRISM_INSTANCE", os.path.expanduser("~/.local/share/PrismLauncher/instances/1.21.1"))
+DEFAULT_INSTANCE = os.environ.get("PRISM_INSTANCE", os.path.expanduser("~/.local/share/PrismLauncher/instances/Create- JustTheBeginning"))
 KEY = re.compile(r"^[a-z0-9_]+$")
 TASK_TYPES = {"checkmark", "item", "advancement", "biome", "structure", "custom", "kill", "dimension", "stat"}
 REWARD_TYPES = {"item", "xp", "xp_levels", "custom", "command", "random"}

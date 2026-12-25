@@ -1,0 +1,12 @@
+name = "IrisSearch-1.9.0-neoforge"
+filename = "IrisSearch-1.9.0-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/bkAgg84v/versions/uYPbTQFS/IrisSearch-1.9.0-neoforge.jar"
+hash-format = "sha512"
+hash = "97b33d651fe0f11154af1df1cabc88f14309a8fb15b38b3e7eaf7c397629e308c633ecf2f47c32367716868f640d9ff853c46a81246dac8c204e3e3d2116568e"
+
+[update.modrinth]
+mod-id = "bkAgg84v"
+version = "uYPbTQFS"

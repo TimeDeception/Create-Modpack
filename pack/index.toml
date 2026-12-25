@@ -38,11 +38,11 @@ hash = "d44a28ad5ba29bd441c06aa30938bc6ccac38d844a7517a9c965c99b67657abd"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
-hash = "74c9589c342603278a4c7a075000e5a8b453c71d6d62963ace24ff4efdb0bdc2"
+hash = "3709388db710a0c04f934c3df89c5fd528ddb8e6f4fb0abfd2f526b90ef0d1bc"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"
-hash = "ac6ee83b68409c8b913557e77c9185bc5615127f71b30ee2dfef0248e85c2a8c"
+hash = "399abd88b359f4b80e0a9674653d44fa439d76a5847d25c1b7c14296b342fb43"
 
 [[files]]
 file = "config/apotheosis_balance-common.toml"
@@ -170,7 +170,7 @@ hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
 
 [[files]]
 file = "config/codexforknowledge-server.toml"
-hash = "61a228cc78b7a5b1d8f4a149cb26af939af2d8127e8ffb15335dc4ad28754b26"
+hash = "58e257557280e6a8c1b88730f7fc6b8d16dd90685e899a0f2ef1d97984a0844e"
 
 [[files]]
 file = "config/colorwheel-client.toml"
@@ -1005,6 +1005,14 @@ file = "config/serilum/enchantmentlevelcapindicator.json"
 hash = "333c2983f01c08db227e6db1c7768b3c3b50c129981c5125649adc2af4610f81"
 
 [[files]]
+file = "config/silentgear-client.toml"
+hash = "eddf28a0e0d6c1027054eb40c290adc4be61ea6b40ca503094b6a40c444ab5ce"
+
+[[files]]
+file = "config/silentgear-common.toml"
+hash = "c149f0ac643788f61ac07159b59cc64d7a9977dac7c7f032a5b20308fea715fc"
+
+[[files]]
 file = "config/simulated-client.toml"
 hash = "944ba0d36dfe00436e814fffd736acdd51292da18a01a060ea6ffbcf3dc7388b"
 
@@ -1089,6 +1097,18 @@ file = "config/tfmg-server.toml"
 hash = "87e1ceee5fdee7a60fc192c6687ff2f97456e88e7e32176a50e0d538c598b2b6"
 
 [[files]]
+file = "config/toughasnails/client.toml"
+hash = "641803fff6c7b2190752d423e38f9013467cfadf0c3dff4220370271d60ff2d0"
+
+[[files]]
+file = "config/toughasnails/temperature.toml"
+hash = "c16e363fb0711e30f71144270560a620ee0a6fdc5fa334c0af0d22c84d8d299d"
+
+[[files]]
+file = "config/toughasnails/thirst.toml"
+hash = "a4a7683816e05e98805421f387015e73ee7544f7f5dce3febe5f2388b065352d"
+
+[[files]]
 file = "config/transition.json"
 hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
 
@@ -1111,6 +1131,74 @@ hash = "41ecf06fea441c28e00bc38bfdc8dd22b738e97174406b84e42a15b723b66bc2"
 [[files]]
 file = "config/whitenoise-client.toml"
 hash = "86061aeaa531953c4bbdd96610bca2c54d41c5cba9c8b91e67ce77b340071c1e"
+
+[[files]]
+file = "config/xaero/lib/client.cfg"
+hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+
+[[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+
+[[files]]
+file = "config/xaero/lib/profiles/default.cfg"
+hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+
+[[files]]
+file = "config/xaero/lib/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/minimap/client.cfg"
+hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
+
+[[files]]
+file = "config/xaero/minimap/common.cfg"
+hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_client.json"
+hash = "d44155ad6524baf93af689dcc2f7bab16d1989475f4c91a88ee526687e4957ec"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_server.json"
+hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "f1ff62b22cfc97486d00e8bd3367a3207f0a8da235e7b365c5aa2a54e3f8dc25"
+
+[[files]]
+file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "903ccd3b47eff0b02ddce7af4cf103e28903c28da109026c8270dcdcdcd1f98e"
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/world-map/client.cfg"
+hash = "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
+
+[[files]]
+file = "config/xaero/world-map/common.cfg"
+hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
+
+[[files]]
+file = "config/xaero/world-map/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaerohud.txt"
+hash = "cece60604b8de5e978141c981c1ed85227c8f30697a513869012b06dd15fcf02"
+
+[[files]]
+file = "config/xaeropatreon.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/yacl.json5"
@@ -1328,8 +1416,8 @@ hash = "3b5df3897be1d098cbc602020dc69d85442596fc62983c8862d46c1da1a8039d"
 metafile = true
 
 [[files]]
-file = "mods/codexforknowledge-1.0.0-beta.4.jar"
-hash = "39c7ad6c95a5513d85706700533bd190f574255be313267908b7350f1bc88156"
+file = "mods/codexforknowledge-1.0.0-beta.5.jar"
+hash = "9e28e6728b49c463f45558a1b96bcfc2ff8f4647996663571aea7a31537040dd"
 
 [[files]]
 file = "mods/collective.pw.toml"
@@ -1352,8 +1440,18 @@ hash = "3d8affb99476ad901d6e07912b47cb4439a6873458760598d7a317cdb80ce695"
 metafile = true
 
 [[files]]
+file = "mods/configsearch-neoforge-1-21-1-1-1-1.pw.toml"
+hash = "1c77324a9f7cb6d11bf953dbb5ba2d397b4f934cca692500499566c9611652b1"
+metafile = true
+
+[[files]]
 file = "mods/continuity-neoforged.pw.toml"
 hash = "4ca079856ada0ff4888921dc5961b9072170c3228334adddc7417e9b0ba3865b"
+metafile = true
+
+[[files]]
+file = "mods/controlling-neoforge-1-21-1-19-0-7.pw.toml"
+hash = "0f6e971121183cf3108ae9410f8eb4e535cefdbd70fb340c924bcf077feef82f"
 metafile = true
 
 [[files]]
@@ -1917,6 +2015,11 @@ hash = "02b6617efabc53d20226d28666865ae89b801d6d21922f35559de2fc1baa9e05"
 metafile = true
 
 [[files]]
+file = "mods/irissearch-1-9-0-neoforge.pw.toml"
+hash = "f4d46f1ea78eb6df9c62be3507f4886011b0be47c96c5e549dacfec5cdb674b5"
+metafile = true
+
+[[files]]
 file = "mods/itemstats.pw.toml"
 hash = "3d4a3ec7c94d75804a9a8135ab775e618d29971c477bbcf108e4630ec32d4778"
 metafile = true
@@ -2072,6 +2175,11 @@ hash = "07b5316c3b005cafd2151d1f861888758f88ff64945b7cae67589008732018b9"
 metafile = true
 
 [[files]]
+file = "mods/reeses-sodium-options-neoforge-2-2-9-mc1-21-1.pw.toml"
+hash = "91569f2284d923453e331716ce36b7ac82f44eaac26efa77be342070b4ab67de"
+metafile = true
+
+[[files]]
 file = "mods/reliable-emi.pw.toml"
 hash = "6b2afe3104ac51cf32935308af0eb55603b8c6f27c7c645374bc22017a9e77cd"
 metafile = true
@@ -2099,6 +2207,11 @@ metafile = true
 [[files]]
 file = "mods/seamless-ores.pw.toml"
 hash = "b715a5498614b1b4f2959195337deb196faf5e433dd972694d1901d6be5f250f"
+metafile = true
+
+[[files]]
+file = "mods/searchables-neoforge-1-21-1-1-0-2.pw.toml"
+hash = "ec8669a1295d24178812b7dec90ef9a06bab73f348cdb56457202ae3197d3eae"
 metafile = true
 
 [[files]]

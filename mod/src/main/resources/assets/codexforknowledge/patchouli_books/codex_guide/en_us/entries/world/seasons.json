@@ -10,6 +10,23 @@
     },
     {
       "type": "patchouli:text",
+      "title": "Reading it",
+      "text": "The small gauge above your hotbar is your temperature, and its name is written just above it: $(#55ffff)Icy$(), $(#5555ff)Cold$(), $(#55ff55)Neutral$(), $(#ffaa00)Warm$() or $(#ff5555)Hot$(). An arrow such as $(o)Neutral \u2192 Cold$() means you are drifting there.$(br2)Icy or Hot hurts. The droplets above your hunger bar are $(l)thirst$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "toughasnails:thermometer",
+      "title": "Thermometer",
+      "text": "Hold a $(l)Thermometer$() to read the temperature of where you stand, before your body catches up. Fire, lava and campfires warm a spot; ice and snow cool it."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "toughasnails:leather_water_canteen",
+      "title": "Water",
+      "text": "Drink from a $(l)canteen$(). Water from rivers and puddles is dirty: boil it in a furnace or run it through a $(l)Water Purifier$() first. Juices quench more."
+    },
+    {
+      "type": "patchouli:text",
       "text": "Elemental $(l)affinities$() help: Fire keeps you warm in the cold, Water keeps you cool in the heat, and Earth makes you immune to freezing.",
       "title": "Later"
     }

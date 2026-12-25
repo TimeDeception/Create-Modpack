@@ -13,7 +13,7 @@ import os, re, shutil, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))          # tools/prism
 REPO = os.path.dirname(os.path.dirname(HERE))
-INST = os.environ.get("PRISM_INSTANCE", os.path.expanduser("~/.local/share/PrismLauncher/instances/1.21.1"))
+INST = os.environ.get("PRISM_INSTANCE", os.path.expanduser("~/.local/share/PrismLauncher/instances/Create- JustTheBeginning"))
 GAME = os.path.join(INST, "minecraft")
 BACKUP = os.path.join(REPO, ".local", "backups", "profile-backup")
 
