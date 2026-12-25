@@ -6,7 +6,7 @@ group = "chapter_one"
 title = "Stuff 'N Additions: Jetpacks, Drills & Drones"
 subtitle = "Create + Stuff 'N Additions: jetpacks, drills and a drone of your own."
 icon = "create_sa:brass_jetpack_chestplate"
-order = 23
+order = 3
 
 [[quests]]
 key = "tank"
@@ -28,9 +28,13 @@ rewards = [
 [[quests]]
 key = "jetpack"
 title = "Lift Off"
-description = ["Read the First Flight Codex, then build an andesite jetpack on a mechanical crafter. Fill it and jump."]
+description = [
+  "Read the First Flight Codex, then build an andesite jetpack.",
+  "",
+  "No brass needed: mix a heat engine in a basin (two andesite alloy, a cogwheel, a copper sheet and zinc), then craft the jetpack at a crafting table. Fill it at the fueling tank and jump.",
+]
 icon = "create_sa:andesite_jetpack_chestplate"
-depends = ["tank", "create_core:crafters"]
+depends = ["tank"]
 tags = ["codex/mod/create_sa"]
 tasks = [
   { type = "custom", tags = ["codex/knows/codexforknowledge/create_sa/first_flight"], title = "Know: First Flight" },

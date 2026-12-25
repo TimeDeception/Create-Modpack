@@ -15,14 +15,14 @@ key = "fresh_start"
 title = "A Fresh Start"
 subtitle = "Optional"
 description = [
-  "Claim a starter kit if you want one: the Field Notes, an Atlas and 16 empty maps.",
+  "Claim a starter kit if you want one: the Field Notes.",
   "",
-  "The Field Notes explain how the Atlas, Codex knowledge and locked recipes work. Skip it if you know your way around.",
+  "The Field Notes explain your map, Codex knowledge and locked recipes. Skip them if you know your way around.",
 ]
 icon = "minecraft:written_book"
 optional = true
 tasks = [{ type = "checkmark", title = "Claim it (or don't)" }]
-rewards = [{ type = "custom", tags = ["codex/starter_kit"], title = "Field Notes, Atlas and 16 empty maps" }]
+rewards = [{ type = "custom", tags = ["codex/starter_kit"], title = "Field Notes" }]
 
 [[quests]]
 key = "stone_age"
@@ -79,7 +79,7 @@ title = "New Horizons"
 description = [
   "Go see the world: a forest, a mountain and the sea.",
   "",
-  "Keep your Atlas in its slot or your hotbar: it draws the map as you travel, as long as it has empty maps inside.",
+  "Your minimap draws the land as you travel. Press M for the full world map.",
 ]
 icon = "minecraft:filled_map"
 depends = ["suit_up"]
@@ -88,20 +88,20 @@ tasks = [
   { type = "biome", biome = "#minecraft:is_mountain", title = "A mountain" },
   { type = "biome", biome = "#minecraft:is_ocean", title = "The sea" },
 ]
-rewards = [{ type = "item", item = "minecraft:map", count = 8 }, { type = "xp", amount = 100 }]
+rewards = [{ type = "item", item = "minecraft:spyglass" }, { type = "xp", amount = 100 }]
 
 [[quests]]
 key = "neighbours"
 title = "Neighbours"
 description = [
-  "Find a village. Villagers will trade in coins and post commissions later on.",
+  "Find a village. Villagers trade, and later you'll sell to the Commission Board for coins.",
   "",
-  "Mark it with a banner and right-click the banner with your Atlas to save a waypoint.",
+  "Press B to mark it with a waypoint, so you can always find your way back.",
 ]
 icon = "minecraft:bell"
 depends = ["suit_up"]
 tasks = [{ type = "structure", structure = "#minecraft:village", title = "Any village" }]
-rewards = [{ type = "item", item = "minecraft:map", count = 8 }, { type = "xp", amount = 100 }]
+rewards = [{ type = "item", item = "minecraft:bread", count = 8 }, { type = "xp", amount = 100 }]
 
 # --- Open branch: stop and build ---------------------------------------------------------------
 [[quests]]

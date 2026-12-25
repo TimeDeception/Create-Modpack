@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "silentgear"
+    }
+  ],
+  "mod": "silentgear",
+  "tier": "uncommon",
+  "title": "Alloys and Salvage",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "silentgear:alloy_forge",
+    "silentgear:salvager",
+    "silentgear:material_grader",
+    "silentgear:metal_press",
+    "silentgear:crude_mixer"
+  ],
+  "recipes": [
+    "silentgear:alloy_forge",
+    "silentgear:salvager",
+    "silentgear:material_grader",
+    "silentgear:metal_press",
+    "silentgear:crude_mixer"
+  ]
+}

@@ -48,7 +48,6 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".quest.reward", "a quest reward");
         add(M + ".reward.book", "You received a Codex: %s");
         add(M + ".reward.skill_points", "+%s skill point(s) (%s unspent)");
-        add("curios.identifier.atlas", "Atlas"); // Curios slot name (data/codexforknowledge/curios/slots/atlas.json)
         add(M + ".lock.entry", "Locked: %s, %s");
         add(M + ".lock.chapter", "Locked until Chapter %s: %s");
         add(M + ".lock.hint.codex", "Learn it from a Codex");

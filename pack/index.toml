@@ -142,7 +142,7 @@ hash = "dae026d4419175e0fecdd856ac27adcfead736d6474b76cbbb0654a8d7676929"
 
 [[files]]
 file = "config/betterdays-common.toml"
-hash = "14849136783096ce0b7bb2007a4c6e00f9001b193d2213bcd9b21e2e500c07c6"
+hash = "9f478ccb45ab78ed746e6fa0e0dcf5f009a713d48e8ac5d8e2da8a7bf85dd97f"
 
 [[files]]
 file = "config/bonded/bonded-client.toml"
@@ -170,7 +170,7 @@ hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
 
 [[files]]
 file = "config/codexforknowledge-server.toml"
-hash = "de6e22029802984d83506f8554611f7f6bb6bdd4487054ef09c89fb639c7679a"
+hash = "3c8ed5966f41b55b727a4bcdc148101c53d7154ba337a98c8088a6c948435a3a"
 
 [[files]]
 file = "config/colorwheel-client.toml"
@@ -214,7 +214,7 @@ hash = "1c632f62c30f4e1223669267196d2ff1a2c03e400bf565ff4fe81e20c7cd2bdf"
 
 [[files]]
 file = "config/create-server.toml"
-hash = "f1a3edd31cdcf2b602b7d51d1fe8ba5e88d6403580ba382ba4cbfab1ecb3a365"
+hash = "8cfe94e37b371a472855cc303a382a1b4683ec98e233a95242e5f2ec31f69b65"
 
 [[files]]
 file = "config/create-stuff-additions.toml"
@@ -534,15 +534,15 @@ hash = "7560b69ca9863e6793e4c8cb391a7acd64939b71019aa188edbc1745dd831107"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_core.snbt"
-hash = "e4f72512088f44e32732132ea085a1e2bea3799991128de1ad9054e3c590c69c"
+hash = "7a7573b4077a12b44cde2ec2ae6f76729735ca9756de180a451d7a0fabea9921"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "59189d0763adf508618903862580a0efc1e3ef422ec16a0ce700604572ea7c2e"
+hash = "c5302f9d2847bb9561d07c4b40a18cd6f0cd89ab197c08d8e90a2ed16e55bfe2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mastery.snbt"
-hash = "88beec364ff01a7bb1d8729a63fdc1affe97838cb122a0787627e1c3f5cffdf5"
+hash = "1c6b85dc934a953a8781f9f4090d3ed5e331c62d3c3931a0ec2781e2821644cd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sub_apotheosis.snbt"
@@ -562,7 +562,7 @@ hash = "a4e60bd811bab529d76cb7b49a73307bc8a74d8538a224a3e9693453e3545718"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sub_clockware.snbt"
-hash = "930a01fd35c1153d9d374bb7cde1ee96444c7ac6e4e47c4e1fe7b007d93f2019"
+hash = "b04f4b45abbbfa8d4ffc39032eb097c315aa94652390741c002ee2647fbbf011"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sub_confectionery.snbt"
@@ -597,6 +597,10 @@ file = "config/ftbquests/quests/chapters/sub_numismatics.snbt"
 hash = "7d125bd86532601eb20a730f722e71172c917b5d32329ffe1c867eb5fca46708"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/sub_silent_gear.snbt"
+hash = "b131e66d8e2f16af9a40e5c00f98e2b2583d48355614862597d9805ed6b53deb"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/sub_slice_and_dice.snbt"
 hash = "83f1090239e013b8cb40ff3e7ca3468fe33c6d02f270be761016688c9927c641"
 
@@ -610,11 +614,11 @@ hash = "989092bc5866a2e61fc623f2694200fe6b0422169d6891d1b069fcd2d6952837"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sub_stuff_additions.snbt"
-hash = "44400f87231e6315e4ce5b0efed0866b186f8f1f7179b8ca1f1e459e282ab329"
+hash = "0080e089a7e01e09eea7252c8c450d2581bf14e1d7455ab18ad04f79d14c3cf3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sub_transport.snbt"
-hash = "89f8b185ec29d14149bee0d958f3ed2fd892e0201e67273e760ff52efb84c86c"
+hash = "ac1f309f62b5916d6c3cd9bbf0a5c4c951f28ed7acf76f6ee634a80c4152dc16"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/whats_that_recipe.snbt"
@@ -626,7 +630,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "19ce6c899c54d77ddd2d8fd1d328cedc926dbe409bdfe4960859791ba00a5af0"
+hash = "386f1ead329010d6464d9d1bbef1821a5cd50de22c2574d5a96234db7f16edf0"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/experiment_common.snbt"
@@ -1324,8 +1328,8 @@ hash = "3b5df3897be1d098cbc602020dc69d85442596fc62983c8862d46c1da1a8039d"
 metafile = true
 
 [[files]]
-file = "mods/codexforknowledge-1.0.0-beta.2.jar"
-hash = "4f600fb3bb0cb1a492dca2b69765a639478e5d182a77e119de5838b355e5a689"
+file = "mods/codexforknowledge-1.0.0-beta.3.jar"
+hash = "256b2cadb9db5e4826ccfbbab4bd627dd16f52f266c3d3b56381109b53d64e24"
 
 [[files]]
 file = "mods/collective.pw.toml"
@@ -1973,11 +1977,6 @@ hash = "9b1df07fd5cd8b9cd5748ac0b0cd76f3c0109da10f660bf5888807b6032f5d22"
 metafile = true
 
 [[files]]
-file = "mods/map-atlases-forge.pw.toml"
-hash = "4fabe871ef45971b33bb443ab339d964ef237ab0eca67a0518c0a48ee452dc26"
-metafile = true
-
-[[files]]
 file = "mods/map-tooltip.pw.toml"
 hash = "5c7c23c89a0ff65492d1e0447a72d969b4319c531420a5f287ef394d07353843"
 metafile = true
@@ -2123,6 +2122,16 @@ hash = "54c4f45f565490bc1ad2420a161e9b2278b5e2d1888d8cd5455f1e70564b0a42"
 metafile = true
 
 [[files]]
+file = "mods/silent-gear-1-21-1-neoforge-4-2-7.pw.toml"
+hash = "ec7d8c8643e3cfe4f6a28214c4d99d7eb633de61ed421a0da0d6d22015546781"
+metafile = true
+
+[[files]]
+file = "mods/silent-lib-1-21-1-neoforge-10-6-0.pw.toml"
+hash = "03559b4ae395148c1c12e041659d9c55b2da14bbbc6bbc1211516989b86b05ef"
+metafile = true
+
+[[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "42a7f3a4430d72d317ebce8860c41301efcc6ed9d734dec6f400df1e9e7a6474"
 metafile = true
@@ -2179,6 +2188,16 @@ hash = "31829296de219302dd5678e310b22767a455cf582fcc40e48c0b7c6c2b426bdd"
 [[files]]
 file = "mods/uei.pw.toml"
 hash = "9f8280da1e9f31eb93af31d4ee910a654478fe7f76f2d24022a93e8a919c90bb"
+metafile = true
+
+[[files]]
+file = "mods/xaerominimap-neoforge-1-21-1-26-6-0.pw.toml"
+hash = "3b91c57c506dd565d28a140b1f43791cb9274c9c553400de3a1d26b724227ce3"
+metafile = true
+
+[[files]]
+file = "mods/xaeroworldmap-neoforge-1-21-1-1-47-0.pw.toml"
+hash = "62b3c8c1f628587dfc0d3dad1da0121edaf72f32e11d54186fea3c100df33bf7"
 metafile = true
 
 [[files]]

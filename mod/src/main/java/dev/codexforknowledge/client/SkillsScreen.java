@@ -122,6 +122,7 @@ public class SkillsScreen extends Screen {
                 dev.codexforknowledge.skills.Classes.effectiveCost(Minecraft.getInstance().player, classes(), node)).withStyle(ChatFormatting.GRAY));
         node.classId().ifPresent(cid -> t.append(Component.literal("\n")).append(Component.translatable("codexforknowledge.skills.node.class_scaled",
                 String.format(Locale.ROOT, "%.2f", dev.codexforknowledge.skills.Classes.nodeScale(classes(), node))).withStyle(ChatFormatting.GOLD)));
+        node.description().ifPresent(d -> t.append(Component.literal("\n")).append(d.copy().withStyle(ChatFormatting.BLUE)));
         for (var m : node.modifiers()) {
             var attr = BuiltInRegistries.ATTRIBUTE.get(m.attribute());
             if (attr == null) continue;

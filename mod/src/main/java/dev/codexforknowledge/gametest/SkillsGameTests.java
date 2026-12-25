@@ -104,4 +104,25 @@ public final class SkillsGameTests {
         helper.assertTrue(Skills.of(p).hinted().contains("codexforknowledge:blacksmith"), "blacksmith not hinted: " + Skills.of(p).hinted());
         helper.succeed();
     }
+
+    @GameTest(template = "empty")
+    public static void timberFindsNaturalTreesOnly(GameTestHelper helper) {
+        // A column straight up from the 1x1x1 template, so it can't overlap neighbouring tests; cleared afterwards.
+        for (int y = 1; y <= 4; y++) helper.setBlock(0, y, 0, net.minecraft.world.level.block.Blocks.OAK_LOG);
+        helper.setBlock(0, 5, 0, net.minecraft.world.level.block.Blocks.OAK_LEAVES);
+        var level = helper.getLevel();
+        var origin = helper.absolutePos(new net.minecraft.core.BlockPos(0, 1, 0));
+        try {
+            helper.assertTrue(dev.codexforknowledge.skills.TreeFelling.findTree(level, origin, 32).size() == 3, "3 logs above the cut");
+            helper.assertTrue(dev.codexforknowledge.skills.TreeFelling.findTree(level, origin, 2).size() == 2, "limit");
+            helper.setBlock(0, 5, 0, net.minecraft.world.level.block.Blocks.OAK_LEAVES.defaultBlockState()
+                    .setValue(net.minecraft.world.level.block.LeavesBlock.PERSISTENT, true));
+            helper.assertTrue(dev.codexforknowledge.skills.TreeFelling.findTree(level, origin, 32).isEmpty(), "player-placed leaves: not a tree");
+            helper.assertTrue(dev.codexforknowledge.skills.TreeFelling.maxLogs(0) == 0 && dev.codexforknowledge.skills.TreeFelling.maxLogs(1) == 32
+                    && dev.codexforknowledge.skills.TreeFelling.maxLogs(3) == 128, "ranks");
+        } finally {
+            for (int y = 1; y <= 5; y++) helper.setBlock(0, y, 0, net.minecraft.world.level.block.Blocks.AIR);
+        }
+        helper.succeed();
+    }
 }

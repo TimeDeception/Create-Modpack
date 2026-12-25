@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "silentgear"
+    }
+  ],
+  "mod": "silentgear",
+  "tier": "rare",
+  "title": "Starlight Smithing",
+  "mastery": 4,
+  "requires": [
+    "codexforknowledge:silentgear/alloys_and_salvage"
+  ],
+  "machines": [
+    "silentgear:recrystallizer",
+    "silentgear:refabricator",
+    "silentgear:starlight_charger",
+    "silentgear:super_mixer"
+  ],
+  "recipes": [
+    "silentgear:recrystallizer",
+    "silentgear:refabricator",
+    "silentgear:starlight_charger",
+    "silentgear:super_mixer"
+  ]
+}

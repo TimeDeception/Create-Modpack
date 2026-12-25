@@ -5,7 +5,7 @@
 	group: "57D1DA837E867B25"
 	id: "10646931E0C445F4"
 	images: [ ]
-	order_index: 23
+	order_index: 3
 	progression_mode: "default"
 	quest_links: [ ]
 	quests: [
@@ -54,7 +54,7 @@
 				id: "create_sa:andesite_jetpack_chestplate"
 			}
 			shape: "hexagon"
-			dependencies: ["52FB957B2F5FF1BD", "17EE14CAB7F6DC37"]
+			dependencies: ["52FB957B2F5FF1BD"]
 			tags: ["codex/mod/create_sa"]
 			tasks: [
 				{

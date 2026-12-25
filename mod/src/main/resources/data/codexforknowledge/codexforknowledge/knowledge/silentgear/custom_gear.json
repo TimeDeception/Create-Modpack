@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "silentgear"
+    }
+  ],
+  "mod": "silentgear",
+  "tier": "common",
+  "title": "Custom Gear",
+  "mastery": 2,
+  "recipe_patterns": [
+    "silentgear:*_blueprint",
+    "silentgear:*_template"
+  ],
+  "materials": [
+    "silentgear:blueprint_paper",
+    "silentgear:template_board",
+    "silentgear:very_crude_repair_kit",
+    "silentgear:crude_repair_kit"
+  ]
+}

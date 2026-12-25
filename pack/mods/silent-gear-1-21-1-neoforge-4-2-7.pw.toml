@@ -1,0 +1,12 @@
+name = "silent-gear-1.21.1-neoforge-4.2.7"
+filename = "silent-gear-1.21.1-neoforge-4.2.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/73mSSnCf/versions/wahfTeHJ/silent-gear-1.21.1-neoforge-4.2.7.jar"
+hash-format = "sha512"
+hash = "41668babf9bab025ba62eb2290b17dbf655da76e94334f1cbb8c1cc2d48677349fc657a7d635d02ee5332e578c06725ed359fbcb2b866b9ba6a1cf12b5574109"
+
+[update.modrinth]
+mod-id = "73mSSnCf"
+version = "wahfTeHJ"

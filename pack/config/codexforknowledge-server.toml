@@ -21,3 +21,13 @@ classChangeItem = "numismatics:crown"
 classChangeCount = 1
 #Open the secondary class slot for everyone (normally: Master, 80%, in any mod).
 secondaryClassAlwaysOpen = false
+#Skill XP multiplier per Apotheosis world tier: Haven, Frontier, Ascent, Summit, Pinnacle.
+worldTierXpMultipliers = [1.0, 1.25, 1.5, 1.75, 2.0]
+#How many commissions the Commission Board offers each day (the same for every player).
+# Default: 3
+# Range: 1 ~ 20
+commissionsPerDay = 3
+#Most skill XP a player can buy per day, so training never replaces fighting and crafting.
+# Default: 500
+# Range: 0 ~ 1000000
+shopSkillXpPerDay = 500

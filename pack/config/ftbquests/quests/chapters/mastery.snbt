@@ -18,7 +18,7 @@
 				id: "minecraft:compass"
 			}
 			size: 1.5d
-			dependencies: ["2401AD4EEE009604", "04791CB32B8FD06E", "0A67424A07DBD88F", "3C57D9EB649C2A98", "20924206C46FB37E", "1F55DD39376D2878", "0E6D62D55269E151", "59FC83A0582C7A1C", "4CD7AD91B776610A", "2DC84069B6579A2E", "16750ADF485F54E0", "2787B418D00582AA", "0A328649639DA33D", "38FC2A5215724A2C", "17DC8352595C824B", "01061A5AA919B64A", "512C7AA86E9A0A08", "5768360C6CA3ACC8"]
+			dependencies: ["2401AD4EEE009604", "04791CB32B8FD06E", "0A67424A07DBD88F", "3C57D9EB649C2A98", "20924206C46FB37E", "1F55DD39376D2878", "0E6D62D55269E151", "59FC83A0582C7A1C", "4CD7AD91B776610A", "2DC84069B6579A2E", "16750ADF485F54E0", "2787B418D00582AA", "0A328649639DA33D", "38FC2A5215724A2C", "17DC8352595C824B", "01061A5AA919B64A", "512C7AA86E9A0A08", "5768360C6CA3ACC8", "27B867ED7F1D6408"]
 			min_required_dependencies: 8
 			tasks: [
 				{
@@ -2715,6 +2715,138 @@
 				}
 				{
 					id: "0650D791FBBB67A7"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+		{
+			id: "04AF96A04401F68F"
+			x: 0.0d
+			y: 15.0d
+			icon: {
+				count: 1
+				id: "silentgear:pickaxe"
+			}
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7DC3F43F8CA1FA56"
+					type: "custom"
+					tags: ["codex/mastery/silentgear/20"]
+				}
+			]
+			rewards: [
+				{
+					id: "7E6921266A14CD59"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "4062FFD7B21A1CAF"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "3DB30F0334E55FBC"
+			x: 2.0d
+			y: 15.0d
+			icon: {
+				count: 1
+				id: "silentgear:pickaxe"
+			}
+			shape: "octagon"
+			dependencies: ["04AF96A04401F68F"]
+			tasks: [
+				{
+					id: "05D7D1DEB7FD0D8A"
+					type: "custom"
+					tags: ["codex/mastery/silentgear/40"]
+				}
+			]
+			rewards: [
+				{
+					id: "1221179C80365BB3"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "520E1405E66783A1"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "74185303B9659083"
+			x: 4.0d
+			y: 15.0d
+			icon: {
+				count: 1
+				id: "silentgear:pickaxe"
+			}
+			shape: "octagon"
+			dependencies: ["3DB30F0334E55FBC"]
+			tasks: [
+				{
+					id: "4909B7AFDF4BEAE9"
+					type: "custom"
+					tags: ["codex/mastery/silentgear/60"]
+				}
+			]
+			rewards: [
+				{
+					id: "50DC893F8D894E6E"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:crown"
+					}
+				}
+				{
+					id: "47E790252F2E2A49"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+			]
+		}
+		{
+			id: "1B04C800108709E9"
+			x: 6.0d
+			y: 15.0d
+			icon: {
+				count: 1
+				id: "silentgear:pickaxe"
+			}
+			shape: "octagon"
+			dependencies: ["74185303B9659083"]
+			tasks: [
+				{
+					id: "5461FDD28B03C53C"
+					type: "custom"
+					tags: ["codex/mastery/silentgear/80"]
+				}
+			]
+			rewards: [
+				{
+					id: "77A3945EAE372396"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "19D25C7343393D41"
 					type: "custom"
 					tags: ["codex/skill_points/3"]
 				}

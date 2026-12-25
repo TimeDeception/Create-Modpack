@@ -13,13 +13,10 @@
               "raw": "[{\"text\": \"Field Notes\\n\\n\", \"color\": \"dark_green\", \"bold\": true}, {\"text\": \"Welcome to a world rebuilt by clean power and clever machines.\\n\\nRead these notes, then open your quest book: it shows where to start.\", \"color\": \"black\", \"bold\": false}]"
             },
             {
-              "raw": "[{\"text\": \"Your Atlas\\n\\n\", \"color\": \"dark_green\", \"bold\": true}, {\"text\": \"Keep the Atlas in its Atlas slot (inventory, Curios tab), your hotbar or a hand, and a minimap appears.\\n\\nPress M for the world map: scroll to zoom, drag to look around.\", \"color\": \"black\", \"bold\": false}]"
+              "raw": "[{\"text\": \"Your Map\\n\\n\", \"color\": \"dark_green\", \"bold\": true}, {\"text\": \"The minimap in the corner draws everything you see, day and night.\\n\\nPress M for the world map: scroll to zoom, drag to look around.\", \"color\": \"black\", \"bold\": false}]"
             },
             {
-              "raw": "[{\"text\": \"Feeding the Atlas\\n\\n\", \"color\": \"dark_green\", \"bold\": true}, {\"text\": \"It draws new land by using up empty maps stored inside it.\\n\\nPut the Atlas and empty maps together in a crafting grid or cartography table to add them. You start with 16.\", \"color\": \"black\", \"bold\": false}]"
-            },
-            {
-              "raw": "[{\"text\": \"More maps\\n\\n\", \"color\": \"dark_green\", \"bold\": true}, {\"text\": \"Empty map: 8 paper around a compass.\\n\\nRight-click a banner with the Atlas to save a waypoint.\\n\\nIf the tooltip says Inactive, add empty maps, then right-click it.\", \"color\": \"black\", \"bold\": false}]"
+              "raw": "[{\"text\": \"Map Tricks\\n\\n\", \"color\": \"dark_green\", \"bold\": true}, {\"text\": \"Press Y for minimap settings: cave view, lighting and the mob radar.\\n\\nB marks a waypoint where you stand; U lists them all.\", \"color\": \"black\", \"bold\": false}]"
             },
             {
               "raw": "[{\"text\": \"Knowledge\\n\\n\", \"color\": \"dark_green\", \"bold\": true}, {\"text\": \"Common things are known to everyone.\\n\\nUncommon and higher must be learned: read a Codex, or open a mod's own guide book.\", \"color\": \"black\", \"bold\": false}]"

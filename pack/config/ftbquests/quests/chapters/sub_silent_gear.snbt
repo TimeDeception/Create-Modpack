@@ -1,0 +1,229 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_silent_gear"
+	group: "57D1DA837E867B25"
+	id: "2AA211B218FBB101"
+	images: [ ]
+	order_index: 5
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "002EAF9DBFAF9AE1"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "silentgear:pickaxe_blueprint"
+			}
+			size: 1.5d
+			dependencies: ["7831060C10D754C5"]
+			tags: ["codex/mod/silentgear"]
+			tasks: [
+				{
+					id: "00096861B4A09C2F"
+					type: "item"
+					item: {
+						count: 1
+						id: "silentgear:blueprint_paper"
+					}
+					count: 1
+				}
+				{
+					id: "3133D14A67CB15C8"
+					type: "item"
+					item: {
+						count: 1
+						id: "silentgear:pickaxe_blueprint"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "2D196D572E8760BA"
+					type: "item"
+					item: {
+						count: 1
+						id: "silentgear:guide_book"
+					}
+				}
+				{
+					id: "634C0E06CDDEDE4A"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "022B99D46C89BB78"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "silentgear:pickaxe"
+			}
+			dependencies: ["002EAF9DBFAF9AE1"]
+			tags: ["codex/mod/silentgear"]
+			tasks: [
+				{
+					id: "1D8FB1E76EA6198D"
+					type: "item"
+					item: {
+						count: 1
+						id: "silentgear:pickaxe"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "093426B5157CA0BF"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "666B6FE6443A7016"
+			x: 4.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "silentgear:chestplate"
+			}
+			dependencies: ["022B99D46C89BB78"]
+			tags: ["codex/mod/silentgear"]
+			tasks: [
+				{
+					id: "21770E80D140BF33"
+					type: "item"
+					item: {
+						count: 1
+						id: "silentgear:chestplate"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "1942417E1FCF60C3"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "1CB94BD356BE5D6D"
+			x: 4.0d
+			y: 0.875d
+			icon: {
+				count: 1
+				id: "silentgear:crude_repair_kit"
+			}
+			shape: "hexagon"
+			dependencies: ["022B99D46C89BB78", "701A98691241E3F8"]
+			tags: ["codex/mod/silentgear"]
+			tasks: [
+				{
+					id: "76AEAB8457FE1C6D"
+					type: "item"
+					item: {
+						count: 1
+						id: "silentgear:crude_repair_kit"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "1632E805992EE21B"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/silentgear/alloys_and_salvage"]
+				}
+				{
+					id: "5033904C4B978018"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "553ED0E6553388D2"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "silentgear:alloy_forge"
+			}
+			shape: "hexagon"
+			dependencies: ["1CB94BD356BE5D6D"]
+			tags: ["codex/mod/silentgear"]
+			tasks: [
+				{
+					id: "1E4268C1D0327CAB"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/silentgear/alloys_and_salvage"]
+				}
+				{
+					id: "62AA6D6F8FC7E0B8"
+					type: "item"
+					item: {
+						count: 1
+						id: "silentgear:alloy_forge"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "2B25B6CC1189A48E"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "27B867ED7F1D6408"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "silentgear:salvager"
+			}
+			dependencies: ["553ED0E6553388D2"]
+			tags: ["codex/mod/silentgear"]
+			tasks: [
+				{
+					id: "2CD88775CB6B51C7"
+					type: "item"
+					item: {
+						count: 1
+						id: "silentgear:salvager"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "68AB685D54348CE1"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "64803C64EEB000E5"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "silentgear:pickaxe"
+	}
+}

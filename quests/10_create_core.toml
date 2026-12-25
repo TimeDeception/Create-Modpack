@@ -42,6 +42,25 @@ tasks = [{ type = "item", item = "create:water_wheel" }]
 rewards = [{ type = "xp", amount = 50 }]
 
 [[quests]]
+key = "timber"
+title = "Timber!"
+description = [
+  "Chopping trees one log at a time is slow. Let Create do it.",
+  "",
+  "A mechanical saw cuts any log in front of it. Power it with a hand crank for now; later, put saws on a mechanical bearing or a cart and clear whole trees.",
+  "",
+  "Prefer your axe? The Timber node in the Farming skill tree (K) fells whole trees once you're far enough in.",
+]
+icon = "create:mechanical_saw"
+depends = ["kinetics"]
+tags = ["codex/mod/create"]
+tasks = [
+  { type = "item", item = "create:hand_crank" },
+  { type = "item", item = "create:mechanical_saw" },
+]
+rewards = [{ type = "xp", amount = 50 }]
+
+[[quests]]
 key = "press"
 title = "Under Pressure"
 description = ["A mechanical press flattens ingots into sheets, and later packs items into blocks."]
