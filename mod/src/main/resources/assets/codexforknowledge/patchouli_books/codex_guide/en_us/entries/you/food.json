@@ -1,0 +1,13 @@
+{
+  "name": "Gourmet",
+  "icon": "minecraft:cake",
+  "category": "codexforknowledge:you",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Some foods have effects: their tooltip says what. Every new food you taste counts toward $(l)Gourmet$(): milestones at 5, 10, 20, 35, 50, 75 and 100 foods each add a heart.$(br2)Check with /codex gourmet.",
+      "title": "Gourmet"
+    }
+  ],
+  "sortnum": 3
+}

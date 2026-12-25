@@ -14,6 +14,7 @@ public class ModLanguageProvider extends LanguageProvider {
     @Override
     protected void addTranslations() {
         add(ModItems.CODEX.get(), "Codex");
+        add(ModItems.CODEX_GUIDE.get(), "Codex Guide");
         add("itemGroup." + CodexForKnowledge.MODID, "Codex for Knowledge");
 
         add("commands." + CodexForKnowledge.MODID + ".ping", "Codex for Knowledge %s is ready");
@@ -57,7 +58,10 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".emi.info.codex", "Learned from: a Codex");
         add(M + ".emi.info.guide", "Learned from: %s");
         add(M + ".emi.info.requires", "Needs %s other entries first");
-        add(M + ".starter.given", "Welcome! Your starter kit is in your inventory. Read the Field Notes first.");
+        add(M + ".starter.given", "Welcome! Your Codex Guide and Quest Book are in your inventory. Press J for quests.");
+        add(M + ".guide.tier", "Guide tier: %s");
+        add(M + ".guide.tooltip", "Right-click to read. Grows with your knowledge.");
+        add(M + ".guide.no_patchouli", "The Codex Guide needs Patchouli installed.");
         add(M + ".configuration.giveStarterKit", "Give starter kits on first join");
         add(M + ".configuration.currentChapter", "Current chapter");
 

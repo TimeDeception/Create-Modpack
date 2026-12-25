@@ -12,17 +12,19 @@ default_shape = "circle"
 
 [[quests]]
 key = "fresh_start"
-title = "A Fresh Start"
-subtitle = "Optional"
+title = "Two Books"
+subtitle = "Start here"
 description = [
-  "Claim a starter kit if you want one: the Field Notes.",
+  "You arrived with two books: the Codex Guide and this Quest Book.",
   "",
-  "The Field Notes explain your map, Codex knowledge and locked recipes. Skip them if you know your way around.",
+  "The guide explains how things work: Codices, locked recipes, skills, classes and coins. It grows as you learn rarer knowledge.",
+  "",
+  "Press J any time to open your quests. If you didn't get the books, claim them here.",
 ]
-icon = "minecraft:written_book"
+icon = "codexforknowledge:codex_guide"
 optional = true
-tasks = [{ type = "checkmark", title = "Claim it (or don't)" }]
-rewards = [{ type = "custom", tags = ["codex/starter_kit"], title = "Field Notes" }]
+tasks = [{ type = "checkmark", title = "Got them" }]
+rewards = [{ type = "custom", tags = ["codex/starter_kit"], title = "Codex Guide and Quest Book" }]
 
 [[quests]]
 key = "stone_age"

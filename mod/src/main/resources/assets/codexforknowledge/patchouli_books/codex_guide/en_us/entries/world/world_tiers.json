@@ -1,0 +1,13 @@
+{
+  "name": "World Tiers",
+  "icon": "minecraft:nether_star",
+  "category": "codexforknowledge:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Apotheosis $(l)world tiers$() make the world harder, and better. Higher tiers raise skill XP (up to double) and let rarer Codices drop.$(br2)/codex skills shows your tier.",
+      "title": "World tiers"
+    }
+  ],
+  "sortnum": 1
+}

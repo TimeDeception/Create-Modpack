@@ -14,5 +14,6 @@ public class ModItemModelProvider extends ItemModelProvider {
     @Override
     protected void registerModels() {
         basicItem(ModItems.CODEX.get()); // textures/item/codex.png
+        basicItem(ModItems.CODEX_GUIDE.get()); // textures/item/codex_guide.png
     }
 }

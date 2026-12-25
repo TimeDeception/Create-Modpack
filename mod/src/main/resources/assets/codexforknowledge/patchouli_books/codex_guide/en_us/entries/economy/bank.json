@@ -1,0 +1,14 @@
+{
+  "name": "Your Bank",
+  "icon": "numismatics:cog",
+  "category": "codexforknowledge:economy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Money lives in your $(l)Numismatics bank account$(), counted in spurs. Put coins in at a Bank Terminal.$(br2)/codex bank shows your balance.",
+      "title": "Coins"
+    }
+  ],
+  "sortnum": 0,
+  "flag": "mod:numismatics"
+}

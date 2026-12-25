@@ -1,0 +1,13 @@
+{
+  "name": "Mastery",
+  "icon": "minecraft:experience_bottle",
+  "category": "codexforknowledge:knowledge",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Each mod has a $(l)mastery$() score: knowledge learned, quests done and items crafted.$(br2)Ranks: Apprentice 20%, Journeyman 40%, Expert 60%, $(l)Master 80%$() (complete). The last 20% comes from challenges: Grandmaster.$(br2)Check with /codex mastery, or the Mastery chapter in your quest book.",
+      "title": "Mastery"
+    }
+  ],
+  "sortnum": 2
+}

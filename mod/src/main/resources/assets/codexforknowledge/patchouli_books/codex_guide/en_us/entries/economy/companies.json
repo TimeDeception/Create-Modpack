@@ -1,0 +1,13 @@
+{
+  "name": "Companies",
+  "icon": "minecraft:bell",
+  "category": "codexforknowledge:economy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Found a company with /codex company create, invite friends, and share an account. Commission pay goes to the company, and its reputation raises its level: every level adds 5% to commission pay.",
+      "title": "Companies"
+    }
+  ],
+  "sortnum": 2
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Death Affinity",
+  "icon": "minecraft:wither_skeleton_skull",
+  "category": "codexforknowledge:you",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Death affinity grows when you defeat hostile creatures, and when you fall. It powers the Revenant class.",
+      "title": "Death"
+    }
+  ],
+  "sortnum": 2
+}

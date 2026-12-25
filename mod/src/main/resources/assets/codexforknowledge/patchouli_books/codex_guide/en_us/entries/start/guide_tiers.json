@@ -1,0 +1,18 @@
+{
+  "name": "A Guide That Grows",
+  "icon": "codexforknowledge:codex_guide",
+  "category": "codexforknowledge:start",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Your guide's tier follows your knowledge. Learn something $(2)Uncommon$() and the guide becomes Uncommon: new chapters open, like $(l)The Brass Age$().$(br2)Hover the guide to see its tier.",
+      "title": "Tiers"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each tier also adds a $(l)socket$(): Common has one, Uncommon two, and so on. Sockets hold crafted gems that add perks: insight into locked recipes, a heartbeat sense for danger, pocket crafting and more.$(br2)Gems arrive in a later update.",
+      "title": "Sockets"
+    }
+  ],
+  "sortnum": 1
+}

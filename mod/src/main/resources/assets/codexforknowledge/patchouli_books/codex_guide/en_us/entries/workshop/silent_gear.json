@@ -1,0 +1,24 @@
+{
+  "name": "Tools Your Way",
+  "icon": "silentgear:pickaxe",
+  "category": "codexforknowledge:workshop",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Silent Gear$() builds tools and armor from parts. Make blueprint paper, then a blueprint for the tool you want, cut parts from your chosen materials, and assemble them in a crafting grid.$(br2)Each material adds its own traits.",
+      "title": "Silent Gear"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "silentgear:pickaxe_blueprint",
+      "text": "Blueprint paper over two sticks."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "silentgear:crude_repair_kit",
+      "text": "Fill a repair kit with material and combine it with damaged gear."
+    }
+  ],
+  "sortnum": 2,
+  "flag": "mod:silentgear"
+}

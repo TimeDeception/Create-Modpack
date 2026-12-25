@@ -16,6 +16,10 @@ public final class ModItems {
     public static final DeferredItem<CodexItem> CODEX = ITEMS.registerItem("codex", CodexItem::new,
             new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON));
 
+    /** The Codex Guide: the pack's Patchouli guide, given on first join (starter kit a_guide). */
+    public static final DeferredItem<dev.codexforknowledge.item.CodexGuideItem> CODEX_GUIDE = ITEMS.registerItem("codex_guide",
+            dev.codexforknowledge.item.CodexGuideItem::new, new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON));
+
     private ModItems() {}
 
     public static final DeferredItem<net.minecraft.world.item.BlockItem> COMMISSION_BOARD =

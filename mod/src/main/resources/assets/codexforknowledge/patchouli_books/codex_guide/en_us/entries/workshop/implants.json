@@ -1,0 +1,26 @@
+{
+  "name": "Clockwork Implants",
+  "icon": "clockware:clockwork_heart_prototype",
+  "category": "codexforknowledge:workshop",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Implants are fitted at a $(l)ripperdoc table$(). Prototypes need only andesite-age parts: cogs, sheets and a whisk.$(br2)Learn the Clockwork Implants Codex first.",
+      "title": "Implants"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "clockware:ripperdoc_table"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "clockware:clockwork_heart_prototype"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "clockware:jet_ankle_prototype"
+    }
+  ],
+  "sortnum": 1,
+  "flag": "mod:clockware"
+}

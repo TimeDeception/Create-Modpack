@@ -1,0 +1,18 @@
+{
+  "name": "The Commission Board",
+  "icon": "codexforknowledge:commission_board",
+  "category": "codexforknowledge:economy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The board posts three delivery orders a day, the same for everyone. Bring the items and click Deliver: you're paid in coins, skill XP and company reputation.$(br2)Its shop sells supplies, skill training and Codices.",
+      "title": "Commissions"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:commission_board",
+      "text": "Planks, paper and andesite alloy."
+    }
+  ],
+  "sortnum": 1
+}
