@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Elemental affinity, coming soon, will help you shrug off the heat and cold.",
+      "text": "Elemental $(l)affinities$() help: Fire keeps you warm in the cold, Water keeps you cool in the heat, and Earth makes you immune to freezing.",
       "title": "Later"
     }
   ],

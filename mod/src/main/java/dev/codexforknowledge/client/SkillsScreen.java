@@ -78,6 +78,8 @@ public class SkillsScreen extends Screen {
         snapshot = List.of(skills(), points(), classes());
         addRenderableWidget(Button.builder(Component.translatable("codexforknowledge.classes.button"), b -> minecraft.setScreen(new ClassesScreen(this)))
                 .bounds(x0 + W - 8 - 70, y0 + H - 22, 70, 16).build());
+        addRenderableWidget(Button.builder(Component.translatable("codexforknowledge.affinities.button"), b -> minecraft.setScreen(new AffinitiesScreen(this)))
+                .bounds(x0 + W - 8 - 70 - 74, y0 + H - 22, 70, 16).build());
         PlayerSkills s = skills();
         int y = y0 + 24;
         for (Skill skill : Skill.values()) {

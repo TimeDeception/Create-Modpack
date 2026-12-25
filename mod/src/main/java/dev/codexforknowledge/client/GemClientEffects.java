@@ -111,10 +111,15 @@ public final class GemClientEffects {
 
     @SubscribeEvent
     static void onTooltip(ItemTooltipEvent event) {
-        if (event.getEntity() == null || !has(Gem.PONDER) || event.getItemStack().isEmpty()) return;
+        if (event.getEntity() == null || event.getItemStack().isEmpty()) return;
         var level = Minecraft.getInstance().level;
         if (level == null) return;
         var itemId = BuiltInRegistries.ITEM.getKey(event.getItemStack().getItem());
+        // Ponder gem: every item. Tech affinity at level 10: that tech's items (Milestone 14d insight).
+        boolean insight = dev.codexforknowledge.skills.Affinity.techOf(itemId.getNamespace())
+                .map(a -> dev.codexforknowledge.skills.Affinities.level(event.getEntity(), a) >= dev.codexforknowledge.skills.Affinity.INSIGHT_LEVEL)
+                .orElse(false);
+        if (!has(Gem.PONDER) && !insight) return;
         var tip = event.getToolTip();
         KnowledgeEntries.all(level.registryAccess()).forEach((id, entry) -> {
             if (entry.machines().contains(itemId)) {
