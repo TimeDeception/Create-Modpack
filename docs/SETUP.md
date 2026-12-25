@@ -121,3 +121,19 @@ The dev override mounts `mod/build/libs` as extra mods and turns off online mode
 | `1.0.0` | Chapter One release (Milestone 12) | tag `v1.0.0` on `main` |
 
 The mod version lives in `mod/gradle.properties` (`mod_version`) and the pack version in `pack/pack.toml` (`version`). Change both together.
+
+## Playtests through GitHub
+
+Friends install and update from the `playtest` branch of the GitHub repo. It holds only download
+links (plus our own mod and the MIT-licensed tfmg jar), so no mods are re-uploaded.
+
+- **Server:** `server/friend-host/` (Docker). Its `PACKWIZ_URL` is
+  `https://raw.githubusercontent.com/TimeDeception/Create-Modpack/playtest/pack/pack.toml`.
+  It re-syncs on every start. Guide: `server/friend-host/README.md`.
+- **Players:** `python3 tools/prism/build_playtest_instance.py` builds a Prism instance zip whose
+  pre-launch command runs packwiz-installer against the same URL. Players import it once and
+  it updates on every launch. Guide to paste: `docs/PLAYTEST-PLAYERS.md`.
+- **Releasing a build to friends:** when `main` is ready (tests pass, `pack/` refreshed), run
+  `git push origin main:playtest`, then tell the host to run `docker compose restart`.
+  Pushing to `main` alone changes nothing for them. GitHub's raw files can be cached for about
+  5 minutes.

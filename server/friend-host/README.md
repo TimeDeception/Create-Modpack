@@ -1,14 +1,14 @@
 # Hosting the Codex for Knowledge playtest server
 
-This runs the server in Docker on a Linux machine. It builds itself from the
-same `.mrpack` file the players import, so the server and players always have
-the same mods. Friends connect over the internet through a free playit.gg tunnel:
-no router changes needed.
+This runs the server in Docker on a Linux machine. On every start it downloads the
+current playtest build from the pack's GitHub repository, so it always matches what the
+players' launchers download. Friends connect over the internet through a free
+playit.gg tunnel: no router changes needed.
 
 You need:
 - **RAM:** 8 GB or more. The server uses 4 GB; set `MEMORY=3G` on an 8 GB laptop.
 - **Disk:** about 2 GB free.
-- **Files:** `CodexForKnowledge-1.0.0-beta.2-client.mrpack` and this kit (this README, `compose.yaml`, `env.example`, an empty `modpack/` folder).
+- **Files:** this kit: this README, `compose.yaml` and `env.example`.
 
 ## 1. Install Docker (once)
 
@@ -25,14 +25,12 @@ If `docker` says "permission denied", either put `sudo` in front of each command
 ## 2. Set up the server (once)
 
 1. Unzip the kit, for example to `~/codex-server`, and `cd` into it.
-2. Put the `.mrpack` file into the `modpack/` folder. Don't unzip it.
-3. Create your settings file:
+2. Create your settings file:
    ```sh
    cp env.example .env
    nano .env
    ```
    - **`EULA`:** read https://aka.ms/MinecraftEULA. If you agree, set `EULA=TRUE`. The server won't start without it.
-   - **`MODPACK`:** the exact file name of the `.mrpack` in `modpack/`.
    - **`MEMORY`:** `4G`, or `3G` on an 8 GB laptop.
    - **`OPS`:** your Minecraft name. Ops can use the admin commands.
    - **`WHITELIST`:** everyone's Minecraft names, comma-separated, e.g. `Alex,Steve`. Keep the whitelist on: the playit address is public.
@@ -70,16 +68,18 @@ You can join on the same laptop with `localhost`, or from your local network wit
 
 ## 5. Updating to a new build
 
-1. Put the new `.mrpack` in `modpack/`.
-2. Change `MODPACK` in `.env` to the new file name.
-3. Run `docker compose up -d`.
+When the pack author says a new build is out, restart the server:
 
-The mods are swapped automatically, and the world in `./data` is kept. Every player must
-import the same new `.mrpack`.
+```sh
+docker compose restart
+```
+
+It downloads only the changed files, and the world in `./data` is kept. Players' launchers
+update themselves when they next start the game.
 
 ## If something goes wrong
 
 - **"Read https://aka.ms/MinecraftEULA then set EULA=TRUE":** set it in `.env` (step 2).
 - **The server stops during the first start:** run `docker compose logs | tail -50` and send the output to the pack author.
-- **A player gets "mod mismatch" when joining:** they're on a different build than the server. Everyone needs the same `.mrpack`.
+- **A player gets "mod mismatch" when joining:** one side has an older build. Restart the server and have the player restart the game.
 - **Lag or "Can't keep up!":** lower `VIEW_DISTANCE` in `compose.yaml` (8 → 6), then run `docker compose up -d`.
