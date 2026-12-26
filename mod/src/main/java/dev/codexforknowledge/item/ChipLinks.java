@@ -35,6 +35,8 @@ import net.neoforged.neoforge.capabilities.Capabilities;
  */
 public final class ChipLinks {
     public static final int LIMIT = 8;
+    /** With an Industry module (Chapter Two). Also the most links a Chip can carry. */
+    public static final int LIMIT_INDUSTRY = 16;
     public static final int RELAY_RANGE = 8;
     public static final TagKey<Block> RELAYS = TagKey.create(Registries.BLOCK, CodexForKnowledge.id("network_relays"));
     public static final TagKey<Block> RELAYS_INTERDIMENSIONAL = TagKey.create(Registries.BLOCK, CodexForKnowledge.id("network_relays_interdimensional"));
@@ -75,10 +77,15 @@ public final class ChipLinks {
             chip.set(ModDataComponents.CHIP_LINKS.get(), List.copyOf(list));
             return LinkResult.UNLINKED;
         }
-        if (list.size() >= LIMIT) return LinkResult.FULL;
+        if (list.size() >= limit(chip)) return LinkResult.FULL;
         list.add(pos);
         chip.set(ModDataComponents.CHIP_LINKS.get(), List.copyOf(list));
         return LinkResult.LINKED;
+    }
+
+    /** How many machines this Chip can link. */
+    public static int limit(ItemStack chip) {
+        return Chip.modules(chip).contains(ChipModule.INDUSTRY) ? LIMIT_INDUSTRY : LIMIT;
     }
 
     public static void remove(ItemStack chip, int index) {

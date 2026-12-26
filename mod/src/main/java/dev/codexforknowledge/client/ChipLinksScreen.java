@@ -37,13 +37,18 @@ public class ChipLinksScreen extends Screen {
         PacketDistributor.sendToServer(new GuideActionPayload(action, arg));
     }
 
+    private static int limit() {
+        var p = Minecraft.getInstance().player;
+        return p == null ? ChipLinks.LIMIT : dev.codexforknowledge.item.Chip.find(p).map(ChipLinks::limit).orElse(ChipLinks.LIMIT);
+    }
+
     private static void request() {
         send(GuideActionPayload.Action.LINKS_REQUEST, 0);
     }
 
     @Override
     protected void init() {
-        perPage = Math.max(1, Math.min(ChipLinks.LIMIT, (height - 8 - 62) / ROW));
+        perPage = Math.max(1, Math.min(ChipLinks.LIMIT_INDUSTRY, (height - 8 - 62) / ROW));
         int pages = Math.max(1, (latest.size() + perPage - 1) / perPage);
         page = Math.min(page, pages - 1);
         h = 34 + Math.max(1, Math.min(perPage, latest.size())) * ROW + 28;
@@ -90,7 +95,7 @@ public class ChipLinksScreen extends Screen {
     public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
         super.render(g, mouseX, mouseY, partialTick);
         g.drawString(font, title.copy().withStyle(ChatFormatting.GOLD), x0 + 8, y0 + 8, 0xFFFFFF);
-        g.drawString(font, Component.translatable("codexforknowledge.chip.links.help", ChipLinks.LIMIT, ChipLinks.RELAY_RANGE), x0 + 8, y0 + 20, 0x808080);
+        g.drawString(font, Component.translatable("codexforknowledge.chip.links.help", limit(), ChipLinks.RELAY_RANGE), x0 + 8, y0 + 20, 0x808080);
         if (latest.isEmpty()) {
             g.drawString(font, Component.translatable("codexforknowledge.chip.links.none"), x0 + 8, y0 + 40, 0x707070);
             return;

@@ -30,14 +30,20 @@ public final class CodexLoot {
 
     /** Mods of chapters after the current one: their entries never drop. */
     static Set<String> lockedMods(RegistryAccess access) {
+        return lockedMods(access, null);
+    }
+
+    /** As above, but chapters the player has opened (Chapter Two through the Chip) drop too. */
+    public static Set<String> lockedMods(RegistryAccess access, Player player) {
         int current = Config.CURRENT_CHAPTER.get();
         return access.registry(ModRegistries.CHAPTER).map(r -> r.stream().filter(c -> c.number() > current)
+                .filter(c -> !(player instanceof net.minecraft.server.level.ServerPlayer sp && dev.codexforknowledge.chapter.ChapterGate.isOpen(sp, c.number())))
                 .flatMap(c -> c.mods().stream()).collect(Collectors.toSet())).orElse(Set.of());
     }
 
     public static Optional<ResourceLocation> pick(RegistryAccess access, Player player, int worldTier, RandomSource random) {
         Tier cap = WorldTiers.maxCodexTier(worldTier);
-        Set<String> locked = lockedMods(access);
+        Set<String> locked = lockedMods(access, player);
         Map<ResourceLocation, KnowledgeEntry> all = KnowledgeEntries.all(access);
         List<Tier> tiers = new ArrayList<>();
         int total = 0;

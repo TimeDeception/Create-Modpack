@@ -1,0 +1,40 @@
+# Chapter Two · Industry Opens (Milestone 18, 1.0.0). Completing the Chip opens Chapter Two for that player
+# (AStages stage codex.chapter.2): Oritech, TFMG, the rest of Integrated Dynamics and CC: Tweaked. Their machines need
+# Rare Codices from these chapters.
+
+[chapter]
+key = "c2_industry"
+group = "chapter_two"
+title = "Industry Opens"
+subtitle = "Chapter Two: bigger machines, real power, smarter networks."
+icon = "codexforknowledge:chip"
+order = 50
+
+[[quests]]
+key = "open"
+title = "Chapter Two: Industry"
+description = [
+  "Your Chip is complete, so Chapter Two is open for you: Oritech, TFMG, the rest of Integrated Dynamics and CC: Tweaked are no longer locked as whole mods.",
+  "",
+  "Their machines still need Rare Codices. Each of the four chapters in this folder starts with one. Learning a Rare Codex raises your guide to Rare: one more gem socket.",
+  "",
+  "Your friends open Chapter Two when their own Chip is complete.",
+]
+icon = "codexforknowledge:chip"
+depends = ["mastery:the_chip"]
+tasks = [{ type = "advancement", advancement = "codexforknowledge:chapter_one/chip" }]
+rewards = [{ type = "xp", amount = 200 }, { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" }]
+
+[[quests]]
+key = "industrialist"
+title = "Industrialist"
+description = [
+  "Finish the four Chapter Two openings: Oritech's Industry module, TFMG steel, autocrafting with Integrated Dynamics, and the ender modem.",
+  "",
+  "That's as far as this release goes. Heavy Industry, oil and engines, and the rest come with the next update: your progress carries over.",
+]
+icon = "oritech:machine_core_1"
+goal = true
+depends = ["c2_oritech:industry_module", "c2_tfmg:steel", "c2_logic:autocrafting", "c2_computers:ender_modem"]
+tasks = [{ type = "checkmark" }]
+rewards = [{ type = "item", item = "numismatics:sun", count = 1 }, { type = "custom", tags = ["codex/skill_points/3"], title = "3 skill points" }]

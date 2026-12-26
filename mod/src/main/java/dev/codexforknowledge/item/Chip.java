@@ -133,7 +133,7 @@ public final class Chip {
     public static int extraSockets(ItemStack chip, RegistryAccess access) {
         if (!chip.is(ModItems.CHIP.get()) || !complete(chip, access)) return 0;
         List<ChipModule> m = modules(chip);
-        return (m.contains(ChipModule.ANDESITE) ? 1 : 0) + (m.contains(ChipModule.BRASS) ? 1 : 0);
+        return (m.contains(ChipModule.ANDESITE) ? 1 : 0) + (m.contains(ChipModule.BRASS) ? 1 : 0) + (m.contains(ChipModule.INDUSTRY) ? 1 : 0);
     }
 
     // ---- putting things in ----

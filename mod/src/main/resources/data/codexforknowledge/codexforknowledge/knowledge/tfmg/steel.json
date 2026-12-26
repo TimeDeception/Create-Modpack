@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tfmg"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "mod": "tfmg",
+  "tier": "rare",
+  "title": "Steel",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "tfmg:coke_oven",
+    "tfmg:blast_furnace_output",
+    "tfmg:blast_furnace_hatch",
+    "tfmg:blast_furnace_reinforcement",
+    "tfmg:fireproof_bricks",
+    "tfmg:casting_basin",
+    "tfmg:firebox"
+  ],
+  "recipes": [
+    "tfmg:crafting/materials/coke_oven",
+    "tfmg:crafting/materials/blast_furnace_output",
+    "tfmg:crafting/materials/blast_furnace_hatch",
+    "tfmg:crafting/materials/blast_furnace_reinforcement",
+    "tfmg:crafting/materials/fireproof_bricks",
+    "tfmg:crafting/materials/casting_basin",
+    "tfmg:crafting/materials/firebox",
+    "tfmg:smelting/fireproof_brick",
+    "tfmg:casting/steel",
+    "tfmg:crafting/materials/steel_ingot_from_compacting",
+    "tfmg:crafting/materials/steel_ingot_from_decompacting",
+    "tfmg:sequenced_assembly/steel_mechanism"
+  ]
+}

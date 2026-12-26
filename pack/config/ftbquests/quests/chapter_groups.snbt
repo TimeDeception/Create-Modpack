@@ -8,6 +8,13 @@
 			}
 		}
 		{
+			id: "46454DBE7E1E94F0"
+			icon: {
+				count: 1
+				id: "oritech:pulverizer_block"
+			}
+		}
+		{
 			id: "729122D736C67D2F"
 			icon: {
 				count: 1

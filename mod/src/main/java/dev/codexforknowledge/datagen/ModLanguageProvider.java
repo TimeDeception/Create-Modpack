@@ -20,6 +20,7 @@ public class ModLanguageProvider extends LanguageProvider {
         add(ModItems.MODULES.get(dev.codexforknowledge.item.ChipModule.ANDESITE).get(), "Andesite Module");
         add(ModItems.MODULES.get(dev.codexforknowledge.item.ChipModule.BRASS).get(), "Brass Module");
         add(ModItems.MODULES.get(dev.codexforknowledge.item.ChipModule.CLASS).get(), "Class Module");
+        add(ModItems.MODULES.get(dev.codexforknowledge.item.ChipModule.INDUSTRY).get(), "Industry Module");
         add(ModItems.MODULES.get(dev.codexforknowledge.item.ChipModule.NETWORK).get(), "Network Module");
         add(ModItems.GEMS.get(dev.codexforknowledge.item.Gem.INSIGHT).get(), "Insight Gem");
         add(ModItems.GEMS.get(dev.codexforknowledge.item.Gem.SCHOLAR).get(), "Scholar Gem");
@@ -139,6 +140,7 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".reward.skill_points", "+%s skill point(s) (%s unspent)");
         add(M + ".lock.entry", "Locked: %s, %s");
         add(M + ".lock.chapter", "Locked until Chapter %s: %s");
+        add(M + ".lock.chapter.how", "Complete the Chip to open Chapter Two");
         add(M + ".lock.hint.codex", "Learn it from a Codex");
         add(M + ".lock.hint.guide", "Learn it from this mod's guide");
         add(M + ".emi.locked.entry", "%s: %s");
@@ -190,8 +192,9 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".chip.modules", "Modules");
         add(M + ".chip.absorbed", "The Chip absorbed %s (%s / %s)");
         add(M + ".chip.complete.title", "Chapter One Complete");
-        add(M + ".chip.complete.subtitle", "The Chip holds every guide book");
+        add(M + ".chip.complete.subtitle", "Chapter Two: Industry is open");
         add(M + ".chip.complete.chat", "The Chip is complete: every Chapter One guide book is inside, and its modules are awake. Chapter One is done.");
+        add(M + ".chapter_two.chat", "Chapter Two: Industry is open for you. Oritech, TFMG, the rest of Integrated Dynamics and CC: Tweaked are unlocked; their machines need Rare Codices. Open the quest book's \"Chapter Two: Industry\" folder.");
         add(M + ".chip.tooltip.books", "Guide books: %s / %s");
         add(M + ".chip.tooltip.complete", "Complete (%s / %s books)");
         add(M + ".chip.tooltip.how", "Right-click books and modules onto it. Use: read books; sneak: gem sockets. Kept on death.");
@@ -202,6 +205,8 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".chip.module.class", "Class Module");
         add(M + ".chip.module.class.desc", "Your classes' XP bonus is 50% larger");
         add(M + ".chip.module.network", "Network Module");
+        add(M + ".chip.module.industry", "Industry Module");
+        add(M + ".chip.module.industry.desc", "+1 gem socket; the Network module links up to 16 machines");
         add(M + ".chip.module.network.desc", "Sneak + right-click machines to link them; read and switch them from anywhere a modem or antenna covers");
         // Milestone 17: machine links
         add(M + ".chip.links", "Links");

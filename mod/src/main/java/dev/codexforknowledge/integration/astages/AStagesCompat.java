@@ -78,7 +78,18 @@ public final class AStagesCompat {
         CodexForKnowledge.LOGGER.info("AStages integration enabled");
     }
 
-    public static Report lastReport() {
+    public static boolean hasStage(ServerPlayer player, String stage) {
+        return KubeJSServerUtils.playerHasStage(player, stage);
+    }
+
+    /** Adds a stage (silently). Returns true when the player didn't have it. */
+    public static boolean grantStage(ServerPlayer player, String stage) {
+        if (KubeJSServerUtils.playerHasStage(player, stage)) return false;
+        KubeJSServerUtils.addStageToPlayer(player, stage, false, false, false);
+        return true;
+    }
+
+        public static Report lastReport() {
         return lastReport;
     }
 

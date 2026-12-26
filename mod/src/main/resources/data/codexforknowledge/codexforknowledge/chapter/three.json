@@ -8,6 +8,10 @@
     "cgs",
     "create_radar",
     "create_hypertube",
-    "immersive_aircraft"
+    "immersive_aircraft",
+    "powergrid",
+    "createnuclear",
+    "createnucleartech",
+    "integratedscripting"
   ]
 }

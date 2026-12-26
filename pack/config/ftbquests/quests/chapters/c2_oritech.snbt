@@ -1,0 +1,243 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "c2_oritech"
+	group: "46454DBE7E1E94F0"
+	id: "59847299C703C7B1"
+	images: [ ]
+	order_index: 51
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "51A93F63F0E1BDCA"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "oritech:raw_nickel"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["28B4DC7DF8D28EA9"]
+			tags: ["codex/mod/oritech"]
+			tasks: [
+				{
+					id: "2DB19D16CE480773"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:raw_nickel"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "2D97B1D83C42C2AD"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/oritech/first_machines"]
+				}
+				{
+					id: "2F213D46BF6812BE"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "625F6FDEC7203E43"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "codexforknowledge:codex"
+			}
+			shape: "hexagon"
+			dependencies: ["51A93F63F0E1BDCA"]
+			tags: ["codex/mod/oritech"]
+			tasks: [
+				{
+					id: "5E56A6A9AC9C5078"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/oritech/first_machines"]
+				}
+			]
+			rewards: [
+				{
+					id: "57EAA3FC02D9D7BC"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "2E3CFEA01714F2C6"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "oritech:basic_generator_block"
+			}
+			dependencies: ["625F6FDEC7203E43"]
+			tags: ["codex/mod/oritech"]
+			tasks: [
+				{
+					id: "5C26CB24FB8317B3"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:basic_generator_block"
+					}
+					count: 1
+				}
+				{
+					id: "0FD5769D1B37CA06"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:energy_pipe"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "0CE1874178BC2B8A"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "2E6A2B1015C33093"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "17C78EC8BEF562C2"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "oritech:pulverizer_block"
+			}
+			dependencies: ["2E3CFEA01714F2C6"]
+			tags: ["codex/mod/oritech"]
+			tasks: [
+				{
+					id: "691A1072C8558596"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:pulverizer_block"
+					}
+					count: 1
+				}
+				{
+					id: "473AAE26B0C64894"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:powered_furnace_block"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "3BC606A7C9BFB8CD"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "4C2413D1BC92D7D8"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "7029C8B0EBFE046D"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "oritech:foundry_block"
+			}
+			dependencies: ["17C78EC8BEF562C2"]
+			tags: ["codex/mod/oritech"]
+			tasks: [
+				{
+					id: "6C2F2024E3F54F49"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:foundry_block"
+					}
+					count: 1
+				}
+				{
+					id: "7828ABF29034C906"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:steel_ingot"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "00211B72A1058F63"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "2429D6C40A182A96"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "codexforknowledge:industry_module"
+			}
+			dependencies: ["7029C8B0EBFE046D"]
+			tags: ["codex/mod/oritech"]
+			tasks: [
+				{
+					id: "320C30C4FD865475"
+					type: "item"
+					item: {
+						count: 1
+						id: "codexforknowledge:industry_module"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "4835BDBF28F6093C"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+				{
+					id: "6E465DAA9B9EC7C1"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "oritech:pulverizer_block"
+	}
+}

@@ -1,0 +1,76 @@
+# Chapter Two · TFMG: Steel (Rare entry tfmg/steel). Oil and Engines (Epic) waits for Chapter Three.
+
+[chapter]
+key = "c2_tfmg"
+group = "chapter_two"
+title = "TFMG: Steel"
+subtitle = "Coke ovens, a blast furnace and molten steel."
+icon = "tfmg:steel_ingot"
+order = 52
+
+[[quests]]
+key = "coal"
+title = "Fuel for Steel"
+description = [
+  "Steel needs coal coke, and coke needs a lot of coal. Stock up.",
+  "",
+  "Your reward is the Codex: Steel.",
+]
+icon = "minecraft:coal"
+depends = ["c2_industry:open"]
+tags = ["codex/mod/tfmg"]
+tasks = [{ type = "item", item = "minecraft:coal", count = 32 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/tfmg/steel"], title = "Codex: Steel" },
+  { type = "xp", amount = 100 },
+]
+
+[[quests]]
+key = "read"
+title = "Steel"
+description = ["Read the Codex to learn the coke oven, the blast furnace and casting."]
+icon = "codexforknowledge:codex"
+depends = ["coal"]
+tags = ["codex/mod/tfmg"]
+tasks = [{ type = "custom", tags = ["codex/knows/codexforknowledge/tfmg/steel"], title = "Know: Steel" }]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "coke"
+title = "Coal Coke"
+description = ["Build a coke oven and bake coal into coal coke."]
+icon = "tfmg:coke_oven"
+depends = ["read"]
+tags = ["codex/mod/tfmg"]
+tasks = [
+  { type = "item", item = "tfmg:coke_oven" },
+  { type = "item", item = "tfmg:coal_coke", count = 16 },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 2 }, { type = "xp", amount = 150 }]
+
+[[quests]]
+key = "blast_furnace"
+title = "Blast Furnace"
+description = ["Fireproof bricks, reinforcement, a hatch to feed it and an output for the molten metal."]
+icon = "tfmg:blast_furnace_output"
+depends = ["coke"]
+tags = ["codex/mod/tfmg"]
+tasks = [
+  { type = "item", item = "tfmg:fireproof_bricks", count = 16 },
+  { type = "item", item = "tfmg:blast_furnace_hatch" },
+  { type = "item", item = "tfmg:blast_furnace_output" },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 2 }, { type = "xp", amount = 200 }]
+
+[[quests]]
+key = "steel"
+title = "Molten Steel"
+description = ["Pour the blast furnace's molten steel into a casting basin. Steel mechanisms come next."]
+icon = "tfmg:steel_ingot"
+depends = ["blast_furnace"]
+tags = ["codex/mod/tfmg"]
+tasks = [
+  { type = "item", item = "tfmg:casting_basin" },
+  { type = "item", item = "tfmg:steel_ingot", count = 16 },
+]
+rewards = [{ type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }, { type = "xp", amount = 300 }]

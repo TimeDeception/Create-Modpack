@@ -4,7 +4,7 @@
 		#The base URL the API is exposed on, used for constructing URLs.
 		apiBaseUrl = "http://localhost:3000/"
 		#If the API should be enabled.
-		startApi = true
+		startApi = false
 
 	[core.general]
 		#If an anonymous mod startup analytics request may be sent to our analytics service.

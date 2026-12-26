@@ -1,0 +1,19 @@
+{
+  "name": "Steel",
+  "icon": "tfmg:steel_ingot",
+  "category": "codexforknowledge:industry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Steel",
+      "text": "Bake coal into $(l)coal coke$() in a coke oven. Build a blast furnace from fireproof bricks, reinforcement, a hatch and an output, then pour molten steel into a casting basin.$(br2)Steel makes steel mechanisms and much of Oritech's later gear."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Later",
+      "text": "Pumpjacks, distillation, engines and TFMG's electricity are the Epic Codex $(l)Oil and Engines$() (Chapter Three)."
+    }
+  ],
+  "sortnum": 2,
+  "advancement": "codexforknowledge:chapter_one/chip"
+}

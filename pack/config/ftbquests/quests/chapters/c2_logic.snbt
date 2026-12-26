@@ -1,0 +1,265 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "c2_logic"
+	group: "46454DBE7E1E94F0"
+	id: "208584EF5677FC80"
+	images: [ ]
+	order_index: 53
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1D7A827ACEF054D4"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "integrateddynamics:crystalized_menril_chunk"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["28B4DC7DF8D28EA9", "2401AD4EEE009604"]
+			tags: ["codex/mod/integrateddynamics"]
+			tasks: [
+				{
+					id: "6D851B6DC6AA02E4"
+					type: "item"
+					item: {
+						count: 1
+						id: "integrateddynamics:crystalized_menril_chunk"
+					}
+					count: 32
+				}
+			]
+			rewards: [
+				{
+					id: "6ADB4FCC51EA4E55"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/integrateddynamics/logic"]
+				}
+				{
+					id: "731E3C7A953E2034"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "6C567C435B54653E"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "codexforknowledge:codex"
+			}
+			shape: "hexagon"
+			dependencies: ["1D7A827ACEF054D4"]
+			tags: ["codex/mod/integrateddynamics"]
+			tasks: [
+				{
+					id: "7CBB07A1F4B9BB47"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/integrateddynamics/logic"]
+				}
+			]
+			rewards: [
+				{
+					id: "2F4F131DCA845657"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "75B696B66C5F122C"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "integrateddynamics:logic_programmer"
+			}
+			dependencies: ["6C567C435B54653E"]
+			tags: ["codex/mod/integrateddynamics"]
+			tasks: [
+				{
+					id: "5833742B6778E906"
+					type: "item"
+					item: {
+						count: 1
+						id: "integrateddynamics:logic_programmer"
+					}
+					count: 1
+				}
+				{
+					id: "5BDD3F3FC22D33D5"
+					type: "item"
+					item: {
+						count: 1
+						id: "integrateddynamics:variablestore"
+					}
+					count: 1
+				}
+				{
+					id: "58F04E27843F9B7F"
+					type: "item"
+					item: {
+						count: 1
+						id: "integrateddynamics:variable"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "2FF5E176546DFCF3"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "2FA9B2AEB6877D30"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "4F860C7142E6664A"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "integrateddynamics:part_inventory_reader"
+			}
+			dependencies: ["75B696B66C5F122C"]
+			tags: ["codex/mod/integrateddynamics"]
+			tasks: [
+				{
+					id: "20BC51E5CBCB1476"
+					type: "item"
+					item: {
+						count: 1
+						id: "integrateddynamics:part_inventory_reader"
+					}
+					count: 1
+				}
+				{
+					id: "4ECE87CF7D571715"
+					type: "item"
+					item: {
+						count: 1
+						id: "integrateddynamics:part_redstone_writer"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "41C8473B400C16AE"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "1148D38592C4FD6A"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "integratedtunnels:part_exporter_item"
+			}
+			shape: "hexagon"
+			dependencies: ["4F860C7142E6664A"]
+			tags: ["codex/mod/integrateddynamics"]
+			tasks: [
+				{
+					id: "500848D771FDFC79"
+					type: "item"
+					item: {
+						count: 1
+						id: "integratedtunnels:part_importer_item"
+					}
+					count: 1
+				}
+				{
+					id: "6624C005E6C2FD5A"
+					type: "item"
+					item: {
+						count: 1
+						id: "integratedtunnels:part_exporter_item"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "61ABC89603B5A32C"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/integrateddynamics/autocrafting"]
+				}
+				{
+					id: "0068EDF702A33367"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "0AB97235C690FEEF"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "integratedterminals:part_terminal_crafting_job"
+			}
+			shape: "hexagon"
+			dependencies: ["1148D38592C4FD6A"]
+			tags: ["codex/mod/integrateddynamics"]
+			tasks: [
+				{
+					id: "36004CA18BD07F3A"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/integrateddynamics/autocrafting"]
+				}
+				{
+					id: "6B8AB36B59D6B183"
+					type: "item"
+					item: {
+						count: 1
+						id: "integratedcrafting:part_interface_crafting"
+					}
+					count: 1
+				}
+				{
+					id: "301C9CB96E55D6F8"
+					type: "item"
+					item: {
+						count: 1
+						id: "integratedterminals:part_terminal_crafting_job"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "2C1A93683ADDCD46"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+				{
+					id: "076EF7878527BE39"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "integrateddynamics:logic_programmer"
+	}
+}

@@ -1,0 +1,71 @@
+# Chapter Two · CC: Tweaked: Advanced Computing (Rare entry computercraft/advanced).
+
+[chapter]
+key = "c2_computers"
+group = "chapter_two"
+title = "CC: Tweaked: Advanced Computing"
+subtitle = "Colour screens, turtles and the ender modem."
+icon = "computercraft:turtle_normal"
+order = 54
+
+[[quests]]
+key = "gold"
+title = "Gold for Circuits"
+description = [
+  "Advanced computers are cased in gold. Your Chapter One computer is where this starts.",
+  "",
+  "Your reward is the Codex: Advanced Computing.",
+]
+icon = "minecraft:gold_ingot"
+depends = ["c2_industry:open", "sub_network:computer"]
+tags = ["codex/mod/computercraft"]
+tasks = [{ type = "item", item = "minecraft:gold_ingot", count = 16 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/computercraft/advanced"], title = "Codex: Advanced Computing" },
+  { type = "xp", amount = 100 },
+]
+
+[[quests]]
+key = "read"
+title = "Advanced Computing"
+description = ["Read the Codex to learn advanced computers and monitors, turtles and the ender modem."]
+icon = "codexforknowledge:codex"
+depends = ["gold"]
+tags = ["codex/mod/computercraft"]
+tasks = [{ type = "custom", tags = ["codex/knows/codexforknowledge/computercraft/advanced"], title = "Know: Advanced Computing" }]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "advanced"
+title = "In Colour"
+description = ["Advanced computers and monitors show colour and take mouse clicks: build a status board for your base."]
+icon = "computercraft:computer_advanced"
+depends = ["read"]
+tags = ["codex/mod/computercraft"]
+tasks = [
+  { type = "item", item = "computercraft:computer_advanced" },
+  { type = "item", item = "computercraft:monitor_advanced", count = 4 },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 2 }, { type = "xp", amount = 150 }]
+
+[[quests]]
+key = "turtle"
+title = "Turtle"
+description = ["A turtle is a computer that moves, digs and builds. Give it a diamond pickaxe and run `excavate 5`."]
+icon = "computercraft:turtle_normal"
+depends = ["read"]
+tags = ["codex/mod/computercraft"]
+tasks = [{ type = "item", item = "computercraft:turtle_normal" }]
+rewards = [{ type = "xp", amount = 200 }]
+
+[[quests]]
+key = "ender_modem"
+title = "Ender Modem"
+description = [
+  "The ender modem reaches across dimensions. Within 8 blocks of a linked machine, it lets your Chip reach it from the Nether or the End.",
+]
+icon = "computercraft:wireless_modem_advanced"
+depends = ["advanced"]
+tags = ["codex/mod/computercraft"]
+tasks = [{ type = "item", item = "computercraft:wireless_modem_advanced" }]
+rewards = [{ type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }, { type = "xp", amount = 300 }]

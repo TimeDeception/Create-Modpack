@@ -1,0 +1,51 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "integrateddynamics"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "integratedtunnels"
+    }
+  ],
+  "mod": "integrateddynamics",
+  "tier": "rare",
+  "title": "Logic Networks",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:integrateddynamics/storage_network"
+  ],
+  "machines": [
+    "integrateddynamics:logic_programmer",
+    "integrateddynamics:portable_logic_programmer",
+    "integrateddynamics:variablestore",
+    "integrateddynamics:materializer",
+    "integrateddynamics:proxy",
+    "integrateddynamics:delay",
+    "integrateddynamics:part_inventory_reader",
+    "integrateddynamics:part_redstone_writer",
+    "integratedtunnels:part_importer_item",
+    "integratedtunnels:part_exporter_item",
+    "integratedtunnels:part_importer_fluid",
+    "integratedtunnels:part_exporter_fluid",
+    "integratedtunnels:part_interface_fluid"
+  ],
+  "recipes": [
+    "integrateddynamics:crafting/logic_programmer",
+    "integrateddynamics:crafting/logic_programmer_to_portable",
+    "integrateddynamics:crafting/logic_programmer_from_portable",
+    "integrateddynamics:crafting/variablestore",
+    "integrateddynamics:crafting/variable",
+    "integrateddynamics:crafting/materializer",
+    "integrateddynamics:crafting/proxy",
+    "integrateddynamics:crafting/delay",
+    "integrateddynamics:crafting/part_inventory_reader",
+    "integrateddynamics:crafting/part_redstone_writer",
+    "integratedtunnels:crafting/part_importer_item",
+    "integratedtunnels:crafting/part_exporter_item",
+    "integratedtunnels:crafting/part_importer_fluid",
+    "integratedtunnels:crafting/part_exporter_fluid",
+    "integratedtunnels:crafting/part_interface_fluid"
+  ]
+}
