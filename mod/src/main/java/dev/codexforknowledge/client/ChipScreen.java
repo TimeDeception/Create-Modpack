@@ -59,6 +59,11 @@ public class ChipScreen extends Screen {
         int by = y0 + h - 24;
         addRenderableWidget(Button.builder(Component.translatable("codexforknowledge.chip.sockets"),
                 b -> Minecraft.getInstance().setScreen(new GuideSocketsScreen())).bounds(x0 + 8, by, 100, 18).build()).active = Chip.hasGuide(chip);
+        Button links = Button.builder(Component.translatable("codexforknowledge.chip.links"),
+                b -> Minecraft.getInstance().setScreen(new ChipLinksScreen())).bounds(x0 + 112, by, 100, 18).build();
+        var p = Minecraft.getInstance().player;
+        links.active = p != null && dev.codexforknowledge.item.ChipLinks.canLink(chip, p.level().registryAccess());
+        addRenderableWidget(links);
         addRenderableWidget(Button.builder(Component.translatable("gui.done"), b -> onClose()).bounds(x0 + W - 88, by, 80, 18).build());
     }
 

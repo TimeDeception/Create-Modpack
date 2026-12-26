@@ -14,7 +14,9 @@ public enum ChipModule {
     /** +1 gem socket, and gems work as if the guide were one tier higher. */
     BRASS(ChatFormatting.GOLD),
     /** Your classes' XP bonus is 50% larger. */
-    CLASS(ChatFormatting.LIGHT_PURPLE);
+    CLASS(ChatFormatting.LIGHT_PURPLE),
+    /** Link machines (sneak + right-click them) to read their status and flip their levers remotely (Milestone 17). */
+    NETWORK(ChatFormatting.AQUA);
 
     /** How much larger the class XP bonus is with a Class module. */
     public static final double CLASS_BOOST = 1.5;

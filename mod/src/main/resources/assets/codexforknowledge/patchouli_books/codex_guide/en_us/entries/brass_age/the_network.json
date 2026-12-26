@@ -1,0 +1,29 @@
+{
+  "name": "The Network",
+  "icon": "computercraft:wireless_modem_normal",
+  "category": "codexforknowledge:brass_age",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Players and machines talk",
+      "text": "Redstone links, radios and computers let your machines send signals without wires.$(br2)The $(l)Network$() quest chapter starts with a pair of Create redstone links and gives the Codex: The Network, which opens basic CC: Tweaked computers, modems and pocket computers before Chapter Two."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Relays",
+      "text": "These carry the Chip's signal: $(li)wireless modems (an ender modem reaches other dimensions)$(li)Radiologistics antennas and radio transmitters$(li)the CC redstone link bridge"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:chip/network_module",
+      "text": "Right-click it onto a complete Chip."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Remote control",
+      "text": "Sneak + right-click a machine with the Chip to link it (up to 8). With a relay within 8 blocks of it, right-click the Chip → $(l)Links$() shows its speed, stock, fluid and power from anywhere.$(br2)Linked levers and buttons can be flipped from the list: wire one to a clutch or gearshift to start a line from afar."
+    }
+  ],
+  "sortnum": 11,
+  "advancement": "codexforknowledge:guide/uncommon"
+}

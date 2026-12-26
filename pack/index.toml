@@ -589,6 +589,10 @@ file = "config/ftbquests/quests/chapters/sub_marketplace.snbt"
 hash = "5619a10b842b6c37a1576aad94bb99b507f5dc2b505fcdf7cb75f5437b8f010d"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/sub_network.snbt"
+hash = "f36286b1d9236b219fb7cb36703cd991a1120a38ff737aa7abc5f1bfe26e9319"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/sub_new_age.snbt"
 hash = "754c7629368ba3c708a8b526d9ea5360586712ad85fcd8fb7726c131f6a415bd"
 
@@ -630,7 +634,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "634f07c3a6589034301719e1393d63dccdd3d248d422ca89e81204121a46392a"
+hash = "7bf2a04fb9515cf3dbc224cae5a4a3b4c83f666a0d0046c9aaed601bb0f885f1"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/experiment_common.snbt"
@@ -1416,8 +1420,8 @@ hash = "3b5df3897be1d098cbc602020dc69d85442596fc62983c8862d46c1da1a8039d"
 metafile = true
 
 [[files]]
-file = "mods/codexforknowledge-1.0.0-beta.7.jar"
-hash = "3a41985ba0b55848e2cd04344656cc279fa633c74a1c7e465966899f6af3c8f0"
+file = "mods/codexforknowledge-1.0.0-beta.8.jar"
+hash = "e571c08e68a5c7629b2e9028e43ff51a2f465445c90747f1fada2ab9201faeaa"
 
 [[files]]
 file = "mods/collective.pw.toml"

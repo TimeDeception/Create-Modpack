@@ -1,12 +1,12 @@
 name = "Codex for Knowledge"
 author = "Codex for Knowledge"
-version = "1.0.0-beta.7"
+version = "1.0.0-beta.8"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "824cd153fa0dd4c3cf2cd55f74638db475699b29f83965d4fa482a6f81d92780"
+hash = "80149815074b09dbeaa7ff457e0feee7869e3c9155fc6ca4deebc50e94ba0fd5"
 
 [versions]
 minecraft = "1.21.1"

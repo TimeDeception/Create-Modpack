@@ -555,6 +555,21 @@ Your checks:
 - Quests encourage players to build a network so players and machines can talk, and machines can be used remotely (CC: Tweaked modems and pocket computers, Create Radiologistics, CC Redstone Link).
 - Later, the Chip links remotely to Create, Integrated Dynamics, drawers and Sophisticated Storage, and controls a company's machines.
 
+**Milestone 17: built 2026-12-25 (1.0.0-beta.8).** 62/62 game tests pass; the full pack boots.
+- **Submodule 19, "CC: Tweaked & Radio: The Network"** (quest chapter `sub_network`): redstone links → Codex: The Network → computer and monitor → wireless modems and a pocket computer → the CC redstone link bridge; side quests for the Link Tablet and Radiologistics' antenna and transmitter; then Remote Control with the Chip.
+- **Knowledge `computercraft/network` (Uncommon):** opens basic CC: Tweaked (computer, monitor, cables, wired and wireless modems, disk drive and disks, speaker, printer, redstone relay, pocket computer with modem or speaker upgrades) and the CC redstone link bridge. The rest of CC: Tweaked (advanced computers, turtles, ender modem) stays Chapter Two.
+- **Chip Network module** (wireless modem, brass sheets, electron tube): sneak + right-click blocks with a complete Chip to link up to 8. Chip → **Links** shows each one live: block, position, on/off, Create speed or overstressed, items, fluid, FE, redstone. Levers toggle and buttons press from the list.
+- **Relays:** a linked machine is reachable when its chunk is loaded and a block in `#codexforknowledge:network_relays` (wireless modems, Radiologistics antenna and transmitter, the redstone link bridge) is within 8 blocks. Another dimension needs `#codexforknowledge:network_relays_interdimensional` (the ender modem, Chapter Two).
+- The first remote flip grants `codexforknowledge:network/remote_control` (the Remote Control quest).
+- Not yet: company-shared links and remote storage access (Chapter Two, with Integrated Dynamics and Sophisticated Storage).
+
+Your checks:
+1. Quest book → "CC: Tweaked & Radio: The Network": craft 2 redstone links, read the Codex, then a computer and monitor are craftable (advanced computers stay locked).
+2. Craft a Network module and put it in your complete Chip; the Chip screen's Links button lights up.
+3. Sneak + right-click a lever with the Chip: "Linked Lever (1 / 8)". In Links it says No signal; place a wireless modem within 8 blocks and it shows Off with a Toggle button.
+4. Toggle it from far away (loaded chunks): the lever flips, and the Remote Control quest completes.
+5. Link a Create machine and a chest: Links shows RPM (or Overstressed) and items.
+
 **Milestone 18: cybernetics and implants**
 - Cybernetics fit the armor slots (mix and match like vanilla pieces, set synergy by use case) and are upgraded with Oritech.
 - Clockware implants synergize with them.

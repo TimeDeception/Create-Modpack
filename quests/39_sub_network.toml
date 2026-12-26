@@ -1,0 +1,121 @@
+# Chapter One · Submodule 19: Create + CC: Tweaked, Radiologistics and the Link Tablet: the network (Milestone 17).
+# CC: Tweaked is a Chapter Two mod: this submodule opens only basic computers, modems and pocket computers.
+
+[chapter]
+key = "sub_network"
+group = "chapter_one"
+title = "CC: Tweaked & Radio: The Network"
+subtitle = "Computers, modems and radios: let players and machines talk, and run machines from afar."
+icon = "computercraft:wireless_modem_normal"
+order = 28
+
+[[quests]]
+key = "signals"
+title = "Signals"
+description = [
+  "A pair of Create redstone links sends a signal without wires: give both the same two items as a frequency.",
+  "",
+  "That's the start of a network. Your reward is the Codex: The Network, which opens basic CC: Tweaked computers, modems and pocket computers ahead of Chapter Two.",
+]
+icon = "create:redstone_link"
+depends = ["create_core:brass_working"]
+tags = ["codex/mod/computercraft"]
+tasks = [{ type = "item", item = "create:redstone_link", count = 2 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/computercraft/network"], title = "Codex: The Network" },
+  { type = "xp", amount = 50 },
+]
+
+[[quests]]
+key = "computer"
+title = "A Computer"
+description = [
+  "Read the Network Codex, then build a computer and a monitor.",
+  "",
+  "Computers run Lua programs: right-click one and type \"help\". Put the monitor next to it and try \"monitor right hello\".",
+]
+icon = "computercraft:computer_normal"
+depends = ["signals"]
+tags = ["codex/mod/computercraft"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/computercraft/network"], title = "Know: The Network" },
+  { type = "item", item = "computercraft:computer_normal" },
+  { type = "item", item = "computercraft:monitor_normal" },
+]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "wireless"
+title = "Over the Air"
+description = [
+  "Wireless modems let computers talk across your base with rednet. A pocket computer with a modem crafted onto it talks to them from your hand.",
+  "",
+  "Modems also count as network relays for the Chip (see Remote Control).",
+]
+icon = "computercraft:pocket_computer_normal"
+depends = ["computer"]
+tags = ["codex/mod/computercraft"]
+tasks = [
+  { type = "item", item = "computercraft:wireless_modem_normal", count = 2 },
+  { type = "item", item = "computercraft:pocket_computer_normal" },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 100 }]
+
+[[quests]]
+key = "bridge"
+title = "Computers Meet Create"
+description = [
+  "The Redstone Link Bridge lets a computer read and send Create redstone link frequencies: a program can start your farms, open gates or count deliveries.",
+]
+icon = "cccredstonelink:redstone_link_bridge"
+depends = ["wireless"]
+tags = ["codex/mod/computercraft"]
+tasks = [{ type = "item", item = "cccredstonelink:redstone_link_bridge" }]
+rewards = [{ type = "xp", amount = 150 }]
+
+[[quests]]
+key = "tablet"
+title = "Link Tablet"
+description = [
+  "The Redstone Link Tablet is a handheld panel of redstone link buttons. Set its frequencies and run machines from anywhere in range.",
+]
+icon = "linktablet:tablet"
+depends = ["signals"]
+tasks = [{ type = "item", item = "linktablet:tablet" }]
+rewards = [{ type = "xp", amount = 150 }]
+
+[[quests]]
+key = "radio"
+title = "On the Air"
+description = [
+  "Create: Radiologistics sends signals by radio. An antenna and a radio transmitter carry them much further than a redstone link.",
+  "",
+  "Both are network relays for the Chip too.",
+]
+icon = "radiologistics:antenna"
+depends = ["signals"]
+tasks = [
+  { type = "item", item = "radiologistics:antenna" },
+  { type = "item", item = "radiologistics:radio_transmitter" },
+]
+rewards = [{ type = "xp", amount = 150 }]
+
+[[quests]]
+key = "remote_control"
+title = "Remote Control"
+subtitle = "The Chip joins the network"
+description = [
+  "Craft a Network module and right-click it onto your complete Chip.",
+  "",
+  "Sneak + right-click a machine with the Chip to link it (up to 8). Put a wireless modem or antenna within 8 blocks of it. Then right-click the Chip → Links: see its speed, stock, fluid and power from anywhere, and flip linked levers.",
+  "",
+  "Wire a lever to a clutch or gearshift and you can start or stop a whole line from across the world.",
+]
+icon = "codexforknowledge:network_module"
+depends = ["wireless", "mastery:the_chip"]
+tags = ["codex/mod/computercraft"]
+tasks = [{ type = "advancement", advancement = "codexforknowledge:network/remote_control", title = "Flip a lever remotely" }]
+rewards = [
+  { type = "custom", tags = ["codex/skill_points/1"], title = "1 skill point" },
+  { type = "item", item = "numismatics:cog", count = 2 },
+]
