@@ -1,0 +1,64 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ],
+  "mod": "oritech",
+  "tier": "rare",
+  "title": "First Machines",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "oritech:pulverizer_block",
+    "oritech:powered_furnace_block",
+    "oritech:foundry_block",
+    "oritech:basic_generator_block",
+    "oritech:charger_block",
+    "oritech:assembler_block",
+    "oritech:centrifuge_block",
+    "oritech:fragment_forge_block",
+    "oritech:small_storage_block",
+    "oritech:energy_pipe",
+    "oritech:item_pipe",
+    "oritech:fluid_pipe",
+    "oritech:item_filter_block",
+    "oritech:pump_block",
+    "oritech:small_tank_block",
+    "oritech:machine_core_1",
+    "oritech:machine_speed_addon",
+    "oritech:machine_efficiency_addon"
+  ],
+  "recipes": [
+    "oritech:crafting/pulverizer",
+    "oritech:crafting/pulverizeralt",
+    "oritech:crafting/electricfurnace",
+    "oritech:crafting/electricfurnacealt",
+    "oritech:crafting/foundry",
+    "oritech:crafting/basicgen",
+    "oritech:crafting/charger",
+    "oritech:crafting/chargeralt",
+    "oritech:crafting/assembler",
+    "oritech:crafting/assembleralt",
+    "oritech:crafting/centrifuge",
+    "oritech:crafting/centrifugealt",
+    "oritech:crafting/crusher",
+    "oritech:crafting/smallstorage",
+    "oritech:crafting/energy",
+    "oritech:crafting/item",
+    "oritech:crafting/fluidpipe",
+    "oritech:crafting/itemfilter",
+    "oritech:crafting/pump",
+    "oritech:crafting/stank",
+    "oritech:crafting/core1",
+    "oritech:crafting/addon/speed",
+    "oritech:crafting/addon/eff",
+    "oritech:crafting/frame",
+    "oritech:crafting/wrench",
+    "oritech:motor/motorcraft",
+    "oritech:motor/manualbattery"
+  ]
+}

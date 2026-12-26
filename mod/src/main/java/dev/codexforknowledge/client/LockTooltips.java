@@ -25,8 +25,12 @@ public final class LockTooltips {
                     event.getToolTip().add(Component.translatable(e.entry().taughtBy().isEmpty()
                             ? "codexforknowledge.lock.hint.codex" : "codexforknowledge.lock.hint.guide").withStyle(ChatFormatting.GRAY));
                 }
-                case LockRules.ChapterLock c ->
-                        event.getToolTip().add(c.title().copy().withStyle(ChatFormatting.DARK_RED));
+                case LockRules.ChapterLock c -> {
+                    event.getToolTip().add(c.title().copy().withStyle(ChatFormatting.DARK_RED));
+                    if (c.chapter().number() == 2) {
+                        event.getToolTip().add(Component.translatable("codexforknowledge.lock.chapter.how").withStyle(ChatFormatting.GRAY));
+                    }
+                }
             }
         });
     }

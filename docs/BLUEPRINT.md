@@ -570,13 +570,34 @@ Your checks:
 4. Toggle it from far away (loaded chunks): the lever flips, and the Remote Control quest completes.
 5. Link a Create machine and a chest: Links shows RPM (or Overstressed) and items.
 
-**Milestone 18: cybernetics and implants**
+**Release decision (2026-12-25):** the first official release, **1.0.0**, is Chapter One plus the playable opening of Chapter Two, so friends can play through Chapter One and keep going for a while. Shipped to the `playtest` branch on 2026-12-26. Cybernetics and relic classes move after the release (now Milestones 19 and 20); friends get them through auto-update.
+
+**Milestone 18: Chapter Two opening (built 2026-12-25, 1.0.0)** 64/64 game tests pass.
+- **The gate:** completing the Chip opens Chapter Two **for that player only** (AStages stage `codex.chapter.2`, granted when `codexforknowledge:chapter_one/chip` completes, and again on login for Chips completed earlier). The Chip's title subtitle says "Chapter Two: Industry is open", and a chat line explains it. Locked Chapter Two items say "Complete the Chip to open Chapter Two".
+- **Chapter Two mods:** Oritech (+ Oritech Things), TFMG, the rest of Integrated Dynamics (Terminals, Tunnels, Crafting) and CC: Tweaked. Create Nuclear, Create Nuclear Tech, Powergrid and Integrated Scripting moved to Chapter Three.
+- **Rare Codices** (opening, taught by quests): `oritech/first_machines` (pulverizer, powered furnace, foundry, basic generator, charger, assembler, centrifuge, fragment forge, energy storage, pipes, pump, tank, machine core 1, speed and efficiency addons), `tfmg/steel` (coke oven, blast furnace parts, fireproof bricks, casting basin, firebox, steel mechanism), `integrateddynamics/logic` (logic programmer, variable store, materializer, proxy, delay, inventory reader, redstone writer, item and fluid importers and exporters), `integrateddynamics/autocrafting` (crafting interface, crafting writer, crafting job terminal), `computercraft/advanced` (advanced computer and monitor, turtles, ender modem, advanced pocket computer).
+- **Epic Codices that keep the rest locked** (no quest teaches them yet; Chapter Three): `oritech/heavy_industry` (laser arm, deep drill, atomic forge, accelerator, reactor, nukes, exo armor, augment stations, the bigger generators…) and `tfmg/petrochemicals` (pumpjack, distillation, engines, TFMG electricity, weapons).
+- **Quests:** a new **Chapter Two: Industry** folder: Industry Opens (needs The Chip), then Oritech: First Machines (6), TFMG: Steel (5), Integrated Dynamics: Logic & Autocrafting (6), CC: Tweaked: Advanced Computing (5), and the **Industrialist** goal.
+- **Chip Industry module** (Oritech motor, steel, machine core, battery): +1 gem socket, and the Network module links up to 16 machines.
+- **Codex loot:** a player with Chapter Two open can find Chapter Two Codices.
+- **Guide:** new category "Chapter Two: Industry" (opens with the Chip).
+- **Server fix:** Integrated REST's web API (`startApi`) is now off. It listened on port 3000 on every network interface with no login, and a taken port stopped the server right after start (this also hit the Milestone 17 boot test).
+- Mastery note: the new Rare entries count toward Integrated Dynamics and CC: Tweaked mastery, so their higher ranks now reach into Chapter Two.
+
+Your checks:
+1. Complete a Chip (or `/advancement grant @s only codexforknowledge:chapter_one/chip`): the title's subtitle and a chat line say Chapter Two is open. Oritech items stop saying "Locked until Chapter 2".
+2. A second player without a Chip still sees Chapter Two locked.
+3. Quest book → Chapter Two: Industry: Industry Opens completes; each chapter's first quest gives a Rare Codex; reading it opens its machines; the guide shows Rare and one more socket.
+4. A Heavy Industry machine (e.g. `oritech:laser_arm_block`) stays locked, naming the Epic Codex.
+5. Craft the Industry module and put it in the Chip: one more socket, and Links says "Up to 16 links".
+
+**Milestone 19: cybernetics and implants (after 1.0.0)**
 - Cybernetics fit the armor slots (mix and match like vanilla pieces, set synergy by use case) and are upgraded with Oritech.
 - Clockware implants synergize with them.
 - Netherite implants.
 - Smithing trims and templates work on both.
 
-**Milestone 19: relic classes and rituals**
+**Milestone 20: relic classes and rituals (after 1.0.0)**
 - Luck, Lootr and Artifacts feed **relic classes** (e.g. Relic Hunter, Luckbringer).
 - Finding and mastering relics grants **titles**: stats and buffs that also benefit the holder's class.
 - Later, relics are ritual ingredients for Mythic and the Sudo/root tier.

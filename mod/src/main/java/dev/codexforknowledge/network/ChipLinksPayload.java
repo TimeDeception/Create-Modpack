@@ -27,7 +27,7 @@ public record ChipLinksPayload(List<ChipLinks.Status> links) implements CustomPa
             ChipLinks.Status::new);
 
     public static final StreamCodec<RegistryFriendlyByteBuf, ChipLinksPayload> STREAM_CODEC =
-            STATUS.apply(ByteBufCodecs.list(ChipLinks.LIMIT)).map(ChipLinksPayload::new, ChipLinksPayload::links);
+            STATUS.apply(ByteBufCodecs.list(ChipLinks.LIMIT_INDUSTRY)).map(ChipLinksPayload::new, ChipLinksPayload::links);
 
     @Override
     public Type<? extends CustomPacketPayload> type() {

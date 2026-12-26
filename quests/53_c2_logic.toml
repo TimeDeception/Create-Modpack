@@ -1,0 +1,103 @@
+# Chapter Two · Integrated Dynamics: Logic and Autocrafting (Rare entries integrateddynamics/logic and /autocrafting).
+
+[chapter]
+key = "c2_logic"
+group = "chapter_two"
+title = "Integrated Dynamics: Logic & Autocrafting"
+subtitle = "Networks that read, decide and craft."
+icon = "integrateddynamics:logic_programmer"
+order = 53
+
+[[quests]]
+key = "menril"
+title = "More Menril"
+description = [
+  "Logic parts are built from crystalized menril. Your Chapter One storage network is the base you'll build on.",
+  "",
+  "Your reward is the Codex: Logic Networks.",
+]
+icon = "integrateddynamics:crystalized_menril_chunk"
+depends = ["c2_industry:open", "sub_integrated_dynamics:early_storage"]
+tags = ["codex/mod/integrateddynamics"]
+tasks = [{ type = "item", item = "integrateddynamics:crystalized_menril_chunk", count = 32 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/integrateddynamics/logic"], title = "Codex: Logic Networks" },
+  { type = "xp", amount = 100 },
+]
+
+[[quests]]
+key = "read"
+title = "Logic Networks"
+description = ["Read the Codex to learn the logic programmer, variable store, readers, writers, importers and exporters."]
+icon = "codexforknowledge:codex"
+depends = ["menril"]
+tags = ["codex/mod/integrateddynamics"]
+tasks = [{ type = "custom", tags = ["codex/knows/codexforknowledge/integrateddynamics/logic"], title = "Know: Logic Networks" }]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "programmer"
+title = "Variables"
+description = ["The logic programmer writes variable cards; the variable store keeps them on the network."]
+icon = "integrateddynamics:logic_programmer"
+depends = ["read"]
+tags = ["codex/mod/integrateddynamics"]
+tasks = [
+  { type = "item", item = "integrateddynamics:logic_programmer" },
+  { type = "item", item = "integrateddynamics:variablestore" },
+  { type = "item", item = "integrateddynamics:variable", count = 8 },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 2 }, { type = "xp", amount = 150 }]
+
+[[quests]]
+key = "low_stock"
+title = "Low Stock"
+description = [
+  "An inventory reader counts an item in a chest; a redstone writer outputs a signal when the count is low.",
+  "",
+  "Wire it to a Create clutch, and your production line runs only when you need more.",
+]
+icon = "integrateddynamics:part_inventory_reader"
+depends = ["programmer"]
+tags = ["codex/mod/integrateddynamics"]
+tasks = [
+  { type = "item", item = "integrateddynamics:part_inventory_reader" },
+  { type = "item", item = "integrateddynamics:part_redstone_writer" },
+]
+rewards = [{ type = "xp", amount = 200 }]
+
+[[quests]]
+key = "tunnels"
+title = "Importers and Exporters"
+description = [
+  "Importers pull items out of a machine onto the network; exporters push them in. Together they replace belts between machines.",
+  "",
+  "Your reward is the Codex: Autocrafting.",
+]
+icon = "integratedtunnels:part_exporter_item"
+depends = ["low_stock"]
+tags = ["codex/mod/integrateddynamics"]
+tasks = [
+  { type = "item", item = "integratedtunnels:part_importer_item" },
+  { type = "item", item = "integratedtunnels:part_exporter_item" },
+]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/integrateddynamics/autocrafting"], title = "Codex: Autocrafting" },
+  { type = "xp", amount = 200 },
+]
+
+[[quests]]
+key = "autocrafting"
+title = "Autocrafting"
+description = [
+  "Read the Codex. Put a crafting interface on a crafting table or machine, give it recipe cards, and order items from the crafting job terminal.",
+]
+icon = "integratedterminals:part_terminal_crafting_job"
+depends = ["tunnels"]
+tags = ["codex/mod/integrateddynamics"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/integrateddynamics/autocrafting"], title = "Know: Autocrafting" },
+  { type = "item", item = "integratedcrafting:part_interface_crafting" },
+  { type = "item", item = "integratedterminals:part_terminal_crafting_job" },
+]
+rewards = [{ type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }, { type = "xp", amount = 300 }]

@@ -1,0 +1,50 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tfmg"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "mod": "tfmg",
+  "tier": "epic",
+  "title": "Oil and Engines",
+  "mastery": 5,
+  "requires": [
+    "codexforknowledge:tfmg/steel"
+  ],
+  "machines": [
+    "tfmg:pumpjack_base",
+    "tfmg:pumpjack_crank",
+    "tfmg:pumpjack_hammer",
+    "tfmg:steel_distillation_controller",
+    "tfmg:steel_distillation_output",
+    "tfmg:regular_engine",
+    "tfmg:large_engine",
+    "tfmg:radial_engine",
+    "tfmg:turbine_engine",
+    "tfmg:simple_large_engine",
+    "tfmg:engine_controller",
+    "tfmg:generator",
+    "tfmg:electric_motor",
+    "tfmg:transformer",
+    
+    "tfmg:accumulator",
+    "tfmg:industrial_mixer",
+    "tfmg:centrifuge",
+    "tfmg:compressor",
+    "tfmg:winding_machine",
+    "tfmg:polarizer",
+    "tfmg:surface_scanner",
+    "tfmg:flarestack",
+    "tfmg:flamethrower",
+    "tfmg:napalm_bomb",
+    "tfmg:pipe_bomb",
+    "tfmg:thermite_grenade",
+    "tfmg:advanced_potato_cannon",
+    "tfmg:quad_potato_cannon"
+  ]
+}

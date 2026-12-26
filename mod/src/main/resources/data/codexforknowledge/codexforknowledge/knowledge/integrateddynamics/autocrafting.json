@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "integrateddynamics"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "integratedcrafting"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "integratedterminals"
+    }
+  ],
+  "mod": "integrateddynamics",
+  "tier": "rare",
+  "title": "Autocrafting",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:integrateddynamics/logic"
+  ],
+  "machines": [
+    "integratedcrafting:part_interface_crafting",
+    "integratedcrafting:part_crafting_writer",
+    "integratedterminals:part_terminal_crafting_job"
+  ],
+  "recipes": [
+    "integratedcrafting:crafting/part_interface_crafting",
+    "integratedcrafting:crafting/part_crafting_writer",
+    "integratedterminals:crafting/part_terminal_crafting_job"
+  ]
+}

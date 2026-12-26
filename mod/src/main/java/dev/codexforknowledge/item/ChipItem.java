@@ -53,7 +53,7 @@ public class ChipItem extends Item {
                 var result = ChipLinks.toggle(stack, pos);
                 Component name = level.getBlockState(ctx.getClickedPos()).getBlock().getName();
                 player.displayClientMessage(Component.translatable("codexforknowledge.chip.links." + result.name().toLowerCase(java.util.Locale.ROOT),
-                        name, ChipLinks.links(stack).size(), ChipLinks.LIMIT).withStyle(result == ChipLinks.LinkResult.FULL ? ChatFormatting.RED : ChatFormatting.AQUA), true);
+                        name, ChipLinks.links(stack).size(), ChipLinks.limit(stack)).withStyle(result == ChipLinks.LinkResult.FULL ? ChatFormatting.RED : ChatFormatting.AQUA), true);
             }
         }
         return net.minecraft.world.InteractionResult.sidedSuccess(level.isClientSide());

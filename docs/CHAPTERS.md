@@ -1,13 +1,13 @@
 # Chapters (release plan)
 
-**1.0 = Chapter One** (decided 2026-12-21): Create plus 20 key mods. Its quests and rewards go up to **Uncommon** knowledge. Each later chapter update adds new Codices, recipes and quests for advanced machines and energy, so players get stronger and can explore and mine further.
+**1.0 = Chapter One plus the opening of Chapter Two** (decided 2026-12-21; Chapter Two opening added 2026-12-25): Create plus 20 key mods. Its quests and rewards go up to **Uncommon** knowledge. Each later chapter update adds new Codices, recipes and quests for advanced machines and energy, so players get stronger and can explore and mine further.
 
 ## Chapters ↔ tiers ↔ world tiers (proposal)
 
 | Chapter | Release | Knowledge tiers it teaches | Apotheosis world tier it's balanced for | Theme |
 |---|---|---|---|---|
 | **One: Foundations** | 1.0 | Common → **Uncommon** | Haven → Frontier | Create basics, clean energy, storage, small trade, gear |
-| Two: Industry | 1.1 / 2.0 | **Rare** | Ascent | Advanced machines and energy grids, refining, bigger automation |
+| Two: Industry | opening in 1.0; rest 1.1 / 2.0 | **Rare** | Ascent | Advanced machines and energy grids, refining, bigger automation |
 | Three: Frontier | next | **Epic** | Summit | Exploration and mining: aircraft, deep resources, defence |
 | Four: Pinnacle | next | **Mythic** | Pinnacle | Endgame tech, mastery capstones |
 | **Five: Sudo** | after the endgame | **Sudo** (red) | Beyond Pinnacle | Over-powered post-endgame content: what you build after "finishing" the pack |
@@ -25,6 +25,7 @@ Libraries and quality-of-life or client mods (EMI, Jade, graves, minimap) are ne
 - **Chapter files:** `data/codexforknowledge/codexforknowledge/chapter/{one..five}.json` list each chapter's mods. A pack can override them with the same id.
 - **Current chapter:** set in the SERVER config, `config/codexforknowledge-server.toml` → `currentChapter` (default 1).
 - **Testing or admin bypass:** `/astages add <player> codex.chapter.2` lifts Chapter 2's locks for that player.
+- **Per player (1.0.0):** completing the Chip grants `codex.chapter.2` automatically (`chapter/ChapterGate.java`).
 
 ## Chapter One progress
 
@@ -41,6 +42,7 @@ Libraries and quality-of-life or client mods (EMI, Jade, graves, minimap) are ne
 | **Submodules 4–5, 8–18** (Smart Storage, Pack for the Road, Enchanting Line, Gear Forging, Gear That Grows, Artifice, Farm Automation, Candy Shop, First Flight, Clockwork Implants, Fluids and Dyes, Create Builder, Out and About) | done: `quests/25`–`37`, one Uncommon entry each (Clockware also has a Rare masterwork entry). Apotheosis, Bonded and Enchantment Industry are taught by their own guides. Found artifacts always work; only crafting them needs the Codex |
 | **Submodule 19: The Network** (CC: Tweaked + Radiologistics + Link Tablet, 7 quests, Milestone 17) | done: `quests/39_sub_network.toml`, entry `computercraft/network` (Uncommon: basic computers, modems, pocket computer, redstone link bridge); the rest of CC: Tweaked stays Chapter Two |
 | **Mastery** (82 quests) | done: `quests/40_mastery.toml`. Ranks for 20 mods with B4 coin rewards plus skill points; **Eight Paths** (any 8 of 18 submodules) → **Foundations Laid** (goal: Chapter One complete) |
+| **Chapter Two opening** (1.0.0, Milestone 18: 23 quests, 5 Rare entries) | done: `quests/50`–`54`. Opens per player when their Chip is complete. Oritech first machines, TFMG steel, Integrated Dynamics logic and autocrafting, CC: Tweaked advanced computing. `oritech/heavy_industry` and `tfmg/petrochemicals` (Epic) keep the rest locked for Chapter Three |
 
 All 18 submodules are written. In the quest book they're named **mod: what it covers**, e.g. "Integrated Dynamics: Early Storage Network" or "Stuff 'N Additions: Jetpacks, Drills & Drones". Rank quests moved out of the submodule chapters into Mastery.
 

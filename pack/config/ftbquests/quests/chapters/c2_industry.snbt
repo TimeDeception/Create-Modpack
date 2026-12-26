@@ -1,0 +1,81 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "c2_industry"
+	group: "46454DBE7E1E94F0"
+	id: "7FB2A9063DA7EE37"
+	images: [ ]
+	order_index: 50
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "28B4DC7DF8D28EA9"
+			x: 0.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "codexforknowledge:chip"
+			}
+			size: 1.5d
+			dependencies: ["2342E5E8FD1025EC"]
+			tasks: [
+				{
+					id: "38CE2DC18232C481"
+					type: "advancement"
+					advancement: "codexforknowledge:chapter_one/chip"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "75421F774EAAD4BA"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "5FDC564F1B5EFB4C"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+			]
+		}
+		{
+			id: "3FC437AA70844949"
+			x: 0.0d
+			y: 0.875d
+			icon: {
+				count: 1
+				id: "oritech:machine_core_1"
+			}
+			shape: "diamond"
+			size: 1.5d
+			dependencies: ["2429D6C40A182A96", "03CF5201F7846AB9", "0AB97235C690FEEF", "25AA4F4D8E29F28F"]
+			tasks: [
+				{
+					id: "2B961A2C73AF06EB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "370ED0377189266C"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+				}
+				{
+					id: "7DD1004C41AB3B9E"
+					type: "custom"
+					tags: ["codex/skill_points/3"]
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "codexforknowledge:chip"
+	}
+}

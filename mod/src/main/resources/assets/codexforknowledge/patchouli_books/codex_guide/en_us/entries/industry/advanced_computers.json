@@ -1,0 +1,14 @@
+{
+  "name": "Advanced Computing",
+  "icon": "computercraft:turtle_normal",
+  "category": "codexforknowledge:industry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Advanced Computing",
+      "text": "Advanced computers and monitors show colour and take mouse clicks. $(l)Turtles$() are computers that move, dig and build: give one a diamond pickaxe and a mining program.$(br2)The $(l)ender modem$() reaches across dimensions: within 8 blocks of a linked machine it lets the Chip reach it from anywhere."
+    }
+  ],
+  "sortnum": 4,
+  "advancement": "codexforknowledge:chapter_one/chip"
+}

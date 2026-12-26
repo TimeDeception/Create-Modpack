@@ -5,6 +5,11 @@ title = "Chapter One: Foundations"
 icon = "create:cogwheel"
 
 [[groups]]
+key = "chapter_two"
+title = "Chapter Two: Industry"
+icon = "oritech:pulverizer_block"
+
+[[groups]]
 key = "bonus"
 title = "Bonus"
 icon = "minecraft:crafting_table"

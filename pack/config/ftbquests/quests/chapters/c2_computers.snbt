@@ -1,0 +1,188 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "c2_computers"
+	group: "46454DBE7E1E94F0"
+	id: "5F44F2AF8DB940C8"
+	images: [ ]
+	order_index: 54
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "30B73402655C422B"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["28B4DC7DF8D28EA9", "711959A4BCBA9193"]
+			tags: ["codex/mod/computercraft"]
+			tasks: [
+				{
+					id: "1DF1396C2D4FEAFF"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "5BDC6D746C65F50A"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/computercraft/advanced"]
+				}
+				{
+					id: "0063B5B41A2DB58F"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "74FA7085D3633988"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "codexforknowledge:codex"
+			}
+			shape: "hexagon"
+			dependencies: ["30B73402655C422B"]
+			tags: ["codex/mod/computercraft"]
+			tasks: [
+				{
+					id: "38ABA2B50BC6EA49"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/computercraft/advanced"]
+				}
+			]
+			rewards: [
+				{
+					id: "49037783D8F562A2"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "482B693A7EE2D8CE"
+			x: 4.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "computercraft:computer_advanced"
+			}
+			dependencies: ["74FA7085D3633988"]
+			tags: ["codex/mod/computercraft"]
+			tasks: [
+				{
+					id: "2BA90D3290CFECD5"
+					type: "item"
+					item: {
+						count: 1
+						id: "computercraft:computer_advanced"
+					}
+					count: 1
+				}
+				{
+					id: "64C3F5E42CABDDED"
+					type: "item"
+					item: {
+						count: 1
+						id: "computercraft:monitor_advanced"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "1050C609D4C279C1"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "1BED97FC154840A9"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "36FC4B46C7E3C74F"
+			x: 4.0d
+			y: 0.875d
+			icon: {
+				count: 1
+				id: "computercraft:turtle_normal"
+			}
+			dependencies: ["74FA7085D3633988"]
+			tags: ["codex/mod/computercraft"]
+			tasks: [
+				{
+					id: "390A943C6DFFDFFC"
+					type: "item"
+					item: {
+						count: 1
+						id: "computercraft:turtle_normal"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "59E8C8842E828EA5"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "25AA4F4D8E29F28F"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "computercraft:wireless_modem_advanced"
+			}
+			dependencies: ["482B693A7EE2D8CE"]
+			tags: ["codex/mod/computercraft"]
+			tasks: [
+				{
+					id: "7532AD0FD9EB5B27"
+					type: "item"
+					item: {
+						count: 1
+						id: "computercraft:wireless_modem_advanced"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "049CB6EEEB844043"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+				{
+					id: "6C8DF646441C9514"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "computercraft:turtle_normal"
+	}
+}

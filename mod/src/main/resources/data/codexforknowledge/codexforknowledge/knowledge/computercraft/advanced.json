@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "computercraft"
+    }
+  ],
+  "mod": "computercraft",
+  "tier": "rare",
+  "title": "Advanced Computing",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:computercraft/network"
+  ],
+  "machines": [
+    "computercraft:computer_advanced",
+    "computercraft:monitor_advanced",
+    "computercraft:turtle_normal",
+    "computercraft:turtle_advanced",
+    "computercraft:wireless_modem_advanced",
+    "computercraft:pocket_computer_advanced"
+  ],
+  "recipes": [
+    "computercraft:computer_advanced",
+    "computercraft:computer_advanced_upgrade",
+    "computercraft:monitor_advanced",
+    "computercraft:turtle_normal",
+    "computercraft:turtle_advanced",
+    "computercraft:turtle_advanced_upgrade",
+    "computercraft:wireless_modem_advanced",
+    "computercraft:pocket_computer_advanced",
+    "computercraft:pocket_computer_advanced_upgrade"
+  ]
+}

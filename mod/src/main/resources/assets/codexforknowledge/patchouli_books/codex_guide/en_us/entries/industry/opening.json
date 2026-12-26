@@ -1,0 +1,19 @@
+{
+  "name": "Industry Opens",
+  "icon": "codexforknowledge:chip",
+  "category": "codexforknowledge:industry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Industry Opens",
+      "text": "Completing the Chip opens Chapter Two for you (each player opens it on their own). Oritech, TFMG, the rest of Integrated Dynamics and CC: Tweaked are no longer locked as whole mods.$(br2)Their machines still need $(#5555ff)Rare$() Codices, which the $(l)Chapter Two: Industry$() quests give."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to start",
+      "text": "$(li)$(l)Oritech: First Machines$(): pulverizer, foundry, generators, pipes$(li)$(l)TFMG: Steel$(): coke oven and blast furnace$(li)$(l)Integrated Dynamics: Logic$(): programmers, readers, importers, then autocrafting$(li)$(l)CC: Tweaked: Advanced$(): advanced computers, turtles, the ender modem$(br2)Learning a Rare Codex raises your guide to Rare: one more gem socket."
+    }
+  ],
+  "sortnum": 0,
+  "advancement": "codexforknowledge:chapter_one/chip"
+}

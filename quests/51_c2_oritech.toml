@@ -1,0 +1,93 @@
+# Chapter Two · Oritech: First Machines (Rare entry oritech/first_machines). Heavy Industry (Epic) waits for Chapter Three.
+
+[chapter]
+key = "c2_oritech"
+group = "chapter_two"
+title = "Oritech: First Machines"
+subtitle = "Electric machines that double your ores."
+icon = "oritech:pulverizer_block"
+order = 51
+
+[[quests]]
+key = "nickel"
+title = "Nickel"
+description = [
+  "Oritech's machines are built from nickel and steel. Mine some nickel ore.",
+  "",
+  "Your reward is the Codex: First Machines.",
+]
+icon = "oritech:raw_nickel"
+depends = ["c2_industry:open"]
+tags = ["codex/mod/oritech"]
+tasks = [{ type = "item", item = "oritech:raw_nickel", count = 8 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/oritech/first_machines"], title = "Codex: First Machines" },
+  { type = "xp", amount = 100 },
+]
+
+[[quests]]
+key = "read"
+title = "First Machines"
+description = ["Read the Codex to learn Oritech's first machines: generators, pipes, the pulverizer, the furnace and the foundry."]
+icon = "codexforknowledge:codex"
+depends = ["nickel"]
+tags = ["codex/mod/oritech"]
+tasks = [{ type = "custom", tags = ["codex/knows/codexforknowledge/oritech/first_machines"], title = "Know: First Machines" }]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "power"
+title = "Power Up"
+description = [
+  "A basic generator burns fuel for energy (RF); energy pipes carry it.",
+  "",
+  "Create alternators and New Age generators work as power sources too.",
+]
+icon = "oritech:basic_generator_block"
+depends = ["read"]
+tags = ["codex/mod/oritech"]
+tasks = [
+  { type = "item", item = "oritech:basic_generator_block" },
+  { type = "item", item = "oritech:energy_pipe", count = 8 },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 2 }, { type = "xp", amount = 150 }]
+
+[[quests]]
+key = "ore_doubling"
+title = "Ore Doubling"
+description = ["Grind ores into dust with the pulverizer, then smelt the dust in a powered furnace: two ingots per ore."]
+icon = "oritech:pulverizer_block"
+depends = ["power"]
+tags = ["codex/mod/oritech"]
+tasks = [
+  { type = "item", item = "oritech:pulverizer_block" },
+  { type = "item", item = "oritech:powered_furnace_block" },
+]
+rewards = [{ type = "item", item = "numismatics:cog", count = 2 }, { type = "xp", amount = 200 }]
+
+[[quests]]
+key = "foundry"
+title = "The Foundry"
+description = ["The foundry alloys metals, such as steel from iron and coal. Make some steel."]
+icon = "oritech:foundry_block"
+depends = ["ore_doubling"]
+tags = ["codex/mod/oritech"]
+tasks = [
+  { type = "item", item = "oritech:foundry_block" },
+  { type = "item", item = "oritech:steel_ingot", count = 8 },
+]
+rewards = [{ type = "xp", amount = 200 }]
+
+[[quests]]
+key = "industry_module"
+title = "Industry Module"
+description = [
+  "Build an Industry module from a motor, steel, a machine core and a battery, and right-click it onto your Chip.",
+  "",
+  "+1 gem socket, and the Network module links up to 16 machines.",
+]
+icon = "codexforknowledge:industry_module"
+depends = ["foundry"]
+tags = ["codex/mod/oritech"]
+tasks = [{ type = "item", item = "codexforknowledge:industry_module" }]
+rewards = [{ type = "custom", tags = ["codex/skill_points/2"], title = "2 skill points" }, { type = "xp", amount = 300 }]

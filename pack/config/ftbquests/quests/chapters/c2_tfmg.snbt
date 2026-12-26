@@ -1,0 +1,223 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "c2_tfmg"
+	group: "46454DBE7E1E94F0"
+	id: "20E42CF9B6BAFFF3"
+	images: [ ]
+	order_index: 52
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0D39C1AFA2CDCD3D"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["28B4DC7DF8D28EA9"]
+			tags: ["codex/mod/tfmg"]
+			tasks: [
+				{
+					id: "142D483C8051EFFB"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					count: 32
+				}
+			]
+			rewards: [
+				{
+					id: "451C59C0378F5F9A"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/tfmg/steel"]
+				}
+				{
+					id: "10E86D2A0E937842"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "17C041EEC93E5E70"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "codexforknowledge:codex"
+			}
+			shape: "hexagon"
+			dependencies: ["0D39C1AFA2CDCD3D"]
+			tags: ["codex/mod/tfmg"]
+			tasks: [
+				{
+					id: "4B43101B087142E5"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/tfmg/steel"]
+				}
+			]
+			rewards: [
+				{
+					id: "5707952F27F3DBD6"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "190D2D70CE3A6ED0"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "tfmg:coke_oven"
+			}
+			dependencies: ["17C041EEC93E5E70"]
+			tags: ["codex/mod/tfmg"]
+			tasks: [
+				{
+					id: "5BA2A95FF932489F"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:coke_oven"
+					}
+					count: 1
+				}
+				{
+					id: "1834FA628634D4EB"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:coal_coke"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "0256F5CA15713FDC"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "6B7458A22A0817D4"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "5BE1919AEECD82E0"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "tfmg:blast_furnace_output"
+			}
+			dependencies: ["190D2D70CE3A6ED0"]
+			tags: ["codex/mod/tfmg"]
+			tasks: [
+				{
+					id: "1A09FA3FE105008F"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:fireproof_bricks"
+					}
+					count: 16
+				}
+				{
+					id: "45752F70BB832961"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:blast_furnace_hatch"
+					}
+					count: 1
+				}
+				{
+					id: "15EB4019A8F4730D"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:blast_furnace_output"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "7509491EA8A7C518"
+					type: "item"
+					item: {
+						count: 2
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "1B6E5D0ADB8C1E99"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "03CF5201F7846AB9"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "tfmg:steel_ingot"
+			}
+			dependencies: ["5BE1919AEECD82E0"]
+			tags: ["codex/mod/tfmg"]
+			tasks: [
+				{
+					id: "7ADE2B76BC46F7BF"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:casting_basin"
+					}
+					count: 1
+				}
+				{
+					id: "4A53591F396D2EFF"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_ingot"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "49519441CF677AA1"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+				{
+					id: "61F9335071B9F87A"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "tfmg:steel_ingot"
+	}
+}

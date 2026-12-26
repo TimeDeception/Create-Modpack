@@ -522,7 +522,27 @@ hash = "e00319bb1ca25152cb42aea682e0167eb0930d4fa9f7bc02b4218c51f3540d76"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "3710c2acb09e5e46b1bf8801df51792d7f6aea009c1bbeccb5d79b32073f2abf"
+hash = "40c9b85b64d350d5521cbc5139bd5ead9be7f4d1affb40a6734c54811ff03b20"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/c2_computers.snbt"
+hash = "fd1e4a963227a9f28df659dcfb7a570d604b61668b7eddaee6f640742e04a64b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/c2_industry.snbt"
+hash = "def392e9c37a8284b96d21ae7c955581902bfa18f39cf31f8daf796a604c598e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/c2_logic.snbt"
+hash = "4d008586c0fe1a216b0c25d92d87a0abb20ed212af8db2d58b54847767306b6f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/c2_oritech.snbt"
+hash = "51030628989258e9e68cd8c1a4cce7459ccce8fc2d03de5618a836e42cc9bc3c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/c2_tfmg.snbt"
+hash = "c4b9885875db93b308998b286666bb411f31d7c630fc6df00b9c033286a65a9c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/choose_a_path.snbt"
@@ -634,7 +654,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7bf2a04fb9515cf3dbc224cae5a4a3b4c83f666a0d0046c9aaed601bb0f885f1"
+hash = "7ca4e3526d30711bb6d02b43586823fd5fc5435d2b11fc7832d37e1305bdb08c"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/experiment_common.snbt"
@@ -698,7 +718,7 @@ hash = "3ed73212b026fd2cdd028b4ea0df9403358b01bef9df7865150591de57cae2cc"
 
 [[files]]
 file = "config/integratedrest-common.toml"
-hash = "12b7eed055d0a982bf1268f657be79735a20a851596ce9eb07b704bea307bc4e"
+hash = "43342e608cfc1256ad9150ed3b9f23f611d2b81a15204f0a3d99e3b1fc4708aa"
 
 [[files]]
 file = "config/integratedscripting-common.toml"
@@ -1420,8 +1440,8 @@ hash = "3b5df3897be1d098cbc602020dc69d85442596fc62983c8862d46c1da1a8039d"
 metafile = true
 
 [[files]]
-file = "mods/codexforknowledge-1.0.0-beta.8.jar"
-hash = "e571c08e68a5c7629b2e9028e43ff51a2f465445c90747f1fada2ab9201faeaa"
+file = "mods/codexforknowledge-1.0.0.jar"
+hash = "20cef084d0d7c1bc78f0715844a42aaa7842b08aa35bf852d36141871fb7daa3"
 
 [[files]]
 file = "mods/collective.pw.toml"

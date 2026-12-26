@@ -1,0 +1,24 @@
+{
+  "name": "Oritech",
+  "icon": "oritech:pulverizer_block",
+  "category": "codexforknowledge:industry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Oritech",
+      "text": "Electric machines that double your ores. A $(l)basic generator$() burns fuel for RF; $(l)energy pipes$() carry it. The $(l)pulverizer$() and $(l)fragment forge$() grind ores into dust, the $(l)powered furnace$() and $(l)foundry$() smelt and alloy them.$(br2)Create's alternators and New Age generators can feed Oritech too."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:chip/industry_module",
+      "text": "The Industry module: +1 gem socket, and 16 machine links."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Later",
+      "text": "Laser arms, deep drills, the atomic forge, particle accelerators, reactors and exo armor need the Epic Codex $(l)Heavy Industry$(), which comes with Chapter Three."
+    }
+  ],
+  "sortnum": 1,
+  "advancement": "codexforknowledge:chapter_one/chip"
+}

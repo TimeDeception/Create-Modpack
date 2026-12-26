@@ -1,0 +1,19 @@
+{
+  "name": "Logic Networks",
+  "icon": "integrateddynamics:logic_programmer",
+  "category": "codexforknowledge:industry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Logic Networks",
+      "text": "Readers turn the world into values; the $(l)logic programmer$() turns values into variable cards; the $(l)variable store$() keeps them on the network. Writers, importers and exporters act on them.$(br2)Start small: an inventory reader that counts an item, and a redstone writer that switches a Create clutch when stock runs low."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Autocrafting",
+      "text": "With $(l)Integrated Crafting$(), a crafting interface on a machine or crafting table takes recipe cards. The $(l)crafting job terminal$() orders any item the network knows how to make, including through Create machines."
+    }
+  ],
+  "sortnum": 3,
+  "advancement": "codexforknowledge:chapter_one/chip"
+}

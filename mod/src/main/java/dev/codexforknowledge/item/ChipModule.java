@@ -6,7 +6,7 @@ import net.minecraft.network.chat.Component;
 
 /**
  * Modules for the Chip (Milestone 16). Each is an item {@code codexforknowledge:<name>_module}, installed by right-clicking
- * it onto the Chip. They work once the Chip is complete. Later chapters add Oritech modules.
+ * it onto the Chip. They work once the Chip is complete. Chapter Two adds the Oritech-built Industry module.
  */
 public enum ChipModule {
     /** +1 gem socket. */
@@ -16,7 +16,9 @@ public enum ChipModule {
     /** Your classes' XP bonus is 50% larger. */
     CLASS(ChatFormatting.LIGHT_PURPLE),
     /** Link machines (sneak + right-click them) to read their status and flip their levers remotely (Milestone 17). */
-    NETWORK(ChatFormatting.AQUA);
+    NETWORK(ChatFormatting.AQUA),
+    /** Chapter Two (Oritech): +1 gem socket, and the Network module links twice as many machines. */
+    INDUSTRY(ChatFormatting.GOLD);
 
     /** How much larger the class XP bonus is with a Class module. */
     public static final double CLASS_BOOST = 1.5;
