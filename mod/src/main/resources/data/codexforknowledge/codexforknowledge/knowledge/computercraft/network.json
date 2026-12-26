@@ -1,0 +1,63 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "computercraft"
+    }
+  ],
+  "mod": "computercraft",
+  "tier": "uncommon",
+  "title": "The Network",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "machines": [
+    "computercraft:computer_normal",
+    "computercraft:monitor_normal",
+    "computercraft:cable",
+    "computercraft:wired_modem",
+    "computercraft:wired_modem_full",
+    "computercraft:wireless_modem_normal",
+    "computercraft:disk_drive",
+    "computercraft:disk",
+    "computercraft:speaker",
+    "computercraft:printer",
+    "computercraft:redstone_relay",
+    "computercraft:pocket_computer_normal",
+    "cccredstonelink:redstone_link_bridge"
+  ],
+  "recipes": [
+    "computercraft:computer_normal",
+    "computercraft:monitor_normal",
+    "computercraft:cable",
+    "computercraft:wired_modem",
+    "computercraft:wired_modem_full_from",
+    "computercraft:wired_modem_full_to",
+    "computercraft:wireless_modem_normal",
+    "computercraft:disk_drive",
+    "computercraft:speaker",
+    "computercraft:printer",
+    "computercraft:redstone_relay",
+    "computercraft:pocket_computer_normal",
+    "computercraft:pocket_normal/computercraft/wireless_modem_normal",
+    "computercraft:pocket_normal/computercraft/speaker",
+    "computercraft:disk_1",
+    "computercraft:disk_2",
+    "computercraft:disk_3",
+    "computercraft:disk_4",
+    "computercraft:disk_5",
+    "computercraft:disk_6",
+    "computercraft:disk_7",
+    "computercraft:disk_8",
+    "computercraft:disk_9",
+    "computercraft:disk_10",
+    "computercraft:disk_11",
+    "computercraft:disk_12",
+    "computercraft:disk_13",
+    "computercraft:disk_14",
+    "computercraft:disk_15",
+    "computercraft:disk_16",
+    "cccredstonelink:redstone_link_bridge"
+  ]
+}

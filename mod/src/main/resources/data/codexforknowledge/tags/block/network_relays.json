@@ -1,0 +1,9 @@
+{
+  "values": [
+    { "id": "computercraft:wireless_modem_normal", "required": false },
+    { "id": "computercraft:wireless_modem_advanced", "required": false },
+    { "id": "radiologistics:antenna", "required": false },
+    { "id": "radiologistics:radio_transmitter", "required": false },
+    { "id": "cccredstonelink:redstone_link_bridge", "required": false }
+  ]
+}

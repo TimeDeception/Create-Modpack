@@ -38,6 +38,27 @@ public class ChipItem extends Item {
         return InteractionResultHolder.sidedSuccess(stack, level.isClientSide());
     }
 
+    /** Sneak + right-click a block with a Network module: link or unlink it (Milestone 17). */
+    @Override
+    public net.minecraft.world.InteractionResult useOn(net.minecraft.world.item.context.UseOnContext ctx) {
+        Player player = ctx.getPlayer();
+        ItemStack stack = ctx.getItemInHand();
+        if (player == null || !player.isShiftKeyDown() || !Chip.modules(stack).contains(ChipModule.NETWORK)) return net.minecraft.world.InteractionResult.PASS;
+        Level level = ctx.getLevel();
+        if (!level.isClientSide()) {
+            if (!ChipLinks.canLink(stack, level.registryAccess())) {
+                player.displayClientMessage(Component.translatable("codexforknowledge.chip.links.asleep").withStyle(ChatFormatting.RED), true);
+            } else {
+                var pos = net.minecraft.core.GlobalPos.of(level.dimension(), ctx.getClickedPos());
+                var result = ChipLinks.toggle(stack, pos);
+                Component name = level.getBlockState(ctx.getClickedPos()).getBlock().getName();
+                player.displayClientMessage(Component.translatable("codexforknowledge.chip.links." + result.name().toLowerCase(java.util.Locale.ROOT),
+                        name, ChipLinks.links(stack).size(), ChipLinks.LIMIT).withStyle(result == ChipLinks.LinkResult.FULL ? ChatFormatting.RED : ChatFormatting.AQUA), true);
+            }
+        }
+        return net.minecraft.world.InteractionResult.sidedSuccess(level.isClientSide());
+    }
+
     /** A book or module carried on the cursor, right-clicked onto the Chip. */
     @Override
     public boolean overrideOtherStackedOnMe(ItemStack chip, ItemStack other, Slot slot, ClickAction action, Player player, SlotAccess access) {

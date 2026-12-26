@@ -19,6 +19,8 @@
 	chapter.2F614EDA46C11EF0.title: "Dragons Plus: Fluid Tanks \\& Bulk Dye"
 	chapter.31A5B80DC5839C38.chapter_subtitle: ["Create + Confectionery: chocolate rivers and sweets with a kick."]
 	chapter.31A5B80DC5839C38.title: "Confectionery: Chocolate \\& Candy Lines"
+	chapter.325B1353D6D4DD98.chapter_subtitle: ["Computers, modems and radios: let players and machines talk, and run machines from afar."]
+	chapter.325B1353D6D4DD98.title: "CC: Tweaked \\& Radio: The Network"
 	chapter.45FB6B76270A0CE8.chapter_subtitle: ["Create + Enchantment Industry: liquid experience, printed books, blazes that enchant."]
 	chapter.45FB6B76270A0CE8.title: "Enchantment Industry: Liquid XP \\& Auto-Enchanting"
 	chapter.46E74F124B0EF413.chapter_subtitle: ["Create + Deco, Encased, Connected, Copycats: factories worth looking at."]
@@ -111,6 +113,8 @@
 	quest.11422A9A9F811B1B.title: "Make It Yours"
 	quest.11BB8D597C9E76CA.quest_desc: ["Find a village, a shipwreck and some trail ruins. Mark each with a waypoint (B)."]
 	quest.11BB8D597C9E76CA.title: "Landmarks"
+	quest.11C47BF1197556A3.quest_desc: ["A pair of Create redstone links sends a signal without wires: give both the same two items as a frequency.", "", "That's the start of a network. Your reward is the Codex: The Network, which opens basic CC: Tweaked computers, modems and pocket computers ahead of Chapter Two."]
+	quest.11C47BF1197556A3.title: "Signals"
 	quest.125EC6D66A73EEDA.quest_desc: ["Hand in 16 Gold Ingots for an uncommon roll."]
 	quest.125EC6D66A73EEDA.title: "Gold Experiment"
 	quest.13BF7E9B4A3BA99F.quest_desc: ["Read the Backpack Upgrades Codex, then make an upgrade base: the blank every backpack upgrade starts from."]
@@ -171,6 +175,8 @@
 	quest.20B62AC769EC68FF.title: "Uncommon Revenant"
 	quest.219B27309D18BA2B.quest_desc: ["Squeeze menril logs into resin, then dry the resin in a drying basin to grow crystalized menril.", "", "Your reward is the Codex: Storage Network."]
 	quest.219B27309D18BA2B.title: "Squeeze and Dry"
+	quest.21CD10D617636CA2.quest_desc: ["The Redstone Link Bridge lets a computer read and send Create redstone link frequencies: a program can start your farms, open gates or count deliveries."]
+	quest.21CD10D617636CA2.title: "Computers Meet Create"
 	quest.231B12699AE3AB4F.quest_desc: ["A deployer uses items like a player would. It's the heart of sequenced assembly."]
 	quest.231B12699AE3AB4F.title: "Hands of Brass"
 	quest.2342E5E8FD1025EC.quest_desc: ["Craft a blank Chip, then right-click every Chapter One guide book onto it in your inventory: the Codex Guide, the Quest Book and each mod guide you were given.", "", "Right-click the Chip to see which books are still missing, and to read the ones inside. The guide's gems move into it, and it's kept when you die.", "", "When it holds them all, Chapter One is complete and its modules wake up. The Codex Guide's \"The Chip\" page has the recipes."]
@@ -399,6 +405,11 @@
 	quest.62BC5222EF1052CE.title: "Brass Working"
 	quest.6412BB2FE29C9FE6.quest_desc: ["Open the Chronicle, then build a salvaging table: unwanted affix gear becomes materials for the gear you keep."]
 	quest.6412BB2FE29C9FE6.title: "Nothing Wasted"
+	quest.64D7C3616BED4AAD.quest_desc: ["Wireless modems let computers talk across your base with rednet. A pocket computer with a modem crafted onto it talks to them from your hand.", "", "Modems also count as network relays for the Chip (see Remote Control)."]
+	quest.64D7C3616BED4AAD.title: "Over the Air"
+	quest.6579C4D9BF5F0D21.quest_desc: ["Craft a Network module and right-click it onto your complete Chip.", "", "Sneak + right-click a machine with the Chip to link it (up to 8). Put a wireless modem or antenna within 8 blocks of it. Then right-click the Chip → Links: see its speed, stock, fluid and power from anywhere, and flip linked levers.", "", "Wire a lever to a clutch or gearshift and you can start or stop a whole line from across the world."]
+	quest.6579C4D9BF5F0D21.quest_subtitle: "The Chip joins the network"
+	quest.6579C4D9BF5F0D21.title: "Remote Control"
 	quest.65D84BC5B164D0AD.quest_desc: ["A Commission Board shows the town's orders for the day, and a small shop.", "", "Craft one from planks, paper and Andesite Alloy, and put it somewhere central."]
 	quest.65D84BC5B164D0AD.title: "The Town Board"
 	quest.6668C7DB7B71C21D.quest_desc: ["Reach 80% Crafts \\& Additions mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -432,8 +443,14 @@
 	quest.703F16DEFC6DEC35.title: "The Revenant's Path"
 	quest.708A3CCF3589F32B.quest_desc: ["Experience can be bottled, piped and stored like any fluid. It starts with experience nuggets.", "", "Your reward is Blaze's Enchanting Handbook. Opening it teaches the Enchanting Line."]
 	quest.708A3CCF3589F32B.title: "Liquid Experience"
+	quest.70CD7663599ACDB8.quest_desc: ["Create: Radiologistics sends signals by radio. An antenna and a radio transmitter carry them much further than a redstone link.", "", "Both are network relays for the Chip too."]
+	quest.70CD7663599ACDB8.title: "On the Air"
+	quest.711959A4BCBA9193.quest_desc: ["Read the Network Codex, then build a computer and a monitor.", "", "Computers run Lua programs: right-click one and type \"help\". Put the monitor next to it and try \"monitor right hello\"."]
+	quest.711959A4BCBA9193.title: "A Computer"
 	quest.71957A01B0A7C948.quest_desc: ["Reach 60% Confectionery mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.71957A01B0A7C948.title: "Confectionery: Expert"
+	quest.727ED46A307C2D0C.quest_desc: ["The Redstone Link Tablet is a handheld panel of redstone link buttons. Set its frequencies and run machines from anywhere in range."]
+	quest.727ED46A307C2D0C.title: "Link Tablet"
 	quest.734B9F15A81DFAD4.quest_desc: ["Mix cocoa, sugar and milk in a basin to make liquid chocolate, then fill and set it into bars.", "", "Your reward is the Codex: The Candy Shop."]
 	quest.734B9F15A81DFAD4.title: "Melted Chocolate"
 	quest.73969FD2504B4BD6.quest_desc: ["Mix dye into water and you get dye by the bucket, ready to colour whole belts of wool.", "", "Your reward is the Codex: Fluid Logistics."]
@@ -547,6 +564,7 @@
 	reward.3609C1EF55FBE930.title: "Prospector Codex: Uncommon"
 	reward.39A2E6FAAB63F189.title: "3 skill points"
 	reward.3A500CF70C39B02F.title: "1 skill point"
+	reward.3AFBDD0504CA7519.title: "1 skill point"
 	reward.3BFF0357BCB0D864.title: "2 skill points"
 	reward.3CC57574D43AEAC1.title: "1 skill point"
 	reward.3D5F01D2D7C294F6.title: "2 skill points"
@@ -593,6 +611,7 @@
 	reward.61883703BD254251.title: "3 skill points"
 	reward.6229A059958F4100.title: "The Revenant class"
 	reward.630D7380DD3DC73B.title: "A Codex you don't know yet"
+	reward.659C49B2755A90D9.title: "Codex: The Network"
 	reward.669DC63B16C41F97.title: "2 skill points"
 	reward.6826B9742BB02C1E.title: "3 skill points"
 	reward.683C911E0B6F720A.title: "Engineer Codex: Uncommon"
@@ -648,6 +667,7 @@
 	task.0DB6230B178F1A11.title: "Know: Farm Automation"
 	task.0EE8E6397BE171E1.title: "Combat level 15"
 	task.0F0560926F6DB3CC.title: "Know: Trains"
+	task.0F7E5335CE14BFC2.title: "Flip a lever remotely"
 	task.0FB9CF6402C99997.title: "20% Crafts \\& Additions mastery"
 	task.0FF1255483976077.title: "60% New Age mastery"
 	task.1076E3262A805A44.title: "20% Apotheosis mastery"
@@ -682,6 +702,7 @@
 	task.254AFB8BA7E1B6E9.title: "Know: Menril Processing"
 	task.261293CFC5B36F1F.title: "60% Marketplace mastery"
 	task.269320A089258F65.title: "Know: First Flight"
+	task.27AAFB43326D00D1.title: "Know: The Network"
 	task.28A8861BC840CF6C.title: "60% Clockware mastery"
 	task.2901392B3A1CC872.title: "40% Bonded mastery"
 	task.2940292D86C0E707.title: "Combat level 15"

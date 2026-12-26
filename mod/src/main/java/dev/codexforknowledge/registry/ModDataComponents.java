@@ -34,6 +34,11 @@ public final class ModDataComponents {
             "chip_modules", b -> b.persistent(com.mojang.serialization.Codec.STRING.listOf())
                     .networkSynchronized(ByteBufCodecs.STRING_UTF8.apply(ByteBufCodecs.list())));
 
+    /** Machines linked to the Chip's Network module (Milestone 17). */
+    public static final Supplier<DataComponentType<List<net.minecraft.core.GlobalPos>>> CHIP_LINKS = COMPONENTS.registerComponentType(
+            "chip_links", b -> b.persistent(net.minecraft.core.GlobalPos.CODEC.listOf())
+                    .networkSynchronized(net.minecraft.core.GlobalPos.STREAM_CODEC.apply(ByteBufCodecs.list())));
+
     private ModDataComponents() {}
 
     public static void register(IEventBus modBus) {
