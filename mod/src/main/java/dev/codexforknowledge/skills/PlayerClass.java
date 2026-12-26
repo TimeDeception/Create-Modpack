@@ -11,7 +11,7 @@ import net.minecraft.network.chat.ComponentSerialization;
 import net.minecraft.resources.ResourceLocation;
 
 /**
- * A class: {@code data/<ns>/codexforknowledge/class/<path>.json} (Milestone 7c, BLUEPRINT).
+ * A class: {@code data/<ns>/codexforknowledge/class/<path>.json} (Milestone 7c, design plan).
  * <pre>
  * {
  *   "title": "Blacksmith",

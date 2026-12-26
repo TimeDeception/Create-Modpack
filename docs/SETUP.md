@@ -9,7 +9,7 @@ codex-for-knowledge/
 ├── pack/                the modpack as a packwiz manifest (published to GitHub Pages)
 ├── server/              Docker Compose for the dedicated server (itzg/minecraft-server)
 ├── tools/               sync_from_prism.py, release_mod.sh, install_into_prism.sh
-├── docs/                SETUP.md (this file), BLUEPRINT.md (design + build plan)
+├── docs/                SETUP.md (this file), QUESTS, CHAPTERS, GUIDES, release notes
 └── .github/workflows/   mod-build.yml (CI build), pack-pages.yml (publish pack/)
 ```
 

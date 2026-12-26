@@ -18,7 +18,7 @@ import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 
-/** Classes (Milestone 7c, BLUEPRINT): unlocking, choosing, tiers, perks. Server side unless noted. */
+/** Classes (Milestone 7c, design plan): unlocking, choosing, tiers, perks. Server side unless noted. */
 public final class Classes {
     /** +25% XP on a class's two skills (times the tier multiplier; half for the secondary class). */
     public static final double CLASS_XP_BONUS = 0.25;
