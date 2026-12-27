@@ -7,6 +7,8 @@
 	chapter.0336BEBE817916D8.title: "Marketplace: Shops \\& Market Board"
 	chapter.0520A9269E43E8B9.chapter_subtitle: ["Create + Bonded: tools that level up the more you use them."]
 	chapter.0520A9269E43E8B9.title: "Bonded: Tools That Level Up"
+	chapter.0A71F36BF691774F.chapter_subtitle: ["Powered centrifuges and bees for steel, menril and Oritech's metals."]
+	chapter.0A71F36BF691774F.title: "Industrial Apiary"
 	chapter.10646931E0C445F4.chapter_subtitle: ["Create + Stuff 'N Additions: jetpacks, drills and a drone of your own."]
 	chapter.10646931E0C445F4.title: "Stuff 'N Additions: Jetpacks, Drills \\& Drones"
 	chapter.10FA67D28E00EB08.chapter_subtitle: ["Create + Sophisticated Backpacks: a workshop you can wear."]
@@ -49,6 +51,8 @@
 	chapter.6A08A5CCAE05B91E.title: "Integrated Dynamics: Early Storage Network"
 	chapter.6C559293CE445DAD.chapter_subtitle: ["Create + Numismatics: press your own coins, open an account."]
 	chapter.6C559293CE445DAD.title: "Numismatics: Minting \\& Banking"
+	chapter.6E3B903E345BCBCB.chapter_subtitle: ["Create + Productive Bees: catch bees, breed metal bees, mill their combs."]
+	chapter.6E3B903E345BCBCB.title: "The Apiary"
 	chapter.6F7F9A29A6717B8C.chapter_subtitle: ["Create + New Age: magnets, sunlight and slow-burning engines."]
 	chapter.6F7F9A29A6717B8C.title: "New Age: Generators \\& Solar Heat"
 	chapter.700848D021F47135.chapter_subtitle: ["Create + Crafts \\& Additions: rotation into power, and back again."]
@@ -93,6 +97,8 @@
 	quest.08B38867B21F7C69.title: "Aeronautics: Master"
 	quest.0967FD77A67A6D97.quest_desc: ["Reach 80% Slice \\& Dice mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.0967FD77A67A6D97.title: "Slice \\& Dice: Master"
+	quest.09DF1C3D746C60B3.quest_desc: ["The Foundry fuses a nickel bee's spawn egg and a fluxite bee's into an energite bee's. Incubate a nickel spawn egg the same way."]
+	quest.09DF1C3D746C60B3.title: "Energite Bees"
 	quest.0A22170056B7790A.quest_desc: ["Read the Trains Codex, then build a train station. The world just got smaller."]
 	quest.0A22170056B7790A.title: "All Aboard"
 	quest.0A328649639DA33D.quest_desc: ["Candy canes, pressed hard enough, make surprisingly good tools. Sell the rest at your vendor."]
@@ -188,6 +194,8 @@
 	quest.1CB94BD356BE5D6D.title: "Mend, Don't Replace"
 	quest.1CC792707617F1E6.quest_desc: ["Reach 60% Slice \\& Dice mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.1CC792707617F1E6.title: "Slice \\& Dice: Expert"
+	quest.1D6662B2533AE481.quest_desc: ["Read the Industrial Apiary Codex and build a powered centrifuge. Run it from an Oritech generator."]
+	quest.1D6662B2533AE481.title: "Powered Centrifuge"
 	quest.1D7A827ACEF054D4.quest_desc: ["Logic parts are built from crystalized menril. Your Chapter One storage network is the base you'll build on.", "", "Your reward is the Codex: Logic Networks."]
 	quest.1D7A827ACEF054D4.title: "More Menril"
 	quest.1E1CA63A5D0754FF.quest_desc: ["Reach 20% Dragons Plus mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -209,6 +217,8 @@
 	quest.2342E5E8FD1025EC.quest_desc: ["Craft a blank Chip, then right-click every Chapter One guide book onto it in your inventory: the Codex Guide, the Quest Book and each mod guide you were given.", "", "Right-click the Chip to see which books are still missing, and to read the ones inside. The guide's gems move into it, and it's kept when you die.", "", "When it holds them all, Chapter One is complete and its modules wake up. The Codex Guide's \"The Chip\" page has the recipes."]
 	quest.2342E5E8FD1025EC.quest_subtitle: "Every guide book in one"
 	quest.2342E5E8FD1025EC.title: "The Chip"
+	quest.23B400F26EA59A85.quest_desc: ["Crystalline bees live in Quartz Nests in the Nether. Breed one with an ashy mining bee (stone nests) and you may get an iron bee.", "", "Metal bees need their metal nearby to work: keep a block of iron next to the hive."]
+	quest.23B400F26EA59A85.title: "Precious Metal"
 	quest.2401AD4EEE009604.quest_desc: ["Read the Storage Network Codex. Then cable your chests together, put an item interface on each one, and add a storage terminal.", "", "One screen shows every item. Belts and funnels can feed it from your Create lines."]
 	quest.2401AD4EEE009604.title: "Every Chest at Once"
 	quest.2429D6C40A182A96.quest_desc: ["Build an Industry module from a motor, steel, a machine core and a battery, and right-click it onto your Chip.", "", "+1 gem socket, and the Network module links up to 16 machines."]
@@ -223,10 +233,14 @@
 	quest.25B4FD2ACC8E5805.title: "Stuff 'N Additions: Master"
 	quest.2726CD92B0C968E7.quest_desc: ["Reach 80% Numismatics mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.2726CD92B0C968E7.title: "Numismatics: Master"
+	quest.272A74F78A7C7ED3.quest_desc: ["Let your bees work a hive and collect honeycomb.", "", "Your reward is the Codex: The Apiary (advanced hives, expansion boxes, the centrifuge and more)."]
+	quest.272A74F78A7C7ED3.title: "Sweet Work"
 	quest.272FD8ADC277736A.quest_desc: ["A basic motor runs machines from stored energy: no water wheel needed."]
 	quest.272FD8ADC277736A.title: "Power Back to Rotation"
 	quest.2787B418D00582AA.quest_desc: ["A slicer holds a knife and does kitchen-board work for you. Put one on a belt line and food prepares itself."]
 	quest.2787B418D00582AA.title: "The Slicer"
+	quest.27984766308EEBB6.quest_desc: ["Nests are everywhere: in trees, stone, sand and snow, and in the Nether. Each has its own bee.", "", "Make a Bee Cage (planks and a honey bottle) and catch one. Here's the Productive Bees guide to go with it."]
+	quest.27984766308EEBB6.title: "Something's Buzzing"
 	quest.27A625025C710E22.quest_desc: ["A simple reforging table rerolls an item's affixes. A Create crushing wheel helps turn spare gems into dust."]
 	quest.27A625025C710E22.title: "Reforge"
 	quest.27B867ED7F1D6408.quest_desc: ["A salvager takes old gear apart and gives most of the materials back."]
@@ -263,6 +277,8 @@
 	quest.32FB3C4987B71905.title: "Explorer Codex"
 	quest.3483FF97822E5AA5.quest_desc: ["Choose the Prospector, read its Codex, and your class becomes Uncommon: perks ×1.25 and a new ability.", "", "Rich Veins: extra drops from ore."]
 	quest.3483FF97822E5AA5.title: "Uncommon Prospector"
+	quest.366F1B3E6CC4875A.quest_desc: ["Oritech's Fragment Forge turns a platinum bee's spawn egg into a fluxite bee's.", "", "Spawn eggs come from the Incubator: an egg and a honey treat carrying the platinum bee's type gene. Where genes come from is in the Productive Bees guide."]
+	quest.366F1B3E6CC4875A.title: "Fluxite Bees"
 	quest.36BBCB1F85A59B57.quest_desc: ["Reach 40% Enchantment Industry mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.36BBCB1F85A59B57.title: "Enchantment Industry: Journeyman"
 	quest.36CFA7522E72A033.quest_desc: ["Some mixes need heat. Catch a blaze in an empty blaze burner and put it under your basin."]
@@ -312,12 +328,18 @@
 	quest.3FC437AA70844949.title: "Industrialist"
 	quest.3FDEAD9316F3C3DD.quest_desc: ["Reach 60% Aeronautics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.3FDEAD9316F3C3DD.title: "Aeronautics: Expert"
+	quest.407142E6DC924D80.quest_desc: ["A centrifuge gives raw ore. Create does better: a Millstone mills a metal comb into crushed ore, and Crushing Wheels do it more often.", "", "Wash the crushed ore into nuggets like any other."]
+	quest.407142E6DC924D80.title: "Milled Combs"
 	quest.40786F07ED080BBC.quest_desc: ["Sophisticated barrels and chests hold more, and grow with tier upgrades. Funnels and chutes work with them like any chest.", "", "Your reward is the Codex: Storage Upgrades."]
 	quest.40786F07ED080BBC.title: "Better Barrels"
 	quest.41885A592746D827.quest_desc: ["Reach 60% Enchantment Industry mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.41885A592746D827.title: "Enchantment Industry: Expert"
 	quest.41CCB87256E7DD56.quest_desc: ["Reach 60% Crafts \\& Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.41CCB87256E7DD56.title: "Crafts \\& Additions: Expert"
+	quest.41D65306AB8FB0D6.quest_desc: ["Steel and menril from bees. Your apiary is an industry of its own."]
+	quest.41D65306AB8FB0D6.title: "Hive Mind"
+	quest.41E8D2C6DC93460B.quest_desc: ["Your hives are ready for industry. Bring in honeycomb blocks.", "", "Your reward is the Codex: Industrial Apiary (powered and heated centrifuges, the breeding chamber). It needs The Apiary and Oritech's First Machines."]
+	quest.41E8D2C6DC93460B.title: "Industrial Apiary"
 	quest.42D1264D1485B36A.quest_desc: ["Reach 80% Sophisticated Backpacks mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.42D1264D1485B36A.title: "Sophisticated Backpacks: Master"
 	quest.42E616EFC4ADC738.quest_desc: ["A leather backpack carries a chest's worth of things, and can ride along on a contraption.", "", "Your reward is the Codex: Backpack Upgrades."]
@@ -408,6 +430,8 @@
 	quest.583AF6FED9F1601D.title: "Integrated Dynamics: Master"
 	quest.59FC83A0582C7A1C.quest_desc: ["Upgrade a blaze burner into a blaze enchanter. Feed it experience and a template, and it enchants whatever passes by."]
 	quest.59FC83A0582C7A1C.title: "A Blaze That Enchants"
+	quest.5A4E62F52712DD21.quest_desc: ["Breed an iron bee with a coal bee for a steel bee. Keep a block of steel by its hive.", "", "Crushing Wheels turn steel combs into TFMG steel nuggets."]
+	quest.5A4E62F52712DD21.title: "Forged in Honey"
 	quest.5A7564782CF78AA5.quest_desc: ["Raise your company to level 2: 100 reputation from deliveries."]
 	quest.5A7564782CF78AA5.title: "Growing Business"
 	quest.5AB373095A448BBC.quest_desc: ["Reach 80% Sophisticated Storage mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -469,12 +493,16 @@
 	quest.666B6FE6443A7016.title: "Armor That Fits"
 	quest.671BF18F0AB9584D.quest_desc: ["A mixer over a basin combines ingredients. Andesite alloy by the stack, and soon brass."]
 	quest.671BF18F0AB9584D.title: "Mix It Up"
+	quest.67BB15FF3897D630.quest_desc: ["Copper bee plus zinc bee: a brass bee. Its combs crush straight into brass nuggets.", "", "The rest of the hive is yours to explore. Bees carry more than honey; the Productive Bees guide knows more."]
+	quest.67BB15FF3897D630.title: "Brass Bees"
 	quest.6843F9534A3E3E36.quest_desc: ["Start a company with /codex company create <name>, or join a friend's (they invite you; then /codex company join <name>).", "", "Company members share an account: commission pay goes there, and reputation from deliveries raises the company's level. Each level adds +5% to commission pay."]
 	quest.6843F9534A3E3E36.title: "Founder"
 	quest.68D8089861FB2D57.quest_desc: ["Reach 40% Create mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.68D8089861FB2D57.title: "Create: Journeyman"
 	quest.69583D8A6ECDC78C.quest_desc: ["Read the Create Builder Codex. An item silo stacks under a vault for bulk storage on the cheap."]
 	quest.69583D8A6ECDC78C.title: "Item Silo"
+	quest.6BE61180AB4B8CF1.quest_desc: ["A centrifuge spins combs into honey, wax and whatever the bee was carrying. Feed it with a hopper and it runs on its own."]
+	quest.6BE61180AB4B8CF1.title: "Spin Cycle"
 	quest.6BFD17B2062928DC.quest_desc: ["Reach 40% Sophisticated Storage mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.6BFD17B2062928DC.title: "Sophisticated Storage: Journeyman"
 	quest.6C42F2C0BD8739B9.quest_desc: ["Reach 40% Offroad mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -506,6 +534,8 @@
 	quest.71957A01B0A7C948.title: "Confectionery: Expert"
 	quest.727ED46A307C2D0C.quest_desc: ["The Redstone Link Tablet is a handheld panel of redstone link buttons. Set its frequencies and run machines from anywhere in range."]
 	quest.727ED46A307C2D0C.title: "Link Tablet"
+	quest.73441E3DD2B5E613.quest_desc: ["Breed an iron bee with a sweat bee for a zinc bee. Keep a block of zinc by its hive."]
+	quest.73441E3DD2B5E613.title: "Zinc Without Mining"
 	quest.734B9F15A81DFAD4.quest_desc: ["Mix cocoa, sugar and milk in a basin to make liquid chocolate, then fill and set it into bars.", "", "Your reward is the Codex: The Candy Shop."]
 	quest.734B9F15A81DFAD4.title: "Melted Chocolate"
 	quest.73969FD2504B4BD6.quest_desc: ["Mix dye into water and you get dye by the bucket, ready to colour whole belts of wool.", "", "Your reward is the Codex: Fluid Logistics."]
@@ -516,6 +546,8 @@
 	quest.74185303B9659083.title: "Silent Gear: Expert"
 	quest.7453CB79FB35DE80.quest_desc: ["Read the Farm Automation Codex. A sprinkler fed by a pipe waters (or fertilises) the crops around it."]
 	quest.7453CB79FB35DE80.title: "Rain on Demand"
+	quest.747BCCD8D3090D7F.quest_desc: ["Breed a crystalline bee with a neon cuckoo bee for a menril bee: Integrated Dynamics' crystals without a Menril forest."]
+	quest.747BCCD8D3090D7F.title: "Menril Bees"
 	quest.74B162149F3B9A41.quest_desc: ["Build a precision mechanism on a sequenced assembly line.", "", "Your reward is the Codex: Trains."]
 	quest.74B162149F3B9A41.title: "Precision"
 	quest.74FA7085D3633988.quest_desc: ["Read the Codex to learn advanced computers and monitors, turtles and the ender modem."]
@@ -536,6 +568,8 @@
 	quest.76A8F413ABF34A46.title: "Marketplace: Master"
 	quest.76CE47830377F77B.quest_desc: ["Read the First Electricity Codex, then build an alternator on a mechanical crafter. Rotation in, energy out."]
 	quest.76CE47830377F77B.title: "Spin to Spark"
+	quest.77C15ABC39528A6C.quest_desc: ["Read The Apiary Codex and build an advanced beehive. Hives fill with combs you can take out by hand or with a hopper; expansion boxes make room for more bees."]
+	quest.77C15ABC39528A6C.title: "A Proper Home"
 	quest.7831060C10D754C5.quest_desc: ["Make a stone pickaxe. Better tools, faster work."]
 	quest.7831060C10D754C5.title: "Getting an Upgrade"
 	quest.7B0EA0EDD105786D.quest_desc: ["Open the guide book to learn Menril Processing: the squeezer, the drying basin and the wrench."]
@@ -572,6 +606,7 @@
 	reward.0916B95298FCC508.title: "1 skill point"
 	reward.0921ACC7CAD032E4.title: "3 skill points"
 	reward.094D837FC9415E15.title: "1 skill point"
+	reward.09C93FA6D83E2206.title: "Codex: The Apiary"
 	reward.0A54C50E4DF09282.title: "Artisan Codex: Uncommon"
 	reward.0C5B2F090CE0E435.title: "1 skill point"
 	reward.0C8E6C7182B7EFB8.title: "1 skill point"
@@ -598,6 +633,7 @@
 	reward.1D88E14FA5FAFA92.title: "1 skill point"
 	reward.1DAFE82CA5B06034.title: "3 skill points"
 	reward.1DC5A6D3592EA1D5.title: "1 skill point"
+	reward.211FC21F61D89495.title: "Codex: Industrial Apiary"
 	reward.214CDB30459FC6EA.title: "2 skill points"
 	reward.231FB2E35A1EE203.title: "2 skill points"
 	reward.23E7212EED19F62D.title: "3 skill points"
@@ -664,6 +700,7 @@
 	reward.5308F4ED3570E846.title: "Codex: Create Builder"
 	reward.53EFBC6E7380FD93.title: "1 skill point"
 	reward.55260FA135299353.title: "3 skill points"
+	reward.56287247086DF771.title: "+1 skill point"
 	reward.565B226632024BAB.title: "Codex: Storage Upgrades"
 	reward.57920AF5A91AB8B9.title: "3 skill points"
 	reward.59EA1E4FC89960A2.title: "Revenant Codex: Uncommon"
@@ -681,6 +718,7 @@
 	reward.630D7380DD3DC73B.title: "A Codex you don't know yet"
 	reward.659C49B2755A90D9.title: "Codex: The Network"
 	reward.669DC63B16C41F97.title: "2 skill points"
+	reward.66AC6D76B0DE8602.title: "+1 skill point"
 	reward.6826B9742BB02C1E.title: "3 skill points"
 	reward.683C911E0B6F720A.title: "Engineer Codex: Uncommon"
 	reward.6872D4419096790A.title: "Codex: Flight"
@@ -701,6 +739,7 @@
 	reward.7585747679E2662D.title: "1 skill point"
 	reward.75F49E886565A5B9.title: "1 skill point"
 	reward.76B38A12ED4344FC.title: "The Artisan class"
+	reward.780C54BDA7F220FA.title: "+2 skill points"
 	reward.7934A5F18BA9F0AF.title: "The Engineer class"
 	reward.793E6D8415709B2A.title: "Blacksmith Codex: Uncommon"
 	reward.7A9160165B4F433A.title: "2 skill points"
@@ -740,6 +779,7 @@
 	task.0F7E5335CE14BFC2.title: "Flip a lever remotely"
 	task.0FB9CF6402C99997.title: "20% Crafts \\& Additions mastery"
 	task.0FF1255483976077.title: "60% New Age mastery"
+	task.1058A6BBB4321FEC.title: "An energite comb"
 	task.1076E3262A805A44.title: "20% Apotheosis mastery"
 	task.11967E34406CD4CC.title: "Artisan: Uncommon"
 	task.11C40F1DB5CA1161.title: "Know: Gear Forging"
@@ -761,13 +801,16 @@
 	task.1C81FEA186C8FBC3.title: "20% New Age mastery"
 	task.1E1FDC7FFE703795.title: "A mountain"
 	task.1E4268C1D0327CAB.title: "Know: Alloys and Salvage"
+	task.1EA803940A990DDB.title: "Done"
 	task.1F6C067CD9EF78CA.title: "40% Crafts \\& Additions mastery"
 	task.1F99CA9F008801A0.title: "60% Confectionery mastery"
 	task.2038A1D57268A2CC.title: "20% Clockware mastery"
 	task.212D4655948039A8.title: "A beach"
 	task.2151A90908D618E5.title: "80% Confectionery mastery"
+	task.22615C2D74EF6E0B.title: "An iron comb"
 	task.227229D389DA2132.title: "Revenant: Uncommon"
 	task.22F1569642848683.title: "80% Numismatics mastery"
+	task.2527F05A115BB894.title: "A fluxite comb"
 	task.254273DA5A2EEC84.title: "20% Artifacts mastery"
 	task.254AFB8BA7E1B6E9.title: "Know: Menril Processing"
 	task.261293CFC5B36F1F.title: "60% Marketplace mastery"
@@ -778,6 +821,7 @@
 	task.2940292D86C0E707.title: "Combat level 15"
 	task.29E358491DA2DE06.title: "40% Marketplace mastery"
 	task.2A51A8869EE5BE06.title: "Know: Banking"
+	task.2B8D175FC2962171.title: "Know: The Apiary"
 	task.2C0D60A51E2354BC.title: "60% Numismatics mastery"
 	task.2D702043EA92973D.title: "20% Confectionery mastery"
 	task.2E6D64651F4E75E9.title: "60% Enchantment Industry mastery"
@@ -798,6 +842,7 @@
 	task.383CF10692C567AF.title: "Engineering level 15"
 	task.38ABA2B50BC6EA49.title: "Know: Advanced Computing"
 	task.3BC8B9E7C8352C2F.title: "40% Dragons Plus mastery"
+	task.3C16498DDB333112.title: "Know: Industrial Apiary"
 	task.3D25DF17B9133F22.title: "Earned: Artisan"
 	task.3E49D92741EA0E8C.title: "40% Numismatics mastery"
 	task.3EEEF6F6E9ED7FD6.title: "20% Slice \\& Dice mastery"
@@ -838,6 +883,7 @@
 	task.5794FE105112A582.title: "Combat level 15"
 	task.588B9ACCD8B788AF.title: "A savanna"
 	task.5A0C9DCB02269C27.title: "Prospector: Uncommon"
+	task.5A875F0797CB78F3.title: "A steel comb"
 	task.5AA3D1E36BA4697F.title: "60% Sophisticated Backpacks mastery"
 	task.5BB3BE882709B072.title: "40% Stuff 'N Additions mastery"
 	task.5C9BEAA5B51686FD.title: "Know: Clockwork Implants"
@@ -849,10 +895,12 @@
 	task.60A6CEA2318E2A7E.title: "40% Apotheosis mastery"
 	task.6122C1085A2D327E.title: "Smithing level 15"
 	task.61572DE92AF78BFF.title: "Any village"
+	task.619CDB586D3EEAB1.title: "A menril comb"
 	task.61B80027BB0BA454.title: "40% Offroad mastery"
 	task.62409E3620DD46C7.title: "Complete the Chip"
 	task.625814CCF273F8F4.title: "Got them"
 	task.6330A26EABBC0B51.title: "20% Create mastery"
+	task.63B280F47E82F9C2.title: "A zinc comb"
 	task.64435D91664A8BFE.title: "80% Enchantment Industry mastery"
 	task.64760A6118E3D5DA.title: "20% Dragons Plus mastery"
 	task.66194D626D365581.title: "A desert"
@@ -860,7 +908,9 @@
 	task.6678F15B1DD9CDE0.title: "40% Confectionery mastery"
 	task.6734151A3B52A0E1.title: "Know: First Electricity"
 	task.68DF83B343CF5B4B.title: "20% Aeronautics mastery"
+	task.6BC06BC724CE9BDB.title: "A brass comb"
 	task.6BFB62B3D5E732AA.title: "60% Create mastery"
+	task.6E2F69216AB03CD9.title: "Catch a bee"
 	task.6E49F51E33652512.title: "Earned: Engineer"
 	task.6E8156D94EEF467F.title: "20% Sophisticated Backpacks mastery"
 	task.6F2662F9D9B3B8C4.title: "60% Create Builder mastery"
@@ -871,6 +921,7 @@
 	task.7141D6CB7EF4FD2D.title: "Farming \\& Cooking level 15"
 	task.719F96873E0D08CE.title: "Earned: Explorer"
 	task.7573CD496A96048D.title: "Explorer: Uncommon"
+	task.77448A7B861F4AB3.title: "Any advanced beehive"
 	task.777A5B2F8B190997.title: "Know: Fluid Logistics"
 	task.778D2FBBD65243CF.title: "A river"
 	task.78B6313EDC279F62.title: "60% Crafts \\& Additions mastery"

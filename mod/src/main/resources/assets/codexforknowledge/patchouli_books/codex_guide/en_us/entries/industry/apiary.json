@@ -1,0 +1,20 @@
+{
+  "name": "Industrial Apiary",
+  "icon": "productivebees:powered_centrifuge",
+  "category": "codexforknowledge:industry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Industrial Apiary",
+      "text": "The Rare Codex $(l)Industrial Apiary$() teaches the Powered and Heated Centrifuges and the Breeding Chamber. It needs The Apiary and Oritech's First Machines.$(br2)Feed the powered centrifuge from an Oritech generator and it outruns any hand-turned one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Tech bees",
+      "text": "Iron and coal bees breed $(l)steel bees$(): crush their combs for TFMG steel nuggets. Copper and zinc bees breed $(l)brass bees$(). Crystalline and neon cuckoo bees breed $(l)menril bees$() for Integrated Dynamics.$(br2)Oritech goes further: its Fragment Forge turns a platinum bee's spawn egg into a Fluxite bee, and the Foundry fuses nickel and fluxite spawn eggs into an Energite one. Spawn eggs come from the $(l)Incubator$(): an egg and a honey treat carrying a bee's type gene."
+    }
+  ],
+  "sortnum": 6,
+  "advancement": "codexforknowledge:chapter_one/chip",
+  "flag": "mod:productivebees"
+}

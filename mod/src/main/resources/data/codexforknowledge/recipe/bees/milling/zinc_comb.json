@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivebees"
+    }
+  ],
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "type": "neoforge:components",
+      "items": "productivebees:configurable_honeycomb",
+      "components": {
+        "productivebees:bee_type": "productivebees:zinc"
+      },
+      "strict": false
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "create:crushed_raw_zinc",
+      "chance": 0.4
+    },
+    {
+      "id": "productivebees:wax",
+      "chance": 0.5
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Bees",
+  "icon": "productivebees:bee_cage",
+  "category": "codexforknowledge:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Productive Bees",
+      "text": "The world is full of nests: in trees, stone, sand, snow, the Nether and the End. Each holds its own bee. Catch one with a $(l)Bee Cage$() (planks and a honey bottle), set it free next to a hive and it works for you.$(br2)The quest chapter $(l)The Apiary$() starts as soon as you have a stone pickaxe."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The Apiary Codex",
+      "text": "Advanced hives, expansion boxes, the Centrifuge, Catcher, Bottler, Incubator and Honey Generator are the Uncommon Codex $(l)The Apiary$().$(br2)Breed two bees next to their flowers and new species appear: crystalline and ashy mining bees can give iron or copper bees, iron and sweat bees give zinc."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Combs and Create",
+      "text": "Metal bees fill hives with metal combs. A centrifuge spins them into raw ore. Create does better: a $(l)Millstone$() mills a comb into crushed ore, and $(l)Crushing Wheels$() do it more often, with a chance of experience. Wash the crushed ore into nuggets like any other.$(br2)Brass and steel combs crush straight into nuggets."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Look closer",
+      "text": "Bees carry more than honey. The Productive Bees guide (a book and a Bee Cage) has a chapter called $(l)Genetics$().$(br2)Nobody will send you there. What you find is yours."
+    }
+  ],
+  "sortnum": 5,
+  "flag": "mod:productivebees"
+}

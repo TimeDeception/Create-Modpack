@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivebees"
+    }
+  ],
+  "display": {
+    "icon": {
+      "id": "productivebees:bee_cage"
+    },
+    "title": {
+      "translate": "codexforknowledge.advancements.apiary.root"
+    },
+    "description": {
+      "translate": "codexforknowledge.advancements.apiary.root.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "show_toast": true,
+    "announce_to_chat": true,
+    "background": "minecraft:textures/block/honeycomb_block.png"
+  },
+  "criteria": {
+    "catch": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "productivebees:bee_cage"
+        }
+      }
+    }
+  }
+}

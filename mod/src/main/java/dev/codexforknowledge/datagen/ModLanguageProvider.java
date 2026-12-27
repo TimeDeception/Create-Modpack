@@ -141,6 +141,22 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".lock.entry", "Locked: %s, %s");
         add(M + ".lock.chapter", "Locked until Chapter %s: %s");
         add(M + ".lock.chapter.how", "Complete the Chip to open Chapter Two");
+        // Productive Bees: the Apiary tab; the gene path's advancements are hidden until earned
+        String AP = M + ".advancements.apiary";
+        add(AP + ".root", "The Apiary");
+        add(AP + ".root.desc", "Catch a bee in a Bee Cage");
+        add(AP + ".squashed", "Squashed Science");
+        add(AP + ".squashed.desc", "Bottle a bee with a Bottler. It's for science");
+        add(AP + ".gene_sample", "Read the Code");
+        add(AP + ".gene_sample.desc", "Spin a Gene Sample out of squashed bee material in a centrifuge");
+        add(AP + ".gene_splicer", "Gene Splicer");
+        add(AP + ".gene_splicer.desc", "Combine two Gene Samples into one");
+        add(AP + ".pure_strain", "Pure Strain");
+        add(AP + ".pure_strain.desc", "Combine genes until one is 100% pure");
+        add(AP + ".designer_treat", "A Treat with a Twist");
+        add(AP + ".designer_treat.desc", "Put a gene on a Honey Treat");
+        add(AP + ".playing_god", "Playing God");
+        add(AP + ".playing_god.desc", "Feed a gene treat to a bee and rewrite what it is");
         add(M + ".lock.hint.codex", "Learn it from a Codex");
         add(M + ".lock.hint.guide", "Learn it from this mod's guide");
         add(M + ".emi.locked.entry", "%s: %s");

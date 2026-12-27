@@ -1,0 +1,282 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub_apiary"
+	group: "57D1DA837E867B25"
+	id: "6E3B903E345BCBCB"
+	images: [ ]
+	order_index: 6
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "27984766308EEBB6"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "productivebees:bee_cage"
+			}
+			size: 1.5d
+			dependencies: ["7831060C10D754C5"]
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "29FFA1C9A15E394F"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:bee_cage"
+					}
+					count: 1
+				}
+				{
+					id: "6E2F69216AB03CD9"
+					type: "advancement"
+					advancement: "codexforknowledge:apiary/root"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "14A428C385689859"
+					type: "item"
+					item: {
+						count: 1
+						id: "patchouli:guide_book"
+						components: {
+							"patchouli:book": "productivebees:guide"
+						}
+					}
+				}
+				{
+					id: "15CC4189AD9BEA68"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "272A74F78A7C7ED3"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:honeycomb"
+			}
+			shape: "hexagon"
+			dependencies: ["27984766308EEBB6"]
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "678FB15B592A9442"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:honeycomb"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "09C93FA6D83E2206"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/productivebees/apiary"]
+				}
+				{
+					id: "2DD9E2779D1470D0"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "77C15ABC39528A6C"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "productivebees:advanced_oak_beehive"
+			}
+			shape: "hexagon"
+			dependencies: ["272A74F78A7C7ED3"]
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "2B8D175FC2962171"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/productivebees/apiary"]
+				}
+				{
+					id: "77448A7B861F4AB3"
+					type: "advancement"
+					advancement: "codexforknowledge:apiary/advanced_hive"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7EE1EA936D51563F"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "6BE61180AB4B8CF1"
+			x: 6.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "productivebees:centrifuge"
+			}
+			dependencies: ["77C15ABC39528A6C"]
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "45183B2C198670D8"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:centrifuge"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "079FEC5B67595F68"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "23B400F26EA59A85"
+			x: 6.0d
+			y: 0.875d
+			icon: {
+				count: 1
+				id: "minecraft:raw_iron"
+			}
+			dependencies: ["77C15ABC39528A6C"]
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "22615C2D74EF6E0B"
+					type: "advancement"
+					advancement: "codexforknowledge:apiary/comb/iron"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "593C5D3B2F49AD4C"
+					type: "item"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+				}
+				{
+					id: "2E4356D33215A76B"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "407142E6DC924D80"
+			x: 8.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "create:millstone"
+			}
+			dependencies: ["23B400F26EA59A85", "701A98691241E3F8"]
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "4F85F17F017FB760"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:crushed_raw_iron"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "61D77E2A89070E4E"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "73441E3DD2B5E613"
+			x: 8.0d
+			y: 0.875d
+			icon: {
+				count: 1
+				id: "create:raw_zinc"
+			}
+			dependencies: ["23B400F26EA59A85"]
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "63B280F47E82F9C2"
+					type: "advancement"
+					advancement: "codexforknowledge:apiary/comb/zinc"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3A10F0889DA43B52"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "67BB15FF3897D630"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			shape: "diamond"
+			size: 1.25d
+			dependencies: ["73441E3DD2B5E613", "407142E6DC924D80"]
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "6BC06BC724CE9BDB"
+					type: "advancement"
+					advancement: "codexforknowledge:apiary/comb/brass"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "56287247086DF771"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+				{
+					id: "3989BD02575A8920"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "productivebees:bee_cage"
+	}
+}
