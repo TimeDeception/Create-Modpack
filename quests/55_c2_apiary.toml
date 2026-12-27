@@ -65,7 +65,11 @@ rewards = [{ type = "xp", amount = 300 }]
 [[quests]]
 key = "fluxite_bee"
 title = "Fluxite Bees"
-description = ["Oritech's Fragment Forge turns a platinum bee's spawn egg into a fluxite bee. The Productive Bees guide explains how to get spawn eggs."]
+description = [
+  "Oritech's Fragment Forge turns a platinum bee's spawn egg into a fluxite bee's.",
+  "",
+  "Spawn eggs come from the Incubator: an egg and a honey treat carrying the platinum bee's type gene. Where genes come from is in the Productive Bees guide.",
+]
 icon = "oritech:fluxite"
 depends = ["powered"]
 optional = true
@@ -76,7 +80,7 @@ rewards = [{ type = "xp", amount = 300 }]
 [[quests]]
 key = "energite_bee"
 title = "Energite Bees"
-description = ["The Foundry fuses a nickel bee and a fluxite bee into an energite bee."]
+description = ["The Foundry fuses a nickel bee's spawn egg and a fluxite bee's into an energite bee's. Incubate a nickel spawn egg the same way."]
 icon = "oritech:energite_ingot"
 depends = ["fluxite_bee"]
 optional = true

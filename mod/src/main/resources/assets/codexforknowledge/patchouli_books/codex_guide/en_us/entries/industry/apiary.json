@@ -11,7 +11,7 @@
     {
       "type": "patchouli:text",
       "title": "Tech bees",
-      "text": "Iron and coal bees breed $(l)steel bees$(): crush their combs for TFMG steel nuggets. Copper and zinc bees breed $(l)brass bees$(). Crystalline and neon cuckoo bees breed $(l)menril bees$() for Integrated Dynamics.$(br2)Oritech goes further: its Fragment Forge turns a platinum bee's spawn egg into a Fluxite bee, and the Foundry fuses nickel and fluxite bees into Energite."
+      "text": "Iron and coal bees breed $(l)steel bees$(): crush their combs for TFMG steel nuggets. Copper and zinc bees breed $(l)brass bees$(). Crystalline and neon cuckoo bees breed $(l)menril bees$() for Integrated Dynamics.$(br2)Oritech goes further: its Fragment Forge turns a platinum bee's spawn egg into a Fluxite bee, and the Foundry fuses nickel and fluxite spawn eggs into an Energite one. Spawn eggs come from the $(l)Incubator$(): an egg and a honey treat carrying a bee's type gene."
     }
   ],
   "sortnum": 6,

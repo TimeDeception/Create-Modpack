@@ -97,7 +97,7 @@
 	quest.08B38867B21F7C69.title: "Aeronautics: Master"
 	quest.0967FD77A67A6D97.quest_desc: ["Reach 80% Slice \\& Dice mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.0967FD77A67A6D97.title: "Slice \\& Dice: Master"
-	quest.09DF1C3D746C60B3.quest_desc: ["The Foundry fuses a nickel bee and a fluxite bee into an energite bee."]
+	quest.09DF1C3D746C60B3.quest_desc: ["The Foundry fuses a nickel bee's spawn egg and a fluxite bee's into an energite bee's. Incubate a nickel spawn egg the same way."]
 	quest.09DF1C3D746C60B3.title: "Energite Bees"
 	quest.0A22170056B7790A.quest_desc: ["Read the Trains Codex, then build a train station. The world just got smaller."]
 	quest.0A22170056B7790A.title: "All Aboard"
@@ -277,7 +277,7 @@
 	quest.32FB3C4987B71905.title: "Explorer Codex"
 	quest.3483FF97822E5AA5.quest_desc: ["Choose the Prospector, read its Codex, and your class becomes Uncommon: perks ×1.25 and a new ability.", "", "Rich Veins: extra drops from ore."]
 	quest.3483FF97822E5AA5.title: "Uncommon Prospector"
-	quest.366F1B3E6CC4875A.quest_desc: ["Oritech's Fragment Forge turns a platinum bee's spawn egg into a fluxite bee. The Productive Bees guide explains how to get spawn eggs."]
+	quest.366F1B3E6CC4875A.quest_desc: ["Oritech's Fragment Forge turns a platinum bee's spawn egg into a fluxite bee's.", "", "Spawn eggs come from the Incubator: an egg and a honey treat carrying the platinum bee's type gene. Where genes come from is in the Productive Bees guide."]
 	quest.366F1B3E6CC4875A.title: "Fluxite Bees"
 	quest.36BBCB1F85A59B57.quest_desc: ["Reach 40% Enchantment Industry mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.36BBCB1F85A59B57.title: "Enchantment Industry: Journeyman"
