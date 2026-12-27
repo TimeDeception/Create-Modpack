@@ -1,0 +1,232 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "c2_apiary"
+	group: "46454DBE7E1E94F0"
+	id: "0A71F36BF691774F"
+	images: [ ]
+	order_index: 55
+	progression_mode: "default"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "41E8D2C6DC93460B"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:honeycomb_block"
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: ["28B4DC7DF8D28EA9", "272A74F78A7C7ED3"]
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "184D4CA8CFF1905C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:honeycomb_block"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "211FC21F61D89495"
+					type: "custom"
+					tags: ["codex/book/codexforknowledge/productivebees/industrial_apiary"]
+				}
+				{
+					id: "0795BBFF755271FF"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "1D6662B2533AE481"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "productivebees:powered_centrifuge"
+			}
+			shape: "hexagon"
+			dependencies: ["41E8D2C6DC93460B"]
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "3C16498DDB333112"
+					type: "custom"
+					tags: ["codex/knows/codexforknowledge/productivebees/industrial_apiary"]
+				}
+				{
+					id: "7384798C2719B37E"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:powered_centrifuge"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "4372147D474D3606"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "5A4E62F52712DD21"
+			x: 4.0d
+			y: -1.75d
+			icon: {
+				count: 1
+				id: "tfmg:steel_ingot"
+			}
+			dependencies: ["1D6662B2533AE481"]
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "5A875F0797CB78F3"
+					type: "advancement"
+					advancement: "codexforknowledge:apiary/comb/steel"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5882EBB0AFF79C42"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "747BCCD8D3090D7F"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "integrateddynamics:crystalized_menril_chunk"
+			}
+			dependencies: ["1D6662B2533AE481"]
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "619CDB586D3EEAB1"
+					type: "advancement"
+					advancement: "codexforknowledge:apiary/comb/menril"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4B6FD5C889718892"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "366F1B3E6CC4875A"
+			x: 4.0d
+			y: 1.75d
+			icon: {
+				count: 1
+				id: "oritech:fluxite"
+			}
+			shape: "square"
+			dependencies: ["1D6662B2533AE481"]
+			optional: true
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "2527F05A115BB894"
+					type: "advancement"
+					advancement: "codexforknowledge:apiary/comb/fluxite"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7F482A015EDAD6CC"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "09DF1C3D746C60B3"
+			x: 6.0d
+			y: 0.875d
+			icon: {
+				count: 1
+				id: "oritech:energite_ingot"
+			}
+			shape: "square"
+			dependencies: ["366F1B3E6CC4875A"]
+			optional: true
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "1058A6BBB4321FEC"
+					type: "advancement"
+					advancement: "codexforknowledge:apiary/comb/energite"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "66AC6D76B0DE8602"
+					type: "custom"
+					tags: ["codex/skill_points/1"]
+				}
+				{
+					id: "57128877D57A643F"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "41D65306AB8FB0D6"
+			x: 6.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "productivebees:heated_centrifuge"
+			}
+			shape: "diamond"
+			size: 1.25d
+			dependencies: ["5A4E62F52712DD21", "747BCCD8D3090D7F"]
+			tags: ["codex/mod/productivebees"]
+			tasks: [
+				{
+					id: "1EA803940A990DDB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "780C54BDA7F220FA"
+					type: "custom"
+					tags: ["codex/skill_points/2"]
+				}
+				{
+					id: "3B0712318CD32638"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+	]
+	icon: {
+		count: 1
+		id: "productivebees:powered_centrifuge"
+	}
+}

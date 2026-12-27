@@ -1,0 +1,128 @@
+# Chapter One · The Apiary: Create + Productive Bees (1.0.0). Opens early, at the stone pickaxe.
+# Not part of "choose a path" or the Chip: optional for finishing Chapter One.
+# The gene path (Bottler -> centrifuge -> combine genes -> gene treat) has no quests on purpose:
+# it is a chain of hidden advancements (codexforknowledge:apiary/secret/*).
+
+[chapter]
+key = "sub_apiary"
+group = "chapter_one"
+title = "The Apiary"
+subtitle = "Create + Productive Bees: catch bees, breed metal bees, mill their combs."
+icon = "productivebees:bee_cage"
+order = 6
+
+[[quests]]
+key = "buzz"
+title = "Something's Buzzing"
+description = [
+  "Nests are everywhere: in trees, stone, sand and snow, and in the Nether. Each has its own bee.",
+  "",
+  "Make a Bee Cage (planks and a honey bottle) and catch one. Here's the Productive Bees guide to go with it.",
+]
+icon = "productivebees:bee_cage"
+depends = ["getting_started:upgrade"]
+tags = ["codex/mod/productivebees"]
+tasks = [
+  { type = "item", item = "productivebees:bee_cage" },
+  { type = "advancement", advancement = "codexforknowledge:apiary/root", title = "Catch a bee" },
+]
+rewards = [
+  { type = "item", item = "patchouli:guide_book", components = { "patchouli:book" = "productivebees:guide" } },
+  { type = "xp", amount = 50 },
+]
+
+[[quests]]
+key = "sweet_work"
+title = "Sweet Work"
+description = [
+  "Let your bees work a hive and collect honeycomb.",
+  "",
+  "Your reward is the Codex: The Apiary (advanced hives, expansion boxes, the centrifuge and more).",
+]
+icon = "minecraft:honeycomb"
+depends = ["buzz"]
+tags = ["codex/mod/productivebees"]
+tasks = [{ type = "item", item = "minecraft:honeycomb", count = 16 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/productivebees/apiary"], title = "Codex: The Apiary" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "proper_home"
+title = "A Proper Home"
+description = ["Read The Apiary Codex and build an advanced beehive. Hives fill with combs you can take out by hand or with a hopper; expansion boxes make room for more bees."]
+icon = "productivebees:advanced_oak_beehive"
+depends = ["sweet_work"]
+tags = ["codex/mod/productivebees"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/productivebees/apiary"], title = "Know: The Apiary" },
+  { type = "advancement", advancement = "codexforknowledge:apiary/advanced_hive", title = "Any advanced beehive" },
+]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "spin_cycle"
+title = "Spin Cycle"
+description = ["A centrifuge spins combs into honey, wax and whatever the bee was carrying. Feed it with a hopper and it runs on its own."]
+icon = "productivebees:centrifuge"
+depends = ["proper_home"]
+tags = ["codex/mod/productivebees"]
+tasks = [{ type = "item", item = "productivebees:centrifuge" }]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
+key = "precious"
+title = "Precious Metal"
+description = [
+  "Crystalline bees live in Quartz Nests in the Nether. Breed one with an ashy mining bee (stone nests) and you may get an iron bee.",
+  "",
+  "Metal bees need their metal nearby to work: keep a block of iron next to the hive.",
+]
+icon = "minecraft:raw_iron"
+depends = ["proper_home"]
+tags = ["codex/mod/productivebees"]
+tasks = [{ type = "advancement", advancement = "codexforknowledge:apiary/comb/iron", title = "An iron comb" }]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp", amount = 150 }]
+
+[[quests]]
+key = "milled"
+title = "Milled Combs"
+description = [
+  "A centrifuge gives raw ore. Create does better: a Millstone mills a metal comb into crushed ore, and Crushing Wheels do it more often.",
+  "",
+  "Wash the crushed ore into nuggets like any other.",
+]
+icon = "create:millstone"
+depends = ["precious", "create_core:kinetics"]
+tags = ["codex/mod/productivebees"]
+tasks = [{ type = "item", item = "create:crushed_raw_iron", count = 8 }]
+rewards = [{ type = "xp", amount = 150 }]
+
+[[quests]]
+key = "zinc"
+title = "Zinc Without Mining"
+description = ["Breed an iron bee with a sweat bee for a zinc bee. Keep a block of zinc by its hive."]
+icon = "create:raw_zinc"
+depends = ["precious"]
+tags = ["codex/mod/productivebees"]
+tasks = [{ type = "advancement", advancement = "codexforknowledge:apiary/comb/zinc", title = "A zinc comb" }]
+rewards = [{ type = "xp", amount = 150 }]
+
+[[quests]]
+key = "brass_bee"
+title = "Brass Bees"
+description = [
+  "Copper bee plus zinc bee: a brass bee. Its combs crush straight into brass nuggets.",
+  "",
+  "The rest of the hive is yours to explore. Bees carry more than honey; the Productive Bees guide knows more.",
+]
+icon = "create:brass_ingot"
+depends = ["zinc", "milled"]
+goal = true
+tags = ["codex/mod/productivebees"]
+tasks = [{ type = "advancement", advancement = "codexforknowledge:apiary/comb/brass", title = "A brass comb" }]
+rewards = [
+  { type = "custom", tags = ["codex/skill_points/1"], title = "+1 skill point" },
+  { type = "xp", amount = 250 },
+]

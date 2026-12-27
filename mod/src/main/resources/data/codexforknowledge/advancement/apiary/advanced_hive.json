@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivebees"
+    }
+  ],
+  "criteria": {
+    "hive": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "productivebees:advanced_oak_beehive",
+              "productivebees:advanced_spruce_beehive",
+              "productivebees:advanced_birch_beehive",
+              "productivebees:advanced_jungle_beehive",
+              "productivebees:advanced_acacia_beehive",
+              "productivebees:advanced_dark_oak_beehive",
+              "productivebees:advanced_mangrove_beehive",
+              "productivebees:advanced_cherry_beehive",
+              "productivebees:advanced_bamboo_beehive",
+              "productivebees:advanced_crimson_beehive",
+              "productivebees:advanced_warped_beehive",
+              "productivebees:advanced_oak_canvas_beehive",
+              "productivebees:advanced_spruce_canvas_beehive",
+              "productivebees:advanced_birch_canvas_beehive",
+              "productivebees:advanced_jungle_canvas_beehive",
+              "productivebees:advanced_acacia_canvas_beehive",
+              "productivebees:advanced_dark_oak_canvas_beehive",
+              "productivebees:advanced_mangrove_canvas_beehive",
+              "productivebees:advanced_cherry_canvas_beehive",
+              "productivebees:advanced_bamboo_canvas_beehive",
+              "productivebees:advanced_crimson_canvas_beehive",
+              "productivebees:advanced_warped_canvas_beehive"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -13,6 +13,10 @@ The first official release: all of **Chapter One** and the opening of **Chapter 
 
 Create, plus 19 submodules that each bring in one mod through what you build with Create (storage, electricity, coins and shops, enchanting, gear, farming, food, flight, implants, the network…). It ends with **the Chip**: collect every Chapter One guide book and put them all in it. It keeps your gems, comes back after death, takes modules, and can link and control machines remotely.
 
+## Bees (Productive Bees)
+
+From your first stone pickaxe, **The Apiary** quest chapter teaches you to catch bees, build advanced hives and breed metal bees. Create's millstone and crushing wheels turn metal combs into crushed ore, and brass and steel combs into nuggets. Bees can do more than the quests tell you: some secrets are left to find.
+
 ## Chapter Two: Industry (opening)
 
 **Completing your Chip opens Chapter Two for you.** Each player opens it on their own. Then the **Chapter Two: Industry** quest folder starts:
@@ -21,6 +25,7 @@ Create, plus 19 submodules that each bring in one mod through what you build wit
 - **TFMG: Steel:** coke oven, blast furnace and molten steel.
 - **Integrated Dynamics: Logic & Autocrafting:** readers, writers, importers and exporters, then autocrafting.
 - **CC: Tweaked: Advanced Computing:** colour computers, turtles and the ender modem.
+- **Industrial Apiary:** powered centrifuges and bees for steel, menril and Oritech metals.
 
 Heavy Industry (laser drills, reactors, exo armor) and Oil and Engines come in a later update. Your progress carries over, and the pack updates itself when you launch it.
 

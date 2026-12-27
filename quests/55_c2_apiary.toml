@@ -1,0 +1,96 @@
+# Chapter Two · Industrial Apiary: Productive Bees + Oritech, TFMG and Integrated Dynamics (1.0.0).
+
+[chapter]
+key = "c2_apiary"
+group = "chapter_two"
+title = "Industrial Apiary"
+subtitle = "Powered centrifuges and bees for steel, menril and Oritech's metals."
+icon = "productivebees:powered_centrifuge"
+order = 55
+
+[[quests]]
+key = "industrial"
+title = "Industrial Apiary"
+description = [
+  "Your hives are ready for industry. Bring in honeycomb blocks.",
+  "",
+  "Your reward is the Codex: Industrial Apiary (powered and heated centrifuges, the breeding chamber). It needs The Apiary and Oritech's First Machines.",
+]
+icon = "minecraft:honeycomb_block"
+depends = ["c2_industry:open", "sub_apiary:sweet_work"]
+tags = ["codex/mod/productivebees"]
+tasks = [{ type = "item", item = "minecraft:honeycomb_block", count = 8 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/productivebees/industrial_apiary"], title = "Codex: Industrial Apiary" },
+  { type = "xp", amount = 200 },
+]
+
+[[quests]]
+key = "powered"
+title = "Powered Centrifuge"
+description = ["Read the Industrial Apiary Codex and build a powered centrifuge. Run it from an Oritech generator."]
+icon = "productivebees:powered_centrifuge"
+depends = ["industrial"]
+tags = ["codex/mod/productivebees"]
+tasks = [
+  { type = "custom", tags = ["codex/knows/codexforknowledge/productivebees/industrial_apiary"], title = "Know: Industrial Apiary" },
+  { type = "item", item = "productivebees:powered_centrifuge" },
+]
+rewards = [{ type = "xp", amount = 200 }]
+
+[[quests]]
+key = "steel_bee"
+title = "Forged in Honey"
+description = [
+  "Breed an iron bee with a coal bee for a steel bee. Keep a block of steel by its hive.",
+  "",
+  "Crushing Wheels turn steel combs into TFMG steel nuggets.",
+]
+icon = "tfmg:steel_ingot"
+depends = ["powered"]
+tags = ["codex/mod/productivebees"]
+tasks = [{ type = "advancement", advancement = "codexforknowledge:apiary/comb/steel", title = "A steel comb" }]
+rewards = [{ type = "xp", amount = 300 }]
+
+[[quests]]
+key = "menril_bee"
+title = "Menril Bees"
+description = ["Breed a crystalline bee with a neon cuckoo bee for a menril bee: Integrated Dynamics' crystals without a Menril forest."]
+icon = "integrateddynamics:crystalized_menril_chunk"
+depends = ["powered"]
+tags = ["codex/mod/productivebees"]
+tasks = [{ type = "advancement", advancement = "codexforknowledge:apiary/comb/menril", title = "A menril comb" }]
+rewards = [{ type = "xp", amount = 300 }]
+
+[[quests]]
+key = "fluxite_bee"
+title = "Fluxite Bees"
+description = ["Oritech's Fragment Forge turns a platinum bee's spawn egg into a fluxite bee. The Productive Bees guide explains how to get spawn eggs."]
+icon = "oritech:fluxite"
+depends = ["powered"]
+optional = true
+tags = ["codex/mod/productivebees"]
+tasks = [{ type = "advancement", advancement = "codexforknowledge:apiary/comb/fluxite", title = "A fluxite comb" }]
+rewards = [{ type = "xp", amount = 300 }]
+
+[[quests]]
+key = "energite_bee"
+title = "Energite Bees"
+description = ["The Foundry fuses a nickel bee and a fluxite bee into an energite bee."]
+icon = "oritech:energite_ingot"
+depends = ["fluxite_bee"]
+optional = true
+tags = ["codex/mod/productivebees"]
+tasks = [{ type = "advancement", advancement = "codexforknowledge:apiary/comb/energite", title = "An energite comb" }]
+rewards = [{ type = "custom", tags = ["codex/skill_points/1"], title = "+1 skill point" }, { type = "xp", amount = 400 }]
+
+[[quests]]
+key = "hive_mind"
+title = "Hive Mind"
+description = ["Steel and menril from bees. Your apiary is an industry of its own."]
+icon = "productivebees:heated_centrifuge"
+depends = ["steel_bee", "menril_bee"]
+goal = true
+tags = ["codex/mod/productivebees"]
+tasks = [{ type = "checkmark", title = "Done" }]
+rewards = [{ type = "custom", tags = ["codex/skill_points/2"], title = "+2 skill points" }, { type = "xp", amount = 500 }]

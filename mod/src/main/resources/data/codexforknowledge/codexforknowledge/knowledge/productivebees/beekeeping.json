@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "productivebees"
+    }
+  ],
+  "mod": "productivebees",
+  "tier": "common",
+  "title": "Beekeeping",
+  "mastery": 1,
+  "machines": [
+    "productivebees:bee_cage",
+    "productivebees:nest_locator",
+    "productivebees:feeder"
+  ],
+  "recipes": [
+    "productivebees:bee_cage",
+    "productivebees:honey_treat",
+    "productivebees:nest_locator",
+    "productivebees:feeder"
+  ]
+}
