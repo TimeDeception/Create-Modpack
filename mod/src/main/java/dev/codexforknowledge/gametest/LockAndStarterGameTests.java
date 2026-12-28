@@ -101,4 +101,28 @@ public final class LockAndStarterGameTests {
         dev.codexforknowledge.Config.GIVE_STARTER_KIT.set(true);
         helper.succeed();
     }
+
+    @GameTest(template = "empty")
+    public static void oldFieldNotesBecomeTheGuide(GameTestHelper helper) {
+        var player = TestPlayers.create(helper);
+        var guide = dev.codexforknowledge.registry.ModItems.CODEX_GUIDE.get();
+        java.util.function.Supplier<net.minecraft.world.item.ItemStack> notes = () -> {
+            var book = new net.minecraft.world.item.ItemStack(Items.WRITTEN_BOOK);
+            book.set(net.minecraft.core.component.DataComponents.WRITTEN_BOOK_CONTENT, new net.minecraft.world.item.component.WrittenBookContent(
+                    net.minecraft.server.network.Filterable.passThrough("Field Notes"), "Codex for Knowledge", 0, java.util.List.of(), true));
+            return book;
+        };
+        var other = new net.minecraft.world.item.ItemStack(Items.WRITTEN_BOOK);
+        other.set(net.minecraft.core.component.DataComponents.WRITTEN_BOOK_CONTENT, new net.minecraft.world.item.component.WrittenBookContent(
+                net.minecraft.server.network.Filterable.passThrough("Field Notes"), "A player", 0, java.util.List.of(), true));
+        player.getInventory().add(notes.get());
+        player.getInventory().add(other);
+        player.getEnderChestInventory().setItem(0, notes.get());
+        helper.assertTrue(StarterKits.replaceFieldNotes(player) == 2, "expected two Field Notes replaced");
+        helper.assertTrue(player.getInventory().countItem(guide) == 1, "expected one Codex Guide in the inventory");
+        helper.assertTrue(player.getEnderChestInventory().countItem(guide) == 0, "second guide in the ender chest");
+        helper.assertTrue(player.getInventory().countItem(Items.WRITTEN_BOOK) == 1, "a player's own book was taken");
+        helper.assertTrue(StarterKits.replaceFieldNotes(player) == 0, "replaced twice");
+        helper.succeed();
+    }
 }

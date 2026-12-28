@@ -202,6 +202,8 @@
 	quest.1E1CA63A5D0754FF.title: "Dragons Plus: Apprentice"
 	quest.1E9B733599E04137.quest_desc: ["Carry power with spools of wire between connectors, and store it in a modular accumulator for the night."]
 	quest.1E9B733599E04137.title: "A Small Grid"
+	quest.1F0A9129B1E6BF64.quest_desc: ["Water wheels won't run a factory. A boiler will.", "", "A boiler is a fluid tank (copper sheet, barrel, copper sheet) with a lit blaze burner under it and water pumped in: a mechanical pump on a pipe from a water source. Stack tanks for a bigger boiler.", "", "Put a steam engine (gold sheet, andesite alloy, copper block) on the tank's side and a shaft on the engine: that shaft carries the boiler's stress units (SU).", "", "Wear engineer's goggles and look at the tank: heat, size and water each give a boiler level, and the lowest of the three is what you get. More tanks, more burners, more pumps; then more engines to use it."]
+	quest.1F0A9129B1E6BF64.title: "Full Steam"
 	quest.1F55DD39376D2878.quest_desc: ["A vendor sells or buys a stack for a price you set. Put it by a road and fill it from your factory.", "", "This leads to the Shops submodule."]
 	quest.1F55DD39376D2878.title: "Open for Trade"
 	quest.20924206C46FB37E.quest_desc: ["A pickup upgrade fills your pack as you walk, and a feeding upgrade keeps you fed. Long trips just got easier."]

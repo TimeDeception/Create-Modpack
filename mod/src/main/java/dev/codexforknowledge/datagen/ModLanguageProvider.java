@@ -165,6 +165,7 @@ public class ModLanguageProvider extends LanguageProvider {
         add(M + ".emi.info.guide", "Learned from: %s");
         add(M + ".emi.info.requires", "Needs %s other entries first");
         add(M + ".starter.given", "Welcome! Your Codex Guide and Quest Book are in your inventory. Press J for quests.");
+        add(M + ".starter.field_notes", "Your old Field Notes became the Codex Guide: everything they said, and much more.");
         add(M + ".guide.tier", "Guide tier: %s");
         add(M + ".guide.tooltip", "Right-click to read. Grows with your knowledge.");
         add(M + ".guide.no_patchouli", "The Codex Guide needs Patchouli installed.");
