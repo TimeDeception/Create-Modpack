@@ -6,25 +6,66 @@
 
 | Chapter | Release | Knowledge tiers it teaches | Apotheosis world tier it's balanced for | Theme |
 |---|---|---|---|---|
-| **One: Foundations** | 1.0 | Common → **Uncommon** | Haven → Frontier | Create basics, clean energy, storage, small trade, gear |
-| Two: Industry | opening in 1.0; rest 1.1 / 2.0 | **Rare** | Ascent | Advanced machines and energy grids, refining, bigger automation |
-| Three: Frontier | next | **Epic** | Summit | Exploration and mining: aircraft, deep resources, defence |
+| **One: Foundations** | 1.0 | Common → **Uncommon** (Rare and Epic add-on Codices can be found) | Haven → Frontier | All of base Create and Create Aeronautics, every form of Create power, and every Create add-on behind its own Codex; storage, trade, gear |
+| Two: Industry | opening in 1.0; rest 1.1 / 2.0 | **Rare** | Ascent | Smarter, more logical machines and contraptions: Oritech, Integrated Dynamics logic and autocrafting, CC: Tweaked |
+| Three: Frontier | next | **Epic** | Summit | Exploration beyond Create: Immersive Aircraft, Integrated Scripting, deep resources |
 | Four: Pinnacle | next | **Mythic** | Pinnacle | Endgame tech, mastery capstones |
 | **Five: Sudo** | after the endgame | **Sudo** (red) | Beyond Pinnacle | Over-powered post-endgame content: what you build after "finishing" the pack |
 
-## Locking outside the current chapter (decided 2026-12-21)
+## How locks work (reorganised 2026-12-27)
 
-All mods are installed from 1.0, but **a mod that Chapter One doesn't cover is locked as a whole** until its chapter:
-- **Lock:** an AStages mod-wide restriction, stage `chapter/<n>/<mod>`.
-- **Submodule exceptions:** submodules unlock only their intro items (for example, Integrated Dynamics storage), by granting narrower stages through their Codex.
-- **Chapter updates:** each update lifts the next chapter's mod locks for players who reach it.
+Three kinds of lock, in this order:
 
-Libraries and quality-of-life or client mods (EMI, Jade, graves, minimap) are never locked.
+1. **Base Create and Create Aeronautics are open.** No Codex for anything in `create`, `aeronautics`, `simulated` or `offroad`: every power source (hand crank, water wheels, windmills, steam engines, portable engines), andesite to brass, mechanical crafters, deployers, trains and flight. The old Brass Working, Mechanical Crafting, Deployers, Trains, Flight and Wheels Codices are retired.
+2. **Every Create add-on is gated by one Codex.** A knowledge entry with `"gates": ["<modid>", ...]` locks those whole mods (AStages mod restriction on the entry's stage, `codexforknowledge/gate/<mod>`) until it is learned. Items another entry teaches, lists as materials or names as a guide stay exempt; ores and world blocks can still be mined. All of them sit in Chapter One: earn the Codex from its quest, or find it (Codex loot from chests and mobs, capped by world tier).
+3. **Chapter locks** still lock whole non-Create mods of later chapters (stage `codex.chapter.<n>`) until that chapter opens. Chapter Two opens per player when their Chip is complete.
 
-**How it's built (Milestone 4):**
+Never locked: libraries, quality-of-life and client mods (EMI, Jade, graves, minimap), and decoration or convenience Create add-ons (Create Deco, Copycats+, Designed Decor, Prismatic Shine, Oxidized, Create Goggles, Extended Wrenches, Sound of Steam, Clothes, Crowns, Coin Craft, structure and recipe-only packs, compat add-ons).
+
+### Gated Create add-ons
+
+| Codex (entry) | Tier | Gates | Where to earn it |
+|---|---|---|---|
+| First Electricity (`createaddition/electricity`) | Uncommon | Crafts & Additions | Submodule 2 |
+| Clean Power (`create_new_age/clean_power`) | Uncommon | New Age (Advanced Power stays Rare) | Submodule 3 |
+| Banking (`numismatics/banking`) | Uncommon | Numismatics (coins stay open as materials) | Submodule 6, Banking Guide |
+| Shops (`create_marketplace/shops`) | Uncommon | Marketplace | Submodule 7 |
+| Enchanting Line (`create_enchantment_industry/enchanting_line`) | Uncommon | Enchantment Industry | Submodule 8, its handbook |
+| Farm Automation (`sliceanddice/farm_automation`) | Uncommon | Slice & Dice | Submodule 12 |
+| The Candy Shop (`create_confectionery/candy_shop`) | Uncommon | Confectionery | Submodule 13 |
+| First Flight (`create_sa/first_flight`) | Uncommon | Stuff 'N Additions | Submodule 14 |
+| Clockwork Implants (`clockware/implants`) | Uncommon | Clockware (Masterwork stays Rare) | Submodule 15 |
+| Fluid Logistics (`create_dragons_plus/fluid_logistics`) | Uncommon | Dragons Plus | Submodule 16 |
+| Create Builder (`create_connected/builder`) | Uncommon | Create: Connected | Submodule 17 |
+| Encased Machines | Uncommon | Create Encased | Create Add-ons |
+| Food Factory | Uncommon | Create: Factory, Ultimate Factory | Create Add-ons |
+| Odds and Ends | Uncommon | Things and Misc | Create Add-ons |
+| Components and Additions | Uncommon | Create: Components and Additions | Create Add-ons |
+| Storage Boxes | Uncommon | Create: Storage | Create Add-ons |
+| Remote Logistics | Uncommon | Meta Logistics, Santa Logistics | Create Add-ons |
+| Power by Light | Uncommon | Create Optical | Create Add-ons |
+| Rainbow Compound | Uncommon | Rainbow Compound | Create Add-ons |
+| Sensors | Uncommon | Create Sensors | Create Add-ons |
+| Backtank Jetpack | Uncommon | Create Jetpack | Create Add-ons |
+| Flight Systems | Uncommon | Flight Control, Modern Tech, Stabilized, Ballast, Assembly Line | Create Add-ons |
+| Power Grid | Uncommon | Power Grid, Power Components | Create Add-ons |
+| Hypertubes | Uncommon | Create Hypertube | Create Add-ons |
+| Radars | Uncommon | Create: Radars | Create Add-ons |
+| Steel (`tfmg/steel`) | Rare | TFMG (Oil and Engines stays Epic) | TFMG: Steel (now a Chapter One chapter) |
+| Perpetual Engines | Rare | Fantasizing Again | Create Add-ons |
+| Artillery | Rare | Big Cannons, CBC Advanced Technology, Ambush | Create Add-ons |
+| Defenses | Rare | Create: Defensive | Create Add-ons |
+| Gunsmithing | Rare | Create: Gunsmithing | Create Add-ons |
+| Nuclear Reactor | Rare | Create Nuclear | Create Add-ons |
+| Nuclear Tech | Epic | Create Nuclear Tech | Create Add-ons (after the reactor) |
+
+Uncommon Codices drop from the first world tier (Haven), Rare from Frontier, Epic from Ascent.
+
+**How it's built:**
 - **Chapter files:** `data/codexforknowledge/codexforknowledge/chapter/{one..five}.json` list each chapter's mods. A pack can override them with the same id.
+- **Gates:** the `gates` field of a knowledge entry (`knowledge/KnowledgeEntry.java`); enforced in `integration/astages/AStagesCompat.java`, shown in EMI through `knowledge/LockRules.java`.
 - **Current chapter:** set in the SERVER config, `config/codexforknowledge-server.toml` → `currentChapter` (default 1).
-- **Testing or admin bypass:** `/astages add <player> codex.chapter.2` lifts Chapter 2's locks for that player.
+- **Testing or admin bypass:** `/astages add <player> codex.chapter.2` lifts Chapter 2's locks for that player; `/codex learn` teaches an entry.
 - **Per player (1.0.0):** completing the Chip grants `codex.chapter.2` automatically (`chapter/ChapterGate.java`).
 
 ## Chapter One progress
@@ -32,7 +73,8 @@ Libraries and quality-of-life or client mods (EMI, Jade, graves, minimap) are ne
 | Part | Status |
 |---|---|
 | Getting Started (10 quests) | done: `quests/00_getting_started.toml` |
-| **Create Core** (13 quests, 5 knowledge entries) | done: `quests/10_create_core.toml`, `knowledge/create/*.json` |
+| **Create Core** (16 quests, 1 knowledge entry) | done: `quests/10_create_core.toml`. Power: hand crank, water wheel, windmill, Portable Engine (Aeronautics), steam (Full Steam). Brass, crafters, deployers, precision and trains need no Codex |
+| **Create Add-ons** (20 quests, 20 gate entries) | done: `quests/16_create_addons.toml`, one quest per add-on Codex (table above) |
 | Bonus: What's that Recipe?? (7 quests, 2 reward tables) | done: `quests/90_whats_that_recipe.toml` |
 | **Submodule 1: Storage Network** (Create + Integrated Dynamics, 5 quests) | done: entries `integrateddynamics/menril` (taught by the ID guide) and `storage_network`; menril materials open even though ID is chapter-locked |
 | **Submodule 2: First Electricity** (Create + Crafts & Additions, 5 quests) | done: entry `createaddition/electricity` (alternator, motor, accumulator, connectors, spools); opens after Crafting at Scale |
@@ -43,16 +85,11 @@ Libraries and quality-of-life or client mods (EMI, Jade, graves, minimap) are ne
 | **Submodule 19: The Network** (CC: Tweaked + Radiologistics + Link Tablet, 7 quests, Milestone 17) | done: `quests/39_sub_network.toml`, entry `computercraft/network` (Uncommon: basic computers, modems, pocket computer, redstone link bridge); the rest of CC: Tweaked stays Chapter Two |
 | **The Apiary** (Create + Productive Bees, 8 quests, 1.0.0) | done: `quests/17_sub_apiary.toml`, opens at the stone pickaxe and is optional (not in Eight Paths, not in the Chip). Entries `productivebees/beekeeping` (Common) and `apiary` (Uncommon: advanced hives, expansion boxes, centrifuge, bottler, catcher, incubator, gene indexer, honey generator). Create mills and crushes metal combs into crushed ore (`recipe/bees/`). The gene path has no quests: six hidden advancements (`advancement/apiary/secret/`, `bees/ApiarySecrets.java`) |
 | **Mastery** (82 quests) | done: `quests/40_mastery.toml`. Ranks for 20 mods with B4 coin rewards plus skill points; **Eight Paths** (any 8 of 18 submodules) → **Foundations Laid** (goal: Chapter One complete) |
-| **Chapter Two opening** (1.0.0, Milestone 18: 23 quests, 5 Rare entries) | done: `quests/50`–`54`. Plus **Industrial Apiary** (`quests/55_c2_apiary.toml`, 7 quests, Rare `productivebees/industrial_apiary`: powered and heated centrifuges, breeding chamber; steel, menril, fluxite and energite bees). Opens per player when their Chip is complete. Oritech first machines, TFMG steel, Integrated Dynamics logic and autocrafting, CC: Tweaked advanced computing. `oritech/heavy_industry` and `tfmg/petrochemicals` (Epic) keep the rest locked for Chapter Three |
+| **Chapter Two opening** (1.0.0, Milestone 18: 23 quests, 5 Rare entries) | done: `quests/50`–`54` (TFMG: Steel moved to Chapter One on 2026-12-27; Chapter Two's capstone still asks for steel). Plus **Industrial Apiary** (`quests/55_c2_apiary.toml`, 7 quests, Rare `productivebees/industrial_apiary`: powered and heated centrifuges, breeding chamber; steel, menril, fluxite and energite bees). Opens per player when their Chip is complete. Oritech first machines, TFMG steel, Integrated Dynamics logic and autocrafting, CC: Tweaked advanced computing. `oritech/heavy_industry` and `tfmg/petrochemicals` (Epic) keep the rest locked for Chapter Three |
 
 All 18 submodules are written. The Apiary (Productive Bees) is an optional extra chapter beside them. In the quest book they're named **mod: what it covers**, e.g. "Integrated Dynamics: Early Storage Network" or "Stuff 'N Additions: Jetpacks, Drills & Drones". Rank quests moved out of the submodule chapters into Mastery.
 
-Create Core entries:
-- **Kinetics Basics** (Common): the gateway that submodule Codices require. Taught by the first Create quest.
-- **Brass Working** (Uncommon): brass casing, funnels, tunnels, smart chute and fluid pipe, speed controller, sequenced gearshift, stockpile switch, content observer, display link and board, elevator pulley, redstone link.
-- **Mechanical Crafting**, **Deployers** (deployer, mechanical arm, brass hand) and **Trains** (track, station, signal, observer, controls, schedule, railway casing): each Uncommon, each requires Brass Working.
-
-The Codex books come from quests: The Brass Age → Brass Working; reading it → Mechanical Crafting and Deployers; Precision → Trains. Mastery quests: Apprentice (25%: 1 cog, 1 skill point) and Journeyman (50%: 1 crown, 2 skill points).
+Create Core needs only **Kinetics Basics** (Common, known by everyone), the gateway that add-on Codices require. Mastery quests: Apprentice (25%: 1 cog, 1 skill point) and Journeyman (50%: 1 crown, 2 skill points).
 
 ## Chapter One: Create core + submodules
 
@@ -87,9 +124,9 @@ Survival in 1.0 is **Chapter One** only. It is Create, plus **submodules** that 
 | 17 | Create + Deco, Encased, Connected, Copycats+, Factory | Building and early automation blocks, grouped as one "Create Builder" submodule | Codex |
 | 18 | **Create + Aeronautics & Offroad: transportation** | Basics of Create Aeronautics flying contraptions and Offroad ground vehicles. Its quests mostly **reward exploring**: visit biomes, find structures, travel distances | Codex |
 
-**Later chapters** go deeper into the same mods and add the industrial ones:
-- **Two:** Oritech, TFMG, Power Grid, Create Nuclear, deeper Integrated Dynamics, CC: Tweaked.
-- **Three:** advanced aircraft (beyond the Chapter One transport basics), cannons, Create: Defensive, Gunsmithing, Radar.
+**Later chapters** add the mods that aren't Create add-ons, and deeper Codices for the ones that are:
+- **Two:** smarter and more logical machines: Oritech, deeper Integrated Dynamics (logic, autocrafting), CC: Tweaked.
+- **Three:** Immersive Aircraft, Integrated Scripting, deep resources. (Cannons, Defensive, Gunsmithing, Radars, Power Grid, Nuclear and TFMG moved to Chapter One behind their Codices on 2026-12-27.)
 - **Five (Sudo):** over-powered post-endgame tiers across all mods, including the gadget upgrades below.
 
 ## Chapter Five: Sudo gadgets (design input, 2026-12-21)

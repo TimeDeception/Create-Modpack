@@ -27,7 +27,16 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "create_new_age:redstone_magnet"
+						id: "minecraft:redstone"
+					}
+					count: 16
+				}
+				{
+					id: "75E3F18018555A93"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:iron_sheet"
 					}
 					count: 4
 				}
@@ -67,12 +76,21 @@
 					type: "item"
 					item: {
 						count: 1
+						id: "create_new_age:redstone_magnet"
+					}
+					count: 4
+				}
+				{
+					id: "7D41E956D541C2F3"
+					type: "item"
+					item: {
+						count: 1
 						id: "create_new_age:generator_coil"
 					}
 					count: 1
 				}
 				{
-					id: "7D41E956D541C2F3"
+					id: "3CE5F142F541FCBC"
 					type: "item"
 					item: {
 						count: 1

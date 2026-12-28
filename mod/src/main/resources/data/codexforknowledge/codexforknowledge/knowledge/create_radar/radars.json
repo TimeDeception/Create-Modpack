@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_radar"
+    }
+  ],
+  "mod": "create_radar",
+  "tier": "uncommon",
+  "title": "Radars",
+  "mastery": 2,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "gates": [
+    "create_radar"
+  ]
+}

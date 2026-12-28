@@ -60,10 +60,11 @@ public final class AStagesCompat {
     private static final String ID = "codexforknowledge/";
 
     /** What the last registration produced; read by game tests and the /codex locks command. */
-    public record Report(int entryItemLocks, int entryRecipeLocks, int chapterModLocks, int chapterRecipeLocks, int skippedRecipes, int exemptItems) {}
+    public record Report(int entryItemLocks, int entryRecipeLocks, int chapterModLocks, int chapterRecipeLocks, int skippedRecipes, int exemptItems,
+                         int gateModLocks, int gateRecipeLocks) {}
 
     private static volatile boolean registered;
-    private static volatile Report lastReport = new Report(0, 0, 0, 0, 0, 0);
+    private static volatile Report lastReport = new Report(0, 0, 0, 0, 0, 0, 0, 0);
 
     private AStagesCompat() {}
 
@@ -167,6 +168,38 @@ public final class AStagesCompat {
             }
         }
 
+        // Gates: a whole mod waits for one entry (Create add-ons in Chapter One). Same shape as a chapter lock, but the
+        // stage is the entry's, and its ore and world blocks can still be mined.
+        int gateLocks = 0, gateRecipeLocks = 0;
+        for (var e : entries.entrySet()) {
+            KnowledgeEntry entry = e.getValue();
+            if (entry.tier().knownByDefault() || entry.gates().isEmpty()) continue;
+            String stage = Stages.forEntry(e.getKey());
+            for (String mod : entry.gates()) {
+                if (!ModList.get().isLoaded(mod)) continue;
+                String base = ID + "gate/" + mod;
+                Item[] exempt = taughtItems.stream()
+                        .filter(i -> BuiltInRegistries.ITEM.getKey(i).getNamespace().equals(mod)).toArray(Item[]::new);
+                var r = KubeJSServerUtils.addRestrictionForMod(base, stage, mod);
+                if (exempt.length > 0) r.ignoreItems(exempt);
+                exempted += exempt.length;
+                r.showInRecipeViewer();
+                r.allowPickup();
+                r.allowInventoryStorage();
+                r.allowContainerStorage();
+                r.allowMining();
+                gateLocks++;
+                List<ResourceLocation> modRecipes = recipes.stream().map(RecipeHolder::id)
+                        .filter(rid -> rid.getNamespace().equals(mod) && !taughtRecipes.contains(rid)).toList();
+                var byType = groupByType(modRecipes, recipesById);
+                for (var t : byType.groups.entrySet()) {
+                    KubeJSServerUtils.addRestrictionForRecipe(base + "/" + typeName(t.getKey()), stage, t.getKey(),
+                            t.getValue().toArray(ResourceLocation[]::new));
+                    gateRecipeLocks++;
+                }
+            }
+        }
+
         int current = currentChapter();
         for (var chapterEntry : chapters(server).entrySet()) {
             Chapter chapter = chapterEntry.getValue();
@@ -197,7 +230,8 @@ public final class AStagesCompat {
         }
 
         registered = true;
-        lastReport = new Report(itemLocks, recipeLocks, modLocks, modRecipeLocks, skipped, exempted);
+        lastReport = new Report(itemLocks, recipeLocks, modLocks, modRecipeLocks, skipped, exempted, gateLocks, gateRecipeLocks);
+        CodexForKnowledge.LOGGER.info("AStages locks: {} gated mods ({} recipe locks)", gateLocks, gateRecipeLocks);
         CodexForKnowledge.LOGGER.info("AStages locks: {} entry item locks, {} entry recipe locks, {} chapter mod locks "
                 + "(current chapter {}), {} chapter recipe locks, {} items exempted (taught or guides); {} entry recipes are "
                 + "non-vanilla types (gated by their machines)", itemLocks, recipeLocks, modLocks, current, modRecipeLocks, exempted, skipped);

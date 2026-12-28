@@ -36,5 +36,8 @@
     "create_enchantment_industry:crafting/affix_augmentor",
     "create_enchantment_industry:smithing/blaze_enchanter",
     "create_enchantment_industry:smithing/blaze_forger"
+  ],
+  "gates": [
+    "create_enchantment_industry"
   ]
 }

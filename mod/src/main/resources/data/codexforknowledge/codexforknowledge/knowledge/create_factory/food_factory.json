@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_factory"
+    }
+  ],
+  "mod": "create_factory",
+  "tier": "uncommon",
+  "title": "Food Factory",
+  "mastery": 2,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "gates": [
+    "create_factory",
+    "create_ultimate_factory"
+  ]
+}

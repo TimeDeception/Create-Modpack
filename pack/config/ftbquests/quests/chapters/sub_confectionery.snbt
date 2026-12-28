@@ -27,7 +27,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "create_confectionery:full_chocolate_bar"
+						id: "create:bar_of_chocolate"
 					}
 					count: 4
 				}

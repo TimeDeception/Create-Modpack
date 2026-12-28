@@ -27,7 +27,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "create_sa:small_fueling_tank"
+						id: "create:fluid_tank"
 					}
 					count: 1
 				}
@@ -64,6 +64,15 @@
 				}
 				{
 					id: "1660420D8C33F366"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_sa:small_fueling_tank"
+					}
+					count: 1
+				}
+				{
+					id: "0BD4D01735F11A40"
 					type: "item"
 					item: {
 						count: 1

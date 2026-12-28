@@ -31,5 +31,16 @@
     "numismatics:crafting/brass_depositor",
     "numismatics:crafting/bank_terminal",
     "numismatics:crafting/salepoint"
+  ],
+  "gates": [
+    "numismatics"
+  ],
+  "materials": [
+    "numismatics:spur",
+    "numismatics:bevel",
+    "numismatics:sprocket",
+    "numismatics:cog",
+    "numismatics:crown",
+    "numismatics:sun"
   ]
 }

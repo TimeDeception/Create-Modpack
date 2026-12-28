@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createmetalogistics"
+    }
+  ],
+  "mod": "createmetalogistics",
+  "tier": "uncommon",
+  "title": "Remote Logistics",
+  "mastery": 2,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "gates": [
+    "createmetalogistics",
+    "santa_logistics"
+  ]
+}

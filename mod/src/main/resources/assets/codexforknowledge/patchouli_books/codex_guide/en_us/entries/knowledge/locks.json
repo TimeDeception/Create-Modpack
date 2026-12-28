@@ -5,8 +5,23 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "In EMI, a locked item shows a $(l)padlock$(). Hover it to see which Codex teaches it.$(br2)Machines you haven't learned can't be crafted or used. Mods from later chapters stay locked until that chapter opens.",
-      "title": "Locks"
+      "title": "Locks",
+      "text": "In EMI, a locked item shows a $(l)padlock$(). Hover it to see which Codex opens it.$(br2)Locked things can be carried and stored, but not crafted, placed or used. Ores and other world blocks can always be mined."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Chapter One",
+      "text": "$(l)Base Create$() and $(l)Create Aeronautics$() (with Simulated and Offroad) are open from the start: every power source, andesite to brass, trains and flight.$(br2)Every $(l)Create add-on$() is locked as a whole until you learn its Codex. Earn it from its quest (Create Add-ons and the submodule chapters) or find it in chests and on mobs."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Rarer add-ons",
+      "text": "Most add-on Codices are $(2)Uncommon$() and drop from the start. Weapons, nuclear power, perpetual engines and TFMG's steel are $(9)Rare$(): they drop once your world tier reaches Frontier.$(br2)Decoration add-ons (Create Deco, Copycats, Designed Decor and the like) are never locked."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Chapter Two",
+      "text": "Chapter Two brings the mods for smarter machines: $(l)Oritech$(), $(l)Integrated Dynamics$() logic and autocrafting, and $(l)CC: Tweaked$() computers. They open for you when your Chip is complete.$(br2)Later chapters open the rest with pack updates."
     }
   ],
   "sortnum": 1

@@ -5,12 +5,12 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Your guide has reached Uncommon, and gained a second socket.$(br2)$(l)Brass$() is mixed from copper and zinc in a heated basin: you'll need a blaze burner. Learn $(l)Brass Working$() to use it.",
+      "text": "Your guide has reached Uncommon, and gained a second socket.$(br2)$(l)Brass$() is mixed from copper and zinc in a heated basin: you'll need a blaze burner. Everything brass in base Create is yours to build: no Codex needed.",
       "title": "Into the Brass Age"
     },
     {
       "type": "patchouli:text",
-      "text": "Brass opens mechanical crafters, deployers, smart chutes and trains, and with them the bigger recipes of most add-ons.",
+      "text": "Brass opens mechanical crafters, deployers, smart chutes and trains, and with them the bigger recipes of most add-ons. Those add-ons still need their own Codex.",
       "title": "What it opens"
     }
   ],

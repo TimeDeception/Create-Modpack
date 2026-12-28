@@ -59,6 +59,30 @@ public final class LockAndStarterGameTests {
     }
 
     @GameTest(template = "empty")
+    public static void gatedModWaitsForItsEntry(GameTestHelper helper) {
+        // An Uncommon entry gating all of "minecraft", in Chapter One (no chapter lock).
+        var entry = new KnowledgeEntry("minecraft", Tier.UNCOMMON, Optional.empty(), List.of(TABLE), List.of(),
+                List.of(ResourceLocation.withDefaultNamespace("loom")), List.of(ResourceLocation.withDefaultNamespace("paper")), List.of(),
+                List.of(), 1, List.of("minecraft"));
+        var w = LockRules.World.build(Map.of(ENTRY, entry), List.of(),
+                helper.getLevel().getServer().getRecipeManager().getRecipes(), helper.getLevel().registryAccess());
+        var none = player(Set.of(), false);
+        helper.assertTrue(LockRules.item(Items.DIAMOND, w, none).orElse(null) instanceof LockRules.EntryLock, "gated item open");
+        helper.assertTrue(LockRules.recipe(STICK, w, none).orElse(null) instanceof LockRules.EntryLock, "gated recipe open");
+        helper.assertTrue(LockRules.item(Items.PAPER, w, none).isEmpty(), "material of a gated mod locked");
+        var learned = player(Set.of(ENTRY), false);
+        helper.assertTrue(LockRules.item(Items.DIAMOND, w, learned).isEmpty(), "gate still shut after learning");
+        helper.assertTrue(LockRules.recipe(STICK, w, learned).isEmpty(), "gated recipe still locked after learning");
+        // Common entries never gate.
+        var common = new KnowledgeEntry("minecraft", Tier.COMMON, Optional.empty(), List.of(), List.of(), List.of(), List.of(), List.of(),
+                List.of(), 1, List.of("minecraft"));
+        var wc = LockRules.World.build(Map.of(ENTRY, common), List.of(),
+                helper.getLevel().getServer().getRecipeManager().getRecipes(), helper.getLevel().registryAccess());
+        helper.assertTrue(LockRules.item(Items.DIAMOND, wc, none).isEmpty(), "Common entry gated a mod");
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
     public static void commonTierNeverLocks(GameTestHelper helper) {
         var w = world(helper, Tier.COMMON);
         helper.assertTrue(LockRules.recipe(TABLE, w, player(Set.of(), true)).isEmpty(), "Common recipe locked");

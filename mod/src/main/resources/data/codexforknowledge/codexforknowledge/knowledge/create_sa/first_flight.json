@@ -29,5 +29,8 @@
     "create_sa:copper_exoskeleton_recipe",
     "create_sa:portable_drill_recipe",
     "create_sa:drone_controller_recipe"
+  ],
+  "gates": [
+    "create_sa"
   ]
 }

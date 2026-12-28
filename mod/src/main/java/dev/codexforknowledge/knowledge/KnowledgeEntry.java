@@ -24,6 +24,8 @@ import net.minecraft.resources.ResourceLocation;
  *   "materials": ["integrateddynamics:menril_log"], // Common: usable by everyone even if the mod is chapter-locked,
  *                                             //   and so are the crafting recipes that make them
  *   "requires": ["codexforknowledge:create/andesite_alloy"],
+ *   "gates": ["tfmg"],                       // whole mods locked until this is learned (except what other entries
+ *                                             //   teach or list as materials); for Create add-ons in Chapter One
  *   "taught_by": [{"item": "patchouli:guide_book", "patchouli_book": "apotheosis:apoth_chronicle"}],
  *   "mastery": 5,
  *   "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "create"}]   // optional, standard NeoForge
@@ -40,7 +42,15 @@ public record KnowledgeEntry(
         List<ResourceLocation> materials,
         List<ResourceLocation> requires,
         List<TaughtBy> taughtBy,
-        int mastery) {
+        int mastery,
+        List<String> gates) {
+
+    /** Without gates (tests and older callers). */
+    public KnowledgeEntry(String mod, Tier tier, Optional<Component> title, List<ResourceLocation> recipes, List<String> recipePatterns,
+                          List<ResourceLocation> machines, List<ResourceLocation> materials, List<ResourceLocation> requires,
+                          List<TaughtBy> taughtBy, int mastery) {
+        this(mod, tier, title, recipes, recipePatterns, machines, materials, requires, taughtBy, mastery, List.of());
+    }
 
     public static final Codec<KnowledgeEntry> CODEC = RecordCodecBuilder.create(i -> i.group(
             Codec.STRING.fieldOf("mod").forGetter(KnowledgeEntry::mod),
@@ -52,7 +62,8 @@ public record KnowledgeEntry(
             ResourceLocation.CODEC.listOf().optionalFieldOf("materials", List.of()).forGetter(KnowledgeEntry::materials),
             ResourceLocation.CODEC.listOf().optionalFieldOf("requires", List.of()).forGetter(KnowledgeEntry::requires),
             TaughtBy.CODEC.listOf().optionalFieldOf("taught_by", List.of()).forGetter(KnowledgeEntry::taughtBy),
-            Codec.INT.optionalFieldOf("mastery", 1).forGetter(KnowledgeEntry::mastery)
+            Codec.INT.optionalFieldOf("mastery", 1).forGetter(KnowledgeEntry::mastery),
+            Codec.STRING.listOf().optionalFieldOf("gates", List.of()).forGetter(KnowledgeEntry::gates)
     ).apply(i, KnowledgeEntry::new));
 
     /** Display name: the given title, else the translation key codexforknowledge.knowledge.<ns>.<path with dots>. */

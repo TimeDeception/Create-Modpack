@@ -19,5 +19,8 @@
   "recipes": [
     "sliceanddice:slicer",
     "sliceanddice:sprinkler"
+  ],
+  "gates": [
+    "sliceanddice"
   ]
 }

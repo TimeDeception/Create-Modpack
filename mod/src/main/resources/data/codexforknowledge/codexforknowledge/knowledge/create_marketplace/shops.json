@@ -21,5 +21,8 @@
   ],
   "recipes": [
     "create_marketplace:registration_book"
+  ],
+  "gates": [
+    "create_marketplace"
   ]
 }

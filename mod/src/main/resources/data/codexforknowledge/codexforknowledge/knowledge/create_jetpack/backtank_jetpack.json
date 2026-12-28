@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_jetpack"
+    }
+  ],
+  "mod": "create_jetpack",
+  "tier": "uncommon",
+  "title": "Backtank Jetpack",
+  "mastery": 1,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "gates": [
+    "create_jetpack"
+  ]
+}

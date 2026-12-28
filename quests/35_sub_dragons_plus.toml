@@ -12,14 +12,16 @@ order = 25
 key = "dye"
 title = "Dye by the Bucket"
 description = [
-  "Mix dye into water and you get dye by the bucket, ready to colour whole belts of wool.",
+  "Dragons Plus mixes dye into water to make dye by the bucket, ready to colour whole belts of wool. Bring the dye.",
   "",
   "Your reward is the Codex: Fluid Logistics.",
+  "",
+  "Until you read it, every Dragons Plus block and recipe stays locked: it's a Create add-on.",
 ]
 icon = "create_dragons_plus:blue_dye_bucket"
 depends = ["create_core:mixing"]
 tags = ["codex/mod/create_dragons_plus"]
-tasks = [{ type = "item", item = "create_dragons_plus:blue_dye_bucket" }]
+tasks = [{ type = "item", item = "minecraft:blue_dye", count = 16 }]
 rewards = [
   { type = "custom", tags = ["codex/book/codexforknowledge/create_dragons_plus/fluid_logistics"], title = "Codex: Fluid Logistics" },
   { type = "xp", amount = 75 },
@@ -34,6 +36,7 @@ depends = ["dye"]
 tags = ["codex/mod/create_dragons_plus"]
 tasks = [
   { type = "custom", tags = ["codex/knows/codexforknowledge/create_dragons_plus/fluid_logistics"], title = "Know: Fluid Logistics" },
+  { type = "item", item = "create_dragons_plus:blue_dye_bucket" },
   { type = "item", item = "create_dragons_plus:fluid_hatch" },
 ]
 rewards = [{ type = "xp", amount = 100 }]

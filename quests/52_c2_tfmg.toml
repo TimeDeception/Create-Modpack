@@ -1,23 +1,23 @@
-# Chapter Two · TFMG: Steel (Rare entry tfmg/steel). Oil and Engines (Epic) waits for Chapter Three.
+# Chapter One · TFMG: Steel (Rare entry tfmg/steel, which gates all of TFMG). Oil and Engines (Epic) is its own Codex.
 
 [chapter]
 key = "c2_tfmg"
-group = "chapter_two"
+group = "chapter_one"
 title = "TFMG: Steel"
 subtitle = "Coke ovens, a blast furnace and molten steel."
 icon = "tfmg:steel_ingot"
-order = 52
+order = 8
 
 [[quests]]
 key = "coal"
 title = "Fuel for Steel"
 description = [
-  "Steel needs coal coke, and coke needs a lot of coal. Stock up.",
+  "The Factory Must Grow is Create's heavy industry: coke ovens, blast furnaces, steel, and later oil and engines. Steel needs coal coke, and coke needs a lot of coal. Stock up.",
   "",
-  "Your reward is the Codex: Steel.",
+  "Your reward is the Codex: Steel (Rare). Until you read it, all of TFMG stays locked; chests and mobs also drop it once your world tier is Frontier.",
 ]
 icon = "minecraft:coal"
-depends = ["c2_industry:open"]
+depends = ["create_core:steam"]
 tags = ["codex/mod/tfmg"]
 tasks = [{ type = "item", item = "minecraft:coal", count = 32 }]
 rewards = [

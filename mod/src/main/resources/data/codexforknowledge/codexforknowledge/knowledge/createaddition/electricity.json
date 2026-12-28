@@ -28,5 +28,8 @@
     "createaddition:crafting/large_connector",
     "createaddition:crafting/copper_spool",
     "createaddition:crafting/gold_spool"
+  ],
+  "gates": [
+    "createaddition"
   ]
 }
