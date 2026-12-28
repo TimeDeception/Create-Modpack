@@ -287,6 +287,7 @@
   "codexforknowledge.skills.suggested": "Suggested classes: %s",
   "codexforknowledge.skills.title": "Skills",
   "codexforknowledge.skills.xp_tooltip": "%s / %s XP to the next level",
+  "codexforknowledge.starter.field_notes": "Your old Field Notes became the Codex Guide: everything they said, and much more.",
   "codexforknowledge.starter.given": "Welcome! Your Codex Guide and Quest Book are in your inventory. Press J for quests.",
   "codexforknowledge.teach.blank": "%s has nothing to teach",
   "codexforknowledge.teach.blocked": "You can't make sense of %s yet. First learn: %s",

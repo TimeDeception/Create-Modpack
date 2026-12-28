@@ -93,6 +93,28 @@ tags = ["codex/mod/create"]
 tasks = [{ type = "item", item = "create:blaze_burner" }]
 rewards = [{ type = "xp", amount = 100 }]
 
+[[quests]]
+key = "steam"
+title = "Full Steam"
+description = [
+  "Water wheels won't run a factory. A boiler will.",
+  "",
+  "A boiler is a fluid tank (copper sheet, barrel, copper sheet) with a lit blaze burner under it and water pumped in: a mechanical pump on a pipe from a water source. Stack tanks for a bigger boiler.",
+  "",
+  "Put a steam engine (gold sheet, andesite alloy, copper block) on the tank's side and a shaft on the engine: that shaft carries the boiler's stress units (SU).",
+  "",
+  "Wear engineer's goggles and look at the tank: heat, size and water each give a boiler level, and the lowest of the three is what you get. More tanks, more burners, more pumps; then more engines to use it.",
+]
+icon = "create:steam_engine"
+depends = ["heat"]
+tags = ["codex/mod/create"]
+tasks = [
+  { type = "item", item = "create:fluid_tank", count = 2 },
+  { type = "item", item = "create:mechanical_pump" },
+  { type = "item", item = "create:steam_engine" },
+]
+rewards = [{ type = "xp", amount = 150 }]
+
 # --- Brass age (Uncommon: each needs its Codex) -------------------------------------------------
 [[quests]]
 key = "brass"

@@ -11,7 +11,7 @@
     {
       "type": "patchouli:text",
       "title": "Reading it",
-      "text": "The small gauge above your hotbar is your temperature, and its name is written just above it: $(#55ffff)Icy$(), $(#5555ff)Cold$(), $(#55ff55)Neutral$(), $(#ffaa00)Warm$() or $(#ff5555)Hot$(). An arrow such as $(o)Neutral \u2192 Cold$() means you are drifting there.$(br2)Icy or Hot hurts. The droplets above your hunger bar are $(l)thirst$()."
+      "text": "The small gauge above your hotbar is your temperature, and its name is written just above it: $(#55ffff)Icy$(), $(#5555ff)Cold$(), $(#55ff55)Neutral$(), $(#ffaa00)Warm$() or $(#ff5555)Hot$(). An arrow such as $(o)Neutral → Cold$() means you are drifting there.$(br2)Icy or Hot hurts. The droplets above your hunger bar are $(l)thirst$()."
     },
     {
       "type": "patchouli:spotlight",
@@ -23,7 +23,7 @@
       "type": "patchouli:spotlight",
       "item": "toughasnails:leather_water_canteen",
       "title": "Water",
-      "text": "Drink from a $(l)canteen$(). Water from rivers and puddles is dirty: boil it in a furnace or run it through a $(l)Water Purifier$() first. Juices quench more."
+      "text": "Drink from a $(l)canteen$(). River water can make you thirsty and swamp water is worse: purify it first, or catch rain. Juices quench more.$(br2)How thirst decides your healing: $(l:codexforknowledge:you/thirst)Thirst and Healing$()."
     },
     {
       "type": "patchouli:text",

@@ -218,9 +218,56 @@
 			]
 		}
 		{
+			id: "1F0A9129B1E6BF64"
+			x: 8.0d
+			y: -0.875d
+			icon: {
+				count: 1
+				id: "create:steam_engine"
+			}
+			dependencies: ["36CFA7522E72A033"]
+			tags: ["codex/mod/create"]
+			tasks: [
+				{
+					id: "1DE748FF397983EB"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+					count: 2
+				}
+				{
+					id: "1A13273DBD69B23F"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_pump"
+					}
+					count: 1
+				}
+				{
+					id: "765B75962A4CD534"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "6E825D8AADF4AEC4"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
 			id: "109F388BB88127EB"
 			x: 8.0d
-			y: 0.0d
+			y: 0.875d
 			icon: {
 				count: 1
 				id: "create:brass_ingot"

@@ -1,0 +1,52 @@
+{
+  "name": "Thirst and Healing",
+  "icon": "toughasnails:leather_purified_water_canteen",
+  "category": "codexforknowledge:you",
+  "flag": "mod:toughasnails",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Thirst",
+      "text": "The droplets above your hunger bar are your $(l)thirst$(). Anything that makes you hungry makes you thirsty too: running, jumping, fighting, mining.$(br2)You can't drink from a river with bare hands here: carry a $(l)bottle$() or a $(l)canteen$().$(br2)Very thirsty, you can't sprint. With no droplets left, you take damage until you drink."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Healing",
+      "text": "Health only comes back on its own while $(l)both$() bars are nearly full: at least 9 drumsticks $(l)and$() 9 droplets.$(br2)With both bars full, saturation and hydration heal you $(l)fast$(). If you aren't healing, check your water before your food.$(br2)Drinking also restores $(l)hydration$(), thirst's version of saturation: cleaner drinks give more."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "More healing",
+      "text": "$(li)$(l)Soups$() and $(l)golden foods$() give Regeneration; so does hot chocolate (see Gourmet).$(li)$(l)Well Fed$() (Farming) raises healing received; $(l)Bloodthirst$() (Combat) heals you as you strike.$(li)Gourmet milestones, Hearty and other skills add hearts: more to fill, not faster healing.$(br2)Regeneration still works while thirsty, but natural healing doesn't."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "What to drink",
+      "text": "$(li)$(l)Dirty water$() (swamps, mushroom fields): half a droplet, usually makes you $(#aa0000)Thirsty$().$(li)$(l)Water$() (rivers, lakes, oceans): 1.5 droplets, sometimes Thirsty.$(li)$(l)Purified water$(): 2.5 droplets, always safe.$(li)$(l)Juices$(): 3 to 5 droplets. Craft purified water, sugar and a fruit: apple, melon, pumpkin, cactus, berries or chorus."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "toughasnails:water_purifier",
+      "title": "Water Purifier",
+      "text": "Glass, copper and planks. Put in a bottle or canteen and a $(l)filter$(): dirty water becomes water, water becomes purified.$(br2)Filters, shortest to longest lasting: grass, paper, gravel, sand, charcoal, prismarine crystals, heart of the sea."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "toughasnails:rain_collector",
+      "title": "Rain Collector",
+      "text": "Planks and string. It fills while it rains; use a glass bottle on it for $(l)purified water$(), no filter needed."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "toughasnails:empty_leather_canteen",
+      "title": "Canteens",
+      "text": "A canteen holds several drinks and refills from any water. Leather first, then copper, iron, gold, diamond and netherite, each holding more.$(br2)A canteen of water goes through the purifier like a bottle."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Thirsty",
+      "text": "The $(#aa0000)Thirsty$() effect drains your droplets faster for a while. Dirty and unpurified water cause it; purified water and juices never do.$(br2)Keep a filled canteen on your hotbar the way you keep food: long trips, deserts and the Nether have little clean water."
+    }
+  ]
+}
