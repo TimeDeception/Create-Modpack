@@ -220,3 +220,18 @@ tasks = [
 rewards = [{ type = "xp", amount = 200 }]
 
 # --- Mastery ------------------------------------------------------------------------------------
+[[quests]]
+key = "research"
+title = "Learn by Taking Apart"
+description = [
+  "Found an add-on's item but not its Codex? Build a Research Table (two books, a lectern, andesite alloy and an andesite casing) and put a turning shaft next to it.",
+  "",
+  "Use the table with a locked item to study it. The item is used up, but you can use and craft that item from then on, and the table hints at what to look for next.",
+  "",
+  "Study 3 different items of an Uncommon add-on (5 for Rare, 8 for Epic) and you learn its whole Codex. Use the table empty-handed to see your research and print finished Codices for friends.",
+]
+icon = "codexforknowledge:research_table"
+depends = ["power"]
+tags = ["codex/mod/create"]
+tasks = [{ type = "item", item = "codexforknowledge:research_table" }]
+rewards = [{ type = "xp", amount = 75 }]

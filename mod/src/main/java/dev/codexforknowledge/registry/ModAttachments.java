@@ -82,6 +82,14 @@ public final class ModAttachments {
                     .copyOnDeath()
                     .build());
 
+    /** Items studied at a Research Table and items it hinted at. Synced to the owner for locks, tooltips and the table screen. */
+    public static final Supplier<AttachmentType<dev.codexforknowledge.research.PlayerResearch>> RESEARCH = ATTACHMENTS.register("research",
+            () -> AttachmentType.builder(() -> dev.codexforknowledge.research.PlayerResearch.EMPTY)
+                    .serialize(dev.codexforknowledge.research.PlayerResearch.CODEC)
+                    .copyOnDeath()
+                    .sync(ModAttachments::toOwnerClient, dev.codexforknowledge.research.PlayerResearch.STREAM_CODEC)
+                    .build());
+
     /** Whether this player already received the starter kits. Server-only, kept through death. */
     public static final Supplier<AttachmentType<Boolean>> STARTER_KIT_GIVEN = ATTACHMENTS.register("starter_kit_given",
             () -> AttachmentType.builder(() -> false).serialize(com.mojang.serialization.Codec.BOOL).copyOnDeath().build());

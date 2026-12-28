@@ -571,6 +571,8 @@
 	quest.6CEA02F8B2C266DE.title: "What's that Recipe??"
 	quest.6D1949923F9816D3.quest_desc: ["Create Hypertube shoots you through glass tubes at speed: entrances, accelerators, splitters and funnels.", "", "Your reward is the Codex: Hypertubes. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
 	quest.6D1949923F9816D3.title: "Hypertubes"
+	quest.6F4121026E93ED41.quest_desc: ["Found an add-on's item but not its Codex? Build a Research Table (two books, a lectern, andesite alloy and an andesite casing) and put a turning shaft next to it.", "", "Use the table with a locked item to study it. The item is used up, but you can use and craft that item from then on, and the table hints at what to look for next.", "", "Study 3 different items of an Uncommon add-on (5 for Rare, 8 for Epic) and you learn its whole Codex. Use the table empty-handed to see your research and print finished Codices for friends."]
+	quest.6F4121026E93ED41.title: "Learn by Taking Apart"
 	quest.6F5392DF677067C8.quest_desc: ["Reach level 15 in Mining and Engineering. Your reward is the Uncommon Prospector Codex."]
 	quest.6F5392DF677067C8.title: "Prospector Codex"
 	quest.6F835CC4C5D673D9.quest_desc: ["Reach 40% Numismatics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]

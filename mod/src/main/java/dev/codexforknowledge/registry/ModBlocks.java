@@ -16,6 +16,10 @@ public final class ModBlocks {
             dev.codexforknowledge.block.CommissionBoardBlock::new,
             BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(2.0F).sound(SoundType.WOOD).ignitedByLava());
 
+    public static final DeferredBlock<dev.codexforknowledge.research.ResearchTableBlock> RESEARCH_TABLE = BLOCKS.registerBlock("research_table",
+            dev.codexforknowledge.research.ResearchTableBlock::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(2.5F).sound(SoundType.WOOD).noOcclusion());
+
     private ModBlocks() {}
 
     public static void register(IEventBus modBus) {

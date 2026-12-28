@@ -56,6 +56,9 @@ public final class ModItems {
     public static final DeferredItem<net.minecraft.world.item.BlockItem> COMMISSION_BOARD =
             ITEMS.registerSimpleBlockItem("commission_board", ModBlocks.COMMISSION_BOARD);
 
+    public static final DeferredItem<net.minecraft.world.item.BlockItem> RESEARCH_TABLE =
+            ITEMS.registerSimpleBlockItem("research_table", ModBlocks.RESEARCH_TABLE);
+
     public static void register(IEventBus modBus) {
         ITEMS.register(modBus);
     }

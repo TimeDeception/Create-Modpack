@@ -562,7 +562,7 @@ hash = "2506e931e3d2ea005d6b189ed8a9f8488c9a7321b72297e53ad6873cb9f77288"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_core.snbt"
-hash = "8a5086955affc0ae1c609b80d122d3b8fecb6df83ecea68d06ff38ea0fbc3352"
+hash = "77083617e765b64cc689b2c81eed287062b35cea7a8cdd6db858885f7f7a96ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -666,7 +666,7 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b93fa59c539c6434e2f5d597d5b66765404db4b210b51d13ae79a080bac0b9bf"
+hash = "850e5c0564497b9ef9fd0e9232a1b77df92d263417f2636a184770f39e4e512f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/experiment_common.snbt"
@@ -1453,7 +1453,7 @@ metafile = true
 
 [[files]]
 file = "mods/codexforknowledge-1.0.0.jar"
-hash = "72ae95aee8947a01095f754875df51c5a300f8b5bce65cc4654f9fba03a17ca8"
+hash = "5a68991bf15702cde84214a2b8c86d5c28c1c1dcfba7f65e43bc05320fbb8eaa"
 
 [[files]]
 file = "mods/collective.pw.toml"

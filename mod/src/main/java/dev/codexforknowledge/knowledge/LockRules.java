@@ -48,7 +48,9 @@ public final class LockRules {
             List<Chapter> chapters,
             Set<ResourceLocation> taughtRecipes,
             Set<Item> exemptItems,
-            Map<ResourceLocation, ResourceLocation> machineRecipes) {
+            Map<ResourceLocation, ResourceLocation> machineRecipes,
+            Map<ResourceLocation, List<Item>> researchPools,
+            Map<ResourceLocation, Item> gatedRecipeResults) {
 
         public static World build(Map<ResourceLocation, KnowledgeEntry> entries, Collection<Chapter> chapters,
                                   Collection<RecipeHolder<?>> recipes, HolderLookup.Provider registries) {
@@ -57,13 +59,84 @@ public final class LockRules {
             for (RecipeHolder<?> r : recipes) {
                 if (!index.entriesFor(r.id()).isEmpty()) taught.add(r.id());
             }
-            return new World(Map.copyOf(entries), index, List.copyOf(chapters), Set.copyOf(taught), Set.copyOf(LockRules.exemptItems(entries)),
-                    Map.copyOf(LockRules.machineRecipes(entries, recipes, registries)));
+            Set<Item> exempt = Set.copyOf(LockRules.exemptItems(entries));
+            return new World(Map.copyOf(entries), index, List.copyOf(chapters), Set.copyOf(taught), exempt,
+                    Map.copyOf(LockRules.machineRecipes(entries, recipes, registries)), LockRules.researchPools(entries, exempt),
+                    LockRules.gatedRecipeResults(entries, recipes, registries));
+        }
+
+        /** The entry an item counts toward at the Research Table, if any (see {@link #researchPools}). */
+        public Optional<ResourceLocation> researchEntry(Item item) {
+            for (var e : researchPools.entrySet()) {
+                if (e.getValue().contains(item)) return Optional.of(e.getKey());
+            }
+            return Optional.empty();
         }
     }
 
-    /** Per-player, per-query state. {@code hasChapterStage} is true when the player may use chapter N's mods anyway. */
-    public record Player(Set<ResourceLocation> known, int currentChapter, IntPredicate hasChapterStage, boolean enabled) {}
+    /**
+     * Per-player, per-query state. {@code hasChapterStage} is true when the player may use chapter N's mods anyway.
+     * {@code studied}: items this player studied at a Research Table; each opens on its own (gate locks only).
+     */
+    public record Player(Set<ResourceLocation> known, int currentChapter, IntPredicate hasChapterStage, boolean enabled,
+                         Set<ResourceLocation> studied) {
+        public Player(Set<ResourceLocation> known, int currentChapter, IntPredicate hasChapterStage, boolean enabled) {
+            this(known, currentChapter, hasChapterStage, enabled, Set.of());
+        }
+    }
+
+    /**
+     * What can be studied for each locked entry (Research Table): the items of the mods it gates (minus exempt ones:
+     * machines, materials, guides) and its own machines. Sorted by id, so hints and lists are stable.
+     */
+    public static Map<ResourceLocation, List<Item>> researchPools(Map<ResourceLocation, KnowledgeEntry> entries, Set<Item> exempt) {
+        Map<ResourceLocation, List<Item>> out = new java.util.HashMap<>();
+        Map<String, List<Item>> byMod = new java.util.HashMap<>();
+        Set<String> gated = new HashSet<>();
+        entries.values().forEach(e -> { if (!e.tier().knownByDefault()) gated.addAll(e.gates()); });
+        if (!gated.isEmpty()) {
+            for (Item item : BuiltInRegistries.ITEM) {
+                String ns = BuiltInRegistries.ITEM.getKey(item).getNamespace();
+                if (gated.contains(ns) && !exempt.contains(item)) byMod.computeIfAbsent(ns, k -> new java.util.ArrayList<>()).add(item);
+            }
+        }
+        entries.forEach((id, e) -> {
+            if (e.tier().knownByDefault()) return;
+            java.util.LinkedHashSet<Item> pool = new java.util.LinkedHashSet<>();
+            e.machines().forEach(m -> BuiltInRegistries.ITEM.getOptional(m).ifPresent(pool::add));
+            e.gates().forEach(mod -> pool.addAll(byMod.getOrDefault(mod, List.of())));
+            if (pool.isEmpty()) return;
+            List<Item> sorted = new java.util.ArrayList<>(pool);
+            sorted.sort(java.util.Comparator.comparing(i -> BuiltInRegistries.ITEM.getKey(i).toString()));
+            out.put(id, List.copyOf(sorted));
+        });
+        return Map.copyOf(out);
+    }
+
+    /** Result items of the recipes in gated mods: a studied item's own recipes open with it. */
+    public static Map<ResourceLocation, Item> gatedRecipeResults(Map<ResourceLocation, KnowledgeEntry> entries,
+                                                                 Collection<RecipeHolder<?>> recipes, HolderLookup.Provider registries) {
+        Set<String> gated = new HashSet<>();
+        entries.values().forEach(e -> { if (!e.tier().knownByDefault()) gated.addAll(e.gates()); });
+        Map<ResourceLocation, Item> out = new java.util.HashMap<>();
+        if (gated.isEmpty()) return out;
+        for (RecipeHolder<?> r : recipes) {
+            if (!gated.contains(r.id().getNamespace())) continue;
+            try {
+                var result = r.value().getResultItem(registries);
+                if (!result.isEmpty()) out.put(r.id(), result.getItem());
+            } catch (RuntimeException specialRecipe) {
+                // no fixed result: stays with its mod's gate
+            }
+        }
+        return Map.copyOf(out);
+    }
+
+    /** Whether a gated recipe makes an item the player studied (then it opens with the item). */
+    public static boolean makesStudied(ResourceLocation recipeId, World world, Player player) {
+        Item result = world.gatedRecipeResults().get(recipeId);
+        return result != null && player.studied().contains(BuiltInRegistries.ITEM.getKey(result));
+    }
 
     /**
      * Items exempt from chapter-wide and gate locks: every entry's machines (own entry lock), materials (always open) and guide
@@ -136,6 +209,7 @@ public final class LockRules {
         }
         if (world.taughtRecipes().contains(recipeId)) return Optional.empty(); // taught = governed by its entry only
         Optional<Lock> gate = gateLock(recipeId.getNamespace(), world, player);
+        if (gate.isPresent() && makesStudied(recipeId, world, player)) gate = Optional.empty();
         return gate.isPresent() ? gate : chapterLock(recipeId.getNamespace(), world, player);
     }
 
@@ -149,12 +223,12 @@ public final class LockRules {
             }
         }
         if (world.exemptItems().contains(item)) return Optional.empty();
-        Optional<Lock> gate = gateLock(itemId.getNamespace(), world, player);
+        Optional<Lock> gate = player.studied().contains(itemId) ? Optional.empty() : gateLock(itemId.getNamespace(), world, player);
         return gate.isPresent() ? gate : chapterLock(itemId.getNamespace(), world, player);
     }
 
     /** A whole mod gated by an entry the player hasn't learned (Create add-ons in Chapter One). */
-    private static Optional<Lock> gateLock(String mod, World world, Player player) {
+    public static Optional<Lock> gateLock(String mod, World world, Player player) {
         for (var e : world.entries().entrySet()) {
             KnowledgeEntry entry = e.getValue();
             if (!entry.tier().knownByDefault() && entry.gates().contains(mod) && !player.known().contains(e.getKey())) {
@@ -164,7 +238,7 @@ public final class LockRules {
         return Optional.empty();
     }
 
-    private static Optional<Lock> chapterLock(String mod, World world, Player player) {
+    public static Optional<Lock> chapterLock(String mod, World world, Player player) {
         for (Chapter chapter : world.chapters()) {
             if (chapter.number() > player.currentChapter() && chapter.mods().contains(mod)
                     && !player.hasChapterStage().test(chapter.number())) {

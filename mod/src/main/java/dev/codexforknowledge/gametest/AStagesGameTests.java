@@ -39,6 +39,32 @@ public final class AStagesGameTests {
         helper.succeed();
     }
 
+    /** knowledge/test/gate.json gates Patchouli; studying its guide book splits that item off the gate at runtime. */
+    @GameTest(template = "empty")
+    public static void studyingSplitsTheItemOffItsGate(GameTestHelper helper) {
+        var book = net.minecraft.core.registries.BuiltInRegistries.ITEM.get(net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("patchouli", "guide_book"));
+        var bookId = net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(book);
+        helper.assertTrue(AStagesCompat.lastReport().gateModLocks() >= 1, "no gate registered: " + AStagesCompat.lastReport());
+        var player = TestPlayers.create(helper, false);
+        var other = TestPlayers.create(helper, false);
+        var result = dev.codexforknowledge.research.Research.study(player, book);
+        helper.assertTrue(result.isPresent(), "guide book can't be studied");
+        String itemStage = Stages.forItem(bookId);
+        helper.assertTrue(KubeJSServerUtils.playerHasStage(player, itemStage), "studying did not grant " + itemStage);
+        helper.assertFalse(KubeJSServerUtils.playerHasStage(other, itemStage), "another player got " + itemStage);
+        var gate = (com.alessandro.astages.engine.server.restriction.item.AItemModRestriction)
+                com.alessandro.astages.engine.ARestrictionManager.ITEM_INSTANCE.getRestriction("codexforknowledge/gate/patchouli");
+        helper.assertTrue(gate != null && gate.getIgnoredItems().contains(book), "gate still covers the studied book");
+        helper.assertTrue(com.alessandro.astages.engine.ARestrictionManager.ITEM_INSTANCE.getRestriction("codexforknowledge/studied/patchouli/guide_book") != null,
+                "no lock of its own for the studied book");
+        // Knowing the gate's entry gives the item's stage too; forgetting takes it away.
+        Knowledge.learn(other, CodexForKnowledge.id("test/gate"));
+        helper.assertTrue(KubeJSServerUtils.playerHasStage(other, itemStage), "knowing the entry did not grant " + itemStage);
+        Knowledge.forget(other, CodexForKnowledge.id("test/gate"));
+        helper.assertFalse(KubeJSServerUtils.playerHasStage(other, itemStage), "forgetting kept " + itemStage);
+        helper.succeed();
+    }
+
     @GameTest(template = "empty")
     public static void guideItemsAreExemptFromChapterLocks(GameTestHelper helper) {
         var guide = new dev.codexforknowledge.knowledge.KnowledgeEntry("codexforknowledge", dev.codexforknowledge.knowledge.Tier.UNCOMMON,

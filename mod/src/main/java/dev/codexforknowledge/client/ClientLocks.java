@@ -56,7 +56,7 @@ public final class ClientLocks {
         var p = player();
         if (w == null || p == null) return Optional.empty();
         var mc = Minecraft.getInstance();
-        Object key = java.util.List.of(System.identityHashCode(w), p.known(), p.currentChapter(), p.enabled(), mc.level == null ? 0L : mc.level.getGameTime() / 40);
+        Object key = java.util.List.of(System.identityHashCode(w), p.known(), p.studied(), p.currentChapter(), p.enabled(), mc.level == null ? 0L : mc.level.getGameTime() / 40);
         if (!key.equals(itemCacheKey)) {
             ITEM_CACHE.clear();
             itemCacheKey = key;
@@ -98,6 +98,17 @@ public final class ClientLocks {
         }
         return new LockRules.Player(Knowledge.of(mc.player).learned(), current,
                 n -> !astages || dev.codexforknowledge.integration.astages.AStagesClientBridge.hasStage(Stages.forChapter(n)),
-                enabled && astages); // without AStages nothing is enforced, so nothing is shown as locked
+                enabled && astages, // without AStages nothing is enforced, so nothing is shown as locked
+                dev.codexforknowledge.research.Research.of(mc.player).studied());
+    }
+
+    /** The lock data (for the Research Table screen); null before recipes arrive. */
+    public static LockRules.World lockWorld() {
+        return world();
+    }
+
+    /** The local player as the lock rules see them; null before the server config arrives. */
+    public static LockRules.Player lockPlayer() {
+        return player();
     }
 }

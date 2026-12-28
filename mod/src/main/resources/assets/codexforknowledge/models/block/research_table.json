@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "codexforknowledge:block/research_table_top",
+    "side": "codexforknowledge:block/research_table_side",
+    "bottom": "minecraft:block/stripped_spruce_log",
+    "particle": "codexforknowledge:block/research_table_side"
+  }
+}
