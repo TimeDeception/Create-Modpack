@@ -1,0 +1,7 @@
+{
+  "neoforge:conditions": [{ "type": "codexforknowledge:gametest_only" }, { "type": "neoforge:mod_loaded", "modid": "patchouli" }],
+  "mod": "patchouli",
+  "tier": "uncommon",
+  "title": "Test: gated Patchouli",
+  "gates": ["patchouli"]
+}

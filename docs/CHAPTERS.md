@@ -22,6 +22,16 @@ Three kinds of lock, in this order:
 
 Never locked: libraries, quality-of-life and client mods (EMI, Jade, graves, minimap), and decoration or convenience Create add-ons (Create Deco, Copycats+, Designed Decor, Prismatic Shine, Oxidized, Create Goggles, Extended Wrenches, Sound of Steam, Clothes, Crowns, Coin Craft, structure and recipe-only packs, compat add-ons).
 
+### Research Table (added 2026-12-28)
+
+The other way to open a locked entry. The table (`codexforknowledge:research_table`, Chapter One quest "Learn by Taking Apart" after Power from Nature) studies one locked item at a time, powered by Create rotation from any touching kinetic block (work = RPM/16 per tick, 400 to finish: 20 s at 16 RPM). The item is destroyed.
+
+- **Each studied item opens for that player on its own**, with its own recipes (gate locks only; an entry's machines count toward research but wait for the entry). AStages locks are server-wide, so the first time anyone studies an item it is split off its mod's gate at runtime into its own lock (`codexforknowledge/studied/<ns>/<path>`, stage `codex.item.<ns>.<path>`), held by everyone who studied it or knows the gating entry. The server remembers studied items (`codexforknowledge_studied_items` saved data), so the split is rebuilt on every reload.
+- **Research pool** of an entry: every item of the mods it gates (minus exempt materials and guides) plus its machines. Learning needs 3 different items for Uncommon, 5 Rare, 8 Epic (never more than the pool). Finished research teaches the entry exactly as its Codex does; if prerequisites are missing it completes when they are learned.
+- **Hints:** each study reveals two more items: a locked item made from the studied one (often another add-on), then others of the same entry.
+- **Printing:** finished research can print its Codex at a turning table for 1 book + 1 ink sac.
+- Items of later chapters can't be studied; neither can familiar items.
+
 ### Gated Create add-ons
 
 | Codex (entry) | Tier | Gates | Where to earn it |

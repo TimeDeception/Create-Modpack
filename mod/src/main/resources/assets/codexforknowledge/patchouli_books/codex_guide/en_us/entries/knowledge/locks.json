@@ -11,7 +11,7 @@
     {
       "type": "patchouli:text",
       "title": "Chapter One",
-      "text": "$(l)Base Create$() and $(l)Create Aeronautics$() (with Simulated and Offroad) are open from the start: every power source, andesite to brass, trains and flight.$(br2)Every $(l)Create add-on$() is locked as a whole until you learn its Codex. Earn it from its quest (Create Add-ons and the submodule chapters) or find it in chests and on mobs."
+      "text": "$(l)Base Create$() and $(l)Create Aeronautics$() (with Simulated and Offroad) are open from the start: every power source, andesite to brass, trains and flight.$(br2)Every $(l)Create add-on$() is locked as a whole until you learn its Codex. Earn it from its quest, find it in chests and on mobs, or research it at a $(l:codexforknowledge:knowledge/research)Research Table$()."
     },
     {
       "type": "patchouli:text",

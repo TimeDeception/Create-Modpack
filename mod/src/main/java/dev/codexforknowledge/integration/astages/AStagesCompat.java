@@ -16,6 +16,7 @@ import dev.codexforknowledge.knowledge.LockRules;
 import dev.codexforknowledge.knowledge.Stages;
 import dev.codexforknowledge.registry.ModRegistries;
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
@@ -75,6 +76,11 @@ public final class AStagesCompat {
         Knowledge.addListener((player, id, learned) -> {
             if (learned) KubeJSServerUtils.addStageToPlayer(player, Stages.forEntry(id), false, false, false);
             else KubeJSServerUtils.removeStageFromPlayer(player, Stages.forEntry(id), false, false, false);
+            reconcileItems(player);
+        });
+        dev.codexforknowledge.research.Research.addListener((player, item, first) -> {
+            if (first) splitStudied(player.server, item);
+            else reconcileItems(player);
         });
         CodexForKnowledge.LOGGER.info("AStages integration enabled");
     }
@@ -113,7 +119,7 @@ public final class AStagesCompat {
     public static void reconcile(ServerPlayer player) {
         Set<String> wanted = Knowledge.of(player).learned().stream().map(Stages::forEntry).collect(Collectors.toSet());
         Set<String> have = AStagesUtils.getStages(AHolder.player(player)).stream()
-                .filter(s -> s.startsWith(Stages.PREFIX) && !s.startsWith(Stages.CHAPTER_PREFIX))
+                .filter(s -> s.startsWith(Stages.PREFIX) && !s.startsWith(Stages.CHAPTER_PREFIX) && !s.startsWith(Stages.ITEM_PREFIX))
                 .collect(Collectors.toSet());
         Set<String> add = new HashSet<>(wanted);
         add.removeAll(have);
@@ -121,6 +127,42 @@ public final class AStagesCompat {
         remove.removeAll(wanted);
         if (!add.isEmpty()) KubeJSServerUtils.addStagesToPlayer(player, add, false, false, false);
         if (!remove.isEmpty()) KubeJSServerUtils.removeStagesFromPlayer(player, remove, false, false, false);
+        reconcileItems(player);
+    }
+
+    /**
+     * Item stages: an item someone studied has its own lock (see {@link #splitStudied}); its stage belongs to everyone
+     * who studied it or knows the entry that gates its mod.
+     */
+    public static void reconcileItems(ServerPlayer player) {
+        Set<ResourceLocation> anywhere = dev.codexforknowledge.research.StudiedItems.get(player.server).items();
+        Set<String> wanted = new HashSet<>();
+        if (!anywhere.isEmpty()) {
+            Map<String, ResourceLocation> gates = gateEntries(KnowledgeEntries.all(player.registryAccess()));
+            var mine = dev.codexforknowledge.research.Research.of(player).studied();
+            var known = Knowledge.of(player).learned();
+            for (ResourceLocation item : anywhere) {
+                ResourceLocation gate = gates.get(item.getNamespace());
+                if (mine.contains(item) || (gate != null && known.contains(gate))) wanted.add(Stages.forItem(item));
+            }
+        }
+        Set<String> have = AStagesUtils.getStages(AHolder.player(player)).stream()
+                .filter(s -> s.startsWith(Stages.ITEM_PREFIX)).collect(Collectors.toSet());
+        Set<String> add = new HashSet<>(wanted);
+        add.removeAll(have);
+        Set<String> remove = new HashSet<>(have);
+        remove.removeAll(wanted);
+        if (!add.isEmpty()) KubeJSServerUtils.addStagesToPlayer(player, add, false, false, false);
+        if (!remove.isEmpty()) KubeJSServerUtils.removeStagesFromPlayer(player, remove, false, false, false);
+    }
+
+    /** Mod id -> the (non-Common) entry that gates it. */
+    static Map<String, ResourceLocation> gateEntries(Map<ResourceLocation, KnowledgeEntry> entries) {
+        Map<String, ResourceLocation> out = new HashMap<>();
+        entries.forEach((id, e) -> {
+            if (!e.tier().knownByDefault()) e.gates().forEach(mod -> out.putIfAbsent(mod, id));
+        });
+        return out;
     }
 
     static synchronized void register(MinecraftServer server) {
@@ -169,34 +211,21 @@ public final class AStagesCompat {
         }
 
         // Gates: a whole mod waits for one entry (Create add-ons in Chapter One). Same shape as a chapter lock, but the
-        // stage is the entry's, and its ore and world blocks can still be mined.
+        // stage is the entry's, and its ore and world blocks can still be mined. Items studied at a Research Table get
+        // their own lock instead (see splitStudied).
         int gateLocks = 0, gateRecipeLocks = 0;
+        GateContext ctx = new GateContext(recipes, recipesById, taughtRecipes, taughtItems,
+                LockRules.gatedRecipeResults(entries, recipes, access), dev.codexforknowledge.research.StudiedItems.get(server).items());
         for (var e : entries.entrySet()) {
             KnowledgeEntry entry = e.getValue();
             if (entry.tier().knownByDefault() || entry.gates().isEmpty()) continue;
             String stage = Stages.forEntry(e.getKey());
             for (String mod : entry.gates()) {
                 if (!ModList.get().isLoaded(mod)) continue;
-                String base = ID + "gate/" + mod;
-                Item[] exempt = taughtItems.stream()
-                        .filter(i -> BuiltInRegistries.ITEM.getKey(i).getNamespace().equals(mod)).toArray(Item[]::new);
-                var r = KubeJSServerUtils.addRestrictionForMod(base, stage, mod);
-                if (exempt.length > 0) r.ignoreItems(exempt);
-                exempted += exempt.length;
-                r.showInRecipeViewer();
-                r.allowPickup();
-                r.allowInventoryStorage();
-                r.allowContainerStorage();
-                r.allowMining();
+                var made = registerGate(mod, stage, ctx);
+                exempted += made.exempted();
                 gateLocks++;
-                List<ResourceLocation> modRecipes = recipes.stream().map(RecipeHolder::id)
-                        .filter(rid -> rid.getNamespace().equals(mod) && !taughtRecipes.contains(rid)).toList();
-                var byType = groupByType(modRecipes, recipesById);
-                for (var t : byType.groups.entrySet()) {
-                    KubeJSServerUtils.addRestrictionForRecipe(base + "/" + typeName(t.getKey()), stage, t.getKey(),
-                            t.getValue().toArray(ResourceLocation[]::new));
-                    gateRecipeLocks++;
-                }
+                gateRecipeLocks += made.recipeLocks();
             }
         }
 
@@ -235,6 +264,127 @@ public final class AStagesCompat {
         CodexForKnowledge.LOGGER.info("AStages locks: {} entry item locks, {} entry recipe locks, {} chapter mod locks "
                 + "(current chapter {}), {} chapter recipe locks, {} items exempted (taught or guides); {} entry recipes are "
                 + "non-vanilla types (gated by their machines)", itemLocks, recipeLocks, modLocks, current, modRecipeLocks, exempted, skipped);
+    }
+
+    private record GateContext(Collection<RecipeHolder<?>> recipes, Map<ResourceLocation, RecipeHolder<?>> recipesById,
+                               Set<ResourceLocation> taughtRecipes, Set<Item> taughtItems, Map<ResourceLocation, Item> results,
+                               Set<ResourceLocation> studiedAnywhere) {}
+
+    /** What one gate registered: for counting, and for telling clients at runtime. */
+    private record Gate(List<com.alessandro.astages.engine.server.restriction.item.ABaseItemRestriction<?, ?>> items,
+                        List<com.alessandro.astages.engine.server.restriction.recipe.ARecipeRestriction> recipes, int exempted, int recipeLocks) {}
+
+    private static Gate registerGate(String mod, String stage, GateContext ctx) {
+        String base = ID + "gate/" + mod;
+        List<Item> studied = new ArrayList<>();
+        for (ResourceLocation id : ctx.studiedAnywhere()) {
+            if (!id.getNamespace().equals(mod)) continue;
+            BuiltInRegistries.ITEM.getOptional(id).filter(i -> !ctx.taughtItems().contains(i)).ifPresent(studied::add);
+        }
+        Set<Item> studiedSet = new HashSet<>(studied);
+        List<Item> exempt = new ArrayList<>(studied);
+        ctx.taughtItems().stream().filter(i -> BuiltInRegistries.ITEM.getKey(i).getNamespace().equals(mod)).forEach(exempt::add);
+        List<com.alessandro.astages.engine.server.restriction.item.ABaseItemRestriction<?, ?>> itemLocks = new ArrayList<>();
+        List<com.alessandro.astages.engine.server.restriction.recipe.ARecipeRestriction> recipeLocks = new ArrayList<>();
+
+        var r = KubeJSServerUtils.addRestrictionForMod(base, stage, mod);
+        if (!exempt.isEmpty()) r.ignoreItems(exempt.toArray(Item[]::new));
+        r.showInRecipeViewer();
+        r.allowPickup();
+        r.allowInventoryStorage();
+        r.allowContainerStorage();
+        r.allowMining();
+        itemLocks.add(r);
+        List<ResourceLocation> modRecipes = ctx.recipes().stream().map(RecipeHolder::id)
+                .filter(rid -> rid.getNamespace().equals(mod) && !ctx.taughtRecipes().contains(rid)).toList();
+        Map<Item, List<ResourceLocation>> byStudied = new HashMap<>();
+        List<ResourceLocation> gated = new ArrayList<>();
+        for (ResourceLocation rid : modRecipes) {
+            Item result = ctx.results().get(rid);
+            if (result != null && studiedSet.contains(result)) byStudied.computeIfAbsent(result, k -> new ArrayList<>()).add(rid);
+            else gated.add(rid);
+        }
+        for (var t : groupByType(gated, ctx.recipesById()).groups.entrySet()) {
+            recipeLocks.add(KubeJSServerUtils.addRestrictionForRecipe(base + "/" + typeName(t.getKey()), stage, t.getKey(),
+                    t.getValue().toArray(ResourceLocation[]::new)));
+        }
+        // Each studied item: its own lock and recipes, opened by its own stage.
+        for (Item item : studied) {
+            ResourceLocation id = BuiltInRegistries.ITEM.getKey(item);
+            String ib = studiedId(id);
+            String itemStage = Stages.forItem(id);
+            var ir = KubeJSServerUtils.addRestrictionForItem(ib, itemStage, item);
+            ir.showInRecipeViewer();
+            ir.allowPickup();
+            ir.allowInventoryStorage();
+            ir.allowContainerStorage();
+            ir.allowMining();
+            itemLocks.add(ir);
+            for (var t : groupByType(byStudied.getOrDefault(item, List.of()), ctx.recipesById()).groups.entrySet()) {
+                recipeLocks.add(KubeJSServerUtils.addRestrictionForRecipe(ib + "/" + typeName(t.getKey()), itemStage, t.getKey(),
+                        t.getValue().toArray(ResourceLocation[]::new)));
+            }
+        }
+        return new Gate(itemLocks, recipeLocks, exempt.size(), recipeLocks.size());
+    }
+
+    private static String studiedId(ResourceLocation item) {
+        return ID + "studied/" + item.getNamespace() + "/" + item.getPath();
+    }
+
+    /**
+     * The first time anyone studies a gated item: rebuild its mod's gate with that item split off (its own lock and
+     * stage), tell every client, and hand out the item's stage. Runs between reloads, so it changes AStages' live
+     * restrictions directly (remove, add, recalculate caches, sync), the same steps AStages takes for a reload.
+     */
+    public static synchronized void splitStudied(MinecraftServer server, ResourceLocation itemId) {
+        var access = server.registryAccess();
+        Map<ResourceLocation, KnowledgeEntry> entries = KnowledgeEntries.all(access);
+        String mod = itemId.getNamespace();
+        ResourceLocation gate = gateEntries(entries).get(mod);
+        if (gate != null && ModList.get().isLoaded(mod) && registered) {
+            var recipes = server.getRecipeManager().getRecipes();
+            Map<ResourceLocation, RecipeHolder<?>> recipesById = recipes.stream()
+                    .collect(Collectors.toMap(RecipeHolder::id, r -> r, (a, b) -> a));
+            KnowledgeIndex index = KnowledgeIndex.build(entries, recipes);
+            Set<ResourceLocation> taughtRecipes = new HashSet<>(LockRules.materialRecipes(entries, recipes, access));
+            for (var r : recipes) if (!index.entriesFor(r.id()).isEmpty()) taughtRecipes.add(r.id());
+            Set<ResourceLocation> anywhere = dev.codexforknowledge.research.StudiedItems.get(server).items();
+            GateContext ctx = new GateContext(recipes, recipesById, taughtRecipes, new HashSet<>(exemptItems(entries)),
+                    LockRules.gatedRecipeResults(entries, recipes, access), anywhere);
+
+            var items = com.alessandro.astages.engine.ARestrictionManager.ITEM_INSTANCE;
+            var recipeManager = com.alessandro.astages.engine.ARestrictionManager.RECIPE_INSTANCE;
+            String base = ID + "gate/" + mod;
+            items.removeRestriction(base);
+            for (RecipeType<?> type : SUPPORTED_RECIPE_TYPES) recipeManager.removeRestriction(base + "/" + typeName(type));
+            for (ResourceLocation id : anywhere) {
+                if (!id.getNamespace().equals(mod)) continue;
+                items.removeRestriction(studiedId(id));
+                for (RecipeType<?> type : SUPPORTED_RECIPE_TYPES) recipeManager.removeRestriction(studiedId(id) + "/" + typeName(type));
+            }
+            Gate made = registerGate(mod, Stages.forEntry(gate), ctx);
+            made.items().forEach(items::recalculateCaches);
+            try {
+                for (var r : made.items()) {
+                    if (r instanceof com.alessandro.astages.engine.server.restriction.item.AItemModRestriction m) {
+                        net.neoforged.neoforge.network.PacketDistributor.sendToAllPlayers(
+                                new com.alessandro.astages.infrastructure.networking.packet.item.SyncItemModS2C(m));
+                    } else if (r instanceof com.alessandro.astages.engine.server.restriction.item.AItemRestriction i) {
+                        net.neoforged.neoforge.network.PacketDistributor.sendToAllPlayers(
+                                new com.alessandro.astages.infrastructure.networking.packet.item.SyncItemS2C(i));
+                    }
+                }
+                for (var r : made.recipes()) {
+                    net.neoforged.neoforge.network.PacketDistributor.sendToAllPlayers(
+                            new com.alessandro.astages.infrastructure.networking.packet.recipe.SyncRecipeS2C(r));
+                }
+            } catch (RuntimeException noClient) {
+                CodexForKnowledge.LOGGER.debug("AStages client sync skipped: {}", noClient.toString());
+            }
+            CodexForKnowledge.LOGGER.info("AStages: {} studied, split off the {} gate", itemId, mod);
+        }
+        for (ServerPlayer p : server.getPlayerList().getPlayers()) reconcileItems(p);
     }
 
     /** Items exempt from chapter-wide mod locks; see {@link LockRules#exemptItems}. */

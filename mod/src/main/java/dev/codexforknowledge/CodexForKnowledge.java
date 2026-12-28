@@ -26,6 +26,7 @@ public class CodexForKnowledge {
 
     public CodexForKnowledge(IEventBus modBus, ModContainer container) {
         ModBlocks.register(modBus);
+        dev.codexforknowledge.registry.ModBlockEntities.register(modBus);
         ModItems.register(modBus);
         ModCreativeTabs.register(modBus);
         ModAttachments.register(modBus);
@@ -45,6 +46,7 @@ public class CodexForKnowledge {
             dev.codexforknowledge.integration.astages.AStagesCompat.init();
         }
         dev.codexforknowledge.skills.SkillXpSources.init();
+        dev.codexforknowledge.research.Research.init();
         LOGGER.info("Codex for Knowledge {} loading", version());
     }
 

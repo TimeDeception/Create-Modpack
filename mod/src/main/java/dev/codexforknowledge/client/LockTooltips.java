@@ -24,6 +24,14 @@ public final class LockTooltips {
                             e.entry().tier().displayName(), e.title()).withStyle(ChatFormatting.RED));
                     event.getToolTip().add(Component.translatable(e.entry().taughtBy().isEmpty()
                             ? "codexforknowledge.lock.hint.codex" : "codexforknowledge.lock.hint.guide").withStyle(ChatFormatting.GRAY));
+                    var world = ClientLocks.lockWorld();
+                    var mc = net.minecraft.client.Minecraft.getInstance();
+                    if (world != null && mc.player != null && world.researchPools().containsKey(e.entryId())) {
+                        var studied = dev.codexforknowledge.research.Research.of(mc.player).studied();
+                        event.getToolTip().add(Component.translatable("codexforknowledge.lock.hint.research",
+                                dev.codexforknowledge.research.Research.progress(world, e.entryId(), studied),
+                                dev.codexforknowledge.research.Research.required(world, e.entryId())).withStyle(ChatFormatting.DARK_PURPLE));
+                    }
                 }
                 case LockRules.ChapterLock c -> {
                     event.getToolTip().add(c.title().copy().withStyle(ChatFormatting.DARK_RED));

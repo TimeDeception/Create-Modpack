@@ -1,0 +1,33 @@
+{
+  "name": "The Research Table",
+  "icon": "codexforknowledge:research_table",
+  "category": "codexforknowledge:knowledge",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "codexforknowledge:research_table",
+      "title": "Research",
+      "text": "No Codex? Research it. Use the $(l)Research Table$() with an unfamiliar item (one EMI marks $(l)Locked$()) and it studies the item.$(br2)A turning shaft or cogwheel touching the table does the work: faster rotation, faster research. The item is used up."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "What you learn",
+      "text": "Each item you study is $(l)yours to use and craft$() at once, even before the rest of its mod.$(br2)Study enough different items of one add-on and you learn its whole Codex: $(2)3$() for Uncommon, $(9)5$() for Rare, $(5)8$() for Epic. A machine you study counts, but only opens with the Codex."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Hints",
+      "text": "Every study points to more items to look for: something made from what you studied (often from another add-on), or another piece of the same one. They show as $(l)?$() in the table's list.$(br2)Locked items drop from chests, mobs and other players' factories: carrying them is never locked."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Printing",
+      "text": "Use the table with an empty hand to see your research. Finished research gets a $(l)Print$() button: one book and one ink sac make a copy of its Codex, to share with a friend or a teammate.$(br2)Sneak and use the table with an empty hand to take back an item it hasn't finished."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "codexforknowledge:research_table"
+    }
+  ],
+  "sortnum": 2
+}

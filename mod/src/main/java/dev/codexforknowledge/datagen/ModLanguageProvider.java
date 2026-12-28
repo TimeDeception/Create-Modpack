@@ -158,6 +158,7 @@ public class ModLanguageProvider extends LanguageProvider {
         add(AP + ".playing_god", "Playing God");
         add(AP + ".playing_god.desc", "Feed a gene treat to a bee and rewrite what it is");
         add(M + ".lock.hint.codex", "Learn it from a Codex");
+        add(M + ".lock.hint.research", "Or study its items at a Research Table (%s/%s)");
         add(M + ".lock.hint.guide", "Learn it from this mod's guide");
         add(M + ".emi.locked.entry", "%s: %s");
         add(M + ".emi.info.tier", "Tier: %s");
@@ -337,6 +338,38 @@ public class ModLanguageProvider extends LanguageProvider {
 
         // Economy (Milestone 11)
         add("block.codexforknowledge.commission_board", "Commission Board");
+        add("block.codexforknowledge.research_table", "Research Table");
+        add(M + ".research.familiar", "Nothing to learn from %s: you already know how it works");
+        add(M + ".research.known", "You already know everything %s can teach");
+        add(M + ".research.already", "You have already studied %s");
+        add(M + ".research.chapter", "%s belongs to a later chapter: it can't be studied yet");
+        add(M + ".research.busy", "The table is studying %s. Sneak + use with an empty hand to take it back");
+        add(M + ".research.started", "Studying %s...");
+        add(M + ".research.needs_rotation", "%s is on the table: connect a turning shaft or cogwheel to study it");
+        add(M + ".research.studied", "Studied %s: %s research %s/%s. You can use and craft it now.");
+        add(M + ".research.hints", "It points to: %s");
+        add(M + ".research.learned", "Research complete: you have learned %s!");
+        add(M + ".research.waiting", "Research on %s is complete, but it builds on %s: learn that first");
+        add(M + ".research.finished", "Your research pays off: you have learned %s!");
+        add(M + ".research.print.ok", "Printed a Codex");
+        add(M + ".research.print.not_researched", "Finish the research before printing its Codex");
+        add(M + ".research.print.no_book", "Printing needs a book");
+        add(M + ".research.print.no_ink", "Printing needs an ink sac");
+        add(M + ".research.print.no_rotation", "The press needs rotation: connect a turning shaft");
+        add(M + ".research.screen.rpm", "%s RPM");
+        add(M + ".research.screen.no_rotation", "No rotation");
+        add(M + ".research.screen.empty", "Use the table with an unfamiliar item (one marked Locked) to study it. The item is used up; a turning shaft does the work.");
+        add(M + ".research.screen.studying", "Studying %s");
+        add(M + ".research.screen.none", "No research yet. Each locked add-on opens after studying a few of its items: 3 for Uncommon, 5 for Rare, 8 for Epic.");
+        add(M + ".research.screen.learned", "Learned ✔");
+        add(M + ".research.screen.waiting", "Done");
+        add(M + ".research.screen.progress", "Studied %s/%s");
+        add(M + ".research.screen.needs", "Needs %s");
+        add(M + ".research.screen.print", "Print");
+        add(M + ".research.screen.print_cost", "Print this Codex to share it: 1 book + 1 ink sac");
+        add(M + ".research.screen.studied_item", "Studied: you can use and craft it");
+        add(M + ".research.screen.hint_item", "Hint: study this next");
+        add(M + ".research.screen.how", "Sneak + use: take the item back");
         add(M + ".board.commissions", "Commissions");
         add(M + ".board.shop", "Shop");
         add(M + ".board.deliver", "Deliver");
