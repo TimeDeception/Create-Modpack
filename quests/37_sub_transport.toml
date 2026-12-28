@@ -13,27 +13,21 @@ key = "wander"
 title = "Wanderer"
 description = [
   "Walk 2,000 blocks. Somewhere along the way you'll want something faster.",
-  "",
-  "Your reward is the Codex: Wheels and Drills.",
 ]
 icon = "minecraft:leather_boots"
 depends = ["getting_started:new_horizons"]
 tags = ["codex/mod/offroad"]
 tasks = [{ type = "stat", stat = "minecraft:walk_one_cm", value = 200000, title = "Walk 2,000 blocks" }]
-rewards = [
-  { type = "custom", tags = ["codex/book/codexforknowledge/offroad/wheels"], title = "Codex: Wheels and Drills" },
-  { type = "item", item = "numismatics:spur", count = 8 },
-]
+rewards = [{ type = "item", item = "numismatics:spur", count = 8 }]
 
 [[quests]]
 key = "wheels"
 title = "Four Wheels"
-description = ["Read the Wheels and Drills Codex. Wheel mounts and tires turn any contraption into a vehicle."]
+description = ["Wheel mounts and tires turn any contraption into a vehicle. Offroad is part of Create Aeronautics: no Codex needed."]
 icon = "offroad:wheel_mount"
 depends = ["wander"]
 tags = ["codex/mod/offroad"]
 tasks = [
-  { type = "custom", tags = ["codex/knows/codexforknowledge/offroad/wheels"], title = "Know: Wheels and Drills" },
   { type = "item", item = "offroad:wheel_mount", count = 4 },
   { type = "item", item = "offroad:tire", count = 4 },
 ]
@@ -53,10 +47,7 @@ tasks = [
   { type = "biome", biome = "#minecraft:is_badlands", title = "The badlands" },
   { type = "biome", biome = "minecraft:desert", title = "A desert" },
 ]
-rewards = [
-  { type = "custom", tags = ["codex/book/codexforknowledge/aeronautics/flight"], title = "Codex: Flight" },
-  { type = "item", item = "numismatics:cog", count = 1 },
-]
+rewards = [{ type = "item", item = "numismatics:cog", count = 1 }]
 
 [[quests]]
 key = "landmarks"
@@ -75,12 +66,11 @@ rewards = [{ type = "item", item = "numismatics:cog", count = 1 }, { type = "xp"
 [[quests]]
 key = "propeller"
 title = "Take to the Skies"
-description = ["Read the Flight Codex. A propeller bearing with sails, plus an envelope full of hot air, and your contraption flies."]
+description = ["A propeller bearing with sails, plus an envelope full of hot air, and your contraption flies."]
 icon = "aeronautics:propeller_bearing"
 depends = ["road_trip"]
 tags = ["codex/mod/aeronautics"]
 tasks = [
-  { type = "custom", tags = ["codex/knows/codexforknowledge/aeronautics/flight"], title = "Know: Flight" },
   { type = "item", item = "aeronautics:propeller_bearing" },
   { type = "item", item = "aeronautics:white_envelope", count = 4 },
 ]

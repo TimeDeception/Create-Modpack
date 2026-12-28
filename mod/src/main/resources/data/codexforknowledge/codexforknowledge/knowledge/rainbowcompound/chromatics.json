@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "rainbowcompound"
+    }
+  ],
+  "mod": "rainbowcompound",
+  "tier": "uncommon",
+  "title": "Rainbow Compound",
+  "mastery": 2,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "gates": [
+    "rainbowcompound"
+  ]
+}

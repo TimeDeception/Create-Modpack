@@ -25,7 +25,7 @@ import net.minecraft.util.StringRepresentable;
  */
 public enum Affinity implements StringRepresentable {
     KINETIC(Kind.TECH, ChatFormatting.GOLD, List.of("create", "create_*", "createdeco", "createcasing", "copycats", "tfmg"),
-            List.of("create_new_age", "create_enchantment_industry", "create_confectionery"), "create/brass_working"),
+            List.of("create_new_age", "create_enchantment_industry", "create_confectionery"), "create_connected/builder"),
     ELECTRIC(Kind.TECH, ChatFormatting.YELLOW, List.of("createaddition", "create_new_age", "powergrid", "moregrid", "oritech*"),
             List.of(), "createaddition/electricity"),
     ARCANE(Kind.TECH, ChatFormatting.LIGHT_PURPLE, List.of("apotheosis", "apothic_*", "create_enchantment_industry", "bonded"),

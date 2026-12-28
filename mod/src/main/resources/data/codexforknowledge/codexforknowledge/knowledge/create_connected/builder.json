@@ -31,5 +31,8 @@
     "create_connected:crafting/kinetics/freewheel_clutch",
     "create_connected:crafting/kinetics/brass_gearbox",
     "create_connected:crafting/kinetics/sequenced_pulse_generator"
+  ],
+  "gates": [
+    "create_connected"
   ]
 }

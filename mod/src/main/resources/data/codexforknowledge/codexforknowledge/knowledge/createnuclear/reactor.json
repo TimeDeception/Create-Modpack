@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createnuclear"
+    }
+  ],
+  "mod": "createnuclear",
+  "tier": "rare",
+  "title": "Nuclear Reactor",
+  "mastery": 3,
+  "requires": [
+    "codexforknowledge:create/kinetics_basics"
+  ],
+  "gates": [
+    "createnuclear"
+  ]
+}

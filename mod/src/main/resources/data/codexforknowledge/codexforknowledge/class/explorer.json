@@ -20,8 +20,8 @@
   "ability": "pathfinder",
   "blueprints": {
     "uncommon": [
-      "codexforknowledge:offroad/wheels",
-      "codexforknowledge:aeronautics/flight"
+      "codexforknowledge:create_hypertube/hypertubes",
+      "codexforknowledge:create_flight_control/flight_systems"
     ]
   }
 }

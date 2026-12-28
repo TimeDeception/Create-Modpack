@@ -51,6 +51,8 @@ def main():
         for key in ("machines", "materials"):
             problems += [f"{key}: {i}" for i in e.get(key, []) if i not in items]
         problems += [f"taught_by: {t['item']}" for t in e.get("taught_by", []) if t["item"] not in items]
+        namespaces = {i.split(":")[0] for i in items} | {r.split(":")[0] for r in recipes}
+        problems += [f"gates: no items or recipes from mod {m}" for m in e.get("gates", []) if m not in namespaces]
         problems += [f"recipes: {r}" for r in e.get("recipes", []) if r not in recipes]
         problems += [f"recipe_patterns (no match): {p}" for p in e.get("recipe_patterns", [])
                      if not any(fnmatch.fnmatchcase(r, p) for r in recipes)]

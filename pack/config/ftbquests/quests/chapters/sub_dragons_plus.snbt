@@ -27,9 +27,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "create_dragons_plus:blue_dye_bucket"
+						id: "minecraft:blue_dye"
 					}
-					count: 1
+					count: 16
 				}
 			]
 			rewards: [
@@ -64,6 +64,15 @@
 				}
 				{
 					id: "559707ABFADE67E2"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_dragons_plus:blue_dye_bucket"
+					}
+					count: 1
+				}
+				{
+					id: "5008AA2D4646DF80"
 					type: "item"
 					item: {
 						count: 1

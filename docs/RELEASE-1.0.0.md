@@ -4,7 +4,8 @@ The first official release: all of **Chapter One** and the opening of **Chapter 
 
 ## How the pack works
 
-- **Codices unlock recipes.** Most machines are locked until you learn their Codex. Quests, loot and mod guide books teach them. Hover over a locked item to see which Codex it needs.
+- **Base Create and Create Aeronautics are open.** Every form of Create power, andesite to brass, trains and flight: no Codex needed.
+- **Every Create add-on has a Codex.** Until you learn it, that add-on is locked as a whole. Quests (the new **Create Add-ons** chapter and the submodules), loot and mod guide books teach them; Rare ones (weapons, nuclear, perpetual engines, TFMG steel) drop once your world tier reaches Frontier. Hover over a locked item to see which Codex it needs.
 - **Two books at spawn:** the Codex Guide (right-click; explains every system) and the Quest Book (**J**).
 - **Skills (K):** you level 7 skills by doing things. They give points for the passive tree and earn you classes. Affinities grow with the tech and elements you use.
 - **Gems:** craft them and socket them into your guide (sneak + right-click it) for perks.
@@ -22,7 +23,7 @@ From your first stone pickaxe, **The Apiary** quest chapter teaches you to catch
 **Completing your Chip opens Chapter Two for you.** Each player opens it on their own. Then the **Chapter Two: Industry** quest folder starts:
 
 - **Oritech: First Machines:** generators, pipes, ore doubling, the foundry and the Chip's Industry module.
-- **TFMG: Steel:** coke oven, blast furnace and molten steel.
+- **TFMG: Steel** moved to Chapter One (it's a Create add-on): coke oven, blast furnace and molten steel, after Full Steam.
 - **Integrated Dynamics: Logic & Autocrafting:** readers, writers, importers and exporters, then autocrafting.
 - **CC: Tweaked: Advanced Computing:** colour computers, turtles and the ender modem.
 - **Industrial Apiary:** powered centrifuges and bees for steel, menril and Oritech metals.

@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createnucleartech"
+    }
+  ],
+  "mod": "createnucleartech",
+  "tier": "epic",
+  "title": "Nuclear Tech",
+  "mastery": 4,
+  "requires": [
+    "codexforknowledge:createnuclear/reactor"
+  ],
+  "gates": [
+    "createnucleartech"
+  ]
+}

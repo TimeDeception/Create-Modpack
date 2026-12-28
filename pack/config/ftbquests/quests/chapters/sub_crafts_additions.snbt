@@ -27,16 +27,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "createaddition:rolling_mill"
-					}
-					count: 1
-				}
-				{
-					id: "24829C407199DA49"
-					type: "item"
-					item: {
-						count: 1
-						id: "createaddition:copper_wire"
+						id: "create:copper_sheet"
 					}
 					count: 8
 				}
@@ -73,6 +64,24 @@
 				}
 				{
 					id: "74C3E9AAA3630034"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:rolling_mill"
+					}
+					count: 1
+				}
+				{
+					id: "55D0B68C27ED7979"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:copper_wire"
+					}
+					count: 8
+				}
+				{
+					id: "4357F14353A5299E"
 					type: "item"
 					item: {
 						count: 1

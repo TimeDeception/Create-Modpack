@@ -42,6 +42,37 @@ tasks = [{ type = "item", item = "create:water_wheel" }]
 rewards = [{ type = "xp", amount = 50 }]
 
 [[quests]]
+key = "wind"
+title = "Catch the Wind"
+description = [
+  "A windmill bearing turns whatever is glued to it. Put sails on it (at least 8) and it turns on its own, day and night, rain or shine.",
+  "",
+  "More sails, more stress units. Turn the bearing on with a wrench.",
+]
+icon = "create:windmill_bearing"
+depends = ["power"]
+tags = ["codex/mod/create"]
+tasks = [
+  { type = "item", item = "create:windmill_bearing" },
+  { type = "item", item = "create:white_sail", count = 8 },
+]
+rewards = [{ type = "xp", amount = 75 }]
+
+[[quests]]
+key = "portable"
+title = "Power to Go"
+description = [
+  "Create Aeronautics brings an engine you can carry: the Portable Engine burns fuel and turns a shaft, on the ground or on a moving contraption.",
+  "",
+  "Everything from base Create and Aeronautics is open from the start: no Codex needed.",
+]
+icon = "simulated:white_portable_engine"
+depends = ["power"]
+tags = ["codex/mod/create"]
+tasks = [{ type = "item", item = "simulated:white_portable_engine" }]
+rewards = [{ type = "xp", amount = 100 }]
+
+[[quests]]
 key = "timber"
 title = "Timber!"
 description = [
@@ -115,40 +146,35 @@ tasks = [
 ]
 rewards = [{ type = "xp", amount = 150 }]
 
-# --- Brass age (Uncommon: each needs its Codex) -------------------------------------------------
+# --- Brass age (base Create: open, no Codex) -----------------------------------------------------
 [[quests]]
 key = "brass"
 title = "The Brass Age"
 description = [
   "Copper and zinc, mixed with heat, make brass. Brass machines can sort, count and think.",
-  "",
-  "Your reward is the Codex: Brass Working. Read it to unlock brass casings, funnels, tunnels, smart chutes and more.",
 ]
 icon = "create:brass_ingot"
 depends = ["heat"]
 tags = ["codex/mod/create"]
 tasks = [{ type = "item", item = "create:brass_ingot", count = 4 }]
-rewards = [
-  { type = "custom", tags = ["codex/book/codexforknowledge/create/brass_working"], title = "Codex: Brass Working" },
-  { type = "xp", amount = 100 },
-]
+rewards = [{ type = "xp", amount = 100 }]
 
 [[quests]]
 key = "brass_working"
 title = "Brass Working"
 description = [
-  "Read the Brass Working Codex.",
+  "Brass casing (brass on stripped wood) is the shell of every smart machine: brass funnels and tunnels sort, smart chutes and pipes filter, the display link reports.",
   "",
-  "In return you get two more Codices: Mechanical Crafting and Deployers.",
+  "Make a brass casing and a brass funnel.",
 ]
 icon = "create:brass_casing"
 depends = ["brass"]
 tags = ["codex/mod/create"]
-tasks = [{ type = "custom", tags = ["codex/knows/codexforknowledge/create/brass_working"], title = "Know: Brass Working" }]
-rewards = [
-  { type = "custom", tags = ["codex/book/codexforknowledge/create/mechanical_crafting"], title = "Codex: Mechanical Crafting" },
-  { type = "custom", tags = ["codex/book/codexforknowledge/create/deployers"], title = "Codex: Deployers" },
+tasks = [
+  { type = "item", item = "create:brass_casing", count = 4 },
+  { type = "item", item = "create:brass_funnel" },
 ]
+rewards = [{ type = "xp", amount = 100 }]
 
 [[quests]]
 key = "crafters"
@@ -173,29 +199,22 @@ rewards = [{ type = "xp", amount = 100 }]
 [[quests]]
 key = "precision"
 title = "Precision"
-description = [
-  "Build a precision mechanism on a sequenced assembly line.",
-  "",
-  "Your reward is the Codex: Trains.",
-]
+description = ["Build a precision mechanism on a sequenced assembly line."]
 icon = "create:precision_mechanism"
 depends = ["deployers"]
 tags = ["codex/mod/create"]
 tasks = [{ type = "item", item = "create:precision_mechanism" }]
-rewards = [
-  { type = "custom", tags = ["codex/book/codexforknowledge/create/trains"], title = "Codex: Trains" },
-  { type = "xp", amount = 150 },
-]
+rewards = [{ type = "xp", amount = 150 }]
 
 [[quests]]
 key = "all_aboard"
 title = "All Aboard"
-description = ["Read the Trains Codex, then build a train station. The world just got smaller."]
+description = ["Lay track and build a train station. The world just got smaller."]
 icon = "create:track_station"
 depends = ["precision"]
 tags = ["codex/mod/create"]
 tasks = [
-  { type = "custom", tags = ["codex/knows/codexforknowledge/create/trains"], title = "Know: Trains" },
+  { type = "item", item = "create:track", count = 32 },
   { type = "item", item = "create:track_station" },
 ]
 rewards = [{ type = "xp", amount = 200 }]

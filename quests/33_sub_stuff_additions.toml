@@ -12,14 +12,16 @@ order = 3
 key = "tank"
 title = "Fuel Up"
 description = [
-  "Everything here runs on pressure. A fueling tank holds it.",
+  "Everything in Stuff 'N Additions runs on pressure, and it starts with a Create fluid tank.",
   "",
   "Your reward is the Codex: First Flight.",
+  "",
+  "Until you read it, every Stuff 'N Additions block and recipe stays locked: it's a Create add-on.",
 ]
 icon = "create_sa:small_fueling_tank"
 depends = ["create_core:power"]
 tags = ["codex/mod/create_sa"]
-tasks = [{ type = "item", item = "create_sa:small_fueling_tank" }]
+tasks = [{ type = "item", item = "create:fluid_tank" }]
 rewards = [
   { type = "custom", tags = ["codex/book/codexforknowledge/create_sa/first_flight"], title = "Codex: First Flight" },
   { type = "xp", amount = 75 },
@@ -29,7 +31,7 @@ rewards = [
 key = "jetpack"
 title = "Lift Off"
 description = [
-  "Read the First Flight Codex, then build an andesite jetpack.",
+  "Read the First Flight Codex, then build a fueling tank and an andesite jetpack.",
   "",
   "No brass needed: mix a heat engine in a basin (two andesite alloy, a cogwheel, a copper sheet and zinc), then craft the jetpack at a crafting table. Fill it at the fueling tank and jump.",
 ]
@@ -38,6 +40,7 @@ depends = ["tank"]
 tags = ["codex/mod/create_sa"]
 tasks = [
   { type = "custom", tags = ["codex/knows/codexforknowledge/create_sa/first_flight"], title = "Know: First Flight" },
+  { type = "item", item = "create_sa:small_fueling_tank" },
   { type = "item", item = "create_sa:andesite_jetpack_chestplate" },
 ]
 rewards = [{ type = "xp", amount = 150 }]

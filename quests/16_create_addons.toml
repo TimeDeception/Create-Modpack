@@ -1,0 +1,413 @@
+# Chapter One · Create Add-ons: one quest per add-on Codex.
+# Base Create and Aeronautics are open; every other Create add-on is gated by its Codex ("gates" in its knowledge
+# entry). Uncommon Codices are quest rewards here and also drop from chests and mobs from the first world tier;
+# Rare ones sit deeper in and drop from Frontier. Bigger add-ons have their own submodule chapters.
+
+[chapter]
+key = "create_addons"
+group = "chapter_one"
+title = "Create Add-ons"
+subtitle = "Every add-on waits for its Codex: earn it here, or find it out there."
+icon = "create:wrench"
+order = 7
+
+[[quests]]
+key = "encased"
+title = "Encased Machines"
+description = [
+  "Create Encased dresses every shaft, cog and gearbox in any wood or casing, and adds a few clever variants: configurable gearboxes, automatic clutches, encased tanks and engines.",
+  "",
+  "Your reward is the Codex: Encased Machines. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "createcasing:andesite_configurable_gearbox"
+depends = ["create_core:kinetics"]
+tags = ["codex/mod/createcasing"]
+tasks = [{ type = "item", item = "create:andesite_casing", count = 8 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/createcasing/encased"], title = "Codex: Encased Machines" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "odds_and_ends"
+title = "Odds and Ends"
+description = [
+  "Things and Misc is a toolbox of small extras: sticky launchers, track buffers, sails in every wood, and more.",
+  "",
+  "Your reward is the Codex: Odds and Ends. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "create_things_and_misc:sticky_launcher"
+depends = ["create_core:kinetics"]
+tags = ["codex/mod/create_things_and_misc"]
+tasks = [{ type = "item", item = "create:andesite_alloy", count = 16 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_things_and_misc/odds_and_ends"], title = "Codex: Odds and Ends" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "storage_boxes"
+title = "Storage Boxes"
+description = [
+  "Create: Storage adds storage boxes that stack thousands of one item, trims to connect them, and backpacks of andesite and brass.",
+  "",
+  "Your reward is the Codex: Storage Boxes. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "fxntstorage:andesite_storage_box"
+depends = ["create_core:kinetics"]
+tags = ["codex/mod/fxntstorage"]
+tasks = [{ type = "item", item = "create:item_vault", count = 2 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/fxntstorage/storage_boxes"], title = "Codex: Storage Boxes" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "components"
+title = "Components and Additions"
+description = [
+  "Components and Additions fills gaps in Create's kinetics: brass gearboxes, chain drives with adjustable gearshifts, inverted clutches and a brass basin.",
+  "",
+  "Your reward is the Codex: Components and Additions. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "create_ca:brass_gearbox"
+depends = ["create_core:brass_working"]
+tags = ["codex/mod/create_ca"]
+tasks = [
+  { type = "item", item = "create:gearbox", count = 2 },
+  { type = "item", item = "create:clutch" },
+]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_ca/components"], title = "Codex: Components and Additions" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "food_factory"
+title = "Food Factory"
+description = [
+  "Create: Factory (with Ultimate Factory) turns your mixers and presses into a bakery and a lot more: glazed berries, filled rolls, and dozens of extra processing recipes.",
+  "",
+  "Your reward is the Codex: Food Factory. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "create_factory:chocolate_roll"
+depends = ["create_core:mixing"]
+tags = ["codex/mod/create_factory"]
+tasks = [{ type = "item", item = "create:sweet_roll", count = 4 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_factory/food_factory"], title = "Codex: Food Factory" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "rainbow"
+title = "Rainbow Compound"
+description = [
+  "Rainbow Compound gives chromatic compound a longer road, through a family of strange new ingots: blazeite, enderite, frostite and more.",
+  "",
+  "Your reward is the Codex: Rainbow Compound. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "rainbowcompound:rainbow_compound"
+depends = ["create_core:heat"]
+tags = ["codex/mod/rainbowcompound"]
+tasks = [
+  { type = "item", item = "minecraft:amethyst_shard", count = 8 },
+  { type = "item", item = "minecraft:glowstone_dust", count = 16 },
+]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/rainbowcompound/chromatics"], title = "Codex: Rainbow Compound" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "backtank_jetpack"
+title = "Backtank Jetpack"
+description = [
+  "Create Jetpack upgrades your backtank: the same pressurised air that feeds your tools lifts you off the ground.",
+  "",
+  "Your reward is the Codex: Backtank Jetpack. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "create_jetpack:jetpack"
+depends = ["create_core:heat"]
+tags = ["codex/mod/create_jetpack"]
+tasks = [{ type = "item", item = "create:copper_backtank" }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_jetpack/backtank_jetpack"], title = "Codex: Backtank Jetpack" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "power_grid"
+title = "Power Grid"
+description = [
+  "Power Grid wires up real circuits: batteries, generators, resistors, lights, and electric heaters for your basins. Power Components adds the parts for your own circuit boards.",
+  "",
+  "Your reward is the Codex: Power Grid. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "powergrid:battery"
+depends = ["create_core:steam"]
+tags = ["codex/mod/powergrid"]
+tasks = [{ type = "item", item = "create:electron_tube", count = 4 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/powergrid/power_grid"], title = "Codex: Power Grid" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "optics"
+title = "Power by Light"
+description = [
+  "Create Optical sends rotation as a beam of light: sources, mirrors, focusers and receptors carry power where shafts can't reach.",
+  "",
+  "Your reward is the Codex: Power by Light. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "create_optical:optical_receptor"
+depends = ["create_core:brass_working"]
+tags = ["codex/mod/create_optical"]
+tasks = [{ type = "item", item = "create:polished_rose_quartz", count = 8 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_optical/optics"], title = "Codex: Power by Light" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "sensors"
+title = "Sensors"
+description = [
+  "Create Sensors adds proximity and impact sensors: contraptions that notice what's around them, and fuzes that know when they've hit.",
+  "",
+  "Your reward is the Codex: Sensors. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "createsensors:proximity_sensor"
+depends = ["create_core:brass_working"]
+tags = ["codex/mod/createsensors"]
+tasks = [{ type = "item", item = "create:content_observer" }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/createsensors/sensors"], title = "Codex: Sensors" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "radars"
+title = "Radars"
+description = [
+  "Create Radars watches the sky and the ground: radar plates, data links, auto-aiming controllers and jammers.",
+  "",
+  "Your reward is the Codex: Radars. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "create_radar:data_link"
+depends = ["create_core:brass_working"]
+tags = ["codex/mod/create_radar"]
+tasks = [{ type = "item", item = "create:display_link" }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_radar/radars"], title = "Codex: Radars" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "hypertubes"
+title = "Hypertubes"
+description = [
+  "Create Hypertube shoots you through glass tubes at speed: entrances, accelerators, splitters and funnels.",
+  "",
+  "Your reward is the Codex: Hypertubes. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "create_hypertube:hypertube_entrance"
+depends = ["create_core:press"]
+tags = ["codex/mod/create_hypertube"]
+tasks = [
+  { type = "item", item = "minecraft:glass", count = 16 },
+  { type = "item", item = "create:copper_sheet", count = 8 },
+]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_hypertube/hypertubes"], title = "Codex: Hypertubes" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "remote_logistics"
+title = "Remote Logistics"
+description = [
+  "Meta Logistics manages storage networks that aren't loaded, from far away: request tickets, stock manifests, station chunk loaders. Santa Logistics adds a sleigh dock and elves for deliveries.",
+  "",
+  "Your reward is the Codex: Remote Logistics. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "createmetalogistics:stock_manifest_compiler"
+depends = ["create_core:brass_working"]
+tags = ["codex/mod/createmetalogistics"]
+tasks = [
+  { type = "item", item = "create:stock_ticker" },
+  { type = "item", item = "create:packager" },
+]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/createmetalogistics/remote_logistics"], title = "Codex: Remote Logistics" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "flight_systems"
+title = "Flight Systems"
+description = [
+  "Aeronautics is open to everyone; its add-ons need this Codex: Flight Control (terminals, smart thrusters, locators), Modern Tech (lenses and displays), Stabilized (gyroscopes), Ballast and the Assembly Line.",
+  "",
+  "Your reward is the Codex: Flight Systems. Until you read it, the whole add-on stays locked.",
+  "",
+  "You can also find this Codex in chests and on mobs.",
+]
+icon = "create_flight_control:mouse_flight_controller"
+depends = ["sub_transport:propeller"]
+tags = ["codex/mod/create_flight_control"]
+tasks = [{ type = "item", item = "simulated:steering_wheel" }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_flight_control/flight_systems"], title = "Codex: Flight Systems" },
+  { type = "xp", amount = 75 },
+]
+
+[[quests]]
+key = "perpetual"
+title = "Perpetual Engines"
+description = [
+  "Fantasizing Again adds powerful things: engines that never stop (compact wind and hydraulic engines), tree cutters, block placers and sturdy girders.",
+  "",
+  "Your reward is the Codex: Perpetual Engines. Until you read it, the whole add-on stays locked.",
+  "",
+  "Rare Codex: chests and mobs drop it once your world tier is Frontier or higher.",
+]
+icon = "create_fantasizing:compact_wind_engine"
+depends = ["create_core:precision"]
+tags = ["codex/mod/create_fantasizing"]
+tasks = [{ type = "item", item = "create:precision_mechanism", count = 4 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/create_fantasizing/fantasizing"], title = "Codex: Perpetual Engines" },
+  { type = "xp", amount = 150 },
+]
+
+[[quests]]
+key = "artillery"
+title = "Artillery"
+description = [
+  "Big Cannons casts cannons from molten metal and fires shells, shot and grapeshot. Advanced Technology and Ambush (airship combat) come with the same Codex.",
+  "",
+  "Your reward is the Codex: Artillery. Until you read it, the whole add-on stays locked.",
+  "",
+  "Rare Codex: chests and mobs drop it once your world tier is Frontier or higher.",
+]
+icon = "createbigcannons:ap_shell"
+depends = ["create_core:steam"]
+tags = ["codex/mod/createbigcannons"]
+tasks = [
+  { type = "item", item = "minecraft:iron_block", count = 8 },
+  { type = "item", item = "minecraft:gunpowder", count = 16 },
+]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/createbigcannons/artillery"], title = "Codex: Artillery" },
+  { type = "xp", amount = 150 },
+]
+
+[[quests]]
+key = "defenses"
+title = "Defenses"
+description = [
+  "Create: Defensive builds kinetic, redstone and precision machines into turrets, walls and armour for your base.",
+  "",
+  "Your reward is the Codex: Defenses. Until you read it, the whole add-on stays locked.",
+  "",
+  "Rare Codex: chests and mobs drop it once your world tier is Frontier or higher.",
+]
+icon = "createdefensive:kinetic_machine"
+depends = ["create_core:precision"]
+tags = ["codex/mod/createdefensive"]
+tasks = [
+  { type = "item", item = "create:precision_mechanism", count = 2 },
+  { type = "item", item = "minecraft:redstone", count = 32 },
+]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/createdefensive/defenses"], title = "Codex: Defenses" },
+  { type = "xp", amount = 150 },
+]
+
+[[quests]]
+key = "gunsmithing"
+title = "Gunsmithing"
+description = [
+  "Gunsmithing builds steampunk weapons with Create: flintlocks, revolvers, shotguns, a gatling and pneumatic tools.",
+  "",
+  "Your reward is the Codex: Gunsmithing. Until you read it, the whole add-on stays locked.",
+  "",
+  "Rare Codex: chests and mobs drop it once your world tier is Frontier or higher.",
+]
+icon = "cgs:revolver"
+depends = ["create_core:precision"]
+tags = ["codex/mod/cgs"]
+tasks = [
+  { type = "item", item = "create:precision_mechanism" },
+  { type = "item", item = "minecraft:gunpowder", count = 16 },
+]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/cgs/gunsmithing"], title = "Codex: Gunsmithing" },
+  { type = "xp", amount = 150 },
+]
+
+[[quests]]
+key = "reactor"
+title = "Nuclear Reactor"
+description = [
+  "Create Nuclear builds a whole reactor out of Create parts: uranium from autunite, fuel, and enough heat to run a wall of steam engines.",
+  "",
+  "Your reward is the Codex: Nuclear Reactor. Until you read it, the whole add-on stays locked.",
+  "",
+  "Rare Codex: chests and mobs drop it once your world tier is Frontier or higher.",
+]
+icon = "createnuclear:autunite"
+depends = ["create_core:steam", "create_core:precision"]
+tags = ["codex/mod/createnuclear"]
+tasks = [{ type = "item", item = "create:steam_engine", count = 4 }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/createnuclear/reactor"], title = "Codex: Nuclear Reactor" },
+  { type = "xp", amount = 150 },
+]
+
+[[quests]]
+key = "nuclear_tech"
+title = "Nuclear Tech"
+description = [
+  "Nuclear Tech builds on the reactor: fuel holders, rod controllers and things you shouldn't build near home.",
+  "",
+  "Read the Nuclear Reactor Codex first. Your reward is the Codex: Nuclear Tech (Epic).",
+  "",
+  "Epic Codex: chests and mobs drop it once your world tier is Ascent or higher.",
+]
+icon = "createnucleartech:rod_controller"
+depends = ["reactor"]
+tags = ["codex/mod/createnucleartech"]
+tasks = [{ type = "custom", tags = ["codex/knows/codexforknowledge/createnuclear/reactor"], title = "Know: Nuclear Reactor" }]
+rewards = [
+  { type = "custom", tags = ["codex/book/codexforknowledge/createnucleartech/nuclear_tech"], title = "Codex: Nuclear Tech" },
+  { type = "xp", amount = 250 },
+]

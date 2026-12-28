@@ -1,4 +1,13 @@
 {
+	reward.0046D986F2B7CCCC.title: "Codex: Trains"
+	reward.0366C734C07F64A9.title: "Codex: Brass Working"
+	reward.5B256A4F63E01267.title: "Codex: Wheels and Drills"
+	reward.5D196D6DFE957C58.title: "Codex: Mechanical Crafting"
+	reward.6872D4419096790A.title: "Codex: Flight"
+	task.03F6BE1CB9BD5463.title: "Know: Wheels and Drills"
+	task.0F0560926F6DB3CC.title: "Know: Trains"
+	task.479B19E91E618BF4.title: "Know: Flight"
+	task.4CFB9B8C5E5A66C5.title: "Know: Brass Working"
 	chapter.027EDA8542D9396A.chapter_subtitle: ["Create + Aeronautics \\& Offroad: wheels, wings, and the world past the hill."]
 	chapter.027EDA8542D9396A.title: "Aeronautics \\& Offroad: Vehicles \\& Exploring"
 	chapter.032F202816A43B89.chapter_subtitle: ["Rotation, pressure, heat and brass."]
@@ -33,6 +42,8 @@
 	chapter.46E74F124B0EF413.title: "Create Builder: Deco, Copycats \\& Connected Machines"
 	chapter.4742D446E80FA73A.chapter_subtitle: ["Bonus: hand in materials for a chance at something new."]
 	chapter.4742D446E80FA73A.title: "What's that Recipe??"
+	chapter.4816C4F991D2196D.chapter_subtitle: ["Every add-on waits for its Codex: earn it here, or find it out there."]
+	chapter.4816C4F991D2196D.title: "Create Add-ons"
 	chapter.4839702077D81131.chapter_subtitle: ["Create + Apotheosis: affixes, gems and gear worth the world tier."]
 	chapter.4839702077D81131.title: "Apotheosis: Affixes, Gems \\& Reforging"
 	chapter.4D1AED2AB4322D87.chapter_subtitle: ["Create + Artifacts: find curious relics, then learn to make your own."]
@@ -99,7 +110,7 @@
 	quest.0967FD77A67A6D97.title: "Slice \\& Dice: Master"
 	quest.09DF1C3D746C60B3.quest_desc: ["The Foundry fuses a nickel bee's spawn egg and a fluxite bee's into an energite bee's. Incubate a nickel spawn egg the same way."]
 	quest.09DF1C3D746C60B3.title: "Energite Bees"
-	quest.0A22170056B7790A.quest_desc: ["Read the Trains Codex, then build a train station. The world just got smaller."]
+	quest.0A22170056B7790A.quest_desc: ["Lay track and build a train station. The world just got smaller."]
 	quest.0A22170056B7790A.title: "All Aboard"
 	quest.0A328649639DA33D.quest_desc: ["Candy canes, pressed hard enough, make surprisingly good tools. Sell the rest at your vendor."]
 	quest.0A328649639DA33D.title: "Sweet Steel"
@@ -112,7 +123,7 @@
 	quest.0A96BB574037AB98.title: "Fluid Hatch"
 	quest.0AB97235C690FEEF.quest_desc: ["Read the Codex. Put a crafting interface on a crafting table or machine, give it recipe cards, and order items from the crafting job terminal."]
 	quest.0AB97235C690FEEF.title: "Autocrafting"
-	quest.0D39C1AFA2CDCD3D.quest_desc: ["Steel needs coal coke, and coke needs a lot of coal. Stock up.", "", "Your reward is the Codex: Steel."]
+	quest.0D39C1AFA2CDCD3D.quest_desc: ["The Factory Must Grow is Create's heavy industry: coke ovens, blast furnaces, steel, and later oil and engines. Steel needs coal coke, and coke needs a lot of coal. Stock up.", "", "Your reward is the Codex: Steel (Rare). Until you read it, all of TFMG stays locked; chests and mobs also drop it once your world tier is Frontier."]
 	quest.0D39C1AFA2CDCD3D.title: "Fuel for Steel"
 	quest.0D5FF8DA7558AF34.quest_desc: ["Reach 20% Apotheosis mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.0D5FF8DA7558AF34.title: "Apotheosis: Apprentice"
@@ -128,8 +139,12 @@
 	quest.0E6D62D55269E151.title: "On the Map"
 	quest.0ED5529A10D48A6A.quest_desc: ["Artifacts hide in dungeon and ruin chests, and inside mimics. Find one and wear it.", "", "Your reward is the Codex: Artifice."]
 	quest.0ED5529A10D48A6A.title: "Curious Relics"
-	quest.109F388BB88127EB.quest_desc: ["Copper and zinc, mixed with heat, make brass. Brass machines can sort, count and think.", "", "Your reward is the Codex: Brass Working. Read it to unlock brass casings, funnels, tunnels, smart chutes and more."]
+	quest.0F482B477CA68FFA.quest_desc: ["A windmill bearing turns whatever is glued to it. Put sails on it (at least 8) and it turns on its own, day and night, rain or shine.", "", "More sails, more stress units. Turn the bearing on with a wrench."]
+	quest.0F482B477CA68FFA.title: "Catch the Wind"
+	quest.109F388BB88127EB.quest_desc: ["Copper and zinc, mixed with heat, make brass. Brass machines can sort, count and think."]
 	quest.109F388BB88127EB.title: "The Brass Age"
+	quest.10A55FEB99D20861.quest_desc: ["Big Cannons casts cannons from molten metal and fires shells, shot and grapeshot. Advanced Technology and Ambush (airship combat) come with the same Codex.", "", "Your reward is the Codex: Artillery. Until you read it, the whole add-on stays locked.", "", "Rare Codex: chests and mobs drop it once your world tier is Frontier or higher."]
+	quest.10A55FEB99D20861.title: "Artillery"
 	quest.10FA476CABB0A5FA.quest_desc: ["Hand in 16 Brass Ingots for an uncommon roll."]
 	quest.10FA476CABB0A5FA.title: "Brass Experiment"
 	quest.11422A9A9F811B1B.quest_desc: ["A factory can be beautiful. Build with Create Deco: catwalks, lamps, sheet metal.", "", "Your reward is the Codex: Create Builder."]
@@ -148,6 +163,8 @@
 	quest.13E57CF67E6F96B8.title: "Road Trip"
 	quest.14911AACF3E9B44C.quest_desc: ["Hand in 2 Precision Mechanisms for an uncommon roll."]
 	quest.14911AACF3E9B44C.title: "Precision Experiment"
+	quest.1493E48348C8EAC0.quest_desc: ["Create: Factory (with Ultimate Factory) turns your mixers and presses into a bakery and a lot more: glazed berries, filled rolls, and dozens of extra processing recipes.", "", "Your reward is the Codex: Food Factory. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.1493E48348C8EAC0.title: "Food Factory"
 	quest.151117ABBA847F87.quest_desc: ["Reach level 15 in Death Affinity and Combat. Your reward is the Uncommon Revenant Codex."]
 	quest.151117ABBA847F87.title: "Revenant Codex"
 	quest.154AFE3FC9EB456A.quest_desc: ["Reach 20% Crafts \\& Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -168,7 +185,7 @@
 	quest.17DC8352595C824B.title: "Refined"
 	quest.17DC96A230A98F23.quest_desc: ["Reach 60% Sophisticated Backpacks mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.17DC96A230A98F23.title: "Sophisticated Backpacks: Expert"
-	quest.17E055BFBFC8CE3F.quest_desc: ["Walk 2,000 blocks. Somewhere along the way you'll want something faster.", "", "Your reward is the Codex: Wheels and Drills."]
+	quest.17E055BFBFC8CE3F.quest_desc: ["Walk 2,000 blocks. Somewhere along the way you'll want something faster."]
 	quest.17E055BFBFC8CE3F.title: "Wanderer"
 	quest.17EE14CAB7F6DC37.quest_desc: ["Mechanical crafters chain together to build recipes too big for a crafting table."]
 	quest.17EE14CAB7F6DC37.title: "Crafting at Scale"
@@ -214,6 +231,8 @@
 	quest.219B27309D18BA2B.title: "Squeeze and Dry"
 	quest.21CD10D617636CA2.quest_desc: ["The Redstone Link Bridge lets a computer read and send Create redstone link frequencies: a program can start your farms, open gates or count deliveries."]
 	quest.21CD10D617636CA2.title: "Computers Meet Create"
+	quest.223F64CC0689AA7F.quest_desc: ["Create Encased dresses every shaft, cog and gearbox in any wood or casing, and adds a few clever variants: configurable gearboxes, automatic clutches, encased tanks and engines.", "", "Your reward is the Codex: Encased Machines. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.223F64CC0689AA7F.title: "Encased Machines"
 	quest.231B12699AE3AB4F.quest_desc: ["A deployer uses items like a player would. It's the heart of sequenced assembly."]
 	quest.231B12699AE3AB4F.title: "Hands of Brass"
 	quest.2342E5E8FD1025EC.quest_desc: ["Craft a blank Chip, then right-click every Chapter One guide book onto it in your inventory: the Codex Guide, the Quest Book and each mod guide you were given.", "", "Right-click the Chip to see which books are still missing, and to read the ones inside. The guide's gems move into it, and it's kept when you die.", "", "When it holds them all, Chapter One is complete and its modules wake up. The Codex Guide's \"The Chip\" page has the recipes."]
@@ -225,7 +244,7 @@
 	quest.2401AD4EEE009604.title: "Every Chest at Once"
 	quest.2429D6C40A182A96.quest_desc: ["Build an Industry module from a motor, steel, a machine core and a battery, and right-click it onto your Chip.", "", "+1 gem socket, and the Network module links up to 16 machines."]
 	quest.2429D6C40A182A96.title: "Industry Module"
-	quest.245251C657FEA188.quest_desc: ["Read the Flight Codex. A propeller bearing with sails, plus an envelope full of hot air, and your contraption flies."]
+	quest.245251C657FEA188.quest_desc: ["A propeller bearing with sails, plus an envelope full of hot air, and your contraption flies."]
 	quest.245251C657FEA188.title: "Take to the Skies"
 	quest.254E7A0ED4C89C35.quest_desc: ["Clean power first. A water wheel in a flowing stream turns all day long."]
 	quest.254E7A0ED4C89C35.title: "Power from Nature"
@@ -255,8 +274,14 @@
 	quest.28B4DC7DF8D28EA9.title: "Chapter Two: Industry"
 	quest.292B0591D9035B30.quest_desc: ["Use one tool long enough and it learns your hand. Wear in an iron pickaxe.", "", "Your reward is the Bonded Field Guide. Opening it teaches Gear That Grows."]
 	quest.292B0591D9035B30.title: "A Bond With Your Tools"
+	quest.296B521AAC8EDA18.quest_desc: ["Create: Storage adds storage boxes that stack thousands of one item, trims to connect them, and backpacks of andesite and brass.", "", "Your reward is the Codex: Storage Boxes. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.296B521AAC8EDA18.title: "Storage Boxes"
 	quest.29F3953DE81300E9.quest_desc: ["Reach 40% Stuff 'N Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.29F3953DE81300E9.title: "Stuff 'N Additions: Journeyman"
+	quest.2B216BB26A9B696D.quest_desc: ["Create Optical sends rotation as a beam of light: sources, mirrors, focusers and receptors carry power where shafts can't reach.", "", "Your reward is the Codex: Power by Light. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.2B216BB26A9B696D.title: "Power by Light"
+	quest.2B9BF9A25C25F153.quest_desc: ["Power Grid wires up real circuits: batteries, generators, resistors, lights, and electric heaters for your basins. Power Components adds the parts for your own circuit boards.", "", "Your reward is the Codex: Power Grid. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.2B9BF9A25C25F153.title: "Power Grid"
 	quest.2D35EF34C506CE5D.quest_desc: ["Reach 40% New Age mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.2D35EF34C506CE5D.title: "New Age: Journeyman"
 	quest.2DC84069B6579A2E.quest_desc: ["Tempered gold is gold made tough enough for real work. A repair bench mends bonded gear without losing its levels."]
@@ -265,6 +290,10 @@
 	quest.2DDD0CA47941AEC7.title: "Create Builder: Expert"
 	quest.2E3CFEA01714F2C6.quest_desc: ["A basic generator burns fuel for energy (RF); energy pipes carry it.", "", "Create alternators and New Age generators work as power sources too."]
 	quest.2E3CFEA01714F2C6.title: "Power Up"
+	quest.2EFD318E0BD1C0D1.quest_desc: ["Aeronautics is open to everyone; its add-ons need this Codex: Flight Control (terminals, smart thrusters, locators), Modern Tech (lenses and displays), Stabilized (gyroscopes), Ballast and the Assembly Line.", "", "Your reward is the Codex: Flight Systems. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.2EFD318E0BD1C0D1.title: "Flight Systems"
+	quest.2FBAFE4D73776D00.quest_desc: ["Components and Additions fills gaps in Create's kinetics: brass gearboxes, chain drives with adjustable gearshifts, inverted clutches and a brass basin.", "", "Your reward is the Codex: Components and Additions. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.2FBAFE4D73776D00.title: "Components and Additions"
 	quest.30B73402655C422B.quest_desc: ["Advanced computers are cased in gold. Your Chapter One computer is where this starts.", "", "Your reward is the Codex: Advanced Computing."]
 	quest.30B73402655C422B.title: "Gold for Circuits"
 	quest.30FBAE950BF7C7B1.quest_desc: ["Line up a few vendors and stock them. Several vendors together make a shop.", "", "Your reward is the Codex: Shops and the Market Board."]
@@ -296,17 +325,19 @@
 	quest.389C75FB2D029213.title: "Stuff 'N Additions: Apprentice"
 	quest.38A0E48A9D563EFB.quest_desc: ["Reach level 5 in Mining and Engineering to earn the Prospector class."]
 	quest.38A0E48A9D563EFB.title: "The Prospector's Path"
-	quest.38B269B3C0B468E8.quest_desc: ["Read the Wheels and Drills Codex. Wheel mounts and tires turn any contraption into a vehicle."]
+	quest.38B269B3C0B468E8.quest_desc: ["Wheel mounts and tires turn any contraption into a vehicle. Offroad is part of Create Aeronautics: no Codex needed."]
 	quest.38B269B3C0B468E8.title: "Four Wheels"
 	quest.38B4C4A7B05B4A82.quest_desc: ["Reach 40% Bonded mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.38B4C4A7B05B4A82.title: "Bonded: Journeyman"
 	quest.38FC2A5215724A2C.quest_desc: ["A brass drone and its controller: a small flying helper for carrying things."]
 	quest.38FC2A5215724A2C.title: "A Helping Drone"
+	quest.3915BAFBEB12E692.quest_desc: ["Things and Misc is a toolbox of small extras: sticky launchers, track buffers, sails in every wood, and more.", "", "Your reward is the Codex: Odds and Ends. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.3915BAFBEB12E692.title: "Odds and Ends"
 	quest.39C7F866DC703ACB.quest_desc: ["Chopping trees one log at a time is slow. Let Create do it.", "", "A mechanical saw cuts any log in front of it. Power it with a hand crank for now; later, put saws on a mechanical bearing or a cart and clear whole trees.", "", "Prefer your axe? The Timber node in the Farming skill tree (K) fells whole trees once you're far enough in."]
 	quest.39C7F866DC703ACB.title: "Timber!"
-	quest.39FDC8BD3A67E38F.quest_desc: ["Redstone magnets are the heart of every generator. Make a few.", "", "Your reward is the Codex: Clean Power."]
+	quest.39FDC8BD3A67E38F.quest_desc: ["New Age makes energy from spinning magnets. Gather what a magnet is made of: redstone and iron.", "", "Your reward is the Codex: Clean Power.", "", "Until you read it, every New Age block and recipe stays locked: it's a Create add-on."]
 	quest.39FDC8BD3A67E38F.title: "Magnetism"
-	quest.3A3BA1FC610DE7A7.quest_desc: ["Read the First Flight Codex, then build an andesite jetpack.", "", "No brass needed: mix a heat engine in a basin (two andesite alloy, a cogwheel, a copper sheet and zinc), then craft the jetpack at a crafting table. Fill it at the fueling tank and jump."]
+	quest.3A3BA1FC610DE7A7.quest_desc: ["Read the First Flight Codex, then build a fueling tank and an andesite jetpack.", "", "No brass needed: mix a heat engine in a basin (two andesite alloy, a cogwheel, a copper sheet and zinc), then craft the jetpack at a crafting table. Fill it at the fueling tank and jump."]
 	quest.3A3BA1FC610DE7A7.title: "Lift Off"
 	quest.3A9DFA1EB8CE5B12.quest_desc: ["Reach 60% Clockware mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.3A9DFA1EB8CE5B12.title: "Clockware: Expert"
@@ -350,12 +381,16 @@
 	quest.42EA2A0EF252BD53.title: "Blacksmith Codex"
 	quest.431B6BD7D02D3178.quest_desc: ["Reach 60% Integrated Dynamics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.431B6BD7D02D3178.title: "Integrated Dynamics: Expert"
+	quest.4343FE73557D1CB4.quest_desc: ["Meta Logistics manages storage networks that aren't loaded, from far away: request tickets, stock manifests, station chunk loaders. Santa Logistics adds a sleigh dock and elves for deliveries.", "", "Your reward is the Codex: Remote Logistics. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.4343FE73557D1CB4.title: "Remote Logistics"
 	quest.43AD1B619F440893.quest_desc: ["Choose the Artisan, read its Codex, and your class becomes Uncommon: perks ×1.25 and a new ability.", "", "Bountiful Harvest: extra crops at harvest."]
 	quest.43AD1B619F440893.title: "Uncommon Artisan"
 	quest.43D3847DA72EBF40.quest_desc: ["Reach 60% Create mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.43D3847DA72EBF40.title: "Create: Expert"
 	quest.457BC024F1403EF8.quest_desc: ["Reach 20% Sophisticated Backpacks mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.457BC024F1403EF8.title: "Sophisticated Backpacks: Apprentice"
+	quest.4697ECB18AC7AC98.quest_desc: ["Create Nuclear builds a whole reactor out of Create parts: uranium from autunite, fuel, and enough heat to run a wall of steam engines.", "", "Your reward is the Codex: Nuclear Reactor. Until you read it, the whole add-on stays locked.", "", "Rare Codex: chests and mobs drop it once your world tier is Frontier or higher."]
+	quest.4697ECB18AC7AC98.title: "Nuclear Reactor"
 	quest.470446EB14EE30B9.quest_desc: ["Reach 40% Sophisticated Backpacks mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.470446EB14EE30B9.title: "Sophisticated Backpacks: Journeyman"
 	quest.4707CAFC1118A474.quest_desc: ["Reach 80% Offroad mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -364,6 +399,8 @@
 	quest.482B693A7EE2D8CE.title: "In Colour"
 	quest.486D44779DB85F42.quest_desc: ["Menril trees have blue leaves and logs that bleed resin. Gather some logs.", "", "Integrated Dynamics belongs to Chapter Two, but its early storage opens now. Your reward is its guide book, and opening it teaches Menril Processing."]
 	quest.486D44779DB85F42.title: "Blue-Leaved Trees"
+	quest.48C272EC8C05B678.quest_desc: ["Fantasizing Again adds powerful things: engines that never stop (compact wind and hydraulic engines), tree cutters, block placers and sturdy girders.", "", "Your reward is the Codex: Perpetual Engines. Until you read it, the whole add-on stays locked.", "", "Rare Codex: chests and mobs drop it once your world tier is Frontier or higher."]
+	quest.48C272EC8C05B678.title: "Perpetual Engines"
 	quest.48DCA3EB5AA9888A.quest_desc: ["Choose the Engineer, read its Codex, and your class becomes Uncommon: perks ×1.25 and a new ability.", "", "Efficient Builder: sometimes a placed Create block costs nothing."]
 	quest.48DCA3EB5AA9888A.title: "Uncommon Engineer"
 	quest.490F6E692A602632.quest_desc: ["Reach 60% Artifacts mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -384,8 +421,12 @@
 	quest.4CD7AD91B776610A.title: "Cut and Socketed"
 	quest.4D4A47E63B327F5E.quest_desc: ["Reach 40% Aeronautics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.4D4A47E63B327F5E.title: "Aeronautics: Journeyman"
+	quest.4DDF468974707FD4.quest_desc: ["Create Jetpack upgrades your backtank: the same pressurised air that feeds your tools lifts you off the ground.", "", "Your reward is the Codex: Backtank Jetpack. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.4DDF468974707FD4.title: "Backtank Jetpack"
 	quest.4E357EF3214BACE1.quest_desc: ["Go see the world: a forest, a mountain and the sea.", "", "Your minimap draws the land as you travel. Press M for the full world map."]
 	quest.4E357EF3214BACE1.title: "New Horizons"
+	quest.4ECC7B9B015380CA.quest_desc: ["Create Aeronautics brings an engine you can carry: the Portable Engine burns fuel and turns a shaft, on the ground or on a moving contraption.", "", "Everything from base Create and Aeronautics is open from the start: no Codex needed."]
+	quest.4ECC7B9B015380CA.title: "Power to Go"
 	quest.4EEC559E6E9CBBD1.quest_desc: ["Reach 80% Confectionery mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.4EEC559E6E9CBBD1.title: "Confectionery: Master"
 	quest.4F5B827D5F3456EB.quest_desc: ["Reach level 5 in Exploration and Combat to earn the Explorer class."]
@@ -408,18 +449,24 @@
 	quest.5266CA5D95DE985C.title: "The Blacksmith's Path"
 	quest.52D9809E9FA0F93D.quest_desc: ["Reach 40% Artifacts mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.52D9809E9FA0F93D.title: "Artifacts: Journeyman"
-	quest.52FB957B2F5FF1BD.quest_desc: ["Everything here runs on pressure. A fueling tank holds it.", "", "Your reward is the Codex: First Flight."]
+	quest.52FB957B2F5FF1BD.quest_desc: ["Everything in Stuff 'N Additions runs on pressure, and it starts with a Create fluid tank.", "", "Your reward is the Codex: First Flight.", "", "Until you read it, every Stuff 'N Additions block and recipe stays locked: it's a Create add-on."]
 	quest.52FB957B2F5FF1BD.title: "Fuel Up"
 	quest.535717E25380D16C.quest_desc: ["Mix iron nuggets and andesite into Andesite Alloy: the first step into Create.", "", "This opens the Create Core chapter."]
 	quest.535717E25380D16C.title: "The First Turn"
+	quest.540DAAF1138DD0A4.quest_desc: ["Nuclear Tech builds on the reactor: fuel holders, rod controllers and things you shouldn't build near home.", "", "Read the Nuclear Reactor Codex first. Your reward is the Codex: Nuclear Tech (Epic).", "", "Epic Codex: chests and mobs drop it once your world tier is Ascent or higher."]
+	quest.540DAAF1138DD0A4.title: "Nuclear Tech"
 	quest.541AA7BB58F036E0.quest_desc: ["Reach 40% Crafts \\& Additions mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.541AA7BB58F036E0.title: "Crafts \\& Additions: Journeyman"
 	quest.54A89F24A2BCCE8D.quest_desc: ["Read the Candy Shop Codex. Soothing hot chocolate warms more than your hands: treats here come with effects."]
 	quest.54A89F24A2BCCE8D.title: "Something Soothing"
+	quest.54C254F6E27DB28D.quest_desc: ["Gunsmithing builds steampunk weapons with Create: flintlocks, revolvers, shotguns, a gatling and pneumatic tools.", "", "Your reward is the Codex: Gunsmithing. Until you read it, the whole add-on stays locked.", "", "Rare Codex: chests and mobs drop it once your world tier is Frontier or higher."]
+	quest.54C254F6E27DB28D.title: "Gunsmithing"
 	quest.553BE71572A88E98.quest_desc: ["Reach 20% Artifacts mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.553BE71572A88E98.title: "Artifacts: Apprentice"
 	quest.553ED0E6553388D2.quest_desc: ["Read the Alloys and Salvage Codex, then build an alloy forge: it makes Silent Gear's own alloys, with better traits."]
 	quest.553ED0E6553388D2.title: "New Metals"
+	quest.5583E48320CAF2D1.quest_desc: ["Create Sensors adds proximity and impact sensors: contraptions that notice what's around them, and fuzes that know when they've hit.", "", "Your reward is the Codex: Sensors. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.5583E48320CAF2D1.title: "Sensors"
 	quest.569B74126A93E5BF.quest_desc: ["An iron pickaxe opens the ores you'll need for brass and beyond."]
 	quest.569B74126A93E5BF.title: "Isn't It Iron Pick"
 	quest.56F1793F85EF2EDD.quest_desc: ["Reach 60% Sophisticated Storage mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -452,6 +499,8 @@
 	quest.5BE1919AEECD82E0.title: "Blast Furnace"
 	quest.5C1A4240BF6C1554.quest_desc: ["Read the Storage Upgrades Codex. A compacting upgrade turns nuggets into ingots and ingots into blocks as they arrive."]
 	quest.5C1A4240BF6C1554.title: "Squeeze It In"
+	quest.5C1B54456C40D1A7.quest_desc: ["Create Radars watches the sky and the ground: radar plates, data links, auto-aiming controllers and jammers.", "", "Your reward is the Codex: Radars. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.5C1B54456C40D1A7.title: "Radars"
 	quest.5D613FC589F7F52F.quest_desc: ["Reach 20% Confectionery mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.5D613FC589F7F52F.title: "Confectionery: Apprentice"
 	quest.5D7AB8CD9CE5DF98.quest_desc: ["Reach level 15 in Engineering and Scholarship. Your reward is the Uncommon Engineer Codex."]
@@ -462,11 +511,11 @@
 	quest.5FE0ED6425D22D78.title: "The Ripperdoc Table"
 	quest.605EEAEDAD23F830.quest_desc: ["Choose the Explorer, read its Codex, and your class becomes Uncommon: perks ×1.25 and a new ability.", "", "Pathfinder: extra speed while sprinting."]
 	quest.605EEAEDAD23F830.title: "Uncommon Explorer"
-	quest.6076B8D7377918F1.quest_desc: ["A rolling mill turns ingots into rods and plates into wire: the raw stuff of electricity.", "", "Your reward is the Codex: First Electricity."]
+	quest.6076B8D7377918F1.quest_desc: ["Crafts \\& Additions turns rotation into electricity, and it starts with copper: sheets now, wire once you can roll it.", "", "Your reward is the Codex: First Electricity.", "", "Until you read it, every Crafts \\& Additions block and recipe stays locked: it's a Create add-on."]
 	quest.6076B8D7377918F1.title: "Rods and Wires"
 	quest.60980C150BE33927.quest_desc: ["Reach 20% Enchantment Industry mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.60980C150BE33927.title: "Enchantment Industry: Apprentice"
-	quest.60EA57E31DBB7B93.quest_desc: ["Read the Clean Power Codex. Magnets spun past a generator coil, touched by carbon brushes, make energy."]
+	quest.60EA57E31DBB7B93.quest_desc: ["Read the Clean Power Codex. Redstone magnets spun past a generator coil, touched by carbon brushes, make energy."]
 	quest.60EA57E31DBB7B93.title: "Spinning Magnets"
 	quest.60F02105A4947ECF.quest_desc: ["Reach 40% Create Builder mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.60F02105A4947ECF.title: "Create Builder: Journeyman"
@@ -478,7 +527,7 @@
 	quest.625F6FDEC7203E43.title: "First Machines"
 	quest.62A7FE9CBF81B96D.quest_desc: ["Open the field guide, then build a tool bench: where bonded tools gain their upgrades."]
 	quest.62A7FE9CBF81B96D.title: "The Tool Bench"
-	quest.62BC5222EF1052CE.quest_desc: ["Read the Brass Working Codex.", "", "In return you get two more Codices: Mechanical Crafting and Deployers."]
+	quest.62BC5222EF1052CE.quest_desc: ["Brass casing (brass on stripped wood) is the shell of every smart machine: brass funnels and tunnels sort, smart chutes and pipes filter, the display link reports.", "", "Make a brass casing and a brass funnel."]
 	quest.62BC5222EF1052CE.title: "Brass Working"
 	quest.6412BB2FE29C9FE6.quest_desc: ["Open the Chronicle, then build a salvaging table: unwanted affix gear becomes materials for the gear you keep."]
 	quest.6412BB2FE29C9FE6.title: "Nothing Wasted"
@@ -499,10 +548,14 @@
 	quest.67BB15FF3897D630.title: "Brass Bees"
 	quest.6843F9534A3E3E36.quest_desc: ["Start a company with /codex company create <name>, or join a friend's (they invite you; then /codex company join <name>).", "", "Company members share an account: commission pay goes there, and reputation from deliveries raises the company's level. Each level adds +5% to commission pay."]
 	quest.6843F9534A3E3E36.title: "Founder"
+	quest.68AE00FA81971769.quest_desc: ["Rainbow Compound gives chromatic compound a longer road, through a family of strange new ingots: blazeite, enderite, frostite and more.", "", "Your reward is the Codex: Rainbow Compound. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.68AE00FA81971769.title: "Rainbow Compound"
 	quest.68D8089861FB2D57.quest_desc: ["Reach 40% Create mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.68D8089861FB2D57.title: "Create: Journeyman"
 	quest.69583D8A6ECDC78C.quest_desc: ["Read the Create Builder Codex. An item silo stacks under a vault for bulk storage on the cheap."]
 	quest.69583D8A6ECDC78C.title: "Item Silo"
+	quest.6B3177E4E5E3F03E.quest_desc: ["Create: Defensive builds kinetic, redstone and precision machines into turrets, walls and armour for your base.", "", "Your reward is the Codex: Defenses. Until you read it, the whole add-on stays locked.", "", "Rare Codex: chests and mobs drop it once your world tier is Frontier or higher."]
+	quest.6B3177E4E5E3F03E.title: "Defenses"
 	quest.6BE61180AB4B8CF1.quest_desc: ["A centrifuge spins combs into honey, wax and whatever the bee was carrying. Feed it with a hopper and it runs on its own."]
 	quest.6BE61180AB4B8CF1.title: "Spin Cycle"
 	quest.6BFD17B2062928DC.quest_desc: ["Reach 40% Sophisticated Storage mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -516,6 +569,8 @@
 	quest.6CEA02F8B2C266DE.quest_desc: ["Hand in spare materials and the workshop tries something new with them.", "", "Each experiment rolls one reward: a skill point, a piece of gear with an ability, a Codex you haven't read, or a useful item. Rarer materials roll better. Every experiment can be repeated."]
 	quest.6CEA02F8B2C266DE.quest_subtitle: "Bonus chapter"
 	quest.6CEA02F8B2C266DE.title: "What's that Recipe??"
+	quest.6D1949923F9816D3.quest_desc: ["Create Hypertube shoots you through glass tubes at speed: entrances, accelerators, splitters and funnels.", "", "Your reward is the Codex: Hypertubes. Until you read it, the whole add-on stays locked.", "", "You can also find this Codex in chests and on mobs."]
+	quest.6D1949923F9816D3.title: "Hypertubes"
 	quest.6F5392DF677067C8.quest_desc: ["Reach level 15 in Mining and Engineering. Your reward is the Uncommon Prospector Codex."]
 	quest.6F5392DF677067C8.title: "Prospector Codex"
 	quest.6F835CC4C5D673D9.quest_desc: ["Reach 40% Numismatics mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
@@ -538,9 +593,9 @@
 	quest.727ED46A307C2D0C.title: "Link Tablet"
 	quest.73441E3DD2B5E613.quest_desc: ["Breed an iron bee with a sweat bee for a zinc bee. Keep a block of zinc by its hive."]
 	quest.73441E3DD2B5E613.title: "Zinc Without Mining"
-	quest.734B9F15A81DFAD4.quest_desc: ["Mix cocoa, sugar and milk in a basin to make liquid chocolate, then fill and set it into bars.", "", "Your reward is the Codex: The Candy Shop."]
+	quest.734B9F15A81DFAD4.quest_desc: ["Mix cocoa, sugar and milk in a basin to make liquid chocolate, then set it into bars.", "", "Your reward is the Codex: The Candy Shop.", "", "Until you read it, every Confectionery block and recipe stays locked: it's a Create add-on."]
 	quest.734B9F15A81DFAD4.title: "Melted Chocolate"
-	quest.73969FD2504B4BD6.quest_desc: ["Mix dye into water and you get dye by the bucket, ready to colour whole belts of wool.", "", "Your reward is the Codex: Fluid Logistics."]
+	quest.73969FD2504B4BD6.quest_desc: ["Dragons Plus mixes dye into water to make dye by the bucket, ready to colour whole belts of wool. Bring the dye.", "", "Your reward is the Codex: Fluid Logistics.", "", "Until you read it, every Dragons Plus block and recipe stays locked: it's a Create add-on."]
 	quest.73969FD2504B4BD6.title: "Dye by the Bucket"
 	quest.73BCA6F07D918F48.quest_desc: ["Reach 80% Clockware mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.73BCA6F07D918F48.title: "Clockware: Master"
@@ -550,7 +605,7 @@
 	quest.7453CB79FB35DE80.title: "Rain on Demand"
 	quest.747BCCD8D3090D7F.quest_desc: ["Breed a crystalline bee with a neon cuckoo bee for a menril bee: Integrated Dynamics' crystals without a Menril forest."]
 	quest.747BCCD8D3090D7F.title: "Menril Bees"
-	quest.74B162149F3B9A41.quest_desc: ["Build a precision mechanism on a sequenced assembly line.", "", "Your reward is the Codex: Trains."]
+	quest.74B162149F3B9A41.quest_desc: ["Build a precision mechanism on a sequenced assembly line."]
 	quest.74B162149F3B9A41.title: "Precision"
 	quest.74FA7085D3633988.quest_desc: ["Read the Codex to learn advanced computers and monitors, turtles and the ender modem."]
 	quest.74FA7085D3633988.title: "Advanced Computing"
@@ -568,7 +623,7 @@
 	quest.767F89CE985FD220.title: "Create: Apprentice"
 	quest.76A8F413ABF34A46.quest_desc: ["Reach 80% Marketplace mastery: everything regular in the mod, so you count as complete. The last 20% comes from challenges and puzzles. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.76A8F413ABF34A46.title: "Marketplace: Master"
-	quest.76CE47830377F77B.quest_desc: ["Read the First Electricity Codex, then build an alternator on a mechanical crafter. Rotation in, energy out."]
+	quest.76CE47830377F77B.quest_desc: ["Read the First Electricity Codex. A rolling mill turns ingots into rods and plates into wire; then build an alternator on a mechanical crafter. Rotation in, energy out."]
 	quest.76CE47830377F77B.title: "Spin to Spark"
 	quest.77C15ABC39528A6C.quest_desc: ["Read The Apiary Codex and build an advanced beehive. Hives fill with combs you can take out by hand or with a hopper; expansion boxes make room for more bees."]
 	quest.77C15ABC39528A6C.title: "A Proper Home"
@@ -590,10 +645,9 @@
 	quest.7F15C35933B7F40D.title: "Enchantment Industry: Master"
 	quest.7F52832EF5182FFB.quest_desc: ["Reach 40% Apotheosis mastery. Knowledge, quests and crafting all count: check with /codex mastery."]
 	quest.7F52832EF5182FFB.title: "Apotheosis: Journeyman"
-	reward.0046D986F2B7CCCC.title: "Codex: Trains"
+	reward.023AAAB784757014.title: "Codex: Radars"
 	reward.028937E15247D0BD.title: "Codex: Artifice"
 	reward.033160F9AF94ABE3.title: "1 skill point"
-	reward.0366C734C07F64A9.title: "Codex: Brass Working"
 	reward.03D31962D7EE288D.title: "2 skill points"
 	reward.0478567650EE783C.title: "1 skill point"
 	reward.049CB6EEEB844043.title: "2 skill points"
@@ -615,6 +669,7 @@
 	reward.0DC88D4EE4B4EA4D.title: "1 skill point"
 	reward.0DDE3683C706356A.title: "Engineer Codex: Uncommon"
 	reward.1093DD9A39EBDC3C.title: "1 skill point"
+	reward.109EF145A97966D1.title: "Codex: Power by Light"
 	reward.10E499F0C76AE408.title: "1 skill point"
 	reward.110D99BBD5214305.title: "2 skill points"
 	reward.124CDC6E57B23013.title: "1 skill point"
@@ -623,6 +678,7 @@
 	reward.14E858CE5227F942.title: "3 skill points"
 	reward.158C360962509681.title: "2 skill points"
 	reward.1632E805992EE21B.title: "Codex: Alloys and Salvage"
+	reward.173D155622DA09BF.title: "Codex: Encased Machines"
 	reward.18C10E6E6A4F7D44.title: "3 skill points"
 	reward.195C3DD722BE6F7B.title: "1 skill point"
 	reward.19D25C7343393D41.title: "3 skill points"
@@ -632,6 +688,8 @@
 	reward.1C087C7B35B07847.title: "2 skill points"
 	reward.1CBF9C4450991002.title: "1 skill point"
 	reward.1CE1752A56B4620F.title: "1 skill point"
+	reward.1D4F234D25EF2205.title: "Codex: Backtank Jetpack"
+	reward.1D83A8EA31365717.title: "Codex: Food Factory"
 	reward.1D88E14FA5FAFA92.title: "1 skill point"
 	reward.1DAFE82CA5B06034.title: "3 skill points"
 	reward.1DC5A6D3592EA1D5.title: "1 skill point"
@@ -645,13 +703,17 @@
 	reward.275FBF6544CC7B70.title: "2 skill points"
 	reward.2771AC1F31977D2C.title: "1 skill point"
 	reward.282C2A3AAEF33A51.title: "Codex: Backpack Upgrades"
+	reward.28FA7556F559D32C.title: "Codex: Flight Systems"
 	reward.29D26E576B7925EA.title: "Explorer Codex: Uncommon"
 	reward.2A2BF73E6F589F8F.title: "2 skill points"
 	reward.2A7CF8034AB177CF.title: "2 skill points"
 	reward.2B7518024B88C310.title: "3 skill points"
 	reward.2B9BCD766F73AEAA.title: "3 skill points"
 	reward.2C1A93683ADDCD46.title: "2 skill points"
+	reward.2CEA5598DAB740D2.title: "Codex: Defenses"
+	reward.2D07578BE1382AC0.title: "Codex: Remote Logistics"
 	reward.2D97B1D83C42C2AD.title: "Codex: First Machines"
+	reward.2DAC581E74611CC6.title: "Codex: Components and Additions"
 	reward.2E4E218E551ADB24.title: "Codex: First Flight"
 	reward.3072CC7DFCD7DD44.title: "1 skill point"
 	reward.30C24478183B34AE.title: "2 skill points"
@@ -678,6 +740,7 @@
 	reward.449A74D629C53587.title: "1 skill point"
 	reward.44ABA2D475229AEB.title: "1 skill point"
 	reward.451C59C0378F5F9A.title: "Codex: Steel"
+	reward.45BC7F1CDB980F6A.title: "Codex: Artillery"
 	reward.45CF714D7C576813.title: "Codex: The Candy Shop"
 	reward.4792CD58C818692E.title: "1 skill point"
 	reward.47E790252F2E2A49.title: "2 skill points"
@@ -687,7 +750,8 @@
 	reward.48A11176D09EA002.title: "3 skill points"
 	reward.48D5B82CE25B6337.title: "1 skill point"
 	reward.49519441CF677AA1.title: "2 skill points"
-	reward.4A3F316422441F8C.title: "Codex: Deployers"
+	reward.4B1EC6554284364B.title: "Codex: Nuclear Reactor"
+	reward.4B9AC301DE7ECD07.title: "Codex: Storage Boxes"
 	reward.4C73EAB07E937360.title: "3 skill points"
 	reward.4CE7AEC8268D3EA6.title: "Revenant Codex: Uncommon"
 	reward.4DA68614411F6338.title: "1 skill point"
@@ -704,11 +768,10 @@
 	reward.55260FA135299353.title: "3 skill points"
 	reward.56287247086DF771.title: "+1 skill point"
 	reward.565B226632024BAB.title: "Codex: Storage Upgrades"
+	reward.5736F5323F21ED15.title: "Codex: Power Grid"
 	reward.57920AF5A91AB8B9.title: "3 skill points"
 	reward.59EA1E4FC89960A2.title: "Revenant Codex: Uncommon"
-	reward.5B256A4F63E01267.title: "Codex: Wheels and Drills"
 	reward.5BDC6D746C65F50A.title: "Codex: Advanced Computing"
-	reward.5D196D6DFE957C58.title: "Codex: Mechanical Crafting"
 	reward.5DE9873FA047AAF5.title: "1 skill point"
 	reward.5E818BFABCCAF7B6.title: "1 skill point"
 	reward.5E98B70118BF97AD.title: "2 skill points"
@@ -719,11 +782,12 @@
 	reward.6229A059958F4100.title: "The Revenant class"
 	reward.630D7380DD3DC73B.title: "A Codex you don't know yet"
 	reward.659C49B2755A90D9.title: "Codex: The Network"
+	reward.669734B65E0D46C9.title: "Codex: Rainbow Compound"
 	reward.669DC63B16C41F97.title: "2 skill points"
 	reward.66AC6D76B0DE8602.title: "+1 skill point"
 	reward.6826B9742BB02C1E.title: "3 skill points"
 	reward.683C911E0B6F720A.title: "Engineer Codex: Uncommon"
-	reward.6872D4419096790A.title: "Codex: Flight"
+	reward.683E2F6D9679EF70.title: "Codex: Sensors"
 	reward.687C88B180F2FDA4.title: "Prospector Codex: Uncommon"
 	reward.698EE8489333A67B.title: "1 skill point"
 	reward.6A9D21948269D28B.title: "2 skill points"
@@ -735,9 +799,12 @@
 	reward.6BB924E3E1E7528D.title: "The Explorer class"
 	reward.6E45DB4CAEF1948A.title: "1 skill point"
 	reward.6FAA62B828EF9EB6.title: "2 skill points"
+	reward.6FB5BD3A732AD087.title: "Codex: Perpetual Engines"
 	reward.6FD4ED8DB68F412B.title: "2 skill points"
 	reward.7079A65D68D0C4C6.title: "2 skill points"
 	reward.709EE973A126C7F8.title: "1 skill point"
+	reward.73DFD9FA44FCF949.title: "Codex: Odds and Ends"
+	reward.757580823F098C54.title: "Codex: Nuclear Tech"
 	reward.7585747679E2662D.title: "1 skill point"
 	reward.75F49E886565A5B9.title: "1 skill point"
 	reward.76B38A12ED4344FC.title: "The Artisan class"
@@ -745,11 +812,13 @@
 	reward.7934A5F18BA9F0AF.title: "The Engineer class"
 	reward.793E6D8415709B2A.title: "Blacksmith Codex: Uncommon"
 	reward.7A9160165B4F433A.title: "2 skill points"
+	reward.7AAC2A69E3BB04B7.title: "Codex: Gunsmithing"
 	reward.7B06BC460709887E.title: "1 skill point"
 	reward.7B26F96C2E64769A.title: "1 skill point"
 	reward.7B39436FDEA86081.title: "1 skill point"
 	reward.7B3AE6170DA9E970.title: "3 skill points"
 	reward.7BEB48A89E68B90E.title: "1 skill point"
+	reward.7D29692FEC6BDF64.title: "Codex: Hypertubes"
 	reward.7DD1004C41AB3B9E.title: "3 skill points"
 	reward.7F06BFF528B1D2B5.title: "Codex: Storage Network"
 	reward.7F2CFDBEC7EF844F.title: "A random Rare Codex"
@@ -758,7 +827,6 @@
 	reward_table.3AF26BAF01E32FA0.title: "Uncommon experiment"
 	task.0083D6DB5EA7B191.title: "80% Marketplace mastery"
 	task.0305E515A7FF0742.title: "60% Aeronautics mastery"
-	task.03F6BE1CB9BD5463.title: "Know: Wheels and Drills"
 	task.05D7D1DEB7FD0D8A.title: "40% Silent Gear mastery"
 	task.05F69BAFE5D384F6.title: "60% Slice \\& Dice mastery"
 	task.063A0DD4163C66B9.title: "The deep ocean"
@@ -768,6 +836,7 @@
 	task.08C0AD455B2F96BE.title: "Engineer: Uncommon"
 	task.093EC79985772F30.title: "Earned: Blacksmith"
 	task.0983448EC20371B3.title: "Earned: Prospector"
+	task.09CE202A317EC7AB.title: "Know: Nuclear Reactor"
 	task.0A134D8700B7F21E.title: "A forest"
 	task.0A3F2AE83BE87549.title: "20% Offroad mastery"
 	task.0B7C202E4E45B19F.title: "80% Create Builder mastery"
@@ -777,7 +846,6 @@
 	task.0D1D8F0AC36981D0.title: "A jungle"
 	task.0DB6230B178F1A11.title: "Know: Farm Automation"
 	task.0EE8E6397BE171E1.title: "Combat level 15"
-	task.0F0560926F6DB3CC.title: "Know: Trains"
 	task.0F7E5335CE14BFC2.title: "Flip a lever remotely"
 	task.0FB9CF6402C99997.title: "20% Crafts \\& Additions mastery"
 	task.0FF1255483976077.title: "60% New Age mastery"
@@ -853,7 +921,6 @@
 	task.446F3F91B9865AC2.title: "80% Create mastery"
 	task.46967D4D05B8A99A.title: "Know: Storage Network"
 	task.46A05F779F9C27E0.title: "80% Sophisticated Backpacks mastery"
-	task.479B19E91E618BF4.title: "Know: Flight"
 	task.47C6A800803F9CE3.title: "20% Integrated Dynamics mastery"
 	task.4864E23B11D86EAA.title: "60% Artifacts mastery"
 	task.4909B7AFDF4BEAE9.title: "60% Silent Gear mastery"
@@ -861,7 +928,6 @@
 	task.4B43101B087142E5.title: "Know: Steel"
 	task.4C1BD1A67DB0DE59.title: "Know: Shops"
 	task.4CD90DA39CF1658C.title: "Know: Artifice"
-	task.4CFB9B8C5E5A66C5.title: "Know: Brass Working"
 	task.4D028A3357613D41.title: "80% Offroad mastery"
 	task.4D58C084CF63E804.title: "Trail ruins"
 	task.4D5A0DE0A776289B.title: "80% Artifacts mastery"

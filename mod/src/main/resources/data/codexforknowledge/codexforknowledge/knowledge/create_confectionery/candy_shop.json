@@ -26,5 +26,8 @@
     "create_confectionery:candy_cane_shovel_recipe",
     "create_confectionery:candy_cane_hoe_recipe",
     "create_confectionery:soothing_hot_chocolate_recipe"
+  ],
+  "gates": [
+    "create_confectionery"
   ]
 }

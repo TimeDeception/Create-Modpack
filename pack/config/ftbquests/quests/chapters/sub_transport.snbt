@@ -17,7 +17,6 @@
 				count: 1
 				id: "minecraft:leather_boots"
 			}
-			shape: "hexagon"
 			size: 1.5d
 			dependencies: ["4E357EF3214BACE1"]
 			tags: ["codex/mod/offroad"]
@@ -32,11 +31,6 @@
 			rewards: [
 				{
 					id: "5B256A4F63E01267"
-					type: "custom"
-					tags: ["codex/book/codexforknowledge/offroad/wheels"]
-				}
-				{
-					id: "134F016763812DA5"
 					type: "item"
 					item: {
 						count: 8
@@ -53,17 +47,11 @@
 				count: 1
 				id: "offroad:wheel_mount"
 			}
-			shape: "hexagon"
 			dependencies: ["17E055BFBFC8CE3F"]
 			tags: ["codex/mod/offroad"]
 			tasks: [
 				{
 					id: "03F6BE1CB9BD5463"
-					type: "custom"
-					tags: ["codex/knows/codexforknowledge/offroad/wheels"]
-				}
-				{
-					id: "5DA9C0F2FA51E1C4"
 					type: "item"
 					item: {
 						count: 1
@@ -72,7 +60,7 @@
 					count: 4
 				}
 				{
-					id: "6E7A8EC2EB5F5915"
+					id: "5DA9C0F2FA51E1C4"
 					type: "item"
 					item: {
 						count: 1
@@ -97,7 +85,6 @@
 				count: 1
 				id: "minecraft:map"
 			}
-			shape: "hexagon"
 			dependencies: ["38B269B3C0B468E8"]
 			tags: ["codex/mod/offroad"]
 			tasks: [
@@ -130,11 +117,6 @@
 			rewards: [
 				{
 					id: "6872D4419096790A"
-					type: "custom"
-					tags: ["codex/book/codexforknowledge/aeronautics/flight"]
-				}
-				{
-					id: "714F3EC4EA11BC26"
 					type: "item"
 					item: {
 						count: 1
@@ -194,17 +176,11 @@
 				count: 1
 				id: "aeronautics:propeller_bearing"
 			}
-			shape: "hexagon"
 			dependencies: ["13E57CF67E6F96B8"]
 			tags: ["codex/mod/aeronautics"]
 			tasks: [
 				{
 					id: "479B19E91E618BF4"
-					type: "custom"
-					tags: ["codex/knows/codexforknowledge/aeronautics/flight"]
-				}
-				{
-					id: "4D0226F0E1BA8BF5"
 					type: "item"
 					item: {
 						count: 1
@@ -213,7 +189,7 @@
 					count: 1
 				}
 				{
-					id: "1CB22151582212E0"
+					id: "4D0226F0E1BA8BF5"
 					type: "item"
 					item: {
 						count: 1

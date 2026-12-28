@@ -66,7 +66,7 @@ public final class LockRules {
     public record Player(Set<ResourceLocation> known, int currentChapter, IntPredicate hasChapterStage, boolean enabled) {}
 
     /**
-     * Items exempt from chapter-wide locks: every entry's machines (own entry lock), materials (always open) and guide
+     * Items exempt from chapter-wide and gate locks: every entry's machines (own entry lock), materials (always open) and guide
      * items (taught_by).
      */
     public static Set<Item> exemptItems(Map<ResourceLocation, KnowledgeEntry> entries) {
@@ -135,7 +135,8 @@ public final class LockRules {
             return Optional.of(new EntryLock(machineOf, world.entries().get(machineOf)));
         }
         if (world.taughtRecipes().contains(recipeId)) return Optional.empty(); // taught = governed by its entry only
-        return chapterLock(recipeId.getNamespace(), world, player);
+        Optional<Lock> gate = gateLock(recipeId.getNamespace(), world, player);
+        return gate.isPresent() ? gate : chapterLock(recipeId.getNamespace(), world, player);
     }
 
     public static Optional<Lock> item(Item item, World world, Player player) {
@@ -148,7 +149,19 @@ public final class LockRules {
             }
         }
         if (world.exemptItems().contains(item)) return Optional.empty();
-        return chapterLock(itemId.getNamespace(), world, player);
+        Optional<Lock> gate = gateLock(itemId.getNamespace(), world, player);
+        return gate.isPresent() ? gate : chapterLock(itemId.getNamespace(), world, player);
+    }
+
+    /** A whole mod gated by an entry the player hasn't learned (Create add-ons in Chapter One). */
+    private static Optional<Lock> gateLock(String mod, World world, Player player) {
+        for (var e : world.entries().entrySet()) {
+            KnowledgeEntry entry = e.getValue();
+            if (!entry.tier().knownByDefault() && entry.gates().contains(mod) && !player.known().contains(e.getKey())) {
+                return Optional.of(new EntryLock(e.getKey(), entry));
+            }
+        }
+        return Optional.empty();
     }
 
     private static Optional<Lock> chapterLock(String mod, World world, Player player) {

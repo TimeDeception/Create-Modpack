@@ -21,5 +21,8 @@
   "recipe_patterns": [
     "clockware:*_prototype",
     "clockware:*_refined"
+  ],
+  "gates": [
+    "clockware"
   ]
 }

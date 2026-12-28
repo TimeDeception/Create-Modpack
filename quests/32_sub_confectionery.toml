@@ -12,14 +12,16 @@ order = 22
 key = "chocolate"
 title = "Melted Chocolate"
 description = [
-  "Mix cocoa, sugar and milk in a basin to make liquid chocolate, then fill and set it into bars.",
+  "Mix cocoa, sugar and milk in a basin to make liquid chocolate, then set it into bars.",
   "",
   "Your reward is the Codex: The Candy Shop.",
+  "",
+  "Until you read it, every Confectionery block and recipe stays locked: it's a Create add-on.",
 ]
 icon = "create:chocolate_bucket"
 depends = ["create_core:mixing"]
 tags = ["codex/mod/create_confectionery"]
-tasks = [{ type = "item", item = "create_confectionery:full_chocolate_bar", count = 4 }]
+tasks = [{ type = "item", item = "create:bar_of_chocolate", count = 4 }]
 rewards = [
   { type = "custom", tags = ["codex/book/codexforknowledge/create_confectionery/candy_shop"], title = "Codex: The Candy Shop" },
   { type = "xp", amount = 75 },

@@ -13,17 +13,16 @@ order = 11
 key = "rolling"
 title = "Rods and Wires"
 description = [
-  "A rolling mill turns ingots into rods and plates into wire: the raw stuff of electricity.",
+  "Crafts & Additions turns rotation into electricity, and it starts with copper: sheets now, wire once you can roll it.",
   "",
   "Your reward is the Codex: First Electricity.",
+  "",
+  "Until you read it, every Crafts & Additions block and recipe stays locked: it's a Create add-on.",
 ]
 icon = "createaddition:rolling_mill"
 depends = ["create_core:crafters"]
 tags = ["codex/mod/createaddition"]
-tasks = [
-  { type = "item", item = "createaddition:rolling_mill" },
-  { type = "item", item = "createaddition:copper_wire", count = 8 },
-]
+tasks = [{ type = "item", item = "create:copper_sheet", count = 8 }]
 rewards = [
   { type = "custom", tags = ["codex/book/codexforknowledge/createaddition/electricity"], title = "Codex: First Electricity" },
   { type = "xp", amount = 75 },
@@ -32,12 +31,14 @@ rewards = [
 [[quests]]
 key = "alternator"
 title = "Spin to Spark"
-description = ["Read the First Electricity Codex, then build an alternator on a mechanical crafter. Rotation in, energy out."]
+description = ["Read the First Electricity Codex. A rolling mill turns ingots into rods and plates into wire; then build an alternator on a mechanical crafter. Rotation in, energy out."]
 icon = "createaddition:alternator"
 depends = ["rolling"]
 tags = ["codex/mod/createaddition"]
 tasks = [
   { type = "custom", tags = ["codex/knows/codexforknowledge/createaddition/electricity"], title = "Know: First Electricity" },
+  { type = "item", item = "createaddition:rolling_mill" },
+  { type = "item", item = "createaddition:copper_wire", count = 8 },
   { type = "item", item = "createaddition:alternator" },
 ]
 rewards = [{ type = "xp", amount = 100 }]

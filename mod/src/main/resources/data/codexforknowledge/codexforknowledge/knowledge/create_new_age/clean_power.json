@@ -33,5 +33,8 @@
     "create_new_age:shaped/stirling_engine",
     "create_new_age:shapeless/basic_energiser",
     "create_new_age:shaped/electrical_connector"
+  ],
+  "gates": [
+    "create_new_age"
   ]
 }
