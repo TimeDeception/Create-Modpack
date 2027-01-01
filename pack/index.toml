@@ -1452,6 +1452,11 @@ hash = "3b5df3897be1d098cbc602020dc69d85442596fc62983c8862d46c1da1a8039d"
 metafile = true
 
 [[files]]
+file = "mods/clumps.pw.toml"
+hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
+metafile = true
+
+[[files]]
 file = "mods/codexforknowledge-1.0.0.jar"
 hash = "5a68991bf15702cde84214a2b8c86d5c28c1c1dcfba7f65e43bc05320fbb8eaa"
 
@@ -2188,6 +2193,11 @@ metafile = true
 [[files]]
 file = "mods/oritech.pw.toml"
 hash = "f07a4d0351a995137318fddc754193da85acc93a6cdfa0afc2fad829c2360410"
+metafile = true
+
+[[files]]
+file = "mods/particle-core.pw.toml"
+hash = "7333c29c224d843384e26b2c7d9af1d31dada870d776fb1ad8f3d8c3040b313d"
 metafile = true
 
 [[files]]
