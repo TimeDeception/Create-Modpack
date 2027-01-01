@@ -1881,6 +1881,11 @@ hash = "3c26207d5a5b4618a0e31723106dba58d985a016b540b6ea0fed55e9ba59ba1f"
 metafile = true
 
 [[files]]
+file = "mods/emi-trades-reborn.pw.toml"
+hash = "8fb8f71bf1d75a789d806632bfc502a96bbd155cf927bab4908591f5e8be12bd"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "54588a6b7f6a9ea789f683c9f351d9dbe50d0363a6e24f8539b71d2bb0a63955"
 metafile = true
@@ -2342,6 +2347,11 @@ hash = "31829296de219302dd5678e310b22767a455cf582fcc40e48c0b7c6c2b426bdd"
 [[files]]
 file = "mods/toughasnails-neoforge-1-21-1-10-1-0-13.pw.toml"
 hash = "80bbb8a23573ec52cae24830d91c4e073eabdb91929828458c2553ea09c82b40"
+metafile = true
+
+[[files]]
+file = "mods/trade-cycling.pw.toml"
+hash = "b2dcebb6846f2835104715e6baf93a54fb6e606f2731b2fbfa35c3dd22c01874"
 metafile = true
 
 [[files]]
